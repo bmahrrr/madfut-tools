@@ -1,179 +1,130 @@
 {
  "_help": "Edit this file each week, then commit. The teams rebuild automatically (Sim in a few minutes, My Club in about 50 minutes). See README for the format. My Club teams are built for the best worst case (mode 'robust'), then a final check compares them with the Reddit and hand-built teams against stress tests built for each; set \"mode\": \"standard\" on a series for the older, faster build.",
- "week": "2026-11-23",
+ "week": "2026-11-30",
  "myclub": [
   {
-   "key": "65",
-   "cap": 65,
+   "key": "74",
+   "cap": 74,
    "boosts": [
     {
      "on": "nation",
-     "id": 58,
+     "id": 83,
      "att": 2,
      "ctl": 2,
      "def": 2
     },
     {
      "on": "nation",
-     "id": 60,
-     "att": 0,
-     "ctl": 1,
+     "id": 95,
+     "att": 1,
+     "ctl": 0,
      "def": 2
     }
    ],
    "opponents": [],
-   "minutes": 30,
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   "minutes": 30
   },
   {
-   "key": "77",
-   "cap": 77,
+   "key": "79",
+   "cap": 79,
    "boosts": [
     {
      "on": "nation",
-     "id": 7,
+     "id": 52,
      "att": 1,
      "ctl": 1,
      "def": 1
     },
     {
      "on": "nation",
-     "id": 13,
+     "id": 10,
      "att": 2,
      "ctl": 0,
      "def": 1
     }
    ],
    "opponents": [],
-   "minutes": 30,
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   "minutes": 30
   },
   {
-   "key": "82",
-   "cap": 82,
+   "key": "83",
+   "cap": 83,
    "boosts": [
-    {
-     "on": "nation",
-     "id": 38,
-     "att": 1,
-     "ctl": 1,
-     "def": 1
-    }
-   ],
-   "opponents": [
-    [
-     "id258498",
-     "id208920",
-     "id198176",
-     "id233756",
-     "id72721",
-     "id233747",
-     "id50540109",
-     "evo_Bruno Costa_81",
-     "id50407849",
-     "id50555337",
-     "evo_Jerdea_70"
-    ]
-   ],
-   "minutes": 30,
-   "bonuses": [
-    {
-     "kind": "leagues",
-     "min": 9,
-     "att": 0,
-     "ctl": 0,
-     "def": 2
-    }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
-  },
-  {
-   "key": "85",
-   "cap": 85,
-   "boosts": [
-    {
-     "on": "nation",
-     "id": 27,
-     "att": 0,
-     "ctl": 3,
-     "def": 1
-    },
     {
      "on": "league",
-     "id": 53,
+     "id": 2221,
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    },
+    {
+     "on": "nation",
+     "id": 54,
      "att": 1,
      "ctl": 1,
      "def": 1
     }
    ],
    "opponents": [],
-   "minutes": 30,
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   "minutes": 30
   },
   {
-   "key": "87",
-   "cap": 87,
+   "key": "86",
+   "cap": 86,
    "boosts": [
     {
      "on": "nation",
-     "id": 18,
+     "id": 14,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 16,
      "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "88",
+   "cap": 88,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 45,
+     "att": 2,
      "ctl": 0,
      "def": 2
     },
     {
      "on": "club",
-     "id": 73,
+     "id": 243,
      "att": 1,
      "ctl": 1,
      "def": 1
     }
    ],
-   "opponents": [
-    [
-     "id215698",
-     "id229558",
-     "id67310399",
-     "id227315",
-     "evo_Oxlade-Chamberlain_87",
-     "id50569340",
-     "id233662",
-     "id67380671",
-     "id50592947",
-     "id50595413",
-     "id67336134"
-    ]
-   ],
-   "minutes": 30,
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   "opponents": [],
+   "minutes": 30
   },
   {
-   "key": "91",
-   "cap": 91,
+   "key": "90",
+   "cap": 90,
    "boosts": [
     {
-     "on": "color",
-     "id": "icons",
+     "on": "league",
+     "id": 2222,
      "att": 0,
      "ctl": 2,
      "def": 2
     }
    ],
-   "opponents": [
-    [
-     "id488",
-     "id252711",
-     "id166906",
-     "ltm_comuzzo91",
-     "id83887168",
-     "id167135",
-     "id024",
-     "id10535",
-     "id134458812",
-     "evo_Clauss_88",
-     "id67310990"
-    ]
-   ],
+   "opponents": [],
    "minutes": 30,
    "bonuses": [
     {
@@ -183,8 +134,7 @@
      "ctl": 1,
      "def": 1
     }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   ]
   },
   {
    "key": "X",
@@ -192,67 +142,44 @@
    "boosts": [
     {
      "on": "color",
-     "id": "thunderstruck_icon",
-     "att": 3,
-     "ctl": 3,
-     "def": 3
-    },
-    {
-     "on": "league",
-     "id": 19,
-     "att": 2,
-     "ctl": 2,
-     "def": 0
-    }
-   ],
-   "opponents": [
-    [
-     "id278032",
-     "ltm_comuzzo96",
-     "id031",
-     "id83887168",
-     "new_Karetsas_96",
-     "id50594179",
-     "id027",
-     "new_Xavi Espart_96",
-     "id019",
-     "id022",
-     "id84161323"
-    ]
-   ],
-   "minutes": 30,
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
-  }
- ],
- "sim": [
-  {
-   "key": "70",
-   "cap": 70,
-   "boosts": [
-    {
-     "on": "league",
-     "id": 1,
-     "att": 2,
-     "ctl": 0,
-     "def": 1
-    },
-    {
-     "on": "league",
-     "id": 4,
+     "id": "world_potm",
      "att": 1,
      "ctl": 1,
      "def": 1
     }
    ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
-  },
+   "opponents": [],
+   "minutes": 30
+  }
+ ],
+ "sim": [
   {
-   "key": "75",
-   "cap": 75,
+   "key": "65",
+   "cap": 65,
    "boosts": [
     {
      "on": "league",
-     "id": 2215,
+     "id": 14,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 17,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "73",
+   "cap": 73,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 68,
      "att": 1,
      "ctl": 1,
      "def": 1
@@ -262,54 +189,51 @@
     {
      "kind": "nations",
      "min": 8,
-     "att": 0,
-     "ctl": 2,
+     "att": 2,
+     "ctl": 0,
      "def": 0
     }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   ]
   },
   {
-   "key": "80",
-   "cap": 80,
+   "key": "79",
+   "cap": 79,
    "boosts": [
     {
      "on": "nation",
-     "id": 45,
-     "att": 2,
-     "ctl": 0,
-     "def": 1
-    },
-    {
-     "on": "league",
-     "id": 19,
-     "att": 1,
-     "ctl": 1,
-     "def": 1
-    }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
-  },
-  {
-   "key": "85",
-   "cap": 85,
-   "boosts": [
-    {
-     "on": "club",
-     "id": 21,
+     "id": 27,
      "att": 1,
      "ctl": 2,
      "def": 0
     },
     {
-     "on": "club",
-     "id": 22,
+     "on": "league",
+     "id": 308,
      "att": 1,
      "ctl": 1,
      "def": 1
     }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   ]
+  },
+  {
+   "key": "84",
+   "cap": 84,
+   "boosts": [
+    {
+     "on": "club",
+     "id": 18,
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    },
+    {
+     "on": "club",
+     "id": 11,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
   },
   {
    "key": "88",
@@ -318,50 +242,46 @@
     {
      "on": "color",
      "id": "thunderstruck",
-     "att": 2,
-     "ctl": 2,
-     "def": 2
+     "att": 1,
+     "ctl": 1,
+     "def": 1
     },
     {
      "on": "club",
-     "id": 1,
-     "att": 0,
-     "ctl": 2,
-     "def": 1
-    }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
-  },
-  {
-   "key": "90",
-   "cap": 90,
-   "boosts": [
-    {
-     "on": "color",
-     "id": "icons",
-     "att": 1,
+     "id": 73,
+     "att": 2,
      "ctl": 1,
      "def": 0
     }
-   ],
-   "bonuses": [
+   ]
+  },
+  {
+   "key": "91",
+   "cap": 91,
+   "boosts": [
     {
-     "kind": "leagues",
-     "min": 8,
+     "on": "club",
+     "id": 241,
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    },
+    {
+     "on": "color",
+     "id": "world_potm_nominee",
      "att": 0,
      "ctl": 0,
-     "def": 2
+     "def": 1
     }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   ]
   },
   {
    "key": "X",
    "cap": 99,
    "boosts": [
     {
-     "on": "color",
-     "id": "thunderstruck_icon",
+     "on": "nation",
+     "id": 45,
      "att": 2,
      "ctl": 2,
      "def": 2
@@ -373,8 +293,7 @@
      "ctl": 1,
      "def": 1
     }
-   ],
-   "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+   ]
   }
  ]
 }
