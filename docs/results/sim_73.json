@@ -1,0 +1,903 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "73",
+  "cap": 73,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 68,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "nations",
+    "min": 8,
+    "att": 2,
+    "ctl": 0,
+    "def": 0
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-1-4-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id70118",
+     "name": "Fischer",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      32,
+      31,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      36,
+      33,
+      74
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255838",
+     "name": "Nawrocki",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 37,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      60,
+      60,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      63,
+      61,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id258777",
+     "name": "Demirbağ",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      46,
+      50,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      53,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id272930",
+     "name": "Kotto",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 103,
+     "leagueId": 17,
+     "clubId": 379,
+     "card": [
+      50,
+      54,
+      66
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      55,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id211748",
+     "name": "Demirbay",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      70,
+      74,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      72
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id237239",
+     "name": "Bardhi",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 19,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      74,
+      74,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      77,
+      58
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id205686",
+     "name": "Savanier",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      73,
+      75,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id226517",
+     "name": "Hajradinović",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 8,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      73,
+      74,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      60
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id239744",
+     "name": "Cuisance",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      72,
+      75,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      77,
+      54
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id240017",
+     "name": "Skov Olsen",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "RM",
+     "nationId": 13,
+     "leagueId": 68,
+     "clubId": 101014,
+     "card": [
+      73,
+      70,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      73,
+      46
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id239631",
+     "name": "Namaso",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 103,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      67,
+      30
+     ],
+     "chem": 2,
+     "eff": [
+      77,
+      68,
+      31
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6213,
+    "control": 77.0,
+    "attack": 77.48,
+    "defence": 71.6,
+    "net": 0.2678,
+    "vs_reddit": null,
+    "control_cards": [
+     77,
+     77,
+     77,
+     77,
+     77
+    ],
+    "attack_cards": [
+     79,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     75,
+     74,
+     72,
+     70,
+     67
+    ],
+    "p_att": 0.9769,
+    "p_def": 0.0604,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 215.6,
+    "att_total": 195.55,
+    "def_total": 183.0,
+    "round_robin": {
+     "wins": 33.0,
+     "margin": 9.4399
+    }
+   }
+  },
+  {
+   "formation": "3-5-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id70118",
+     "name": "Fischer",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      32,
+      31,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      36,
+      33,
+      74
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255838",
+     "name": "Nawrocki",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 37,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      60,
+      60,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      63,
+      61,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id258777",
+     "name": "Demirbağ",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      46,
+      50,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      53,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id272930",
+     "name": "Kotto",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 103,
+     "leagueId": 17,
+     "clubId": 379,
+     "card": [
+      50,
+      54,
+      66
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      55,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id211748",
+     "name": "Demirbay",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      70,
+      74,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      72
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id205686",
+     "name": "Savanier",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      73,
+      75,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      64
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id237239",
+     "name": "Bardhi",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 19,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      74,
+      74,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      77,
+      58
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id226517",
+     "name": "Hajradinović",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 8,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      73,
+      74,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      60
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id239744",
+     "name": "Cuisance",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      72,
+      75,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      77,
+      54
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id239631",
+     "name": "Namaso",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 103,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      67,
+      30
+     ],
+     "chem": 2,
+     "eff": [
+      77,
+      68,
+      31
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id240017",
+     "name": "Skov Olsen",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "RM",
+     "nationId": 13,
+     "leagueId": 68,
+     "clubId": 101014,
+     "card": [
+      73,
+      70,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      73,
+      46
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6213,
+    "control": 77.0,
+    "attack": 77.54,
+    "defence": 70.33,
+    "net": 0.265,
+    "vs_reddit": null,
+    "control_cards": [
+     77,
+     77,
+     77,
+     77,
+     77
+    ],
+    "attack_cards": [
+     79,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     75,
+     74,
+     72,
+     70,
+     67,
+     64
+    ],
+    "p_att": 0.9784,
+    "p_def": 0.0503,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 215.6,
+    "att_total": 196.47,
+    "def_total": 188.83
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id70118",
+     "name": "Fischer",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      32,
+      31,
+      72
+     ],
+     "chem": 2,
+     "eff": [
+      35,
+      32,
+      73
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id272930",
+     "name": "Kotto",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 103,
+     "leagueId": 17,
+     "clubId": 379,
+     "card": [
+      50,
+      54,
+      66
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      55,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id258777",
+     "name": "Demirbağ",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      46,
+      50,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      53,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id77056",
+     "name": "Čelik",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 8,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      49,
+      54,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      56,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id211748",
+     "name": "Demirbay",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      70,
+      74,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      72
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id237239",
+     "name": "Bardhi",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 19,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      74,
+      74,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      77,
+      58
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id205686",
+     "name": "Savanier",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      73,
+      75,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id226517",
+     "name": "Hajradinović",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 8,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      73,
+      74,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      60
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id239744",
+     "name": "Cuisance",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      72,
+      75,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      77,
+      54
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id266616",
+     "name": "Sor",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 133,
+     "leagueId": 68,
+     "clubId": 132392,
+     "card": [
+      74,
+      66,
+      41
+     ],
+     "chem": 2,
+     "eff": [
+      78,
+      68,
+      43
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id239631",
+     "name": "Namaso",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 103,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      67,
+      30
+     ],
+     "chem": 2,
+     "eff": [
+      77,
+      68,
+      31
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6213,
+    "control": 77.0,
+    "attack": 77.48,
+    "defence": 71.8,
+    "net": 0.2583,
+    "vs_reddit": null,
+    "control_cards": [
+     77,
+     77,
+     77,
+     77,
+     77
+    ],
+    "attack_cards": [
+     79,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     75,
+     73,
+     72,
+     72,
+     67
+    ],
+    "p_att": 0.9769,
+    "p_def": 0.0348,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 215.6,
+    "att_total": 192.95,
+    "def_total": 179.8
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-11-28 20:37 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-11-28 20:37 UTC"
+}
