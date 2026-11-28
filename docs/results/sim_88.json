@@ -1,0 +1,928 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "88",
+  "cap": 88,
+  "boosts": [
+   {
+    "on": "color",
+    "id": "thunderstruck",
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   },
+   {
+    "on": "club",
+    "id": 73,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id51539",
+     "name": "van der Sar",
+     "rating": 88,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      35,
+      35,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      37,
+      37,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo88",
+     "name": "Comuzzo",
+     "rating": 88,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      66,
+      75,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      77,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Rader_87",
+     "name": "Rader",
+     "rating": 87,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      87,
+      89,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      91,
+      42
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50565310",
+     "name": "Karchaoui",
+     "rating": 88,
+     "color": "uwcl_rttk",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      86,
+      88,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Veerman_88",
+     "name": "Veerman",
+     "rating": 88,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      88,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      75
+     ],
+     "evos": [
+      "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      92,
+      89
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      88,
+      88,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id82092",
+     "name": "Kempes",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      80,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      82,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50577839",
+     "name": "Alvarez",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 53,
+     "clubId": 240,
+     "card": [
+      88,
+      85,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      88,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4652,
+    "control": 91.4,
+    "attack": 90.5,
+    "defence": 91.0,
+    "net": 0.1158,
+    "vs_reddit": null,
+    "control_cards": [
+     92,
+     92,
+     91,
+     91,
+     91
+    ],
+    "attack_cards": [
+     91,
+     91,
+     91,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     92,
+     91,
+     91,
+     90
+    ],
+    "p_att": 0.6032,
+    "p_def": 0.4726,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 242.23,
+    "def_total": 210.0,
+    "swaps_checked": 50161,
+    "round_robin": {
+     "wins": 20.0,
+     "margin": 1.8887
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id48940",
+     "name": "Čech",
+     "rating": 88,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 12,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      40,
+      35,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      37,
+      91
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo88",
+     "name": "Comuzzo",
+     "rating": 88,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      66,
+      75,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      77,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Rader_87",
+     "name": "Rader",
+     "rating": 87,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      87,
+      89,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      91,
+      42
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Veerman_88",
+     "name": "Veerman",
+     "rating": 88,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      88,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      75
+     ],
+     "evos": [
+      "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50565310",
+     "name": "Karchaoui",
+     "rating": 88,
+     "color": "uwcl_rttk",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      86,
+      88,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      92,
+      89
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      88,
+      88,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id82092",
+     "name": "Kempes",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      80,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      82,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id262112",
+     "name": "van Persie",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      86,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4652,
+    "control": 91.4,
+    "attack": 90.5,
+    "defence": 91.25,
+    "net": 0.1169,
+    "vs_reddit": null,
+    "control_cards": [
+     92,
+     92,
+     91,
+     91,
+     91
+    ],
+    "attack_cards": [
+     91,
+     91,
+     91,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     92,
+     91,
+     91,
+     91
+    ],
+    "p_att": 0.5918,
+    "p_def": 0.4902,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 237.3,
+    "def_total": 211.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id48940",
+     "name": "Čech",
+     "rating": 88,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 12,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      40,
+      35,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      37,
+      91
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo88",
+     "name": "Comuzzo",
+     "rating": 88,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      66,
+      75,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      77,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Rader_87",
+     "name": "Rader",
+     "rating": 87,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      87,
+      89,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      91,
+      42
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Veerman_88",
+     "name": "Veerman",
+     "rating": 88,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      88,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      75
+     ],
+     "evos": [
+      "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50565310",
+     "name": "Karchaoui",
+     "rating": 88,
+     "color": "uwcl_rttk",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      86,
+      88,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      92,
+      89
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      88,
+      88,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id120274",
+     "name": "Di Natale",
+     "rating": 88,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 114605,
+     "card": [
+      89,
+      85,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      87,
+      50
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id262112",
+     "name": "van Persie",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      86,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4652,
+    "control": 91.4,
+    "attack": 90.5,
+    "defence": 91.25,
+    "net": 0.1169,
+    "vs_reddit": null,
+    "control_cards": [
+     92,
+     92,
+     91,
+     91,
+     91
+    ],
+    "attack_cards": [
+     91,
+     91,
+     91,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     92,
+     91,
+     91,
+     91
+    ],
+    "p_att": 0.5918,
+    "p_def": 0.4902,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 237.3,
+    "def_total": 211.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-11-28 20:37 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-11-28 20:37 UTC"
+}
