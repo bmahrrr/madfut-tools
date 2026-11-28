@@ -1,0 +1,963 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "79",
+  "cap": 79,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 27,
+    "att": 1,
+    "ctl": 2,
+    "def": 0
+   },
+   {
+    "on": "league",
+    "id": 308,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "evx_id212839_4",
+     "name": "Park Chung Hyo",
+     "rating": 76,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 112115,
+     "card": [
+      45,
+      37,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      46,
+      38,
+      79
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id245443",
+     "name": "Galli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2216,
+     "clubId": 7,
+     "card": [
+      75,
+      75,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      65
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id277378_16",
+     "name": "Kim Ha Jun",
+     "rating": 75,
+     "color": "rare_bronze",
+     "position": "LB",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      66,
+      63,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      65,
+      76
+     ],
+     "evos": [
+      "K League 1 Bronze"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231366",
+     "name": "Lienhart",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      53,
+      61,
+      79
+     ],
+     "chem": 1,
+     "eff": [
+      53,
+      61,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id212096",
+     "name": "Grifo",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 27,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      77,
+      79,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      47
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id266918_1",
+     "name": "Kearns",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      77,
+      81,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      83,
+      68
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id228007_14",
+     "name": "Lee Yeong Jae",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      80,
+      81,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      74
+     ],
+     "evos": [
+      "K League 1 Silver"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id228251",
+     "name": "Pellegrini",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      77,
+      78,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      72
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id235657",
+     "name": "Daly",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      78,
+      76,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      78,
+      67
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id253002",
+     "name": "Raspadori",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      79,
+      76,
+      34
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      80,
+      36
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6948,
+    "control": 82.8,
+    "attack": 80.8,
+    "defence": 74.75,
+    "net": 0.2653,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     83,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     80,
+     80,
+     80,
+     79,
+     78
+    ],
+    "defence_cards": [
+     79,
+     79,
+     76,
+     65
+    ],
+    "p_att": 0.7553,
+    "p_def": 0.0458,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 229.2,
+    "att_total": 217.64,
+    "def_total": 196.75,
+    "round_robin": {
+     "wins": 4.0,
+     "margin": 2.1681
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id247796",
+     "name": "Roebuck",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      38,
+      29,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      31,
+      78
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id245443",
+     "name": "Galli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2216,
+     "clubId": 7,
+     "card": [
+      75,
+      75,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      65
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231366",
+     "name": "Lienhart",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      53,
+      61,
+      79
+     ],
+     "chem": 1,
+     "eff": [
+      53,
+      61,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id267401",
+     "name": "Cho Wi Je",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      52,
+      53,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      55,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id212096",
+     "name": "Grifo",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 27,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      77,
+      79,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      47
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id266918_1",
+     "name": "Kearns",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      77,
+      81,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      83,
+      68
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id228007_14",
+     "name": "Lee Yeong Jae",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      80,
+      81,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      74
+     ],
+     "evos": [
+      "K League 1 Silver"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id228251",
+     "name": "Pellegrini",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      77,
+      78,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      72
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id245982_16_10",
+     "name": "Choi Byeong Chan",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "ST",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 112115,
+     "card": [
+      80,
+      77,
+      73
+     ],
+     "chem": 2,
+     "eff": [
+      81,
+      78,
+      74
+     ],
+     "evos": [
+      "K League 1 Bronze",
+      "Physical Striker Upgrade"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id253002",
+     "name": "Raspadori",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      79,
+      76,
+      34
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      80,
+      36
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6948,
+    "control": 82.8,
+    "attack": 81.11,
+    "defence": 73.5,
+    "net": 0.2959,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     83,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     81,
+     80,
+     80,
+     79,
+     78
+    ],
+    "defence_cards": [
+     79,
+     78,
+     72,
+     65
+    ],
+    "p_att": 0.8056,
+    "p_def": 0.0275,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 229.2,
+    "att_total": 220.11,
+    "def_total": 186.25,
+    "swaps_checked": 100435
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id247796",
+     "name": "Roebuck",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      38,
+      29,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      31,
+      78
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id245443",
+     "name": "Galli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2216,
+     "clubId": 7,
+     "card": [
+      75,
+      75,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      65
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231366",
+     "name": "Lienhart",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      53,
+      61,
+      79
+     ],
+     "chem": 1,
+     "eff": [
+      53,
+      61,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id222582",
+     "name": "Kim Young Bin",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      51,
+      56,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      58,
+      71
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id212096",
+     "name": "Grifo",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 27,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      77,
+      79,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      47
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id266918_1",
+     "name": "Kearns",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      77,
+      81,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      83,
+      68
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id228007_14",
+     "name": "Lee Yeong Jae",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      80,
+      81,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      74
+     ],
+     "evos": [
+      "K League 1 Silver"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id228251",
+     "name": "Pellegrini",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      77,
+      78,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      72
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id245982_16_10",
+     "name": "Choi Byeong Chan",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "ST",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 112115,
+     "card": [
+      80,
+      77,
+      73
+     ],
+     "chem": 2,
+     "eff": [
+      81,
+      78,
+      74
+     ],
+     "evos": [
+      "K League 1 Bronze",
+      "Physical Striker Upgrade"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id253002",
+     "name": "Raspadori",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      79,
+      76,
+      34
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      80,
+      36
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6948,
+    "control": 82.8,
+    "attack": 81.11,
+    "defence": 73.25,
+    "net": 0.2959,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     83,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     81,
+     80,
+     80,
+     79,
+     78
+    ],
+    "defence_cards": [
+     79,
+     78,
+     71,
+     65
+    ],
+    "p_att": 0.8056,
+    "p_def": 0.0275,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 229.2,
+    "att_total": 220.11,
+    "def_total": 186.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Silver"
+ ],
+ "built": "2026-11-28 21:16 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-11-28 21:16 UTC"
+}
