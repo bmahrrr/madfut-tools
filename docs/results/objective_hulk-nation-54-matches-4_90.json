@@ -1,16 +1,16 @@
 {
  "g": 4,
  "obj_ids": [
-  "id013",
   "id226895",
-  "id100896715",
-  "id191190"
+  "id013",
+  "id191190",
+  "id100896715"
  ],
- "strength": 101.2,
- "group_cards": 534,
+ "strength": 100.9,
+ "group_cards": 539,
  "reddit": [],
  "team": {
-  "formation": "4-2-1-3",
+  "formation": "4-1-2-1-2 (2)",
   "chem": 33,
   "players": [
    {
@@ -30,9 +30,9 @@
     ],
     "chem": 3,
     "eff": [
-     51,
      50,
-     94
+     49,
+     93
     ],
     "tiebreak": 192
    },
@@ -53,34 +53,11 @@
     ],
     "chem": 3,
     "eff": [
-     91,
-     94,
-     87
+     90,
+     93,
+     86
     ],
     "tiebreak": 269
-   },
-   {
-    "slot": "CB",
-    "id": "id030",
-    "name": "Konsa",
-    "rating": 90,
-    "color": "world_potm_nominee",
-    "position": "CB",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 1,
-    "card": [
-     72,
-     81,
-     91
-    ],
-    "chem": 3,
-    "eff": [
-     75,
-     84,
-     94
-    ],
-    "tiebreak": 250
    },
    {
     "slot": "CB",
@@ -99,37 +76,87 @@
     ],
     "chem": 3,
     "eff": [
-     78,
-     86,
-     94
+     77,
+     85,
+     93
     ],
     "tiebreak": 255
    },
    {
-    "slot": "RB",
-    "id": "ltm_espart90",
-    "name": "Xavi Espart",
+    "slot": "CB",
+    "id": "id238435",
+    "name": "Matthäus",
     "rating": 90,
-    "color": "ltm",
-    "position": "RB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 241,
+    "color": "icon",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
-     81,
-     88,
-     89
+     85,
+     84,
+     88
     ],
     "chem": 3,
     "eff": [
-     84,
-     91,
-     92
+     87,
+     86,
+     90
     ],
-    "tiebreak": 264
+    "tiebreak": 263
+   },
+   {
+    "slot": "RB",
+    "id": "evo_Clauss_88",
+    "name": "Clauss",
+    "rating": 88,
+    "color": "evo",
+    "position": "RB",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 72,
+    "card": [
+     87,
+     90,
+     87
+    ],
+    "chem": 3,
+    "eff": [
+     89,
+     92,
+     89
+    ],
+    "tiebreak": 270,
+    "evos": [
+     "Defender Control Upgrade",
+     "Les Bleus Defender"
+    ]
    },
    {
     "slot": "CDM",
+    "id": "evo_Can_89",
+    "name": "Can",
+    "rating": 89,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     80,
+     89,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     82,
+     91,
+     92
+    ],
+    "tiebreak": 265
+   },
+   {
+    "slot": "CM",
     "id": "id50568937",
     "name": "Patri Guijarro",
     "rating": 89,
@@ -145,14 +172,14 @@
     ],
     "chem": 3,
     "eff": [
+     89,
      90,
-     91,
-     90
+     89
     ],
     "tiebreak": 264
    },
    {
-    "slot": "CDM",
+    "slot": "CM",
     "id": "id226895",
     "name": "Formiga",
     "rating": 90,
@@ -168,9 +195,9 @@
     ],
     "chem": 3,
     "eff": [
-     86,
-     89,
-     91
+     85,
+     88,
+     90
     ],
     "tiebreak": 263
    },
@@ -191,14 +218,14 @@
     ],
     "chem": 3,
     "eff": [
+     91,
      92,
-     93,
-     53
+     52
     ],
     "tiebreak": 235
    },
    {
-    "slot": "LW",
+    "slot": "ST",
     "id": "id100896715",
     "name": "Raphinha",
     "rating": 90,
@@ -214,57 +241,34 @@
     ],
     "chem": 3,
     "eff": [
-     92,
      91,
-     62
+     90,
+     61
     ],
     "tiebreak": 242
    },
    {
     "slot": "ST",
-    "id": "id84078052",
-    "name": "Ginola",
+    "id": "id025",
+    "name": "Thauvin",
     "rating": 90,
-    "color": "halloween_hero",
-    "position": "ST",
+    "color": "world_potm_nominee",
+    "position": "CAM",
     "nationId": 18,
     "leagueId": 16,
-    "clubId": 114605,
+    "clubId": 64,
     "card": [
      89,
-     89,
-     60
+     91,
+     62
     ],
     "chem": 3,
     "eff": [
-     92,
-     92,
-     63
-    ],
-    "tiebreak": 244
-   },
-   {
-    "slot": "RW",
-    "id": "evo_Rogers_90",
-    "name": "Rogers",
-    "rating": 90,
-    "color": "evo",
-    "position": "CAM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 2,
-    "card": [
-     90,
-     90,
-     71
-    ],
-    "chem": 3,
-    "eff": [
+     91,
      93,
-     93,
-     74
+     64
     ],
-    "tiebreak": 257
+    "tiebreak": 248
    }
   ]
  },
@@ -293,8 +297,8 @@
   "minutes": 30,
   "bonuses": [
    {
-    "kind": "types",
-    "min": 7,
+    "kind": "nations",
+    "min": 9,
     "att": 1,
     "ctl": 1,
     "def": 1
@@ -303,18 +307,18 @@
  },
  "base_ids": [
   "id5479",
-  "id013",
-  "ltm_comuzzo90",
+  "id190044",
   "id030",
+  "id84025036",
+  "id013",
+  "id50560350",
   "id029",
-  "id50592947",
-  "id226895",
-  "id50558750",
-  "id1238",
   "id50573494",
+  "id50558750",
+  "id50579283",
   "id243075"
  ],
- "built": "2026-11-21 02:41 UTC",
- "week": "2026-11-16",
- "changed": "2026-11-21 02:41 UTC"
+ "built": "2026-11-29 01:02 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-11-29 01:02 UTC"
 }

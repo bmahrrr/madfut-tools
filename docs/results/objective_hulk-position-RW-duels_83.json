@@ -1,11 +1,14 @@
 {
- "g": 2,
+ "g": 5,
  "obj_ids": [
+  "id222737",
+  "id255475",
   "id50575428",
-  "id204970"
+  "id84137646",
+  "id50598644"
  ],
- "strength": 100.9,
- "group_cards": 6,
+ "strength": 100.1,
+ "group_cards": 13,
  "reddit": [],
  "team": {
   "formation": "4-1-2-1-2",
@@ -13,26 +16,26 @@
   "players": [
    {
     "slot": "GK",
-    "id": "id240225",
-    "name": "Safonov",
-    "rating": 83,
+    "id": "id214979",
+    "name": "Musso",
+    "rating": 82,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 40,
-    "leagueId": 16,
-    "clubId": 73,
+    "nationId": 52,
+    "leagueId": 53,
+    "clubId": 240,
     "card": [
-     38,
-     38,
-     84
+     34,
+     29,
+     83
     ],
     "chem": 3,
     "eff": [
-     40,
-     40,
-     86
+     36,
+     31,
+     85
     ],
-    "tiebreak": 166
+    "tiebreak": 152
    },
    {
     "slot": "LB",
@@ -59,37 +62,14 @@
    },
    {
     "slot": "CB",
-    "id": "id247103",
-    "name": "Hancko",
+    "id": "id50590296",
+    "name": "Carlos Augusto",
     "rating": 83,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 43,
-    "leagueId": 53,
-    "clubId": 240,
-    "card": [
-     73,
-     74,
-     82
-    ],
-    "chem": 3,
-    "eff": [
-     75,
-     76,
-     84
-    ],
-    "tiebreak": 235
-   },
-   {
-    "slot": "CB",
-    "id": "id67377753",
-    "name": "Álvaro Carreras",
-    "rating": 83,
-    "color": "totw_gold",
+    "color": "showdown",
     "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 243,
+    "nationId": 54,
+    "leagueId": 31,
+    "clubId": 131682,
     "card": [
      79,
      80,
@@ -97,37 +77,37 @@
     ],
     "chem": 3,
     "eff": [
-     81,
      82,
-     84
+     83,
+     85
     ],
     "tiebreak": 247
    },
    {
-    "slot": "RB",
-    "id": "id270673",
-    "name": "Zaïre-Emery",
+    "slot": "CB",
+    "id": "ltm_comuzzo83",
+    "name": "Comuzzo",
     "rating": 83,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 73,
+    "color": "ltm",
+    "position": "CB",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 54,
     "card": [
-     78,
-     81,
-     78
+     61,
+     68,
+     84
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     81,
-     84,
-     81
+     62,
+     69,
+     85
     ],
-    "tiebreak": 243
+    "tiebreak": 216
    },
    {
-    "slot": "CDM",
+    "slot": "RB",
     "id": "ltm_espart83",
     "name": "Xavi Espart",
     "rating": 83,
@@ -150,30 +130,76 @@
     "tiebreak": 244
    },
    {
+    "slot": "CDM",
+    "id": "id266866",
+    "name": "Éderson",
+    "rating": 82,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 54,
+    "leagueId": 31,
+    "clubId": 115845,
+    "card": [
+     77,
+     78,
+     80
+    ],
+    "chem": 3,
+    "eff": [
+     80,
+     81,
+     83
+    ],
+    "tiebreak": 241
+   },
+   {
     "slot": "LM",
-    "id": "id50401665",
-    "name": "Yassine",
-    "rating": 80,
+    "id": "id84137646",
+    "name": "Gabriel Martinelli",
+    "rating": 82,
     "color": "totw_gold",
     "position": "RW",
-    "nationId": 129,
-    "leagueId": 16,
-    "clubId": 76,
+    "nationId": 54,
+    "leagueId": 350,
+    "clubId": 605,
     "card": [
      82,
-     83,
-     53
+     79,
+     52
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
-     83,
-     84,
-     54
+     85,
+     82,
+     55
     ],
-    "tiebreak": 221
+    "tiebreak": 219
    },
    {
     "slot": "RM",
+    "id": "id255475",
+    "name": "Antony",
+    "rating": 81,
+    "color": "rare_gold",
+    "position": "RW",
+    "nationId": 54,
+    "leagueId": 53,
+    "clubId": 449,
+    "card": [
+     82,
+     80,
+     50
+    ],
+    "chem": 3,
+    "eff": [
+     85,
+     83,
+     53
+    ],
+    "tiebreak": 218
+   },
+   {
+    "slot": "CAM",
     "id": "id50575428",
     "name": "Lee Kang In",
     "rating": 83,
@@ -196,73 +222,50 @@
     "tiebreak": 229
    },
    {
-    "slot": "CAM",
-    "id": "id219683",
-    "name": "Tolisso",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 66,
-    "card": [
-     78,
-     78,
-     80
-    ],
-    "chem": 3,
-    "eff": [
-     81,
-     81,
-     83
-    ],
-    "tiebreak": 242
-   },
-   {
     "slot": "ST",
-    "id": "id272163",
-    "name": "Elena Julve",
+    "id": "id50598644",
+    "name": "Cantore",
     "rating": 83,
-    "color": "rare_gold",
+    "color": "totw_gold",
     "position": "RW",
-    "nationId": 45,
-    "leagueId": 2222,
-    "clubId": 131125,
+    "nationId": 27,
+    "leagueId": 2221,
+    "clubId": 116304,
     "card": [
-     83,
-     81,
-     64
+     84,
+     80,
+     49
     ],
     "chem": 1,
     "eff": [
-     83,
+     86,
      81,
-     64
+     49
     ],
-    "tiebreak": 228
+    "tiebreak": 213
    },
    {
     "slot": "ST",
-    "id": "id204970",
-    "name": "Thauvin",
+    "id": "id222737",
+    "name": "Malcom",
     "rating": 82,
     "color": "rare_gold",
     "position": "RW",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 64,
+    "nationId": 54,
+    "leagueId": 350,
+    "clubId": 605,
     "card": [
-     81,
      82,
-     49
+     81,
+     45
     ],
     "chem": 3,
     "eff": [
-     84,
      85,
-     52
+     84,
+     48
     ],
-    "tiebreak": 218
+    "tiebreak": 214
    }
   ]
  },
@@ -280,38 +283,36 @@
   "cap": 83,
   "boosts": [
    {
+    "on": "league",
+    "id": 2221,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
     "on": "nation",
-    "id": 18,
+    "id": 54,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "bonuses": [
-   {
-    "kind": "leagues",
-    "max": 2,
-    "att": 0,
-    "ctl": 2,
-    "def": 0
-   }
-  ]
+  "minutes": 30
  },
  "base_ids": [
   "id214979",
-  "id205452",
-  "id227346",
-  "id50596532",
-  "id264309",
-  "id262457",
-  "id197781",
-  "id50575428",
-  "id210514",
-  "id50583500",
-  "id267531"
+  "id67351699",
+  "id247257",
+  "id50590296",
+  "id50571130",
+  "id50598916",
+  "id262330",
+  "id80170",
+  "id67379904",
+  "id67376538",
+  "id50598644"
  ],
- "built": "2026-11-20 21:57 UTC",
- "week": "2026-11-16",
- "changed": "2026-11-20 21:57 UTC"
+ "built": "2026-11-29 01:02 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-11-29 01:02 UTC"
 }
