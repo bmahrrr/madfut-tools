@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261129d";
+const APP_V = "20261129e";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1440,7 +1440,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261129d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261129e"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1466,7 +1466,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261129d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261129e"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1558,7 +1558,7 @@ async function matchStep() {
     html += `<h3>What did they answer with?</h3><div class="mbtns">` + teamButtons("B", M.mb, j => `ansTheirs(${best.i},${best.s},${j})`, COUNTER[best.s]) + otherBtn(`ans:${best.i}:${best.s}`) + `</div>`;
     html += `<p class="small muted">Played something else? <a href="#" onclick="pickMyLead();return false">Choose the lead you played</a></p>`;
   } else {
-    html += `<h3>Which card did they lead with?</h3><div class="mbtns">` + teamButtons("B", M.mb, j => `theirLead(${j})`) + otherBtn("lead") + `</div>`;
+    html += `<h3 style="margin-bottom:2px">Which card did they lead with?</h3><p class="small muted" style="margin:0 0 8px">Tap the stat they used.</p><div class="mbtns">` + teamButtons("B", M.mb, j => `theirLead(${j})`, null, (j, k) => `theirStat(${j},${k})`) + otherBtn("lead") + `</div>`;
   }
   if (M.hist.length) html += `<div class="row" style="margin-top:12px">${undoBtn()}</div>`;
   box.innerHTML = html + logHtml();
@@ -1736,7 +1736,8 @@ window.otherCard = ctx => {
         <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
       : `<p class="small muted">No card up to ${M.cap} matches.</p>`;
   };
-  document.querySelectorAll(".ocS").forEach(b => b.onclick = () => { stat = stat === +b.dataset.s ? -1 : +b.dataset.s; draw(); });
+  M.ocStat = -1;
+  document.querySelectorAll(".ocS").forEach(b => b.onclick = () => { stat = stat === +b.dataset.s ? -1 : +b.dataset.s; M.ocStat = known >= 0 ? -1 : stat; draw(); });
   $("ocQ").oninput = draw; draw(); $("ocQ").focus();
 };
 window.otherDo = async (ctx, id) => {
@@ -1751,11 +1752,12 @@ window.otherDo = async (ctx, id) => {
   $("matchBox").innerHTML = `<p class="muted">Re-working the match with ${esc(card.name)}…</p>`;
   await ask({ type: "start", A: M.A, B: M.B, first: M.first, ma: M.ma, mb: M.mb, d: M.d });
   const [k, a, b] = ctx.split(":");
-  if (k === "lead") theirLead(j); else ansTheirs(+a, +b, j);
+  if (k === "lead") (M.ocStat >= 0 ? theirStat(j, M.ocStat) : theirLead(j)); else ansTheirs(+a, +b, j);   // stat already tapped: straight on
 };
-function teamButtons(side, mask, fn, hs) {          // hs: the stat that matters now, lit
+function teamButtons(side, mask, fn, hs, statFn) {   // hs: the stat that matters now, lit; statFn: tap the stat itself (one tap)
   const team = side === "A" ? state.A : M.TB, E = side === "A" ? M.A : M.B;
-  return team.map((c, i) => (mask >> i & 1) ? `<button onclick="${fn(i)}"><b>${esc(c.name)}${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<i class="${hs === k ? "k " + "acd"[k] : ""}">${"ACD"[k]} ${v}</i>`).join("")}</span></button>` : "").join("");
+  if (statFn) return team.map((c, i) => (mask >> i & 1) ? `<div class="mtile"><b>${esc(c.name)} <em>${esc(c.position)}</em>${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<button class="${"acd"[k]}" onclick="${statFn(i, k)}">${"ACD"[k]} ${v}</button>`).join("")}</span></div>` : "").join("");
+  return team.map((c, i) => (mask >> i & 1) ? `<button onclick="${fn(i)}"><b>${esc(c.name)} <em>${esc(c.position)}</em>${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<i class="${hs === k ? "k " + "acd"[k] : ""}">${"ACD"[k]} ${v}</i>`).join("")}</span></button>` : "").join("");
 }
 function logHtml() { return M.log.length ? `<h3>Moves</h3><ol class="mlog">${M.log.map(l => `<li class="${l.includes("✅") ? "w" : l.includes("❌") ? "l" : ""}">${l}</li>`).join("")}</ol>` : ""; }
 function snap() { M.hist.push({ ma: M.ma, mb: M.mb, d: M.d, n: M.n, me: M.me, them: M.them, obj: M.obj, log: M.log.slice(), TB: M.TB.slice(), B: M.B.slice(), swapped: new Set(M.swapped), rr: (M.rr || []).slice() }); }
@@ -2313,7 +2315,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261129d");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261129e");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
