@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MadFut Tools (Test)</title>
-<meta name="app-version" content="20261129e">
+<meta name="app-version" content="20261129f">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#0f0b0d">
@@ -554,13 +554,21 @@ body.simmode #matchBox .move{background:rgba(59,155,255,.08);border-color:rgba(5
 .mbtns button span{display:flex;gap:3px}.mbtns button span i{font:700 10px/1.5 var(--body);font-style:normal;padding:0 4px;border-radius:4px;background:rgba(255,255,255,.06);color:var(--muted)}
 .mbtns button span i.k{color:#fff}.mbtns button span i.k.a{background:#2f8f46}.mbtns button span i.k.c{background:#2f6fc0}.mbtns button span i.k.d{background:#c03a3a}
 .mbtns button:active{transform:scale(.97)}
-.mbtns b em{font:600 10px/1 var(--body);font-style:normal;color:var(--muted);margin-left:2px}
-.mbtns .mtile{display:flex;flex-direction:column;gap:5px;background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:12px;padding:8px 7px;min-width:0}
-.mbtns .mtile b{font:700 15px/1.1 var(--display);letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mbtns .mtile span{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
-.mbtns .mtile span button{font:700 11px/1 var(--body);padding:8px 0;border-radius:7px;border:0;color:#fff;cursor:pointer}
-.mbtns .mtile .a{background:#2f8f46}.mbtns .mtile .c{background:#2f6fc0}.mbtns .mtile .d{background:#c03a3a}
+.mbtns b em{font:600 10px/1 var(--body);font-style:normal;color:var(--muted);margin-left:3px;letter-spacing:.4px}
+.mbtns:has(.mtile){grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.mbtns .mtile{display:flex;flex-direction:column;gap:8px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line2);border-radius:12px;padding:9px;min-width:0}
+.mbtns .mtile>b{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font:700 14.5px/1.1 var(--display);letter-spacing:.3px;min-width:0}
+.mbtns .mtile>b em{flex:none}.mbtns .mtile>b i{font-style:normal;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbtns .mtile span{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.mbtns .mtile span button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:5px 0 6px;border-radius:8px;cursor:pointer;text-align:center;border:1px solid transparent}
+.mbtns .mtile span button::before{font:700 8.5px/1 var(--body);letter-spacing:.8px;opacity:.75}
+.mbtns .mtile span button{font:700 14px/1 var(--display);letter-spacing:.2px}
+.mbtns .mtile .a{background:rgba(52,168,83,.16);border-color:rgba(52,168,83,.35);color:#7fe09a}.mbtns .mtile .a::before{content:"ATT"}
+.mbtns .mtile .c{background:rgba(66,133,244,.16);border-color:rgba(66,133,244,.35);color:#8fb8ff}.mbtns .mtile .c::before{content:"CTRL"}
+.mbtns .mtile .d{background:rgba(234,67,53,.16);border-color:rgba(234,67,53,.35);color:#ff9c90}.mbtns .mtile .d::before{content:"DEF"}
+.mbtns .mtile span button:hover{filter:brightness(1.2)}
 .mbtns .mtile span button:active{transform:scale(.94)}
+.mbtns:has(.mtile)>button{align-items:center;justify-content:center;text-align:center;color:var(--muted);border-style:dashed}
 .mlog{list-style:none;padding:0;margin:6px 0 0}.mlog li{font-size:12.5px;padding:7px 0 7px 12px;border-left:2px solid var(--line2);margin-left:4px;color:var(--muted)}
 .mlog li.w{border-left-color:var(--win)}.mlog li.l{border-left-color:var(--loss)}
 
@@ -1004,10 +1012,10 @@ html.flagfont{--display:"Twemoji Country Flags","Saira Extra Condensed","Arial N
   <small class="credit">Flag images on Windows: Twemoji, CC-BY 4.0</small>
 </div></div>
 
-<script src="test/engine.js?v=20261129e"></script>
-<script src="test/sbc-solver.js?v=20261129e"></script>
-<script src="test/puzzle-core.js?v=20261129e"></script>
-<script src="test/app.js?v=20261129e"></script>
+<script src="test/engine.js?v=20261129f"></script>
+<script src="test/sbc-solver.js?v=20261129f"></script>
+<script src="test/puzzle-core.js?v=20261129f"></script>
+<script src="test/app.js?v=20261129f"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "116c56738b8f45f5ba27853fc4d14947"}'></script>
 </body>
 </html>
