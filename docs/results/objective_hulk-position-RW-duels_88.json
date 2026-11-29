@@ -6,81 +6,58 @@
   "id71557",
   "id50603811"
  ],
- "strength": 99.7,
+ "strength": 99.8,
  "group_cards": 4,
  "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2",
+  "formation": "4-1-4-1",
   "chem": 32,
   "players": [
    {
     "slot": "GK",
-    "id": "id48940",
-    "name": "Čech",
-    "rating": 88,
-    "color": "icon",
+    "id": "id191694",
+    "name": "Campos",
+    "rating": 87,
+    "color": "hero",
     "position": "GK",
-    "nationId": 12,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "nationId": 83,
+    "leagueId": 341,
+    "clubId": 114605,
     "card": [
-     40,
-     35,
-     89
-    ],
-    "chem": 3,
-    "eff": [
-     42,
-     37,
-     91
-    ],
-    "tiebreak": 170
-   },
-   {
-    "slot": "LB",
-    "id": "id034",
-    "name": "Digne",
-    "rating": 88,
-    "color": "evo",
-    "position": "LB",
-    "nationId": 18,
-    "leagueId": 13,
-    "clubId": 2,
-    "card": [
-     84,
-     86,
-     89
-    ],
-    "chem": 3,
-    "eff": [
-     86,
-     88,
-     91
-    ],
-    "tiebreak": 265
-   },
-   {
-    "slot": "CB",
-    "id": "id161840",
-    "name": "Fernando Hierro",
-    "rating": 88,
-    "color": "icon",
-    "position": "CB",
-    "nationId": 45,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     73,
-     72,
+     77,
+     68,
      88
     ],
     "chem": 3,
     "eff": [
-     77,
-     74,
-     92
+     79,
+     70,
+     90
     ],
     "tiebreak": 239
+   },
+   {
+    "slot": "LB",
+    "id": "id250890",
+    "name": "Zambrotta",
+    "rating": 88,
+    "color": "icon",
+    "position": "RB",
+    "nationId": 27,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     79,
+     81,
+     87
+    ],
+    "chem": 3,
+    "eff": [
+     81,
+     83,
+     89
+    ],
+    "tiebreak": 253
    },
    {
     "slot": "CB",
@@ -104,6 +81,29 @@
      92
     ],
     "tiebreak": 261
+   },
+   {
+    "slot": "CB",
+    "id": "id161840",
+    "name": "Fernando Hierro",
+    "rating": 88,
+    "color": "icon",
+    "position": "CB",
+    "nationId": 45,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     73,
+     72,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     77,
+     74,
+     92
+    ],
+    "tiebreak": 239
    },
    {
     "slot": "RB",
@@ -134,6 +134,75 @@
    },
    {
     "slot": "CDM",
+    "id": "id238427",
+    "name": "Vieira",
+    "rating": 88,
+    "color": "icon",
+    "position": "CM",
+    "nationId": 18,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     81,
+     81,
+     87
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     83,
+     89
+    ],
+    "tiebreak": 255
+   },
+   {
+    "slot": "LM",
+    "id": "id71557",
+    "name": "Bale",
+    "rating": 88,
+    "color": "icon",
+    "position": "RW",
+    "nationId": 50,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     88,
+     85,
+     66
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     87,
+     68
+    ],
+    "tiebreak": 245
+   },
+   {
+    "slot": "CM",
+    "id": "id50569340",
+    "name": "Foden",
+    "rating": 87,
+    "color": "star_performer",
+    "position": "RW",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 10,
+    "card": [
+     88,
+     87,
+     58
+    ],
+    "chem": 2,
+    "eff": [
+     89,
+     88,
+     59
+    ],
+    "tiebreak": 236
+   },
+   {
+    "slot": "CM",
     "id": "id237289",
     "name": "Patri Guijarro",
     "rating": 88,
@@ -154,29 +223,6 @@
      90
     ],
     "tiebreak": 263
-   },
-   {
-    "slot": "LM",
-    "id": "id250890",
-    "name": "Zambrotta",
-    "rating": 88,
-    "color": "icon",
-    "position": "RB",
-    "nationId": 27,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     79,
-     81,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     81,
-     83,
-     89
-    ],
-    "tiebreak": 253
    },
    {
     "slot": "RM",
@@ -202,29 +248,6 @@
     "tiebreak": 228
    },
    {
-    "slot": "CAM",
-    "id": "id50569340",
-    "name": "Foden",
-    "rating": 87,
-    "color": "star_performer",
-    "position": "RW",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 10,
-    "card": [
-     88,
-     87,
-     58
-    ],
-    "chem": 2,
-    "eff": [
-     89,
-     88,
-     59
-    ],
-    "tiebreak": 236
-   },
-   {
     "slot": "ST",
     "id": "id50603811",
     "name": "Elena Julve",
@@ -244,29 +267,6 @@
      91,
      87,
      71
-    ],
-    "tiebreak": 245
-   },
-   {
-    "slot": "ST",
-    "id": "id71557",
-    "name": "Bale",
-    "rating": 88,
-    "color": "icon",
-    "position": "RW",
-    "nationId": 50,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     88,
-     85,
-     66
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     87,
-     68
     ],
     "tiebreak": 245
    }
@@ -315,7 +315,7 @@
   "id71557",
   "id50603811"
  ],
- "built": "2026-11-29 01:02 UTC",
+ "built": "2026-11-29 01:04 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:02 UTC"
+ "changed": "2026-11-29 01:04 UTC"
 }
