@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261128a";
+const APP_V = "20261130a";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1260,10 +1260,21 @@ function loadButtons(side) {
   const vault = side !== "T" && MCW.week;      // a past week: only that week's own teams (plus your saved ones)
   if (side === "A" && !vault && MYTEAMS[s.key]) out.push({ k: "mine", t: `Hand-Built ${s.key} Team`, d: (MYTEAMS[s.key].note ? MYTEAMS[s.key].note + " · " : "") + short(MYTEAMS[s.key].ids) });
   if ((side === "A" || side === "B") && MCW.files.includes(`myclub_${s.key}.json`)) out.push({ k: "built", t: `Site-Built ${s.key} Team`, d: vault ? "From that season's build" : "From this season's build" });
-  if (side === "A" && !vault) CUSTOM.filter(c => c.series.key === s.key && c.request.mode === "beat").forEach(c => out.push({ k: "custom" + CUSTOM.indexOf(c), t: "Built to Beat", d: "Against " + (c.opponents[0] || []).slice(0, 3).map(cap).join(", ") + "…" }));
   (s.opponents || []).forEach((ids, i) => out.push({ k: "ref" + i, t: `Reddit Team ${(s.opponents.length > 1 ? i + 1 : "")}`.trim(), d: `By u/${MC_CREDIT}: ` + short(ids) }));
   savedTeams().forEach((t, i) => out.push({ k: "saved" + i, t: "★ " + t.name, d: short(t.ids), del: i }));
   return out;
+}
+// their card in spot i isn't the one listed: the most likely card for a hint (nation, club, league, position or name)
+// within the cap. Worked out in their team as it is (chem with their other cards, this series' boosts): strongest
+// stat first, then cards seen in this series' strong teams (Reddit team included), then the higher total
+function likelyFor(i, text) {
+  const q = norm(String(text || "").trim()); if (q.length < 2) return null;
+  const s = mcSeries(), cap = s.cap || 99, match = hintMatcher(q), seen = (s.key && SEEN[s.key]) || new Map();
+  const others = new Set(state.B.filter((_, k) => k !== i).map(c => c.name)), byName = c => c._n.includes(q) ? 1 : 0;
+  return CARDS.filter(c => c.rating <= cap && !others.has(c.name) && match(c)).map(c => {
+    const t = state.B.slice(); t[i] = c; const e = effective(t, s)[i];
+    return { c, e, best: Math.max(e.a, e.c, e.d), seen: seen.get(c.id) || 0 };
+  }).sort((x, y) => byName(y.c) - byName(x.c) || y.best - x.best || y.seen - x.seen || y.e.t - x.e.t).slice(0, 6);
 }
 function panelHtml(side) {
   const team = state[side], s = serOf(side), E = team.length ? effective(team, s) : [];
@@ -1276,9 +1287,12 @@ function panelHtml(side) {
     if (!c) return `<div class="slot"><span class="num">${i + 1}</span><span class="who muted">-</span></div>`;
     const e = E[i];
     const alts = versions(c, side).length > 1;
-    return `<div class="slot"><span class="num">${i + 1}</span><span class="who"><b>${esc(c.name)}</b> ${c.rating}${alts ? ` <button class="x" data-alt="${side}:${i}" title="Other versions of this player" style="font-size:13px;color:var(--accent)">⇄</button>` : ""}<br><span class="muted small">${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(cName(c.clubId))}</span></span>
-      <span class="st">A ${e.a} · C ${e.c} · D ${e.d}<br>TB ${e.t}</span><button class="x" data-del="${side}:${i}">✕</button></div>`;
+    const hintable = side === "B" && team.length === 11;
+    return `<div class="slot"><span class="num">${i + 1}</span><span class="who"><b>${esc(c.name)}</b> ${c.rating}${alts ? ` <button class="x" data-alt="${side}:${i}" title="Other versions of this player" style="font-size:13px;color:var(--accent)">⇄</button>` : ""}<br><span class="muted small">${hintable ? `${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))}` : `${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(cName(c.clubId))}`}</span></span>
+      <span class="st">A ${e.a} · C ${e.c} · D ${e.d}<br>TB ${e.t}</span>${hintable ? `<button class="x hintbtn" data-hint="${i}" title="Different card? Type the hint you see">✎</button>` : ""}<button class="x" data-del="${side}:${i}">✕</button></div>`
+      + (hintable && state.hintAt === i ? `<div class="hintbox"><input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
   }).join("")}</div>`;
+  if (side === "B" && team.length === 11) h = h.replace(`<div>`, `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
   if (team.length < 11) h += `<input type="text" id="q${side}" placeholder="Add a player" style="margin-top:10px"><ul class="sr" id="r${side}" hidden></ul>
     <details style="margin-top:8px"><summary class="small">Paste names</summary>
       <p class="small muted" style="margin:6px 0">Commas or new lines. Add a rating or club if needed, e.g. <code>Costa 67</code>. Tap ⇄ to switch version.</p>
@@ -1298,6 +1312,21 @@ function drawMC() {
     state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; $("solveOut").innerHTML = ""; drawMC();
   });
   document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); drawMC(); });
+  document.querySelectorAll("[data-hint]").forEach(b => b.onclick = () => { const i = +b.dataset.hint; state.hintAt = state.hintAt === i ? null : i; drawMC(); });
+  if ($("hq")) {
+    const i = state.hintAt, key = mcSeries().key;
+    if (key && !SEEN[key]) seenIn(key).then(() => $("hq") && $("hq").value.trim().length >= 2 && $("hq").oninput());
+    const pick = id => { state.B[i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); };
+    $("hq").oninput = () => {
+      const L = likelyFor(i, $("hq").value);
+      $("hr").innerHTML = L == null ? `<p class="small muted" style="margin:6px 0">Type 2+ letters. The most likely card for their team comes first.</p>`
+        : L.length ? L.map(({ c, e }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" data-pick="${esc(c.id)}"><b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
+        : `<p class="small muted" style="margin:6px 0">No card up to ${mcSeries().cap || 99} matches.</p>`;
+      $("hr").querySelectorAll("[data-pick]").forEach(b => b.onclick = () => pick(b.dataset.pick));
+    };
+    $("hq").onkeydown = e => { if (e.key === "Enter") { const b = $("hr").querySelector("[data-pick]"); if (b) pick(b.dataset.pick); } };
+    $("hq").oninput(); $("hq").focus();
+  }
   document.querySelectorAll("[data-load]").forEach(b => b.onclick = () => loadTeam(...b.dataset.load.split(":")));
   document.querySelectorAll("[data-unsave]").forEach(b => b.onclick = () => { const l = savedTeams(); if (confirm(`Delete saved team "${l[+b.dataset.unsave].name}"?`)) { l.splice(+b.dataset.unsave, 1); setSaved(l); drawMC(); } });
   document.querySelectorAll("[data-save]").forEach(b => b.onclick = () => {
@@ -1411,7 +1440,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261128a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261130a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1437,7 +1466,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261128a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261130a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1529,7 +1558,7 @@ async function matchStep() {
     html += `<h3>What did they answer with?</h3><div class="mbtns">` + teamButtons("B", M.mb, j => `ansTheirs(${best.i},${best.s},${j})`, COUNTER[best.s]) + otherBtn(`ans:${best.i}:${best.s}`) + `</div>`;
     html += `<p class="small muted">Played something else? <a href="#" onclick="pickMyLead();return false">Choose the lead you played</a></p>`;
   } else {
-    html += `<h3>Which card did they lead with?</h3><div class="mbtns">` + teamButtons("B", M.mb, j => `theirLead(${j})`) + otherBtn("lead") + `</div>`;
+    html += `<h3 style="margin-bottom:2px">Which card did they lead with?</h3><p class="small muted" style="margin:0 0 8px">Tap the stat they used.</p><div class="mbtns">` + teamButtons("B", M.mb, j => `theirLead(${j})`, null, (j, k) => `theirStat(${j},${k})`) + otherBtn("lead") + `</div>`;
   }
   if (M.hist.length) html += `<div class="row" style="margin-top:12px">${undoBtn()}</div>`;
   box.innerHTML = html + logHtml();
@@ -1553,7 +1582,7 @@ async function playStep() {
   const val = await ask({ type: "value", ma: M.ma, mb: M.mb, d: M.d });
   let html = mHead(val, AINAME[AISTYLE]);
   if (myTurn()) {
-    html += `<h3>Your lead: pick a card</h3><div class="mbtns">${teamButtons("A", M.ma, i => `playStat(${i})`)}</div>`;
+    html += `<h3 style="margin-bottom:2px">Your lead</h3><p class="small muted" style="margin:0 0 8px">Tap the stat to lead with.</p><div class="mbtns">${teamButtons("A", M.ma, i => `playStat(${i})`, null, (i, k) => `playLead(${i},${k})`)}</div>`;
   } else {
     box.innerHTML = html + `<p class="muted">They're choosing their lead…</p>`;
     const L = await aiLead();
@@ -1665,55 +1694,71 @@ async function seenIn(key) {
   (((WEEK && WEEK.myclub) || []).find(x => x.key === key) || {}).opponents?.forEach(t => t.forEach(id => { add(id); add(id); add(id); }));
   return (SEEN[key] = n);
 }
+// where a card they played but didn't list goes: in place of the unplayed listed card most like it (same position
+// first, then closest stats)
+function otherSlot(card) {
+  let j = -1, bd = 1e9;
+  for (let k = 0; k < 11; k++) if (M.mb >> k & 1) {
+    const c = M.TB[k], dist = (c.position === card.position ? 0 : 1000) + Math.abs(c.attack - card.attack) + Math.abs(c.control - card.control) + Math.abs(c.defense - card.defense);
+    if (dist < bd) { bd = dist; j = k; }
+  }
+  return j;
+}
 window.otherCard = ctx => {
   if (M.ser && M.ser.key && !SEEN[M.ser.key]) seenIn(M.ser.key).then(() => { const q = $("ocQ"); if (q && q.value.trim().length >= 2) q.oninput(); });
+  const known = ctx.startsWith("ans:") ? COUNTER[+ctx.split(":")[2]] : -1;     // answering your card: their stat is the counter one
+  let stat = known;
   $("matchBox").innerHTML = `<h3>Which card did they play?</h3>
-    <input type="text" id="ocQ" placeholder="Name, or what you saw: nation, club, league, position" autocomplete="off">
+    <input type="text" id="ocQ" placeholder="What you saw: nation, club, league, position (or a name)" autocomplete="off">
+    <div class="row" style="margin-top:8px;align-items:center;gap:6px;flex-wrap:wrap">
+      ${known >= 0 ? `<span class="small muted">They used ${STAT[known]}</span>` : `<span class="small muted">They used</span>${[0, 1, 2].map(k => `<button class="ghost ocS" data-s="${k}">${STAT[k]}</button>`).join("")}`}
+    </div>
     <div id="ocRes" style="margin-top:8px"></div>
-    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Cards are ordered by: a name match, then cards whose main position is the one you typed, then how often the card appears in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then rating, then the stat its position uses with this series' boosts (attack up front, control in midfield, defence at the back).</p><p class="small"><b>It's a best guess, not a guarantee. Use at your own risk.</b></p></details>${backBtn()}`;
-  // every card can be found except their unplayed listed cards themselves (those have their own buttons); another
-  // version of a listed player (e.g. Verón 87 when Verón 86 is listed) is still found
+    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Only cards up to ${M.cap} that fit what you typed. Each one is worked out in their team as it is now (its chem with the cards they've played and listed, plus this series' boosts). Then the strongest in the stat they used, then cards seen in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then the higher total.</p></details>
+    ${backBtn()}`;
+  // every card can be found except their listed cards already used, and other versions of players they've played
   const used = new Set(M.TB.filter((_, k) => M.mb >> k & 1).map(c => c.id));
+  const playedNames = new Set(M.TB.filter((_, k) => !(M.mb >> k & 1)).map(c => c.name));
+  const KEYSTAT = { ST: 0, CF: 0, LW: 0, RW: 0, LM: 1, RM: 1, CAM: 1, CM: 1, CDM: 1, LB: 2, RB: 2, CB: 2, GK: 2 };
   const draw = () => {
     const q = norm($("ocQ").value.trim());
-    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type a name, or what you saw, e.g. "Germany ST" or "Bayern CB". The most likely card is first.</p>`; return; }
-    const match = hintMatcher(q);
-    // most likely first: a name match; then a card whose main position is the one played; then how often it's in
-    // this series' strong teams; then the higher rating (what people pick by); then the stat its position is used for
-    // (attack up front, control in midfield, defence at the back), this series' boosts included; then the total
-    const seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0;
-    const bst = c => boosted(c, (M.ser && M.ser.boosts) || []), tot = c => { const b = bst(c); return b[0] + b[1] + b[2]; }, byName = c => c._n.includes(q) ? 1 : 0;
-    const KEYSTAT = { ST: 0, CF: 0, LW: 0, RW: 0, LM: 1, RM: 1, CAM: 1, CM: 1, CDM: 1, LB: 2, RB: 2, CB: 2, GK: 2 }, kst = c => bst(c)[KEYSTAT[c.position] ?? 1];
-    const PW = q.split(/\s+/).map(w => POS_WORDS[w.replace(/s$/, "")] || POS_WORDS[w]).filter(Boolean).flat(), mainPos = c => PW.length && PW.includes(c.position) ? 1 : 0;
-    const L = CARDS.filter(c => c.rating <= M.cap && !used.has(c.id) && match(c))
-      .sort((x, y) => byName(y) - byName(x) || mainPos(y) - mainPos(x) || use(y) - use(x) || y.rating - x.rating || kst(y) - kst(x) || tot(y) - tot(x)).slice(0, 25);
-    $("ocRes").innerHTML = L.length ? L.map((c, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
-        <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))}</span></button>`).join("")
+    document.querySelectorAll(".ocS").forEach(b => b.classList.toggle("on", +b.dataset.s === stat));
+    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type what you saw, e.g. "Norway RM" or "Bayern CB". Tap the stat they used. The most likely card is first.</p>`; return; }
+    const match = hintMatcher(q), seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0, byName = c => c._n.includes(q) ? 1 : 0;
+    const L = CARDS.filter(c => c.rating <= M.cap && !used.has(c.id) && !playedNames.has(c.name) && match(c)).map(c => {
+      const j = otherSlot(c); if (j < 0) return null;
+      const team = M.TB.slice(); team[j] = c; const e = effective(team, M.ser)[j], E = [e.a, e.c, e.d];
+      const k = stat >= 0 ? stat : KEYSTAT[c.position] ?? 1;
+      return { c, e, val: E[k] };
+    }).filter(Boolean)
+      .sort((x, y) => byName(y.c) - byName(x.c) || y.val - x.val || use(y.c) - use(x.c) || y.e.t - x.e.t).slice(0, 25);
+    $("ocRes").innerHTML = L.length ? L.map(({ c, e }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
+        <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
       : `<p class="small muted">No card up to ${M.cap} matches.</p>`;
   };
+  M.ocStat = -1;
+  document.querySelectorAll(".ocS").forEach(b => b.onclick = () => { stat = stat === +b.dataset.s ? -1 : +b.dataset.s; M.ocStat = known >= 0 ? -1 : stat; draw(); });
   $("ocQ").oninput = draw; draw(); $("ocQ").focus();
 };
 window.otherDo = async (ctx, id) => {
   const card = BYID.get(id); if (!card) return;
   // it takes the place of the unplayed card most like it (same position first, then closest stats); only matters for
   // what they still have left, and the match is re-worked from here
-  let j = -1, bd = 1e9;
-  for (let k = 0; k < 11; k++) if (M.mb >> k & 1) {
-    const c = M.TB[k], dist = (c.position === card.position ? 0 : 1000) + Math.abs(c.attack - card.attack) + Math.abs(c.control - card.control) + Math.abs(c.defense - card.defense);
-    if (dist < bd) { bd = dist; j = k; }
-  }
+  const j = otherSlot(card);
   if (j < 0) return;
-  snap(); const old = M.TB[j]; M.TB[j] = card; M.B[j] = swapEff(j, card); M.swapped.add(j);
+  snap(); const old = M.TB[j]; M.TB[j] = card; M.B[j] = (() => { const t = M.TB.slice(); return effective(t, M.ser)[j]; })(); M.swapped.add(j);
   M.log.push(`They played ${esc(card.name)} ${card.rating} (not in their listed team; counted in place of ${esc(old.name)})`);
   M.hist[M.hist.length - 1].merge = true;           // one undo takes back the card and the move it was played in
   $("matchBox").innerHTML = `<p class="muted">Re-working the match with ${esc(card.name)}…</p>`;
   await ask({ type: "start", A: M.A, B: M.B, first: M.first, ma: M.ma, mb: M.mb, d: M.d });
   const [k, a, b] = ctx.split(":");
-  if (k === "lead") theirLead(j); else ansTheirs(+a, +b, j);
+  if (k === "lead") (M.ocStat >= 0 ? theirStat(j, M.ocStat) : theirLead(j)); else ansTheirs(+a, +b, j);   // stat already tapped: straight on
 };
-function teamButtons(side, mask, fn, hs) {          // hs: the stat that matters now, lit
+function teamButtons(side, mask, fn, hs, statFn) {   // hs: the stat that matters now, lit; statFn: tap the stat itself (one tap)
   const team = side === "A" ? state.A : M.TB, E = side === "A" ? M.A : M.B;
-  return team.map((c, i) => (mask >> i & 1) ? `<button onclick="${fn(i)}"><b>${esc(c.name)}${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<i class="${hs === k ? "k " + "acd"[k] : ""}">${"ACD"[k]} ${v}</i>`).join("")}</span></button>` : "").join("");
+  if (statFn) return team.map((c, i) => (mask >> i & 1) ? `<div class="mtile"><b><i>${esc(c.name)}</i><em>${esc(c.position)}</em>${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<button class="${"acd"[k]}" onclick="${statFn(i, k)}">${v}</button>`).join("")}</span></div>` : "").join("");
+  // whole card is the button; the stat that matters now (hs) stays bright, the others fade
+  return team.map((c, i) => (mask >> i & 1) ? `<button class="mtile" onclick="${fn(i)}"><b><i>${esc(c.name)}</i><em>${esc(c.position)}</em>${side === "B" && M.swapped.has(i) ? ` <span class="tag">swapped</span>` : ""}</b><span>${[E[i].a, E[i].c, E[i].d].map((v, k) => `<i class="${"acd"[k]}${hs != null && hs !== k ? " dim" : ""}">${v}</i>`).join("")}</span></button>` : "").join("");
 }
 function logHtml() { return M.log.length ? `<h3>Moves</h3><ol class="mlog">${M.log.map(l => `<li class="${l.includes("✅") ? "w" : l.includes("❌") ? "l" : ""}">${l}</li>`).join("")}</ol>` : ""; }
 function snap() { M.hist.push({ ma: M.ma, mb: M.mb, d: M.d, n: M.n, me: M.me, them: M.them, obj: M.obj, log: M.log.slice(), TB: M.TB.slice(), B: M.B.slice(), swapped: new Set(M.swapped), rr: (M.rr || []).slice() }); }
@@ -1723,7 +1768,7 @@ function apply(i, j, r, text) { snap(); M.ma &= ~(1 << i); M.mb &= ~(1 << j); M.
 window.ansTheirs = (i, s, j) => apply(i, j, duelR(i, j, s, true), `You led ${esc(state.A[i].name)} (${STAT[s]}) · they answered ${esc(M.TB[j].name)}`);
 window.pickMyLead = () => {
   const box = $("matchBox");
-  box.innerHTML = `<h3>Which card did you lead with?</h3><div class="mbtns">${teamButtons("A", M.ma, i => `pickMyStat(${i})`)}</div>${backBtn()}`;
+  box.innerHTML = `<h3 style="margin-bottom:2px">Which card did you lead with?</h3><p class="small muted" style="margin:0 0 8px">Tap the stat you used.</p><div class="mbtns">${teamButtons("A", M.ma, i => `pickMyStat(${i})`, null, (i, k) => `pickTheirAns(${i},${k})`)}</div>${backBtn()}`;
 };
 window.pickMyStat = i => {
   $("matchBox").innerHTML = `<h3>Which stat?</h3><div class="row">${[0, 1, 2].map(s => `<button class="ghost" onclick="pickTheirAns(${i},${s})">${STAT[s]}</button>`).join("")}</div>${backBtn()}`;
@@ -2271,7 +2316,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261128a");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261130a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
