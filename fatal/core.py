@@ -89,6 +89,8 @@ def load_cards(owned_only=False):
             continue
         if e.get("until_week") and wk and e["until_week"] <= wk:      # used up (its Evo went to another card)
             continue
+        if e.get("estimated"):      # Fatal stats estimated from the card's face stats: on the site, not in builds yet
+            continue
         e = dict(e)
         e.setdefault("specialChem", "")
         e.setdefault("altPositions", "")
