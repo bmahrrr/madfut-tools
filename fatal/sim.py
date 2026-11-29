@@ -462,6 +462,46 @@ def polish(team, slots, series, pool, seconds=60, stats=None):
     return team
 
 
+def polish_pairs(team, slots, series, pool, seconds=300, per=40, stats=None):
+    """Two-card swaps: one card in, then the best single repair anywhere else (usually a chem link). Finds what one swap
+    can't, e.g. 65: Fatar -> Fröling only works with Pedro for M'Bahia (Fröling links to Herrmann and Muhamedbegovic,
+    Pedro keeps Bianchini's French link). Candidates: each slot's best cards for its stat plus anything that links."""
+    t0 = time.time()
+    role = lambda s: 1 if s in CTRL else 0 if s in ATT else 2
+    team = list(team); best = sim_key(evaluate(team, slots, series))
+    B = series.get("boosts", [])
+    def cands(tm, j, n):
+        E, _ = effective(tm, series); r = role(slots[j]); used = {pid(x) for k, x in enumerate(tm) if k != j}
+        keys = {(f, x.get(f)) for x in tm for f in ("nationId", "leagueId", "clubId")}
+        out = [c for c in pool if slots[j] in c["P"] and c["id"] != tm[j]["id"] and pid(c) not in used
+               and (boosted(c, B)[r] + 2 >= E[j][r] - 1 or any((f, c.get(f)) in keys for f in ("nationId", "leagueId", "clubId")))]
+        out.sort(key=lambda c: -(boosted(c, B)[r] * 10 + sum(boosted(c, B)) / 10))
+        return out[:n]
+    improved = True
+    while improved and time.time() - t0 < seconds:
+        improved = False
+        def scan(i, tm=tuple(team), b=best):
+            tm = list(tm); top = None
+            for c in cands(tm, i, per):
+                if time.time() - t0 > seconds: break
+                t1 = tm[:i] + [c] + tm[i + 1:]
+                if _evo_clash(t1): continue
+                for j in range(len(slots)):
+                    if j == i: continue
+                    for d in cands(t1, j, per):
+                        t2 = t1[:j] + [d] + t1[j + 1:]
+                        if _evo_clash(t2): continue
+                        k = sim_key(evaluate(t2, slots, series))
+                        if k > b and (top is None or k > top[0]): top = (k, t2)
+            return top
+        found = [r for r in pmap(scan, len(slots)) if r]
+        if stats is not None: stats["pairs"] = stats.get("pairs", 0) + 1
+        if found:
+            k, t2 = max(found, key=lambda r: r[0])
+            if k > best: team, best, improved = t2, k, True
+    return team
+
+
 def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200, log=print, refs=(), polish_seconds=90, n_reddit=None):
     """refs: Reddit teams (lists of cards). Each is tried in every formation, and the best teams found (theirs and
     ours) are then polished by single-card swaps over the whole series, so the result is never worse than theirs."""
@@ -748,10 +788,31 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200,
         if sim_key(pe) > sim_key(ev):
             log(f"  swap check improved {form}: attack {ev['attack']} -> {pe['attack']}, defence {ev['defence']} -> {pe['defence']}")
             results[0] = (pe, form, p)
+        p2 = polish_pairs(results[0][2], slots, series, pool, 600, stats=st)
+        pe2 = evaluate(p2, slots, series)
+        if sim_key(pe2) > sim_key(results[0][0]):
+            log(f"  pair swaps improved {form}: attack {results[0][0]['attack']} -> {pe2['attack']}, defence {results[0][0]['defence']} -> {pe2['defence']}")
+            results[0] = (pe2, form, polish(p2, slots, series, pool, 120))
+            results[0] = (evaluate(results[0][2], slots, series), form, results[0][2])
         t2 = tie_cleanup(results[0][2], slots, series, pool, log)
         if t2 != results[0][2]: results[0] = (evaluate(t2, slots, series), form, t2)
         results[0][0]["swaps_checked"] = st.get("checked", 0)
         log(f"  swap check: {st.get('checked', 0)} swaps tried on the final team")
+        # the best team of the next two formations gets the same two-card check, so the final can pick it
+        # (73: Orban 80 and Mama Baldé up front only show up as 3-4-1-2 with a different back line)
+        done = {form}
+        for i in range(1, len(results)):
+            ev2, f2, sq2 = results[i]
+            if f2 in done or ev2["ctrl_not_full"]: continue
+            done.add(f2); sl2 = FORMATIONS[f2]
+            q = polish(polish_pairs(sq2, sl2, series, pool, 300), sl2, series, pool, 60)
+            q = tie_cleanup(q, sl2, series, pool)
+            qe = evaluate(q, sl2, series)
+            if sim_key(qe) > sim_key(ev2):
+                log(f"  pair swaps improved {f2}: attack {ev2['attack']} -> {qe['attack']}, defence {ev2['defence']} -> {qe['defence']}")
+                results.append((qe, f2, q))
+            if len(done) == 3: break
+        results.sort(key=lambda r: sim_key(r[0]), reverse=True)
     # final pick by results, not proxies: the best teams that are level on every hard rule (full chem in control,
     # unbeatable defence when possible, attack floor, never losing to the Reddit team) and on the highest control
     # play each other and the field (other players' styles, the Reddit teams 3x). The best total margin is published.
@@ -812,7 +873,8 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200,
                     wins += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
                 t += sum(w * (x - y) for b, w in opp for _, x, y in [_match(a, b)])
                 score.append((wins, round(t, 6)))
-            order = sorted(range(len(fin)), key=lambda i: score[i], reverse=True)
+            # level head to head (same wins and margin): the ranking decides (65: Fröling's higher total over Fatar)
+            order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
             if __import__("os").environ.get("SIM_DEBUG"):
                 for i in order: log(f"  final {fin[i][1]} {score[i]} {','.join(c['id'] for c in fin[i][2])}")
             if order[0] != 0:
@@ -824,6 +886,19 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200,
             w_ev["round_robin"] = {"wins": score[order[0]][0], "margin": round(score[order[0]][1], 4)}
             rest = [fin[i] for i in order[1:]]
             results = [(w_ev, w_form, w_sq)] + rest + [r for r in results if r not in fin]
+    # last: two-card swaps on the published team itself (after the final). Kept only when it ranks higher and doesn't
+    # lose to the team it replaces head to head (65: Fröling and Pedro for Fatar and M'Bahia, same attack, higher total)
+    if results:
+        ev0, f0, sq0 = results[0]; sl0 = FORMATIONS[f0]
+        q = tie_cleanup(polish(polish_pairs(sq0, sl0, series, pool, 300), sl0, series, pool, 60), sl0, series, pool)
+        qe = evaluate(q, sl0, series)
+        if q != sq0 and sim_key(qe) > sim_key(ev0):
+            _, x, y = _match(_side(q, sl0, series), _side(sq0, sl0, series))
+            if x >= y - 0.0005:
+                log(f"  final pair swaps: " + ", ".join(f"{a['name']} -> {b['name']}" for a, b in zip(sq0, q) if a["id"] != b["id"]) + f" (head to head {x:.3f} vs {y:.3f})")
+                for k_ in ("round_robin", "swaps_checked"):
+                    if k_ in ev0: qe[k_] = ev0[k_]
+                results[0] = (qe, f0, q)
     out = []
     for ev, form, sq in results[:3]:
         d = describe(sq, series)
@@ -889,6 +964,6 @@ def best_of(series, cards, teams, log=print):
             if i == j: continue
             _, x, y = _match(a[2], b[2]); m += x - y; w += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
         score.append((w, m))
-    i = max(range(len(fin)), key=lambda k: score[k])
+    i = max(range(len(fin)), key=lambda k: (score[k], sim_key(fin[k][0])))     # level head to head: the ranking decides
     log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i][0]} wins)")
     return fin[i][1]
