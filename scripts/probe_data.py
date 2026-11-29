@@ -1,36 +1,32 @@
-"""One-off: look for cards by name in every madfutdata / Firestore source, and the raw fields of a few cards."""
-import json, sys, urllib.request
+"""One-off: how Fatal attack/control/defence relate to the face stats (to add hand-made cards)."""
+import json, sys
 sys.path.insert(0, "scripts")
 from update_data import fetch, conv
-NAMES = ["vanaken", "huddlestone", "himst", "scirea", "seys", "pierce", "mctominay", "bowen", "rodrigo mora", "orban", "fröling", "froling"]
-BASE = "https://firestore.googleapis.com/v1/projects/trivela-madfut/databases/%28default%29/documents"
-def scan(obj, path, out, depth=0):
-    if depth > 12: return
-    if isinstance(obj, dict):
-        nm = str(obj.get("name") or obj.get("lastName") or obj.get("commonName") or "")
-        if any(n in nm.lower() for n in NAMES) and ("rating" in obj or "overall" in obj or "position" in obj):
-            out.append((path, {k: v for k, v in obj.items() if not isinstance(v, (dict, list))}))
-        for k, v in obj.items(): scan(v, path + "/" + str(k), out, depth + 1)
-    elif isinstance(obj, list):
-        for i, v in enumerate(obj): scan(v, path + f"[{i}]", out, depth + 1)
+import numpy as np
 realm = fetch("https://madfutdata.com/27/json/realm27.json")
-print("realm type", type(realm).__name__, list(realm.keys())[:20] if isinstance(realm, dict) else len(realm))
-out = []; scan(realm, "realm", out)
-for p, d in out[:60]: print("REALM", p[:80], json.dumps(d, ensure_ascii=False)[:600])
-# collections
-try:
-    req = urllib.request.Request(BASE + ":listCollectionIds", data=b'{"pageSize":300}', headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
-    cols = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("collectionIds", [])
-except Exception as e:
-    print("listCollectionIds failed", e); cols = ["draftLeague", "draftLeagues", "draftLeagueCards", "leagues", "draft", "draftCups", "updates", "objectives", "sbcGroups", "evosElite", "packs", "promos"]
-print("collections", cols)
-for c in cols:
-    try:
-        d = fetch(f"{BASE}/{c}?pageSize=300")
-    except Exception as e:
-        print("  ", c, "failed", e); continue
-    docs = d.get("documents", [])
-    f = [{k: conv(v) for k, v in x.get("fields", {}).items()} for x in docs]
-    o = []; scan(f, c, o)
-    print("  ", c, "docs", len(docs), "hits", len(o), "names", [x.get("name", "").split("/")[-1] for x in docs][-8:])
-    for p, dd in o[:25]: print("    HIT", p[:100], json.dumps(dd, ensure_ascii=False)[:500])
+pl = [conv(v) for v in realm["fields"]["players"]["arrayValue"]["values"]]
+F = ["PAC", "SHO", "PAS", "DRI", "DEF", "PHY"]
+rows = [p for p in pl if all(isinstance(p.get(f), (int, float)) for f in F + ["attack", "control", "defense", "rating"])]
+print("players", len(pl), "with stats", len(rows), "example", json.dumps(rows[0], ensure_ascii=False)[:500])
+gk = [p for p in rows if p.get("position") == "GK"]; of = [p for p in rows if p.get("position") != "GK"]
+print("GK example", json.dumps(gk[0], ensure_ascii=False)[:500] if gk else None)
+for lab, rs in (("outfield", of), ("GK", gk)):
+    if len(rs) < 20: continue
+    X = np.array([[p[f] for f in F] + [p["rating"], 1] for p in rs], float)
+    for t in ("attack", "control", "defense"):
+        y = np.array([p[t] for p in rs], float)
+        c, *_ = np.linalg.lstsq(X, y, rcond=None)
+        r = y - X @ c
+        print(lab, t, "coef", [round(v, 4) for v in c], "max err", round(float(abs(r).max()), 2), "mean err", round(float(abs(r).mean()), 3),
+              "exact after round", round(float(np.mean(np.round(X @ c) == y)), 3))
+    # try simple formulas
+    for name, fn in [("att=(SHO+DRI+PAC)/3", lambda p: (p["SHO"] + p["DRI"] + p["PAC"]) / 3),
+                     ("ctl=(PAS+DRI)/2", lambda p: (p["PAS"] + p["DRI"]) / 2),
+                     ("def=(DEF+PHY)/2", lambda p: (p["DEF"] + p["PHY"]) / 2)]:
+        t = name[:3].replace("att", "attack").replace("ctl", "control").replace("def", "defense")
+        e = [abs(fn(p) - p[t]) for p in rs]
+        print(" ", lab, name, "mean err", round(sum(e) / len(e), 2))
+# the 9 draft cards' players: their other cards (ids, nation, league, club)
+for nm in ["Pierce Charles", "Vanaken", "Huddlestone", "Bowen", "Rodrigo Mora", "Seys", "Scirea", "McTominay", "Van Himst", "Himst"]:
+    m = [p for p in pl if nm.lower() in str(p.get("name", "")).lower()]
+    print("CARD", nm, [(p.get("id"), p.get("name"), p.get("rating"), p.get("color"), p.get("nationId"), p.get("leagueId"), p.get("clubId"), p.get("baseId")) for p in m][:6])
