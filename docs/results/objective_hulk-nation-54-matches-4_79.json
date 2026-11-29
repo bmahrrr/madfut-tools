@@ -1,18 +1,22 @@
 {
- "g": 5,
+ "g": 4,
  "obj_ids": [
-  "id234505",
+  "id230658",
+  "id259075",
   "id236499",
-  "id234112",
-  "id50562314",
-  "id259075"
+  "id50562314"
  ],
- "strength": 100.3,
+ "strength": 101.6,
  "group_cards": 442,
- "reddit": [],
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 30,
+  "formation": "4-1-4-1",
+  "chem": 29,
   "players": [
    {
     "slot": "GK",
@@ -29,16 +33,62 @@
      34,
      80
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     39,
-     37,
-     83
+     38,
+     36,
+     82
     ],
-    "tiebreak": 156
+    "tiebreak": 153
    },
    {
     "slot": "LB",
+    "id": "id263765",
+    "name": "Bischof",
+    "rating": 79,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 21,
+    "card": [
+     77,
+     79,
+     66
+    ],
+    "chem": 3,
+    "eff": [
+     79,
+     81,
+     68
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CB",
+    "id": "id224196",
+    "name": "Bensebaini",
+    "rating": 79,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 97,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
+     71,
+     72,
+     79
+    ],
+    "chem": 2,
+    "eff": [
+     72,
+     73,
+     80
+    ],
+    "tiebreak": 225
+   },
+   {
+    "slot": "CB",
     "id": "id236804",
     "name": "Medina",
     "rating": 79,
@@ -52,82 +102,39 @@
      71,
      79
     ],
-    "chem": 2,
-    "eff": [
-     66,
-     73,
-     81
-    ],
-    "tiebreak": 217
-   },
-   {
-    "slot": "CB",
-    "id": "id237221",
-    "name": "Foyth",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 52,
-    "leagueId": 53,
-    "clubId": 483,
-    "card": [
-     63,
-     71,
-     79
-    ],
     "chem": 3,
     "eff": [
-     66,
+     67,
      74,
      82
     ],
-    "tiebreak": 219
-   },
-   {
-    "slot": "CB",
-    "id": "id50574483",
-    "name": "Balerdi",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 52,
-    "leagueId": 31,
-    "clubId": 52,
-    "card": [
-     63,
-     67,
-     79
-    ],
-    "chem": 3,
-    "eff": [
-     66,
-     70,
-     82
-    ],
-    "tiebreak": 215
+    "tiebreak": 220
    },
    {
     "slot": "RB",
-    "id": "id259075",
-    "name": "Yan Couto",
+    "id": "evo_Chandler_77",
+    "name": "Chandler",
     "rating": 77,
-    "color": "rare_gold",
+    "color": "evo",
     "position": "RB",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 1745,
+    "nationId": 95,
+    "leagueId": 19,
+    "clubId": 1824,
     "card": [
-     75,
-     80,
-     75
+     77,
+     79,
+     80
     ],
     "chem": 3,
     "eff": [
-     77,
-     82,
-     77
+     79,
+     81,
+     82
     ],
-    "tiebreak": 236
+    "tiebreak": 242,
+    "evos": [
+     "Bronze Master-Shooter"
+    ]
    },
    {
     "slot": "CDM",
@@ -154,72 +161,95 @@
    },
    {
     "slot": "LM",
-    "id": "id262842",
-    "name": "Baturina",
+    "id": "id74462",
+    "name": "Gerard Martín",
     "rating": 79,
     "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 10,
-    "leagueId": 31,
-    "clubId": 1745,
+    "position": "CB",
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 241,
     "card": [
-     77,
-     80,
-     60
+     66,
+     71,
+     79
+    ],
+    "chem": 2,
+    "eff": [
+     67,
+     72,
+     80
+    ],
+    "tiebreak": 219
+   },
+   {
+    "slot": "CM",
+    "id": "id230658",
+    "name": "Arthur",
+    "rating": 76,
+    "color": "rare_gold",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     74,
+     79,
+     71
     ],
     "chem": 3,
     "eff": [
+     76,
      81,
-     82,
-     63
+     73
     ],
-    "tiebreak": 223
+    "tiebreak": 230
+   },
+   {
+    "slot": "CM",
+    "id": "id192318",
+    "name": "Götze",
+    "rating": 77,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 1824,
+    "card": [
+     76,
+     80,
+     54
+    ],
+    "chem": 3,
+    "eff": [
+     78,
+     82,
+     56
+    ],
+    "tiebreak": 216
    },
    {
     "slot": "RM",
-    "id": "id234112",
-    "name": "Dodô",
-    "rating": 78,
+    "id": "id259075",
+    "name": "Yan Couto",
+    "rating": 77,
     "color": "rare_gold",
     "position": "RB",
     "nationId": 54,
     "leagueId": 31,
-    "clubId": 110374,
+    "clubId": 1745,
     "card": [
-     74,
-     76,
-     76
-    ],
-    "chem": 3,
-    "eff": [
-     76,
-     78,
-     78
-    ],
-    "tiebreak": 232
-   },
-   {
-    "slot": "CAM",
-    "id": "id235467",
-    "name": "Moreno",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 110395,
-    "card": [
-     79,
-     77,
-     54
+     75,
+     80,
+     75
     ],
     "chem": 2,
     "eff": [
+     76,
      81,
-     79,
-     56
+     76
     ],
-    "tiebreak": 213
+    "tiebreak": 233
    },
    {
     "slot": "ST",
@@ -243,29 +273,6 @@
      46
     ],
     "tiebreak": 207
-   },
-   {
-    "slot": "ST",
-    "id": "id234505",
-    "name": "Evander",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 54,
-    "leagueId": 39,
-    "clubId": 113149,
-    "card": [
-     78,
-     79,
-     64
-    ],
-    "chem": 2,
-    "eff": [
-     79,
-     80,
-     65
-    ],
-    "tiebreak": 224
    }
   ]
  },
@@ -302,18 +309,18 @@
  },
  "base_ids": [
   "id227186",
-  "id236804",
-  "id50574483",
   "id237221",
-  "id233084",
-  "id255971",
-  "id262842",
-  "id254579",
+  "id236804",
+  "id224196",
   "id263370",
-  "id259075",
-  "id235467"
+  "id71178",
+  "id253157",
+  "id192318",
+  "evo_Chandler_77",
+  "id50596345",
+  "id222041"
  ],
- "built": "2026-11-29 01:04 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-11-29 07:11 UTC"
 }

@@ -4,12 +4,17 @@
   "id212197",
   "id50588606"
  ],
- "strength": 99.9,
+ "strength": 101.4,
  "group_cards": 4,
- "reddit": [],
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
   "formation": "4-1-4-1",
-  "chem": 26,
+  "chem": 29,
   "players": [
    {
     "slot": "GK",
@@ -36,6 +41,52 @@
    },
    {
     "slot": "LB",
+    "id": "id263765",
+    "name": "Bischof",
+    "rating": 79,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 21,
+    "card": [
+     77,
+     79,
+     66
+    ],
+    "chem": 3,
+    "eff": [
+     79,
+     81,
+     68
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CB",
+    "id": "id224196",
+    "name": "Bensebaini",
+    "rating": 79,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 97,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
+     71,
+     72,
+     79
+    ],
+    "chem": 3,
+    "eff": [
+     73,
+     74,
+     81
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CB",
     "id": "id236804",
     "name": "Medina",
     "rating": 79,
@@ -49,151 +100,82 @@
      71,
      79
     ],
-    "chem": 2,
-    "eff": [
-     66,
-     73,
-     81
-    ],
-    "tiebreak": 217
-   },
-   {
-    "slot": "CB",
-    "id": "id240679",
-    "name": "Koopmeiners",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 34,
-    "leagueId": 31,
-    "clubId": 45,
-    "card": [
-     75,
-     79,
-     73
-    ],
     "chem": 3,
     "eff": [
-     77,
-     81,
-     75
-    ],
-    "tiebreak": 233
-   },
-   {
-    "slot": "CB",
-    "id": "id50574483",
-    "name": "Balerdi",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 52,
-    "leagueId": 31,
-    "clubId": 52,
-    "card": [
-     63,
      67,
-     79
-    ],
-    "chem": 3,
-    "eff": [
-     66,
-     70,
+     74,
      82
     ],
-    "tiebreak": 215
+    "tiebreak": 220
    },
    {
     "slot": "RB",
-    "id": "id259075",
-    "name": "Yan Couto",
-    "rating": 77,
+    "id": "id240709",
+    "name": "Baku",
+    "rating": 79,
     "color": "rare_gold",
     "position": "RB",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 1745,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 112172,
     "card": [
-     75,
-     80,
-     75
+     77,
+     76,
+     78
     ],
     "chem": 3,
     "eff": [
-     77,
-     82,
-     77
+     79,
+     78,
+     80
     ],
-    "tiebreak": 236
+    "tiebreak": 237
    },
    {
     "slot": "CDM",
-    "id": "id236499",
-    "name": "Douglas Luiz",
-    "rating": 78,
+    "id": "id232711",
+    "name": "Stage",
+    "rating": 79,
     "color": "rare_gold",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 45,
+    "position": "CM",
+    "nationId": 13,
+    "leagueId": 19,
+    "clubId": 38,
     "card": [
      76,
-     79,
-     75
+     75,
+     77
     ],
     "chem": 3,
     "eff": [
      78,
-     81,
-     77
+     77,
+     79
     ],
-    "tiebreak": 236
+    "tiebreak": 234
    },
    {
     "slot": "LM",
-    "id": "id262842",
-    "name": "Baturina",
+    "id": "id259716",
+    "name": "Svensson",
     "rating": 79,
     "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 10,
-    "leagueId": 31,
-    "clubId": 1745,
-    "card": [
-     77,
-     80,
-     60
-    ],
-    "chem": 3,
-    "eff": [
-     81,
-     82,
-     63
-    ],
-    "tiebreak": 223
-   },
-   {
-    "slot": "CM",
-    "id": "id50588606",
-    "name": "Fábio Vieira",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 38,
+    "position": "LB",
+    "nationId": 46,
     "leagueId": 19,
-    "clubId": 28,
+    "clubId": 22,
     "card": [
-     77,
-     78,
-     55
+     71,
+     76,
+     78
     ],
     "chem": 3,
     "eff": [
-     79,
-     80,
-     57
+     73,
+     78,
+     80
     ],
-    "tiebreak": 216
+    "tiebreak": 231
    },
    {
     "slot": "CM",
@@ -219,6 +201,29 @@
     "tiebreak": 212
    },
    {
+    "slot": "CM",
+    "id": "id50588606",
+    "name": "Fábio Vieira",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 19,
+    "clubId": 28,
+    "card": [
+     77,
+     78,
+     55
+    ],
+    "chem": 3,
+    "eff": [
+     79,
+     80,
+     57
+    ],
+    "tiebreak": 216
+   },
+   {
     "slot": "RM",
     "id": "evo_Chandler_77",
     "name": "Chandler",
@@ -233,13 +238,13 @@
      79,
      80
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     77,
      79,
-     80
+     81,
+     82
     ],
-    "tiebreak": 236,
+    "tiebreak": 242,
     "evos": [
      "Bronze Master-Shooter"
     ]
@@ -301,18 +306,18 @@
  },
  "base_ids": [
   "id227186",
-  "id236804",
-  "id50574483",
   "id237221",
-  "id233084",
-  "id255971",
-  "id262842",
-  "id254579",
+  "id236804",
+  "id224196",
   "id263370",
-  "id259075",
-  "id235467"
+  "id71178",
+  "id253157",
+  "id192318",
+  "evo_Chandler_77",
+  "id50596345",
+  "id222041"
  ],
- "built": "2026-11-29 01:04 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-11-29 07:11 UTC"
 }

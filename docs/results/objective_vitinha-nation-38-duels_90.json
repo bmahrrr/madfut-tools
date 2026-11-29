@@ -3,11 +3,16 @@
  "obj_ids": [
   "id50543846"
  ],
- "strength": 101.4,
+ "strength": 101.8,
  "group_cards": 1,
- "reddit": [],
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
-  "formation": "4-2-3-1",
+  "formation": "4-3-3 (4)",
   "chem": 33,
   "players": [
    {
@@ -58,26 +63,26 @@
    },
    {
     "slot": "CB",
-    "id": "id238435",
-    "name": "Matthäus",
+    "id": "id030",
+    "name": "Konsa",
     "rating": 90,
-    "color": "icon",
-    "position": "CM",
-    "nationId": 21,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "world_potm_nominee",
+    "position": "CB",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 1,
     "card": [
-     85,
-     84,
-     88
+     72,
+     81,
+     91
     ],
     "chem": 3,
     "eff": [
-     88,
-     87,
-     91
+     75,
+     84,
+     94
     ],
-    "tiebreak": 263
+    "tiebreak": 250
    },
    {
     "slot": "CB",
@@ -130,76 +135,7 @@
     ]
    },
    {
-    "slot": "CDM",
-    "id": "id50560350",
-    "name": "de Jong",
-    "rating": 90,
-    "color": "thunderstruck",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     86,
-     90,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     89,
-     93,
-     87
-    ],
-    "tiebreak": 266
-   },
-   {
-    "slot": "CDM",
-    "id": "id50600784",
-    "name": "Mainoo",
-    "rating": 89,
-    "color": "future_stars",
-    "position": "CDM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 11,
-    "card": [
-     83,
-     86,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     86,
-     89,
-     90
-    ],
-    "tiebreak": 262
-   },
-   {
-    "slot": "CAM",
-    "id": "id50558750",
-    "name": "Graham Hansen",
-    "rating": 90,
-    "color": "thunderstruck",
-    "position": "RW",
-    "nationId": 36,
-    "leagueId": 2222,
-    "clubId": 241,
-    "card": [
-     88,
-     89,
-     53
-    ],
-    "chem": 3,
-    "eff": [
-     91,
-     94,
-     58
-    ],
-    "tiebreak": 236
-   },
-   {
-    "slot": "CAM",
+    "slot": "CM",
     "id": "id50543846",
     "name": "Bruno Fernandes",
     "rating": 90,
@@ -222,50 +158,119 @@
     "tiebreak": 259
    },
    {
-    "slot": "CAM",
-    "id": "id227324",
-    "name": "Abily",
+    "slot": "CM",
+    "id": "id226895",
+    "name": "Formiga",
     "rating": 90,
     "color": "icon",
-    "position": "CM",
-    "nationId": 18,
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     83,
+     86,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     86,
+     89,
+     91
+    ],
+    "tiebreak": 263
+   },
+   {
+    "slot": "CAM",
+    "id": "id83892315",
+    "name": "Nedvěd",
+    "rating": 90,
+    "color": "thunderstruck_icon",
+    "position": "LM",
+    "nationId": 12,
     "leagueId": 2118,
     "clubId": 112658,
     "card": [
      88,
      89,
-     78
+     61
     ],
     "chem": 3,
     "eff": [
      91,
      92,
-     81
+     64
     ],
-    "tiebreak": 261
+    "tiebreak": 244
+   },
+   {
+    "slot": "LW",
+    "id": "id226330",
+    "name": "Heath",
+    "rating": 90,
+    "color": "icon",
+    "position": "RW",
+    "nationId": 95,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     88,
+     89,
+     57
+    ],
+    "chem": 3,
+    "eff": [
+     91,
+     92,
+     60
+    ],
+    "tiebreak": 240
    },
    {
     "slot": "ST",
-    "id": "id100896715",
-    "name": "Raphinha",
+    "id": "id025",
+    "name": "Thauvin",
     "rating": 90,
-    "color": "halloween",
+    "color": "world_potm_nominee",
     "position": "CAM",
-    "nationId": 54,
-    "leagueId": 53,
-    "clubId": 241,
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 64,
     "card": [
      89,
-     88,
-     59
+     91,
+     62
     ],
     "chem": 3,
     "eff": [
      92,
-     91,
-     62
+     94,
+     65
     ],
-    "tiebreak": 242
+    "tiebreak": 248
+   },
+   {
+    "slot": "RW",
+    "id": "id50499553",
+    "name": "Valencia",
+    "rating": 89,
+    "color": "hall_of_fut_upgraded",
+    "position": "RB",
+    "nationId": 57,
+    "leagueId": 13,
+    "clubId": 132794,
+    "card": [
+     85,
+     84,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     88,
+     87,
+     91
+    ],
+    "tiebreak": 263
    }
   ]
  },
@@ -302,19 +307,19 @@
   ]
  },
  "base_ids": [
-  "id5479",
-  "id190044",
-  "id030",
+  "id67329765",
   "id84025036",
+  "id030",
+  "ltm_comuzzo90",
   "id013",
-  "id50560350",
+  "id84415",
   "id029",
-  "id50573494",
-  "id50558750",
-  "id50579283",
+  "id50582818",
+  "evo_Clauss_88",
+  "id4833",
   "id243075"
  ],
- "built": "2026-11-29 01:04 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-11-29 07:11 UTC"
 }

@@ -1,68 +1,67 @@
 {
- "g": 9,
+ "g": 3,
  "obj_ids": [
-  "id210385",
-  "id253124",
-  "id210514",
-  "id242444",
-  "id50572598",
-  "id50573369",
-  "id50561039",
   "id261855",
-  "evo_Bruno Costa_81"
+  "id210514",
+  "id50572598"
  ],
- "strength": 100.6,
- "group_cards": 12,
- "reddit": [],
+ "strength": 100.0,
+ "group_cards": 11,
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
   "formation": "4-1-2-1-2 (2)",
-  "chem": 31,
+  "chem": 28,
   "players": [
    {
     "slot": "GK",
-    "id": "id210385",
-    "name": "Rui Silva",
-    "rating": 81,
+    "id": "id224987",
+    "name": "Provedel",
+    "rating": 83,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 38,
-    "leagueId": 308,
-    "clubId": 237,
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 131682,
     "card": [
-     32,
-     28,
-     82
+     37,
+     37,
+     84
     ],
     "chem": 3,
     "eff": [
-     34,
-     30,
-     84
+     39,
+     39,
+     86
     ],
-    "tiebreak": 148
+    "tiebreak": 164
    },
    {
     "slot": "LB",
-    "id": "id210514",
-    "name": "João Cancelo",
-    "rating": 83,
+    "id": "id227096",
+    "name": "Boattin",
+    "rating": 82,
     "color": "rare_gold",
     "position": "LB",
-    "nationId": 38,
-    "leagueId": 53,
-    "clubId": 241,
+    "nationId": 27,
+    "leagueId": 2221,
+    "clubId": 698,
     "card": [
      80,
-     83,
+     82,
      81
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     82,
-     85,
-     83
+     83,
+     84,
+     82
     ],
-    "tiebreak": 250
+    "tiebreak": 246
    },
    {
     "slot": "CB",
@@ -89,78 +88,52 @@
    },
    {
     "slot": "CB",
-    "id": "id229237",
-    "name": "Akanji",
+    "id": "id232074",
+    "name": "Sonnett",
     "rating": 83,
     "color": "rare_gold",
     "position": "CB",
-    "nationId": 47,
-    "leagueId": 31,
-    "clubId": 131682,
+    "nationId": 95,
+    "leagueId": 2221,
+    "clubId": 116310,
     "card": [
-     64,
-     71,
-     83
-    ],
-    "chem": 2,
-    "eff": [
-     65,
-     72,
-     84
-    ],
-    "tiebreak": 221
-   },
-   {
-    "slot": "RB",
-    "id": "id253124",
-    "name": "Matheus Nunes",
-    "rating": 83,
-    "color": "rare_gold",
-    "position": "RB",
-    "nationId": 38,
-    "leagueId": 13,
-    "clubId": 10,
-    "card": [
-     77,
-     78,
+     69,
+     73,
      82
     ],
     "chem": 3,
     "eff": [
-     79,
-     80,
+     73,
+     76,
      84
     ],
-    "tiebreak": 243
+    "tiebreak": 230
    },
    {
-    "slot": "CDM",
-    "id": "evo_Bruno Costa_81",
-    "name": "Bruno Costa",
-    "rating": 81,
-    "color": "evo",
-    "position": "CM",
+    "slot": "RB",
+    "id": "id210514",
+    "name": "João Cancelo",
+    "rating": 83,
+    "color": "rare_gold",
+    "position": "LB",
     "nationId": 38,
-    "leagueId": 330,
-    "clubId": 114385,
+    "leagueId": 53,
+    "clubId": 241,
     "card": [
+     80,
      83,
-     83,
-     73
+     81
     ],
     "chem": 3,
     "eff": [
+     82,
      85,
-     85,
-     75
+     83
     ],
-    "tiebreak": 245,
-    "evos": [
-     "Romanian Superliga Silver"
-    ]
+    "tiebreak": 250
    },
    {
-    "slot": "CM",
+    "slot": "CDM",
     "id": "id50561039",
     "name": "Palhinha",
     "rating": 82,
@@ -174,36 +147,59 @@
      75,
      82
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     71,
-     77,
-     84
+     70,
+     76,
+     83
     ],
-    "tiebreak": 232
+    "tiebreak": 229
    },
    {
     "slot": "CM",
-    "id": "id261855",
-    "name": "Kika Nazareth",
+    "id": "id253124",
+    "name": "Matheus Nunes",
     "rating": 83,
     "color": "rare_gold",
-    "position": "CM",
+    "position": "RB",
     "nationId": 38,
-    "leagueId": 2222,
-    "clubId": 241,
+    "leagueId": 13,
+    "clubId": 10,
+    "card": [
+     77,
+     78,
+     82
+    ],
+    "chem": 2,
+    "eff": [
+     78,
+     79,
+     83
+    ],
+    "tiebreak": 240
+   },
+   {
+    "slot": "CM",
+    "id": "id50598916",
+    "name": "DiBernardo",
+    "rating": 82,
+    "color": "totw_gold",
+    "position": "CDM",
+    "nationId": 95,
+    "leagueId": 2221,
+    "clubId": 116309,
     "card": [
      83,
-     82,
-     63
+     83,
+     70
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
+     86,
      85,
-     84,
-     65
+     71
     ],
-    "tiebreak": 234
+    "tiebreak": 239
    },
    {
     "slot": "CAM",
@@ -230,49 +226,49 @@
    },
    {
     "slot": "ST",
-    "id": "id50573369",
-    "name": "Rafael Leão",
+    "id": "id261855",
+    "name": "Kika Nazareth",
     "rating": 83,
     "color": "rare_gold",
-    "position": "LW",
+    "position": "CM",
     "nationId": 38,
-    "leagueId": 68,
-    "clubId": 325,
+    "leagueId": 2222,
+    "clubId": 241,
     "card": [
+     83,
      82,
-     80,
-     37
+     63
     ],
     "chem": 3,
     "eff": [
+     85,
      84,
-     82,
-     39
+     65
     ],
-    "tiebreak": 205
+    "tiebreak": 234
    },
    {
     "slot": "ST",
-    "id": "id242444",
-    "name": "João Félix",
-    "rating": 83,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 38,
-    "leagueId": 350,
-    "clubId": 112139,
+    "id": "id67379904",
+    "name": "Shaw",
+    "rating": 82,
+    "color": "totw_gold",
+    "position": "LM",
+    "nationId": 95,
+    "leagueId": 2221,
+    "clubId": 116310,
     "card": [
      82,
-     80,
-     50
+     82,
+     49
     ],
     "chem": 3,
     "eff": [
-     84,
-     82,
-     52
+     86,
+     85,
+     51
     ],
-    "tiebreak": 218
+    "tiebreak": 219
    }
   ]
  },
@@ -307,19 +303,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id214979",
+  "id50586951",
+  "id227096",
+  "ltm_comuzzo83",
   "id67351699",
-  "id247257",
-  "id50590296",
-  "id50571130",
-  "id50598916",
-  "id262330",
   "id80170",
+  "id50598916",
+  "id50590296",
+  "id50598644",
   "id67379904",
-  "id67376538",
-  "id50598644"
+  "id262330",
+  "id67376538"
  ],
- "built": "2026-11-29 01:04 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-11-29 07:11 UTC"
 }
