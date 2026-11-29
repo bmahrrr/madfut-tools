@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261130a";
+const APP_V = "20261130b";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -769,6 +769,19 @@ const mcFunnel = () => funnel("How My Club teams are built", MC_STEPS);
 const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
+  { day: "2026-11-30", items: [
+    { p: 1, t: "<b>Match:</b> tap the stat right on the card, for your lead, their lead and what you played. One tap per move, with each card's position shown." },
+    "<b>Their team from hints:</b> in Head to Head, their cards show nation, club and league. If a hint in game doesn't match, tap ✎ and type it, and the most likely card for the series fills in.",
+    "<b>Someone else:</b> pick the stat they used and the list ranks cards by how they'd play in their team, chem and boosts included.",
+    "<b>Draft League:</b> the new cards are in, with +2 to their club, league and nation. Not allowed in SBCs or Puzzles, and left out of the No LTM, Evos & Draft teams.",
+    "<b>Sim teams:</b> the search now also tries swapping two cards at once, so a better attacker that needs a chem change can be found.",
+    "<b>Reddit teams:</b> each My Club series shows how the site's team does against the Reddit team, and you can load it in Head to Head."
+  ] },
+  { day: "2026-11-25", items: [
+    "<b>Formations:</b> every pitch now uses MadFut's own layouts.",
+    "<b>SBC:</b> requirements are grouped into Squad, Leagues, Nations and Clubs, and a word the site doesn't know is flagged instead of guessed.",
+    "<b>Sim:</b> Season Setup's Sim series are in Sim blue."
+  ] },
   { day: "2026-11-21", items: [
     "<b>Puzzles:</b> new tab. Finish each squad around the locked cards to hit the chem target, with bonus points, a top score to chase on every puzzle and a leaderboard for each one.",
     "<b>Achievements:</b> 29 to unlock in Puzzles, from your first solve to #1 overall.",
@@ -1440,7 +1453,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261130a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261130b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1466,7 +1479,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261130a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261130b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2316,7 +2329,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261130a");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261130b");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
