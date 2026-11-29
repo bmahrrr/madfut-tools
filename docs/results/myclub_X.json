@@ -274,6 +274,10 @@
    }
   ],
   "results": {
+   "reference 1": {
+    "you_lead_first": "WIN",
+    "they_lead_first": "WIN"
+   },
    "mirror": {
     "you_lead_first": "LOSS",
     "they_lead_first": "WIN"
@@ -683,6 +687,265 @@
   },
   "mode": "robust",
   "opponent_teams": {
+   "reference 1": {
+    "formation": "4-1-4-1",
+    "chem": 32,
+    "players": [
+     {
+      "slot": "GK",
+      "id": "id1179",
+      "name": "Buffon",
+      "rating": 92,
+      "color": "icon",
+      "position": "GK",
+      "nationId": 27,
+      "leagueId": 2118,
+      "clubId": 112658,
+      "card": [
+       42,
+       36,
+       93
+      ],
+      "chem": 3,
+      "eff": [
+       44,
+       38,
+       95
+      ],
+      "tiebreak": 177
+     },
+     {
+      "slot": "LB",
+      "id": "id035",
+      "name": "Digne",
+      "rating": 92,
+      "color": "elite_evo",
+      "position": "LB",
+      "nationId": 18,
+      "leagueId": 13,
+      "clubId": 7,
+      "card": [
+       88,
+       92,
+       92
+      ],
+      "chem": 3,
+      "eff": [
+       90,
+       94,
+       94
+      ],
+      "tiebreak": 278
+     },
+     {
+      "slot": "CB",
+      "id": "ltm_comuzzo96",
+      "name": "Comuzzo",
+      "rating": 96,
+      "color": "ltm",
+      "position": "CB",
+      "nationId": 27,
+      "leagueId": 31,
+      "clubId": 54,
+      "card": [
+       74,
+       86,
+       97
+      ],
+      "chem": 2,
+      "eff": [
+       75,
+       87,
+       98
+      ],
+      "tiebreak": 260
+     },
+     {
+      "slot": "CB",
+      "id": "id031",
+      "name": "Konsa",
+      "rating": 94,
+      "color": "world_potm",
+      "position": "CB",
+      "nationId": 14,
+      "leagueId": 13,
+      "clubId": 1,
+      "card": [
+       77,
+       84,
+       95
+      ],
+      "chem": 3,
+      "eff": [
+       80,
+       87,
+       98
+      ],
+      "tiebreak": 262
+     },
+     {
+      "slot": "RB",
+      "id": "id259307",
+      "name": "Gusto",
+      "rating": 79,
+      "color": "rare_gold",
+      "position": "RB",
+      "nationId": 18,
+      "leagueId": 13,
+      "clubId": 5,
+      "card": [
+       72,
+       76,
+       78
+      ],
+      "chem": 3,
+      "eff": [
+       74,
+       78,
+       80
+      ],
+      "tiebreak": 232
+     },
+     {
+      "slot": "CDM",
+      "id": "id014",
+      "name": "David Luiz",
+      "rating": 93,
+      "color": "elite_evo",
+      "position": "CB",
+      "nationId": 54,
+      "leagueId": 13,
+      "clubId": 5,
+      "card": [
+       76,
+       85,
+       93
+      ],
+      "chem": 3,
+      "eff": [
+       78,
+       87,
+       95
+      ],
+      "tiebreak": 260
+     },
+     {
+      "slot": "LM",
+      "id": "new_Ngumoha_96",
+      "name": "Ngumoha",
+      "rating": 96,
+      "color": "ltm",
+      "position": "LM",
+      "nationId": 14,
+      "leagueId": 13,
+      "clubId": 9,
+      "card": [
+       95,
+       94,
+       63
+      ],
+      "chem": 3,
+      "eff": [
+       97,
+       96,
+       65
+      ],
+      "tiebreak": 258
+     },
+     {
+      "slot": "CM",
+      "id": "id259633",
+      "name": "Konstantelias",
+      "rating": 79,
+      "color": "rare_gold",
+      "position": "CAM",
+      "nationId": 22,
+      "leagueId": 19,
+      "clubId": 22,
+      "card": [
+       77,
+       79,
+       41
+      ],
+      "chem": 3,
+      "eff": [
+       79,
+       81,
+       43
+      ],
+      "tiebreak": 203
+     },
+     {
+      "slot": "CM",
+      "id": "id027",
+      "name": "Nico Paz",
+      "rating": 94,
+      "color": "world_potm",
+      "position": "CAM",
+      "nationId": 52,
+      "leagueId": 31,
+      "clubId": 1745,
+      "card": [
+       94,
+       95,
+       68
+      ],
+      "chem": 3,
+      "eff": [
+       97,
+       98,
+       71
+      ],
+      "tiebreak": 263
+     },
+     {
+      "slot": "RM",
+      "id": "new_Karetsas_96",
+      "name": "Karetsas",
+      "rating": 96,
+      "color": "ltm",
+      "position": "CAM",
+      "nationId": 22,
+      "leagueId": 19,
+      "clubId": 22,
+      "card": [
+       91,
+       96,
+       79
+      ],
+      "chem": 3,
+      "eff": [
+       93,
+       98,
+       81
+      ],
+      "tiebreak": 272
+     },
+     {
+      "slot": "ST",
+      "id": "id022",
+      "name": "Kane",
+      "rating": 97,
+      "color": "world_potm",
+      "position": "ST",
+      "nationId": 14,
+      "leagueId": 19,
+      "clubId": 21,
+      "card": [
+       96,
+       94,
+       71
+      ],
+      "chem": 3,
+      "eff": [
+       99,
+       97,
+       74
+      ],
+      "tiebreak": 267
+     }
+    ]
+   },
    "mirror": {
     "formation": "3-1-4-2",
     "chem": 32,
@@ -26770,7 +27033,7 @@
   }
  },
  "not_owned": [],
- "built": "2026-11-29 00:03 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-29 00:03 UTC"
 }

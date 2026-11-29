@@ -285,6 +285,10 @@
    }
   ],
   "results": {
+   "reference 1": {
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
+   },
    "balanced 1": {
     "you_lead_first": "WIN",
     "they_lead_first": "WIN"
@@ -1094,6 +1098,269 @@
   },
   "mode": "robust",
   "opponent_teams": {
+   "reference 1": {
+    "formation": "4-1-2-1-2",
+    "chem": 33,
+    "players": [
+     {
+      "slot": "GK",
+      "id": "id220901",
+      "name": "David Raya",
+      "rating": 88,
+      "color": "rare_gold",
+      "position": "GK",
+      "nationId": 45,
+      "leagueId": 13,
+      "clubId": 1,
+      "card": [
+       46,
+       48,
+       88
+      ],
+      "chem": 3,
+      "eff": [
+       50,
+       50,
+       92
+      ],
+      "tiebreak": 188
+     },
+     {
+      "slot": "LB",
+      "id": "id50570879",
+      "name": "Cucurella",
+      "rating": 88,
+      "color": "destined_for_glory",
+      "position": "LB",
+      "nationId": 45,
+      "leagueId": 53,
+      "clubId": 243,
+      "card": [
+       77,
+       80,
+       87
+      ],
+      "chem": 3,
+      "eff": [
+       82,
+       83,
+       92
+      ],
+      "tiebreak": 250
+     },
+     {
+      "slot": "CB",
+      "id": "id50402614",
+      "name": "Jacobo Ramón",
+      "rating": 87,
+      "color": "future_stars",
+      "position": "CB",
+      "nationId": 45,
+      "leagueId": 31,
+      "clubId": 1745,
+      "card": [
+       66,
+       67,
+       88
+      ],
+      "chem": 3,
+      "eff": [
+       70,
+       69,
+       92
+      ],
+      "tiebreak": 227
+     },
+     {
+      "slot": "CB",
+      "id": "id161840",
+      "name": "Fernando Hierro",
+      "rating": 88,
+      "color": "icon",
+      "position": "CB",
+      "nationId": 45,
+      "leagueId": 2118,
+      "clubId": 112658,
+      "card": [
+       73,
+       72,
+       88
+      ],
+      "chem": 3,
+      "eff": [
+       77,
+       74,
+       92
+      ],
+      "tiebreak": 239
+     },
+     {
+      "slot": "RB",
+      "id": "new_Xavi Espart_88",
+      "name": "Xavi Espart",
+      "rating": 88,
+      "color": "ltm",
+      "position": "RB",
+      "nationId": 45,
+      "leagueId": 53,
+      "clubId": 241,
+      "card": [
+       79,
+       86,
+       87
+      ],
+      "chem": 3,
+      "eff": [
+       83,
+       88,
+       91
+      ],
+      "tiebreak": 258
+     },
+     {
+      "slot": "CDM",
+      "id": "id237289",
+      "name": "Patri Guijarro",
+      "rating": 88,
+      "color": "rare_gold",
+      "position": "CDM",
+      "nationId": 45,
+      "leagueId": 2222,
+      "clubId": 241,
+      "card": [
+       86,
+       85,
+       86
+      ],
+      "chem": 3,
+      "eff": [
+       90,
+       87,
+       90
+      ],
+      "tiebreak": 263
+     },
+     {
+      "slot": "LM",
+      "id": "id84154969",
+      "name": "Álvaro Carreras",
+      "rating": 88,
+      "color": "thunderstruck",
+      "position": "LB",
+      "nationId": 45,
+      "leagueId": 53,
+      "clubId": 243,
+      "card": [
+       84,
+       84,
+       87
+      ],
+      "chem": 3,
+      "eff": [
+       89,
+       87,
+       92
+      ],
+      "tiebreak": 261
+     },
+     {
+      "slot": "RM",
+      "id": "evo_Clauss_88",
+      "name": "Clauss",
+      "rating": 88,
+      "color": "evo",
+      "position": "RB",
+      "nationId": 18,
+      "leagueId": 16,
+      "clubId": 72,
+      "card": [
+       87,
+       90,
+       87
+      ],
+      "chem": 3,
+      "eff": [
+       89,
+       92,
+       89
+      ],
+      "tiebreak": 270,
+      "evos": [
+       "Defender Control Upgrade",
+       "Les Bleus Defender"
+      ]
+     },
+     {
+      "slot": "CAM",
+      "id": "id234239",
+      "name": "Hein",
+      "rating": 76,
+      "color": "rare_gold",
+      "position": "CAM",
+      "nationId": 18,
+      "leagueId": 16,
+      "clubId": 72,
+      "card": [
+       77,
+       75,
+       38
+      ],
+      "chem": 3,
+      "eff": [
+       79,
+       77,
+       40
+      ],
+      "tiebreak": 196
+     },
+     {
+      "slot": "ST",
+      "id": "id120274",
+      "name": "Di Natale",
+      "rating": 88,
+      "color": "hero",
+      "position": "ST",
+      "nationId": 27,
+      "leagueId": 31,
+      "clubId": 114605,
+      "card": [
+       89,
+       85,
+       48
+      ],
+      "chem": 3,
+      "eff": [
+       91,
+       87,
+       50
+      ],
+      "tiebreak": 228
+     },
+     {
+      "slot": "ST",
+      "id": "id50603811",
+      "name": "Elena Julve",
+      "rating": 88,
+      "color": "thunderstruck",
+      "position": "RW",
+      "nationId": 45,
+      "leagueId": 2222,
+      "clubId": 131125,
+      "card": [
+       87,
+       85,
+       67
+      ],
+      "chem": 3,
+      "eff": [
+       91,
+       87,
+       71
+      ],
+      "tiebreak": 245
+     }
+    ]
+   },
    "balanced 1": {
     "formation": "4-1-3-2",
     "chem": 33,
@@ -54248,7 +54515,7 @@
   }
  },
  "not_owned": [],
- "built": "2026-11-29 00:15 UTC",
+ "built": "2026-11-29 07:11 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-29 00:15 UTC"
 }
