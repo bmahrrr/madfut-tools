@@ -151,6 +151,23 @@ def patched_candidates(prev, s, owned, per_slot=5, limit=12):
     return [(f"Best Team, Swapped {n + 1}", t) for n, (_, t) in enumerate(out[:limit])]
 
 
+def attach_refs(out, tm, refs, me, field, s):
+    """Put the result against each Reddit team (and the Reddit team itself) on a published team that doesn't have it yet.
+    Returns True when something was added."""
+    from fatal.game import play
+    from fatal.core import describe
+    t = out["team"]; have = [n for n in t.get("results", {}) if n.startswith("reference")]
+    if not refs or len(have) == len(refs): return False
+    E, lab = me.eff(tm), {1: "WIN", 0: "DRAW", -1: "LOSS"}
+    res = {f"reference {i + 1}": {"you_lead_first": lab[play(E, field.eff(r), 0)[0]], "they_lead_first": lab[play(E, field.eff(r), 1)[0]]}
+           for i, r in enumerate(refs)}
+    t["results"] = {**res, **{n: v for n, v in t.get("results", {}).items() if not n.startswith("reference")}}
+    ot = {f"reference {i + 1}": describe(r, s) for i, r in enumerate(refs)}
+    t["opponent_teams"] = {**ot, **{n: v for n, v in (t.get("opponent_teams") or {}).items() if not n.startswith("reference")}}
+    print("Reddit results added:", res)
+    return True
+
+
 def mc_pick(key, owned, allc, by_id, no_names):
     """Publish the best of the side-by-side My Club searches. Every search's team (and the published team) is played
     with the exact solver against one shared field: the Reddit team(s), every test team any search found (counter
@@ -226,7 +243,10 @@ def mc_pick(key, owned, allc, by_id, no_names):
     up = upgrade_dominated(me, tm, log=print) if all(tm) else tm
     if [c["id"] for c in up] != [c["id"] for c in tm]:
         out["team"].update({x: v for x, v in describe(up, s).items() if x in ("formation", "players", "chem")})
-    elif lab == "Previous Best": return
+    elif lab == "Previous Best":
+        if attach_refs(out, up, refs, me, field, s):     # kept, but now also scored against new Reddit team(s)
+            out["not_owned"] = no_names; save(f"myclub_{key}.json", out)
+        return
     if prev and sorted(p["id"] for p in prev["team"]["players"]) == sorted(p["id"] for p in out["team"]["players"]):
         out["team"].update({x: prev["team"][x] for x in ("formation", "players", "chem") if x in prev["team"]})
     out["not_owned"] = no_names
@@ -526,6 +546,16 @@ def main():
         save(f"objective_{oid}_{key}.json", r)
     elif mode == "mcpick":
         mc_pick(sys.argv[2], owned, allc, by_id, no_names)
+    elif mode == "mcref":
+        # python scripts/build.py mcref KEY: add the Reddit results to the published team (no search)
+        from fatal.myclub import Pool, set_icon_limit
+        key = sys.argv[2]; sx = next(x for x in week()["myclub"] if x["key"] == key)
+        set_icon_limit(sx); me, field = Pool(sx, owned), Pool(sx, allc)
+        mine, fid = {c["id"]: c for c in me.cards}, {c["id"]: c for c in field.cards}
+        out = json.load(open(os.path.join(RES, f"myclub_{key}.json")))
+        refs = [[fid[c["id"]] for c in resolve_team(t, by_id, allc) if c["id"] in fid] for t in sx.get("opponents", [])]
+        tm = [mine.get(p["id"]) for p in out["team"]["players"]]
+        if all(tm) and attach_refs(out, tm, [r for r in refs if len(r) == 11], me, field, sx): save(f"myclub_{key}.json", out)
     elif mode == "myclub":
         from fatal.myclub import build_myclub
         key = sys.argv[2]
