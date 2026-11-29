@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261129b";
+const APP_V = "20261129c";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1410,7 +1410,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261129b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261129c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1436,7 +1436,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261129b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261129c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1682,33 +1682,32 @@ window.otherCard = ctx => {
     <input type="text" id="ocQ" placeholder="What you saw: nation, club, league, position (or a name)" autocomplete="off">
     <div class="row" style="margin-top:8px;align-items:center;gap:6px;flex-wrap:wrap">
       ${known >= 0 ? `<span class="small muted">They used ${STAT[known]}</span>` : `<span class="small muted">They used</span>${[0, 1, 2].map(k => `<button class="ghost ocS" data-s="${k}">${STAT[k]}</button>`).join("")}`}
-      <input type="number" id="ocV" placeholder="Their number (if shown)" inputmode="numeric" style="width:170px">
     </div>
     <div id="ocRes" style="margin-top:8px"></div>
-    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Only cards up to ${M.cap} that fit what you typed. Each one is worked out in their team as it is now (its chem with the cards they've played and listed, plus this series' boosts). If you enter their number, cards that show exactly that number come first. Then the strongest in the stat they used, then cards seen in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then the higher total.</p></details>
+    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Only cards up to ${M.cap} that fit what you typed. Each one is worked out in their team as it is now (its chem with the cards they've played and listed, plus this series' boosts). Then the strongest in the stat they used, then cards seen in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then the higher total.</p></details>
     ${backBtn()}`;
   // every card can be found except their listed cards already used, and other versions of players they've played
   const used = new Set(M.TB.filter((_, k) => M.mb >> k & 1).map(c => c.id));
   const playedNames = new Set(M.TB.filter((_, k) => !(M.mb >> k & 1)).map(c => c.name));
   const KEYSTAT = { ST: 0, CF: 0, LW: 0, RW: 0, LM: 1, RM: 1, CAM: 1, CM: 1, CDM: 1, LB: 2, RB: 2, CB: 2, GK: 2 };
   const draw = () => {
-    const q = norm($("ocQ").value.trim()), v = parseInt($("ocV").value, 10);
+    const q = norm($("ocQ").value.trim());
     document.querySelectorAll(".ocS").forEach(b => b.classList.toggle("on", +b.dataset.s === stat));
-    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type what you saw, e.g. "Norway RM" or "Bayern CB". Tap the stat they used and their number if you saw it. The most likely card is first.</p>`; return; }
+    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type what you saw, e.g. "Norway RM" or "Bayern CB". Tap the stat they used. The most likely card is first.</p>`; return; }
     const match = hintMatcher(q), seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0, byName = c => c._n.includes(q) ? 1 : 0;
     const L = CARDS.filter(c => c.rating <= M.cap && !used.has(c.id) && !playedNames.has(c.name) && match(c)).map(c => {
       const j = otherSlot(c); if (j < 0) return null;
       const team = M.TB.slice(); team[j] = c; const e = effective(team, M.ser)[j], E = [e.a, e.c, e.d];
       const k = stat >= 0 ? stat : KEYSTAT[c.position] ?? 1;
-      return { c, e, val: E[k], off: isNaN(v) ? 0 : Math.abs(E[k] - v) };
+      return { c, e, val: E[k] };
     }).filter(Boolean)
-      .sort((x, y) => byName(y.c) - byName(x.c) || x.off - y.off || y.val - x.val || use(y.c) - use(x.c) || y.e.t - x.e.t).slice(0, 25);
-    $("ocRes").innerHTML = L.length ? L.map(({ c, e, off }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
-        <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}${!isNaN(v) && off === 0 ? ` <span class="tag">Exact</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
+      .sort((x, y) => byName(y.c) - byName(x.c) || y.val - x.val || use(y.c) - use(x.c) || y.e.t - x.e.t).slice(0, 25);
+    $("ocRes").innerHTML = L.length ? L.map(({ c, e }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
+        <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
       : `<p class="small muted">No card up to ${M.cap} matches.</p>`;
   };
   document.querySelectorAll(".ocS").forEach(b => b.onclick = () => { stat = stat === +b.dataset.s ? -1 : +b.dataset.s; draw(); });
-  $("ocQ").oninput = draw; $("ocV").oninput = draw; draw(); $("ocQ").focus();
+  $("ocQ").oninput = draw; draw(); $("ocQ").focus();
 };
 window.otherDo = async (ctx, id) => {
   const card = BYID.get(id); if (!card) return;
@@ -2284,7 +2283,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261129b");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261129c");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
