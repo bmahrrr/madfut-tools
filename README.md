@@ -72,3 +72,7 @@ python scripts/build.py myclub 82 30   # one My Club series, 30 minutes
 python scripts/build.py index
 cd docs && python -m http.server       # site on http://localhost:8000
 ```
+
+## Licence
+
+All rights reserved. The code is public to view, but it may not be copied, reused or hosted elsewhere without permission. See [LICENSE](LICENSE).
