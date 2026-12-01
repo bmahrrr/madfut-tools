@@ -270,11 +270,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.4978,
+    "ctrl_win": 0.4963,
     "control": 82.6,
     "attack": 80.66,
     "defence": 79.25,
-    "net": 0.1055,
+    "net": 0.1115,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -297,8 +297,8 @@
      79,
      76
     ],
-    "p_att": 0.6302,
-    "p_def": 0.3257,
+    "p_att": 0.6439,
+    "p_def": 0.3204,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -309,9 +309,297 @@
     "def_total": 189.0,
     "swaps_checked": 46096,
     "round_robin": {
-     "wins": 10.5,
-     "margin": 0.8594
+     "wins": 9.0,
+     "margin": 0.9045
     }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id227290",
+     "name": "Dmitrović",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 51,
+     "leagueId": 53,
+     "clubId": 452,
+     "card": [
+      31,
+      30,
+      80
+     ],
+     "chem": 1,
+     "eff": [
+      31,
+      30,
+      80
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id264728",
+     "name": "Kaplan",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      50,
+      58,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      52,
+      60,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50557877",
+     "name": "Kehrer",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      60,
+      64,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      61,
+      65,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo79",
+     "name": "Comuzzo",
+     "rating": 79,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      57,
+      63,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      60,
+      67,
+      82
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id212096",
+     "name": "Grifo",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 27,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      77,
+      79,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      47
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id199434",
+     "name": "Tadić",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 51,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      77,
+      81,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      83,
+      47
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id192318",
+     "name": "Götze",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      76,
+      80,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      82,
+      56
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id228251",
+     "name": "Pellegrini",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      77,
+      78,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      72
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id253002",
+     "name": "Raspadori",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      79,
+      76,
+      34
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      80,
+      36
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id275328",
+     "name": "Uzun",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      79,
+      75,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      77,
+      43
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4963,
+    "control": 82.6,
+    "attack": 80.66,
+    "defence": 79.25,
+    "net": 0.1115,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     81,
+     80,
+     80,
+     79,
+     78
+    ],
+    "defence_cards": [
+     82,
+     80,
+     79,
+     76
+    ],
+    "p_att": 0.6439,
+    "p_def": 0.3204,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 220.4,
+    "att_total": 206.99,
+    "def_total": 185.75
    }
   },
   {
@@ -341,46 +629,24 @@
      "slot": "GK"
     },
     {
-     "id": "id266872",
-     "name": "Gatti",
+     "id": "ltm_comuzzo79",
+     "name": "Comuzzo",
      "rating": 79,
-     "color": "rare_gold",
+     "color": "ltm",
      "position": "CB",
      "nationId": 27,
      "leagueId": 31,
-     "clubId": 45,
+     "clubId": 54,
      "card": [
-      58,
-      59,
-      79
+      57,
+      63,
+      80
      ],
      "chem": 3,
      "eff": [
-      61,
-      63,
-      81
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id50557877",
-     "name": "Kehrer",
-     "rating": 77,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 21,
-     "leagueId": 10,
-     "clubId": 245,
-     "card": [
       60,
-      64,
-      78
-     ],
-     "chem": 2,
-     "eff": [
-      61,
-      65,
-      79
+      67,
+      82
      ],
      "slot": "CB"
     },
@@ -407,24 +673,46 @@
      "slot": "CB"
     },
     {
-     "id": "id227067",
-     "name": "Rosucci",
-     "rating": 79,
+     "id": "id50557877",
+     "name": "Kehrer",
+     "rating": 77,
      "color": "rare_gold",
      "position": "CB",
-     "nationId": 27,
-     "leagueId": 2236,
-     "clubId": 45,
+     "nationId": 21,
+     "leagueId": 10,
+     "clubId": 245,
      "card": [
-      75,
-      78,
+      60,
+      64,
       78
+     ],
+     "chem": 2,
+     "eff": [
+      61,
+      65,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
      ],
      "chem": 3,
      "eff": [
-      78,
-      82,
-      80
+      77,
+      83,
+      73
      ],
      "slot": "CDM"
     },
@@ -473,24 +761,24 @@
      "slot": "CM"
     },
     {
-     "id": "id260823",
-     "name": "Fagioli",
-     "rating": 76,
+     "id": "id228251",
+     "name": "Pellegrini",
+     "rating": 78,
      "color": "rare_gold",
-     "position": "CDM",
+     "position": "CAM",
      "nationId": 27,
      "leagueId": 31,
-     "clubId": 110374,
+     "clubId": 52,
      "card": [
-      74,
-      79,
-      71
+      77,
+      78,
+      70
      ],
      "chem": 3,
      "eff": [
-      77,
-      83,
-      73
+      80,
+      82,
+      72
      ],
      "slot": "CM"
     },
@@ -563,11 +851,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.4948,
+    "ctrl_win": 0.4963,
     "control": 82.6,
-    "attack": 80.56,
-    "defence": 79.2,
-    "net": 0.0976,
+    "attack": 80.68,
+    "defence": 78.0,
+    "net": 0.0899,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -580,321 +868,32 @@
      82,
      81,
      80,
+     80,
      79,
-     78,
-     77
+     78
     ],
     "defence_cards": [
-     81,
-     80,
+     82,
      80,
      79,
-     76
+     76,
+     73
     ],
-    "p_att": 0.6266,
-    "p_def": 0.3115,
+    "p_att": 0.6509,
+    "p_def": 0.2563,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 221.6,
-    "att_total": 204.63,
-    "def_total": 198.4
-   }
-  },
-  {
-   "formation": "3-1-4-2",
-   "chem": 30,
-   "players": [
-    {
-     "id": "id227290",
-     "name": "Dmitrović",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "GK",
-     "nationId": 51,
-     "leagueId": 53,
-     "clubId": 452,
-     "card": [
-      31,
-      30,
-      80
-     ],
-     "chem": 1,
-     "eff": [
-      31,
-      30,
-      80
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id50557877",
-     "name": "Kehrer",
-     "rating": 77,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 21,
-     "leagueId": 10,
-     "clubId": 245,
-     "card": [
-      60,
-      64,
-      78
-     ],
-     "chem": 2,
-     "eff": [
-      61,
-      65,
-      79
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id264728",
-     "name": "Kaplan",
-     "rating": 74,
-     "color": "rare_silver",
-     "position": "CB",
-     "nationId": 48,
-     "leagueId": 10,
-     "clubId": 1910,
-     "card": [
-      50,
-      58,
-      74
-     ],
-     "chem": 3,
-     "eff": [
-      52,
-      60,
-      76
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id266872",
-     "name": "Gatti",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 45,
-     "card": [
-      58,
-      59,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      61,
-      63,
-      81
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id227067",
-     "name": "Rosucci",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2236,
-     "clubId": 45,
-     "card": [
-      75,
-      78,
-      78
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      82,
-      80
-     ],
-     "slot": "CDM"
-    },
-    {
-     "id": "id212096",
-     "name": "Grifo",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "LM",
-     "nationId": 27,
-     "leagueId": 19,
-     "clubId": 25,
-     "card": [
-      77,
-      79,
-      45
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      83,
-      47
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id199434",
-     "name": "Tadić",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 51,
-     "leagueId": 10,
-     "clubId": 1910,
-     "card": [
-      77,
-      81,
-      45
-     ],
-     "chem": 3,
-     "eff": [
-      79,
-      83,
-      47
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id260823",
-     "name": "Fagioli",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CDM",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 110374,
-     "card": [
-      74,
-      79,
-      71
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      83,
-      73
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id192318",
-     "name": "Götze",
-     "rating": 77,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      76,
-      80,
-      54
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      82,
-      56
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id253002",
-     "name": "Raspadori",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 115845,
-     "card": [
-      79,
-      76,
-      34
-     ],
-     "chem": 3,
-     "eff": [
-      82,
-      80,
-      36
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id275328",
-     "name": "Uzun",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 48,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      79,
-      75,
-      41
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      77,
-      43
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.4948,
-    "control": 82.6,
-    "attack": 80.56,
-    "defence": 79.2,
-    "net": 0.0976,
-    "vs_reddit": null,
-    "control_cards": [
-     83,
-     83,
-     83,
-     82,
-     82
-    ],
-    "attack_cards": [
-     82,
-     81,
-     80,
-     79,
-     78,
-     77
-    ],
-    "defence_cards": [
-     81,
-     80,
-     80,
-     79,
-     76
-    ],
-    "p_att": 0.6266,
-    "p_def": 0.3115,
-    "chem": 30,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 221.6,
-    "att_total": 204.63,
-    "def_total": 195.8
+    "ctrl_total": 220.4,
+    "att_total": 205.08,
+    "def_total": 197.8
    }
   }
  ],
  "not_owned": [],
- "built": "2026-11-30 01:06 UTC",
+ "built": "2026-12-01 09:15 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-28 20:37 UTC"
 }
