@@ -560,7 +560,7 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.616,
+    "ctrl_win": 0.6213,
     "control": 77.0,
     "attack": 77.54,
     "defence": 71.5,
@@ -597,16 +597,15 @@
     "ctrl_total": 215.6,
     "att_total": 196.47,
     "def_total": 172.75,
-    "swaps_checked": 40063,
     "round_robin": {
-     "wins": 31.5,
-     "margin": 8.5479
+     "wins": 32.5,
+     "margin": 9.8383
     }
    }
   },
   {
-   "formation": "3-4-1-2",
-   "chem": 29,
+   "formation": "3-5-2",
+   "chem": 30,
    "players": [
     {
      "id": "id70118",
@@ -622,33 +621,33 @@
       31,
       72
      ],
-     "chem": 2,
+     "chem": 3,
      "eff": [
-      35,
-      32,
-      73
+      36,
+      33,
+      74
      ],
      "slot": "GK"
     },
     {
-     "id": "id258777",
-     "name": "Demirbağ",
-     "rating": 71,
+     "id": "id255838",
+     "name": "Nawrocki",
+     "rating": 70,
      "color": "rare_silver",
      "position": "CB",
-     "nationId": 48,
-     "leagueId": 68,
-     "clubId": 101033,
+     "nationId": 37,
+     "leagueId": 16,
+     "clubId": 64,
      "card": [
-      46,
-      50,
-      72
+      60,
+      60,
+      69
      ],
-     "chem": 3,
+     "chem": 2,
      "eff": [
-      51,
-      53,
-      75
+      63,
+      61,
+      70
      ],
      "slot": "CB"
     },
@@ -675,26 +674,70 @@
      "slot": "CB"
     },
     {
-     "id": "id77056",
-     "name": "Čelik",
+     "id": "id258777",
+     "name": "Demirbağ",
      "rating": 71,
      "color": "rare_silver",
      "position": "CB",
-     "nationId": 8,
-     "leagueId": 16,
-     "clubId": 64,
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 101033,
      "card": [
-      49,
-      54,
-      70
+      46,
+      50,
+      72
      ],
      "chem": 3,
      "eff": [
+      51,
       53,
-      56,
-      72
+      75
      ],
      "slot": "CB"
+    },
+    {
+     "id": "id211748",
+     "name": "Demirbay",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      70,
+      74,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      72
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id205686",
+     "name": "Savanier",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 17,
+     "clubId": 68,
+     "card": [
+      73,
+      75,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      64
+     ],
+     "slot": "CDM"
     },
     {
      "id": "id237239",
@@ -719,48 +762,26 @@
      "slot": "LM"
     },
     {
-     "id": "id205686",
-     "name": "Savanier",
+     "id": "id226517",
+     "name": "Hajradinović",
      "rating": 73,
      "color": "rare_silver",
-     "position": "CAM",
-     "nationId": 18,
-     "leagueId": 17,
-     "clubId": 68,
-     "card": [
-      73,
-      75,
-      62
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      77,
-      64
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id211748",
-     "name": "Demirbay",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CDM",
-     "nationId": 21,
+     "position": "CM",
+     "nationId": 8,
      "leagueId": 68,
      "clubId": 111339,
      "card": [
-      70,
+      73,
       74,
-      69
+      57
      ],
      "chem": 3,
      "eff": [
-      75,
+      78,
       77,
-      72
+      60
      ],
-     "slot": "CM"
+     "slot": "CAM"
     },
     {
      "id": "id239744",
@@ -785,28 +806,6 @@
      "slot": "RM"
     },
     {
-     "id": "id226517",
-     "name": "Hajradinović",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CM",
-     "nationId": 8,
-     "leagueId": 68,
-     "clubId": 111339,
-     "card": [
-      73,
-      74,
-      57
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      77,
-      60
-     ],
-     "slot": "CAM"
-    },
-    {
      "id": "id239631",
      "name": "Namaso",
      "rating": 73,
@@ -829,35 +828,35 @@
      "slot": "ST"
     },
     {
-     "id": "id273564",
-     "name": "Orban",
+     "id": "id240017",
+     "name": "Skov Olsen",
      "rating": 73,
      "color": "rare_silver",
-     "position": "ST",
-     "nationId": 133,
+     "position": "RM",
+     "nationId": 13,
      "leagueId": 68,
-     "clubId": 132392,
+     "clubId": 101014,
      "card": [
-      75,
-      68,
-      26
-     ],
-     "chem": 2,
-     "eff": [
-      79,
+      73,
       70,
-      28
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      73,
+      46
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.616,
+    "ctrl_win": 0.6213,
     "control": 77.0,
-    "attack": 77.85,
-    "defence": 71.75,
-    "net": 0.2614,
+    "attack": 77.54,
+    "defence": 70.33,
+    "net": 0.2648,
     "vs_reddit": null,
     "control_cards": [
      77,
@@ -868,7 +867,7 @@
     ],
     "attack_cards": [
      79,
-     79,
+     78,
      78,
      77,
      77,
@@ -876,25 +875,27 @@
     ],
     "defence_cards": [
      75,
-     73,
+     74,
      72,
-     67
+     70,
+     67,
+     64
     ],
     "p_att": 0.9784,
-    "p_def": 0.0405,
-    "chem": 29,
+    "p_def": 0.0498,
+    "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
     "ctrl_total": 215.6,
-    "att_total": 190.31,
-    "def_total": 168.75
+    "att_total": 196.47,
+    "def_total": 188.83
    }
   }
  ],
  "not_owned": [],
- "built": "2026-11-30 01:06 UTC",
+ "built": "2026-12-01 09:15 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-28 20:37 UTC"
 }
