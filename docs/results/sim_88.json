@@ -48,28 +48,6 @@
      "slot": "GK"
     },
     {
-     "id": "id140601",
-     "name": "Vidić",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      61,
-      62,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      63,
-      64,
-      91
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id138956",
      "name": "Chiellini",
      "rating": 88,
@@ -88,6 +66,28 @@
       66,
       64,
       92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
      ],
      "slot": "CB"
     },
@@ -114,29 +114,48 @@
      "slot": "CB"
     },
     {
-     "id": "evo_Rader_87",
-     "name": "Rader",
-     "rating": 87,
-     "color": "evo",
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
      "position": "CAM",
      "nationId": 95,
-     "leagueId": 2221,
-     "clubId": 698,
+     "leagueId": 19,
+     "clubId": 32,
      "card": [
-      87,
-      89,
-      40
+      88,
+      88,
+      77
      ],
      "chem": 3,
      "eff": [
-      89,
       91,
-      42
-     ],
-     "evos": [
-      "Future Stars Upgrade"
+      91,
+      80
      ],
      "slot": "LM"
+    },
+    {
+     "id": "id50565310",
+     "name": "Karchaoui",
+     "rating": 88,
+     "color": "uwcl_rttk",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      86,
+      88,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      81
+     ],
+     "slot": "CM"
     },
     {
      "id": "evo_Veerman_88",
@@ -160,28 +179,6 @@
      ],
      "evos": [
       "Destined for Glory Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id50565310",
-     "name": "Karchaoui",
-     "rating": 88,
-     "color": "uwcl_rttk",
-     "position": "RM",
-     "nationId": 18,
-     "leagueId": 2218,
-     "clubId": 73,
-     "card": [
-      86,
-      88,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      91,
-      81
      ],
      "slot": "CM"
     },
@@ -212,48 +209,29 @@
      "slot": "RM"
     },
     {
-     "id": "id50588501",
-     "name": "Tillman",
-     "rating": 88,
-     "color": "thunderstruck",
+     "id": "evo_Rader_87",
+     "name": "Rader",
+     "rating": 87,
+     "color": "evo",
      "position": "CAM",
      "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
+     "leagueId": 2221,
+     "clubId": 698,
      "card": [
-      88,
-      88,
-      77
+      87,
+      89,
+      40
      ],
      "chem": 3,
      "eff": [
+      89,
       91,
-      91,
-      80
+      42
+     ],
+     "evos": [
+      "Future Stars Upgrade"
      ],
      "slot": "CAM"
-    },
-    {
-     "id": "id82092",
-     "name": "Kempes",
-     "rating": 88,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 52,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      89,
-      80,
-      53
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      82,
-      55
-     ],
-     "slot": "ST"
     },
     {
      "id": "id50577839",
@@ -276,15 +254,37 @@
       65
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id82092",
+     "name": "Kempes",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      80,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      82,
+      55
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.4652,
+    "ctrl_win": 0.48,
     "control": 91.4,
     "attack": 90.5,
     "defence": 91.0,
-    "net": 0.1013,
+    "net": 0.1006,
     "vs_reddit": null,
     "control_cards": [
      92,
@@ -308,7 +308,7 @@
      90
     ],
     "p_att": 0.5854,
-    "p_def": 0.4624,
+    "p_def": 0.4609,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -317,10 +317,10 @@
     "ctrl_total": 254.6,
     "att_total": 242.23,
     "def_total": 210.0,
-    "swaps_checked": 50161,
+    "swaps_checked": 50209,
     "round_robin": {
-     "wins": 22.0,
-     "margin": 2.051
+     "wins": 32.0,
+     "margin": 2.7018
     }
    }
   },
@@ -351,28 +351,6 @@
      "slot": "GK"
     },
     {
-     "id": "id138956",
-     "name": "Chiellini",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      64,
-      62,
-      90
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      64,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id140601",
      "name": "Vidić",
      "rating": 88,
@@ -391,6 +369,28 @@
       63,
       64,
       91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
      ],
      "slot": "CB"
     },
@@ -537,24 +537,24 @@
      "slot": "CAM"
     },
     {
-     "id": "id50408698",
-     "name": "Kanjinga",
-     "rating": 85,
-     "color": "future_stars",
+     "id": "id120274",
+     "name": "Di Natale",
+     "rating": 88,
+     "color": "hero",
      "position": "ST",
-     "nationId": 110,
-     "leagueId": 2218,
-     "clubId": 73,
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 114605,
      "card": [
-      87,
-      77,
-      44
+      89,
+      85,
+      48
      ],
      "chem": 3,
      "eff": [
       91,
-      80,
-      46
+      87,
+      50
      ],
      "slot": "ST"
     },
@@ -583,11 +583,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.4652,
+    "ctrl_win": 0.48,
     "control": 91.4,
     "attack": 90.5,
     "defence": 91.25,
-    "net": 0.0812,
+    "net": 0.0979,
     "vs_reddit": null,
     "control_cards": [
      92,
@@ -610,15 +610,15 @@
      91,
      91
     ],
-    "p_att": 0.5372,
-    "p_def": 0.4795,
+    "p_att": 0.5697,
+    "p_def": 0.4752,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
     "ctrl_total": 254.6,
-    "att_total": 233.91,
+    "att_total": 237.3,
     "def_total": 211.5
    }
   },
@@ -627,68 +627,46 @@
    "chem": 33,
    "players": [
     {
-     "id": "id16254",
-     "name": "Howard",
-     "rating": 85,
-     "color": "hero",
+     "id": "id48940",
+     "name": "Čech",
+     "rating": 88,
+     "color": "icon",
      "position": "GK",
-     "nationId": 95,
-     "leagueId": 13,
-     "clubId": 114605,
+     "nationId": 12,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      42,
+      40,
       35,
-      86
+      89
      ],
      "chem": 3,
      "eff": [
-      44,
+      42,
       37,
-      88
+      91
      ],
      "slot": "GK"
     },
     {
-     "id": "id138956",
-     "name": "Chiellini",
+     "id": "id140601",
+     "name": "Vidić",
      "rating": 88,
      "color": "icon",
      "position": "CB",
-     "nationId": 27,
+     "nationId": 51,
      "leagueId": 2118,
      "clubId": 112658,
      "card": [
-      64,
+      61,
       62,
-      90
+      89
      ],
      "chem": 3,
      "eff": [
-      66,
+      63,
       64,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id161840",
-     "name": "Fernando Hierro",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      73,
-      72,
-      88
-     ],
-     "chem": 3,
-     "eff": [
-      75,
-      74,
-      90
+      91
      ],
      "slot": "CB"
     },
@@ -715,48 +693,48 @@
      "slot": "CB"
     },
     {
-     "id": "id50565310",
-     "name": "Karchaoui",
+     "id": "id138956",
+     "name": "Chiellini",
      "rating": 88,
-     "color": "uwcl_rttk",
-     "position": "RM",
-     "nationId": 18,
-     "leagueId": 2218,
-     "clubId": 73,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      86,
-      88,
-      79
+      64,
+      62,
+      90
      ],
      "chem": 3,
      "eff": [
-      90,
-      91,
-      81
+      66,
+      64,
+      92
      ],
-     "slot": "LM"
+     "slot": "CB"
     },
     {
-     "id": "id117638293",
-     "name": "Isco",
-     "rating": 87,
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
      "color": "thunderstruck",
      "position": "CAM",
-     "nationId": 45,
-     "leagueId": 53,
-     "clubId": 449,
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
      "card": [
-      86,
       88,
-      63
+      88,
+      77
      ],
      "chem": 3,
      "eff": [
-      89,
       91,
-      66
+      91,
+      80
      ],
-     "slot": "CM"
+     "slot": "LM"
     },
     {
      "id": "evo_Veerman_88",
@@ -780,6 +758,28 @@
      ],
      "evos": [
       "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50565310",
+     "name": "Karchaoui",
+     "rating": 88,
+     "color": "uwcl_rttk",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      86,
+      88,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      81
      ],
      "slot": "CM"
     },
@@ -810,24 +810,24 @@
      "slot": "RM"
     },
     {
-     "id": "id50588501",
-     "name": "Tillman",
+     "id": "id23174",
+     "name": "Riquelme",
      "rating": 88,
-     "color": "thunderstruck",
+     "color": "icon",
      "position": "CAM",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      88,
-      88,
-      77
+      86,
+      89,
+      39
      ],
      "chem": 3,
      "eff": [
+      88,
       91,
-      91,
-      80
+      41
      ],
      "slot": "CAM"
     },
@@ -878,11 +878,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.4741,
+    "ctrl_win": 0.48,
     "control": 91.4,
-    "attack": 90.58,
-    "defence": 90.25,
-    "net": 0.0799,
+    "attack": 90.38,
+    "defence": 91.25,
+    "net": 0.0979,
     "vs_reddit": null,
     "control_cards": [
      92,
@@ -897,29 +897,29 @@
      91,
      90,
      89,
-     89
+     88
     ],
     "defence_cards": [
      92,
      91,
-     90,
-     88
+     91,
+     91
     ],
-    "p_att": 0.5892,
-    "p_def": 0.4079,
+    "p_att": 0.5697,
+    "p_def": 0.4752,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 259.4,
-    "att_total": 241.43,
-    "def_total": 216.5
+    "ctrl_total": 254.2,
+    "att_total": 237.07,
+    "def_total": 211.5
    }
   }
  ],
  "not_owned": [],
- "built": "2026-11-30 01:06 UTC",
+ "built": "2026-12-01 09:15 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-28 20:37 UTC"
 }
