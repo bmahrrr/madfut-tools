@@ -73,28 +73,6 @@
      "slot": "CB"
     },
     {
-     "id": "id140601",
-     "name": "Vidić",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      61,
-      62,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      63,
-      64,
-      91
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id243029",
      "name": "Campbell",
      "rating": 88,
@@ -113,6 +91,28 @@
       62,
       62,
       90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
      ],
      "slot": "CB"
     },
@@ -290,11 +290,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5783,
+    "ctrl_win": 0.5985,
     "control": 92.0,
     "attack": 90.53,
     "defence": 91.25,
-    "net": 0.2202,
+    "net": 0.2331,
     "vs_reddit": null,
     "control_cards": [
      93,
@@ -318,8 +318,8 @@
      91,
      90
     ],
-    "p_att": 0.6831,
-    "p_def": 0.4729,
+    "p_att": 0.6873,
+    "p_def": 0.4563,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -331,8 +331,8 @@
     "att_total": 245.13,
     "def_total": 209.75,
     "round_robin": {
-     "wins": 16.0,
-     "margin": 2.568
+     "wins": 18.5,
+     "margin": 3.0577
     }
    }
   },
@@ -366,28 +366,6 @@
      "slot": "GK"
     },
     {
-     "id": "id138956",
-     "name": "Chiellini",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      64,
-      62,
-      90
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      64,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id140601",
      "name": "Vidić",
      "rating": 88,
@@ -406,6 +384,28 @@
       63,
       64,
       91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
      ],
      "slot": "CB"
     },
@@ -432,51 +432,30 @@
      "slot": "CB"
     },
     {
-     "id": "id50565310",
-     "name": "Karchaoui",
+     "id": "evx_id261616_8_15",
+     "name": "Merlin",
      "rating": 88,
-     "color": "uwcl_rttk",
-     "position": "RM",
+     "color": "rare_gold",
+     "position": "LB",
      "nationId": 18,
-     "leagueId": 2218,
-     "clubId": 73,
-     "card": [
-      86,
-      88,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      91,
-      81
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "evx_id50412322_20",
-     "name": "Dro Fernández",
-     "rating": 88,
-     "color": "future_stars",
-     "position": "CM",
-     "nationId": 45,
      "leagueId": 16,
-     "clubId": 73,
+     "clubId": 74,
      "card": [
-      88,
-      89,
-      79
+      83,
+      90,
+      87
      ],
      "chem": 3,
      "eff": [
+      85,
       92,
-      92,
-      81
+      89
      ],
      "evos": [
-      "Future Stars Upgrade"
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
      ],
-     "slot": "CM"
+     "slot": "LM"
     },
     {
      "id": "evx_id263370_12_6",
@@ -505,30 +484,29 @@
      "slot": "CM"
     },
     {
-     "id": "evo_Clauss_88",
-     "name": "Clauss",
+     "id": "evx_id244399_18",
+     "name": "Cognat",
      "rating": 88,
-     "color": "evo",
-     "position": "RB",
+     "color": "rare_silver",
+     "position": "CM",
      "nationId": 18,
-     "leagueId": 16,
-     "clubId": 72,
+     "leagueId": 189,
+     "clubId": 324,
      "card": [
-      87,
-      90,
-      87
+      88,
+      89,
+      80
      ],
      "chem": 3,
      "eff": [
-      89,
-      92,
-      89
+      90,
+      91,
+      82
      ],
      "evos": [
-      "Defender Control Upgrade",
-      "Les Bleus Defender"
+      "Swiss Super League Silver"
      ],
-     "slot": "RM"
+     "slot": "CM"
     },
     {
      "id": "evx_id50596510_21",
@@ -553,29 +531,32 @@
      "evos": [
       "Destined for Glory Upgrade"
      ],
-     "slot": "CAM"
+     "slot": "RM"
     },
     {
-     "id": "id82092",
-     "name": "Kempes",
+     "id": "evx_id50412322_20",
+     "name": "Dro Fernández",
      "rating": 88,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 52,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 16,
+     "clubId": 73,
      "card": [
+      88,
       89,
-      80,
-      53
+      79
      ],
      "chem": 3,
      "eff": [
-      91,
-      82,
-      55
+      92,
+      92,
+      81
      ],
-     "slot": "ST"
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CAM"
     },
     {
      "id": "id50577839",
@@ -598,15 +579,37 @@
       65
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id262112",
+     "name": "van Persie",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      86,
+      51
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5633,
+    "ctrl_win": 0.5985,
     "control": 92.0,
-    "attack": 90.8,
+    "attack": 90.53,
     "defence": 91.25,
-    "net": 0.1691,
+    "net": 0.2331,
     "vs_reddit": null,
     "control_cards": [
      93,
@@ -621,7 +624,7 @@
      91,
      91,
      90,
-     89,
+     85,
      85
     ],
     "defence_cards": [
@@ -630,15 +633,17 @@
      91,
      90
     ],
-    "p_att": 0.6004,
-    "p_def": 0.4729,
+    "p_att": 0.6873,
+    "p_def": 0.4563,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 261.0,
-    "att_total": 245.28,
+    "weak_attackers": [
+     "Merlin"
+    ],
+    "attack_short": 0.233,
+    "ctrl_total": 260.4,
+    "att_total": 245.13,
     "def_total": 209.75
    }
   },
@@ -691,6 +696,28 @@
      "slot": "CB"
     },
     {
+     "id": "id140601",
+     "name": "Vidić",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      61,
+      62,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      64,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "evx_id50568180_19",
      "name": "Koch",
      "rating": 88,
@@ -712,28 +739,6 @@
      ],
      "evos": [
       "Squad Foundations Upgrade"
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id140601",
-     "name": "Vidić",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      61,
-      62,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      63,
-      64,
-      91
      ],
      "slot": "CB"
     },
@@ -760,6 +765,31 @@
      "slot": "LM"
     },
     {
+     "id": "evx_id50412322_20",
+     "name": "Dro Fernández",
+     "rating": 88,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 16,
+     "clubId": 73,
+     "card": [
+      88,
+      89,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      92,
+      81
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
      "id": "evx_id263370_12_6",
      "name": "Barco",
      "rating": 88,
@@ -782,31 +812,6 @@
      "evos": [
       "Albiceleste Upgrade",
       "Midfielder Attack Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evx_id50412322_20",
-     "name": "Dro Fernández",
-     "rating": 88,
-     "color": "future_stars",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 16,
-     "clubId": 73,
-     "card": [
-      88,
-      89,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      92,
-      92,
-      81
-     ],
-     "evos": [
-      "Future Stars Upgrade"
      ],
      "slot": "CM"
     },
@@ -908,11 +913,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.56,
+    "ctrl_win": 0.5793,
     "control": 92.0,
     "attack": 90.92,
     "defence": 91.25,
-    "net": 0.1565,
+    "net": 0.1717,
     "vs_reddit": null,
     "control_cards": [
      93,
@@ -936,8 +941,8 @@
      91,
      91
     ],
-    "p_att": 0.6394,
-    "p_def": 0.377,
+    "p_att": 0.6438,
+    "p_def": 0.3639,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -978,9 +983,10 @@
   "Silver Goalie #1",
   "Silver Maestro",
   "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
   "Swiss Super League Silver"
  ],
- "built": "2026-11-28 20:50 UTC",
+ "built": "2026-12-01 09:26 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-28 20:50 UTC"
 }
