@@ -281,11 +281,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6053,
+    "ctrl_win": 0.5613,
     "control": 77.0,
     "attack": 78.89,
     "defence": 72.25,
-    "net": 0.269,
+    "net": 0.2806,
     "vs_reddit": null,
     "control_cards": [
      77,
@@ -308,8 +308,8 @@
      69,
      67
     ],
-    "p_att": 0.9865,
-    "p_def": 0.0983,
+    "p_att": 0.9797,
+    "p_def": 0.0902,
     "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -317,11 +317,312 @@
     "attack_short": 0,
     "ctrl_total": 216.8,
     "att_total": 196.78,
-    "def_total": 167.5,
-    "swaps_checked": 42049,
+    "def_total": 167.5
+   },
+   "source": "Previous Best"
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "evx_id250897_4",
+     "name": "Bozan",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 132392,
+     "card": [
+      32,
+      30,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      37,
+      33,
+      78
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id70503_22",
+     "name": "Ngonzo",
+     "rating": 73,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      55,
+      54,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      59,
+      56,
+      76
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262344",
+     "name": "Le Cardinal",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 17,
+     "clubId": 1819,
+     "card": [
+      55,
+      63,
+      73
+     ],
+     "chem": 1,
+     "eff": [
+      57,
+      63,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id258777",
+     "name": "Demirbağ",
+     "rating": 71,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      46,
+      50,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      53,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id237239",
+     "name": "Bardhi",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 19,
+     "leagueId": 68,
+     "clubId": 101033,
+     "card": [
+      74,
+      74,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      77,
+      58
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id211748",
+     "name": "Demirbay",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      70,
+      74,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id78706_9",
+     "name": "Bödő",
+     "rating": 73,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 114546,
+     "card": [
+      73,
+      75,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      65
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id209288_1",
+     "name": "Mollet",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      73,
+      75,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      77,
+      58
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id226517",
+     "name": "Hajradinović",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 8,
+     "leagueId": 68,
+     "clubId": 111339,
+     "card": [
+      73,
+      74,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      60
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id256980",
+     "name": "Di Giusto",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 897,
+     "card": [
+      75,
+      71,
+      32
+     ],
+     "chem": 2,
+     "eff": [
+      78,
+      72,
+      33
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id273564",
+     "name": "Orban",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 133,
+     "leagueId": 68,
+     "clubId": 132392,
+     "card": [
+      75,
+      68,
+      26
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      71,
+      29
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5613,
+    "control": 77.0,
+    "attack": 78.58,
+    "defence": 75.5,
+    "net": 0.2875,
+    "vs_reddit": null,
+    "control_cards": [
+     77,
+     77,
+     77,
+     77,
+     77
+    ],
+    "attack_cards": [
+     80,
+     79,
+     78,
+     78,
+     77,
+     77
+    ],
+    "defence_cards": [
+     78,
+     76,
+     75,
+     73
+    ],
+    "p_att": 0.9797,
+    "p_def": 0.1089,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 216.8,
+    "att_total": 194.01,
+    "def_total": 177.75,
+    "swaps_checked": 42203,
     "round_robin": {
-     "wins": 30.5,
-     "margin": 7.8156
+     "wins": 33.0,
+     "margin": 3.969
     }
    }
   },
@@ -330,29 +631,54 @@
    "chem": 31,
    "players": [
     {
-     "id": "evx_id188524_4",
-     "name": "Babacan",
+     "id": "evx_id250897_4",
+     "name": "Bozan",
      "rating": 73,
      "color": "rare_silver",
      "position": "GK",
      "nationId": 48,
      "leagueId": 68,
-     "clubId": 101014,
+     "clubId": 132392,
      "card": [
-      45,
-      39,
+      32,
+      30,
       75
      ],
      "chem": 3,
      "eff": [
-      50,
-      42,
+      37,
+      33,
       78
      ],
      "evos": [
       "Silver Goalie #1"
      ],
      "slot": "GK"
+    },
+    {
+     "id": "evx_id70503_22",
+     "name": "Ngonzo",
+     "rating": 73,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      55,
+      54,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      59,
+      56,
+      76
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "CB"
     },
     {
      "id": "id237181",
@@ -377,343 +703,24 @@
      "slot": "CB"
     },
     {
-     "id": "id258777",
-     "name": "Demirbağ",
-     "rating": 71,
+     "id": "id232693",
+     "name": "Awaziem",
+     "rating": 72,
      "color": "rare_silver",
      "position": "CB",
-     "nationId": 48,
-     "leagueId": 68,
-     "clubId": 101033,
-     "card": [
-      46,
-      50,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      51,
-      53,
-      75
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id269233",
-     "name": "Fredricson",
-     "rating": 65,
-     "color": "rare_silver",
-     "position": "CB",
-     "nationId": 14,
-     "leagueId": 189,
-     "clubId": 1862,
-     "card": [
-      50,
-      52,
-      65
-     ],
-     "chem": 2,
-     "eff": [
-      53,
-      53,
-      66
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id237239",
-     "name": "Bardhi",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CAM",
-     "nationId": 19,
-     "leagueId": 68,
-     "clubId": 101033,
-     "card": [
-      74,
-      74,
-      55
-     ],
-     "chem": 3,
-     "eff": [
-      79,
-      77,
-      58
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "evx_id78706_9",
-     "name": "Bödő",
-     "rating": 73,
-     "color": "rare_bronze",
-     "position": "CM",
-     "nationId": 39,
-     "leagueId": 330,
-     "clubId": 114546,
-     "card": [
-      73,
-      75,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      77,
-      65
-     ],
-     "evos": [
-      "Romanian Superliga Bronze"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id211748",
-     "name": "Demirbay",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 68,
-     "clubId": 111339,
-     "card": [
-      70,
-      74,
-      69
-     ],
-     "chem": 3,
-     "eff": [
-      75,
-      77,
-      72
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evx_id209288_1",
-     "name": "Mollet",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CAM",
-     "nationId": 18,
-     "leagueId": 189,
-     "clubId": 1862,
-     "card": [
-      73,
-      75,
-      56
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      77,
-      58
-     ],
-     "evos": [
-      "Silver Maestro"
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id226517",
-     "name": "Hajradinović",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "CM",
-     "nationId": 8,
-     "leagueId": 68,
-     "clubId": 111339,
-     "card": [
-      73,
-      74,
-      57
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      77,
-      60
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id266616",
-     "name": "Sor",
-     "rating": 71,
-     "color": "rare_silver",
-     "position": "ST",
      "nationId": 133,
      "leagueId": 68,
-     "clubId": 132392,
-     "card": [
-      74,
-      66,
-      41
-     ],
-     "chem": 3,
-     "eff": [
-      79,
-      69,
-      44
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id273564",
-     "name": "Orban",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "ST",
-     "nationId": 133,
-     "leagueId": 68,
-     "clubId": 132392,
-     "card": [
-      75,
-      68,
-      26
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      71,
-      29
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.6053,
-    "control": 77.0,
-    "attack": 78.89,
-    "defence": 71.5,
-    "net": 0.269,
-    "vs_reddit": null,
-    "control_cards": [
-     77,
-     77,
-     77,
-     77,
-     77
-    ],
-    "attack_cards": [
-     80,
-     79,
-     79,
-     78,
-     77,
-     77
-    ],
-    "defence_cards": [
-     78,
-     75,
-     67,
-     66
-    ],
-    "p_att": 0.9865,
-    "p_def": 0.0983,
-    "chem": 31,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 216.8,
-    "att_total": 196.78,
-    "def_total": 171.75
-   }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 31,
-   "players": [
-    {
-     "id": "evx_id188524_4",
-     "name": "Babacan",
-     "rating": 73,
-     "color": "rare_silver",
-     "position": "GK",
-     "nationId": 48,
-     "leagueId": 68,
-     "clubId": 101014,
-     "card": [
-      45,
-      39,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      50,
-      42,
-      78
-     ],
-     "evos": [
-      "Silver Goalie #1"
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id269233",
-     "name": "Fredricson",
-     "rating": 65,
-     "color": "rare_silver",
-     "position": "CB",
-     "nationId": 14,
-     "leagueId": 189,
-     "clubId": 1862,
-     "card": [
-      50,
-      52,
-      65
-     ],
-     "chem": 2,
-     "eff": [
-      53,
-      53,
-      66
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id258777",
-     "name": "Demirbağ",
-     "rating": 71,
-     "color": "rare_silver",
-     "position": "CB",
-     "nationId": 48,
-     "leagueId": 68,
      "clubId": 101033,
      "card": [
-      46,
-      50,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      51,
-      53,
-      75
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id264033",
-     "name": "Sow",
-     "rating": 64,
-     "color": "rare_bronze",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 189,
-     "clubId": 110770,
-     "card": [
-      48,
-      53,
-      63
-     ],
-     "chem": 2,
-     "eff": [
-      51,
       54,
-      64
+      55,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      59,
+      58,
+      74
      ],
      "slot": "CB"
     },
@@ -856,35 +863,35 @@
      "slot": "ST"
     },
     {
-     "id": "id266616",
-     "name": "Sor",
-     "rating": 71,
+     "id": "id256980",
+     "name": "Di Giusto",
+     "rating": 73,
      "color": "rare_silver",
-     "position": "ST",
-     "nationId": 133,
-     "leagueId": 68,
-     "clubId": 132392,
+     "position": "CAM",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 897,
      "card": [
-      74,
-      66,
-      41
+      75,
+      71,
+      32
      ],
-     "chem": 3,
+     "chem": 2,
      "eff": [
-      79,
-      69,
-      44
+      78,
+      72,
+      33
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6053,
+    "ctrl_win": 0.5613,
     "control": 77.0,
-    "attack": 78.89,
-    "defence": 70.75,
-    "net": 0.269,
+    "attack": 78.58,
+    "defence": 73.75,
+    "net": 0.2852,
     "vs_reddit": null,
     "control_cards": [
      77,
@@ -896,27 +903,27 @@
     "attack_cards": [
      80,
      79,
-     79,
+     78,
      78,
      77,
      77
     ],
     "defence_cards": [
      78,
-     75,
-     66,
-     64
+     76,
+     74,
+     67
     ],
-    "p_att": 0.9865,
-    "p_def": 0.0983,
+    "p_att": 0.9797,
+    "p_def": 0.1025,
     "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
     "ctrl_total": 216.8,
-    "att_total": 196.78,
-    "def_total": 172.5
+    "att_total": 194.01,
+    "def_total": 174.0
    }
   }
  ],
@@ -949,9 +956,10 @@
   "Silver Goalie #1",
   "Silver Maestro",
   "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
   "Swiss Super League Silver"
  ],
- "built": "2026-11-28 21:02 UTC",
+ "built": "2026-12-01 09:48 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-28 21:02 UTC"
 }
