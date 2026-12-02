@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261202a";
+const APP_V = "20261202b";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1453,7 +1453,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1479,7 +1479,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2303,7 +2303,8 @@ function dotdSearch(cards, slots, req, ms, oop) {
   const elig = slots.map(s => cards.map((c, i) => i).filter(i => oop || playsAt(cards[i], s)));
   const order = slots.map((_, j) => j).sort((a, b) => elig[a].length - elig[b].length);
   const seen = new Set(), pick = new Array(slots.length);
-  let best = null, close = { chem: -1, rating: 0 }, leaves = 0, done = true, used = 0;
+  let best = null, close = { chem: -1, rating: 0, n: 99 }, leaves = 0, done = true, used = 0;
+  const rq2 = Object.assign({}, rq, { min_chem: 0 });
   const leaf = () => {
     const key = pick.map(i => i).sort((a, b) => a - b).join(","), mask = oop ? key + "|" + pick.join(",") : key;
     if (seen.has(mask)) return false; seen.add(mask); leaves++;
@@ -2311,8 +2312,18 @@ function dotdSearch(cards, slots, req, ms, oop) {
     const rt = dotdRating(sq, cards), ch = sbcChemAt(sl ? slots.map((s, j) => playsAt(sq[j], s) ? s : "__") : null, sq).reduce((a, b) => a + b, 0);
     if (ch > close.chem) close.chem = ch;
     if (rt > close.rating) close.rating = rt;
-    if (req.min_rating && rt < req.min_rating) return false;
-    if (!validSBC(rq, sq, sl ? slots.map((s, j) => playsAt(sq[j], s) ? s : "__") : null)) return false;
+    const sl2 = sl ? slots.map((s, j) => playsAt(sq[j], s) ? s : "__") : null;
+    const ok = !(req.min_rating && rt < req.min_rating) && validSBC(rq, sq, sl2);
+    if (!ok) {       // the closest line-up: fewest requirements missed (then more chem)
+      const q = (req.min_rating && rt < req.min_rating ? 1 : 0) + (req.min_chem && ch < req.min_chem ? 1 : 0);
+      if (q < close.n || (q === close.n && !close.sq)) {
+        const miss = sbcChecks(rq2, sq, sl2).filter(c => !c.ok).map(c => c.label);
+        if (req.min_rating && rt < req.min_rating) miss.unshift(`Squad rating ${rt} with subs (min ${req.min_rating})`);
+        if (req.min_chem && ch < req.min_chem) miss.unshift(`Squad chem ${ch} (min ${req.min_chem})`);
+        if (miss.length < close.n || (miss.length === close.n && ch > close.ch)) Object.assign(close, { n: miss.length, miss, sq: sq.slice(), ch, rt, sl: sl2 });
+      }
+      return false;
+    }
     const oopN = sl ? sq.filter((c, j) => !playsAt(c, slots[j])).length : 0;
     if (!best || ch > best.chem || (ch === best.chem && oopN < best.oop)) best = { sq: sq.slice(), slots: slots.slice(), chem: ch, rating: rt, oop: oopN };
     return true;
@@ -2347,7 +2358,9 @@ function drawDotd(result) {
     out.innerHTML = req.min_rating && top < req.min_rating
       ? `<p class="bad"><b>✗ Can't be done: the rating can't reach ${req.min_rating}.</b></p><p class="small">Your best 18 cards make <b>${top}</b>.</p>`
       : `<p class="bad"><b>✗ ${r.inDone ? "No line-up works" : "No line-up found"}.</b></p>
-      <p class="small">Best chem: <b>${r.close.chem}</b>${req.min_chem ? ` (needs ${req.min_chem})` : ""} · Best rating: <b>${r.close.rating}</b>${req.min_rating ? ` (needs ${req.min_rating})` : ""}</p>
+      ${r.close.sq ? `<p class="small" style="margin:6px 0 2px"><b>Closest line-up</b> misses:</p><ul class="small" style="padding-left:18px;margin:2px 0 8px">${r.close.miss.map(m => `<li class="bad">✗ ${m}</li>`).join("")}</ul>
+        ${pitchHTML(r.close.sq.map((c, j) => Object.assign({}, c, { slot: req._slots[j], chem: sbcChemAt(r.close.sl, r.close.sq)[j] })), "sbc")}` : ""}
+      <p class="small">Most chem any line-up gets: <b>${r.close.chem}</b>${req.min_chem ? ` (needs ${req.min_chem})` : ""} · Highest rating: <b>${r.close.rating}</b>${req.min_rating ? ` (needs ${req.min_rating})` : ""}. These can come from different line-ups.</p>
       <p class="small muted">${r.inDone ? "Every line-up with everyone in position was checked" : "It ran out of time before checking every line-up"}${r.oopTried ? ", and cards out of position didn't help" : ""}.</p>`;
     return;
   }
@@ -2376,8 +2389,8 @@ function setupDotd() {
     $("dotdOut").innerHTML = `<p class="small muted">Checking every line-up…</p>`;
     setTimeout(() => {
       let r = dotdSearch(cards, slots, req, 6000, false);
-      if (!r.best) { const r2 = dotdSearch(cards, slots, req, 6000, true); r2.oopTried = true; r2.leaves += r.leaves; r2.close.chem = Math.max(r2.close.chem, r.close.chem); r2.close.rating = Math.max(r2.close.rating, r.close.rating); r2.inDone = r.done; r = r2; } else r.inDone = r.done;
-      drawDotd({ r, req });
+      if (!r.best) { const r2 = dotdSearch(cards, slots, req, 6000, true); r2.oopTried = true; r2.leaves += r.leaves; r2.close.chem = Math.max(r2.close.chem, r.close.chem); r2.close.rating = Math.max(r2.close.rating, r.close.rating); r2.inDone = r.done; if (r.close.sq && (!r2.close.sq || r.close.n <= r2.close.n)) Object.assign(r2.close, { n: r.close.n, miss: r.close.miss, sq: r.close.sq, ch: r.close.ch, rt: r.close.rt, sl: r.close.sl }); r = r2; } else r.inDone = r.done;
+      req._slots = slots; drawDotd({ r, req });
     }, 30);
   };
   drawDotd();
@@ -2424,7 +2437,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202a");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202b");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
