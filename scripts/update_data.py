@@ -10,14 +10,16 @@ import argparse, json, os, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIELDS = ["id", "name", "rating", "color", "position", "altPositions", "attack", "control",
-          "defense", "nationId", "leagueId", "clubId", "specialChem", "baseId", "date"]   # date: release day, YYYY-MM-DD (SBC: oldest specials first)
+          "defense", "nationId", "leagueId", "clubId", "specialChem", "baseId", "date"]   # date: release order (the source numbers each release; SBC: oldest specials first)
 
 
 def day(v):
     """The source's release date (ISO text or a timestamp) as YYYY-MM-DD, or None."""
     import datetime, re
     if v is None or v == "": return None
+    if isinstance(v, str) and v.strip().isdigit(): v = int(v)
     if isinstance(v, (int, float)):
+        if v < 100000: return int(v) or None      # the source's release number (1 = first promo of the game year)
         t = v / 1000 if v > 1e11 else v
         try: return datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d")
         except Exception: return None
