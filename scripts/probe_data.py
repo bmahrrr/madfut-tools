@@ -2,7 +2,10 @@
 import json, sys
 sys.path.insert(0, "scripts")
 from update_data import fetch, conv
-realm = fetch("https://madfutdata.com/27/json/realm27.json")
+src = json.load(open("config/sources.json")); realm = None
+for u in src["realm_urls"]:
+    try: realm = fetch(u); print("got", u); break
+    except Exception as e: print("fail", u, e)
 f = realm.get("fields", realm)
 print("TOP", list(f.keys()))
 for k, v in f.items():
