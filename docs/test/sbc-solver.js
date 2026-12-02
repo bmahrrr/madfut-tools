@@ -21,11 +21,19 @@ const sbcType = c => String(c.color).replace("rare_", "");
 const rarity = c => { const t = sbcType(c); return t === "gold" || t === "silver" || t === "bronze" ? t : "special"; };
 const playerKey = c => (Number.isInteger(c.baseId) && c.baseId > 0 ? "b" + c.baseId : c.name + "|" + c.nationId);
 
+// how new a card's release is: the source numbers every release in order (1 = the first this game year).
+// No number: treated as the newest. Older releases are cheaper (more of them about)
+function sbcAge(c) {
+  if (c._age === undefined) { const n = Number(c.date); c._age = n > 0 ? Math.min(500, n * 5) : 500; }
+  return c._age;
+}
 function sbcCost(c, pr) {
   // Like coin prices: each rating point costs a little up to 80, then far more (a 90 costs ~5x an 80).
   const r = rarity(c), q = c.rating, steep = q > 80 ? 40 * (q - 80) * (q - 80) : 0;
   if (pr === "lowest_rating") return (r === "special" ? 300 : 0) + q * 10 + steep;
   let base = { gold: 0, silver: 400, bronze: 400, special: q >= 84 ? 1600 : 800 }[r];
+  // specials: TOTW always first, then the oldest promos (released longest ago: more of them about, cheaper)
+  if (r === "special") base = /^totw/.test(sbcType(c)) ? 450 + sbcAge(c) / 5 : base + sbcAge(c);
   if (SBC_AUTO.has(c.color)) base = 2000;
   return base + q * 10 + steep;
 }

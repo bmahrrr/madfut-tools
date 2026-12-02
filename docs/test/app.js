@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261130b";
+const APP_V = "20261202a";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1453,7 +1453,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261130b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1479,7 +1479,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261130b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1998,6 +1998,7 @@ function setupSBC() {
   $("pUse").onclick = usePaste;
   $("pCancel").onclick = () => { $("sbcPaste").hidden = true; $("sbcPasteBtn").hidden = false; };
   setupCheck();
+  setupDotd();
   ["sbcForm", "sbcPr", "sbcSp", "sbcIc"].forEach(id => $(id).addEventListener("change", saveSBC));
   loadSBC(); drawSBCForm();
 }
@@ -2287,6 +2288,100 @@ function setupCheck() {
   $("chkClear").onclick = () => { CHK.ids = []; saveChk(); drawCheck(); };
   drawCheck();
 }
+// ---------- DOTD Checker ----------
+// A DOTD squad: 11 starters (in the formation), 7 subs that count for the squad rating, 5 reserves that don't.
+// Every requirement is checked on the 11 starters, except the squad rating, which counts the starters and 7 subs.
+const DOTD = { ids: [] };
+function saveDotd() { try { localStorage.setItem("dotdV1", JSON.stringify(DOTD.ids)); } catch (e) {} }
+const playsAt = (c, s) => c.position === s || String(c.altPositions || "").split(",").map(x => x.trim()).includes(s);
+function dotdRating(xi, all) {        // starters + the 7 best of the rest
+  const ids = new Set(xi.map(c => c.id)), subs = all.filter(c => !ids.has(c.id)).map(c => c.rating).sort((a, b) => b - a).slice(0, 7);
+  return teamRatingOf(xi.map(c => c.rating).concat(subs));
+}
+function dotdSearch(cards, slots, req, ms, oop) {
+  const t0 = Date.now(), n = cards.length, rq = Object.assign({}, req, { min_rating: 0, formation: null });
+  const elig = slots.map(s => cards.map((c, i) => i).filter(i => oop || playsAt(cards[i], s)));
+  const order = slots.map((_, j) => j).sort((a, b) => elig[a].length - elig[b].length);
+  const seen = new Set(), pick = new Array(slots.length);
+  let best = null, close = { chem: -1, rating: 0 }, leaves = 0, done = true, used = 0;
+  const leaf = () => {
+    const key = pick.map(i => i).sort((a, b) => a - b).join(","), mask = oop ? key + "|" + pick.join(",") : key;
+    if (seen.has(mask)) return false; seen.add(mask); leaves++;
+    const sq = pick.map(i => cards[i]), sl = oop ? slots : null;
+    const rt = dotdRating(sq, cards), ch = sbcChemAt(sl ? slots.map((s, j) => playsAt(sq[j], s) ? s : "__") : null, sq).reduce((a, b) => a + b, 0);
+    if (ch > close.chem) close.chem = ch;
+    if (rt > close.rating) close.rating = rt;
+    if (req.min_rating && rt < req.min_rating) return false;
+    if (!validSBC(rq, sq, sl ? slots.map((s, j) => playsAt(sq[j], s) ? s : "__") : null)) return false;
+    const oopN = sl ? sq.filter((c, j) => !playsAt(c, slots[j])).length : 0;
+    if (!best || ch > best.chem || (ch === best.chem && oopN < best.oop)) best = { sq: sq.slice(), slots: slots.slice(), chem: ch, rating: rt, oop: oopN };
+    return true;
+  };
+  const go = d => {
+    if (Date.now() - t0 > ms) { done = false; return true; }
+    if (d === order.length) { leaf(); return best && !oop && best.chem >= 33; }
+    const j = order[d];
+    for (const i of elig[j]) {
+      if (used >> i & 1) continue;
+      // same position twice: take cards in order, so each set is tried once
+      const prev = order.slice(0, d).filter(k => slots[k] === slots[j]).pop();
+      if (prev !== undefined && pick[prev] > i && !oop) continue;
+      pick[j] = i; used |= 1 << i;
+      const stop = go(d + 1);
+      used &= ~(1 << i);
+      if (stop) return true;
+    }
+    return false;
+  };
+  go(0);
+  return { best, close, leaves, done };
+}
+function drawDotd(result) {
+  const cards = DOTD.ids.map(id => BYID.get(id)).filter(Boolean);
+  $("dotdList").innerHTML = cards.length ? `<p class="small muted" style="margin:0 0 4px">${cards.length} of 23</p>` + cards.map((c, i) => `<span class="chip">${esc(c.name)} ${c.rating} <span class="muted">${esc(c.position)}</span><button class="x" data-ddel="${i}">✕</button></span>`).join(" ") : "";
+  $("dotdList").querySelectorAll("[data-ddel]").forEach(b => b.onclick = () => { DOTD.ids.splice(+b.dataset.ddel, 1); saveDotd(); $("dotdOut").innerHTML = ""; drawDotd(); });
+  if (!result) return;
+  const out = $("dotdOut"), { r, req } = result;
+  if (!r.best) {
+    const top = teamRatingOf(cards.map(c => c.rating).sort((a, b) => b - a).slice(0, 18));
+    out.innerHTML = req.min_rating && top < req.min_rating
+      ? `<p class="bad"><b>✗ Can't be done: the rating can't reach ${req.min_rating}.</b></p><p class="small">Your best 18 cards make <b>${top}</b>.</p>`
+      : `<p class="bad"><b>✗ ${r.inDone ? "No line-up works" : "No line-up found"}.</b></p>
+      <p class="small">Best chem: <b>${r.close.chem}</b>${req.min_chem ? ` (needs ${req.min_chem})` : ""} · Best rating: <b>${r.close.rating}</b>${req.min_rating ? ` (needs ${req.min_rating})` : ""}</p>
+      <p class="small muted">${r.inDone ? "Every line-up with everyone in position was checked" : "It ran out of time before checking every line-up"}${r.oopTried ? ", and cards out of position didn't help" : ""}.</p>`;
+    return;
+  }
+  const b = r.best, ids = new Set(b.sq.map(c => c.id)), rest = cards.filter(c => !ids.has(c.id)).sort((x, y) => y.rating - x.rating);
+  const subs = rest.slice(0, 7), res = rest.slice(7);
+  const pch = sbcChemAt(b.slots.map((s, j) => playsAt(b.sq[j], s) ? s : "__"), b.sq);
+  const pps = b.sq.map((c, j) => Object.assign({}, c, { slot: b.slots[j], chem: pch[j] }));
+  out.innerHTML = `<p class="ok"><b>✓ It can be done</b></p>
+    <div class="sbchead"><div><span>Formation</span><b>${esc(req.formation)}</b></div><div><span>Rating</span><b>${b.rating}</b></div><div><span>Chem</span><b>${b.chem}</b></div></div>
+    ${b.oop ? `<p class="small">⚠️ ${b.oop} card${b.oop > 1 ? "s" : ""} out of position (0 chem).</p>` : ""}
+    ${pitchHTML(pps, "sbc")}
+    <p class="small" style="margin:8px 0 2px"><b>Subs</b> (count for rating): ${subs.map(c => `${esc(c.name)} ${c.rating}`).join(", ") || "none"}</p>
+    ${res.length ? `<p class="small muted" style="margin:2px 0">Reserves: ${res.map(c => `${esc(c.name)} ${c.rating}`).join(", ")}</p>` : ""}`;
+}
+function setupDotd() {
+  try { DOTD.ids = JSON.parse(localStorage.getItem("dotdV1") || "[]").filter(id => BYID.has(id)); } catch (e) {}
+  hookSearch("dotdQ", "dotdSr", c => {
+    if (DOTD.ids.length >= 23) { alert("A DOTD squad has 23 cards. Remove one first."); return; }
+    DOTD.ids.push(c.id); saveDotd(); $("dotdOut").innerHTML = ""; drawDotd(); $("dotdQ").focus();
+  });
+  $("dotdClear").onclick = () => { DOTD.ids = []; saveDotd(); $("dotdOut").innerHTML = ""; drawDotd(); };
+  $("dotdGo").onclick = () => {
+    const req = readReq(), slots = FORMS_CACHE && FORMS_CACHE[req.formation], cards = DOTD.ids.map(id => BYID.get(id)).filter(Boolean);
+    if (!slots) { alert("Pick a formation in the SBC Solver above."); return; }
+    if (cards.length < 11) { alert("Add at least 11 cards."); return; }
+    $("dotdOut").innerHTML = `<p class="small muted">Checking every line-up…</p>`;
+    setTimeout(() => {
+      let r = dotdSearch(cards, slots, req, 6000, false);
+      if (!r.best) { const r2 = dotdSearch(cards, slots, req, 6000, true); r2.oopTried = true; r2.leaves += r.leaves; r2.close.chem = Math.max(r2.close.chem, r.close.chem); r2.close.rating = Math.max(r2.close.rating, r.close.rating); r2.inDone = r.done; r = r2; } else r.inDone = r.done;
+      drawDotd({ r, req });
+    }, 30);
+  };
+  drawDotd();
+}
 function drawSBCForm() {
   if ($("chkOut")) drawCheck();
   const G = { squad: [], league: [], nation: [], club: [] };
@@ -2329,7 +2424,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261130b");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
