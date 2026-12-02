@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261202b";
+const APP_V = "20261202c";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -1453,7 +1453,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1479,7 +1479,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2349,7 +2349,12 @@ function dotdSearch(cards, slots, req, ms, oop) {
 }
 function drawDotd(result) {
   const cards = DOTD.ids.map(id => BYID.get(id)).filter(Boolean);
-  $("dotdList").innerHTML = cards.length ? `<p class="small muted" style="margin:0 0 4px">${cards.length} of 23</p>` + cards.map((c, i) => `<span class="chip">${esc(c.name)} ${c.rating} <span class="muted">${esc(c.position)}</span><button class="x" data-ddel="${i}">✕</button></span>`).join(" ") : "";
+  // entered as the game shows it: starting 11, then 7 subs (count for rating), then 5 reserves (don't count)
+  const G = [["Starting 11", "All requirements count these", 0, 11], ["Subs", "Count for rating only", 11, 18], ["Reserves", "Don't count", 18, 23]];
+  $("dotdList").innerHTML = G.map(([t, d, lo, hi]) => { const part = cards.slice(lo, hi);
+    return `<div class="dgrp"><div class="dgh"><b>${t}</b><span>${d}</span><em>${part.length}/${hi - lo}</em></div>${part.map((c, k) => `<span class="chip">${esc(c.name)} ${c.rating} <span class="muted">${esc(c.position)}</span><button class="x" data-ddel="${lo + k}">✕</button></span>`).join(" ")
+      || `<p class="small muted" style="margin:2px 0">${lo === cards.length ? "Cards you add go here" : "Empty"}</p>`}</div>`; }).join("");
+  $("dotdQ").placeholder = cards.length >= 23 ? "Squad full (23)" : `Add a card to your ${cards.length < 11 ? "starting 11" : cards.length < 18 ? "subs" : "reserves"}…`;
   $("dotdList").querySelectorAll("[data-ddel]").forEach(b => b.onclick = () => { DOTD.ids.splice(+b.dataset.ddel, 1); saveDotd(); $("dotdOut").innerHTML = ""; drawDotd(); });
   if (!result) return;
   const out = $("dotdOut"), { r, req } = result;
@@ -2372,8 +2377,13 @@ function drawDotd(result) {
     <div class="sbchead"><div><span>Formation</span><b>${esc(req.formation)}</b></div><div><span>Rating</span><b>${b.rating}</b></div><div><span>Chem</span><b>${b.chem}</b></div></div>
     ${b.oop ? `<p class="small">⚠️ ${b.oop} card${b.oop > 1 ? "s" : ""} out of position (0 chem).</p>` : ""}
     ${pitchHTML(pps, "sbc")}
-    <p class="small" style="margin:8px 0 2px"><b>Subs</b> (count for rating): ${subs.map(c => `${esc(c.name)} ${c.rating}`).join(", ") || "none"}</p>
-    ${res.length ? `<p class="small muted" style="margin:2px 0">Reserves: ${res.map(c => `${esc(c.name)} ${c.rating}`).join(", ")}</p>` : ""}`;
+    <div class="dgrp"><div class="dgh"><b>Subs</b><span>Count for rating</span><em>${subs.length}/7</em></div>${subs.map(c => `<span class="chip">${esc(c.name)} ${c.rating}</span>`).join(" ") || `<p class="small muted" style="margin:2px 0">None</p>`}</div>
+    ${res.length ? `<div class="dgrp"><div class="dgh"><b>Reserves</b><span>Don't count</span><em>${res.length}/5</em></div>${res.map(c => `<span class="chip">${esc(c.name)} ${c.rating}</span>`).join(" ")}</div>` : ""}
+    ${(() => {      // what to move, from the squad as entered
+      const was = id => { const k = DOTD.ids.indexOf(id); return k < 11 ? 0 : k < 18 ? 1 : 2; }, now = c => ids.has(c.id) ? 0 : subs.includes(c) ? 1 : 2, W = ["starting 11", "subs", "reserves"];
+      const mv = cards.filter(c => was(c.id) !== now(c)).map(c => `${esc(c.name)}: ${W[was(c.id)]} → <b>${W[now(c)]}</b>`);
+      return mv.length ? `<p class="small" style="margin:8px 0 2px"><b>Moves from your squad</b></p><ul class="small" style="padding-left:18px;margin:2px 0">${mv.map(m => `<li>${m}</li>`).join("")}</ul>` : `<p class="small ok" style="margin:8px 0 2px">No moves needed: your groups already work. Just set the positions as shown.</p>`;
+    })()}`;
 }
 function setupDotd() {
   try { DOTD.ids = JSON.parse(localStorage.getItem("dotdV1") || "[]").filter(id => BYID.has(id)); } catch (e) {}
@@ -2437,7 +2447,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202b");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202c");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
