@@ -10,7 +10,19 @@ import argparse, json, os, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIELDS = ["id", "name", "rating", "color", "position", "altPositions", "attack", "control",
-          "defense", "nationId", "leagueId", "clubId", "specialChem", "baseId"]
+          "defense", "nationId", "leagueId", "clubId", "specialChem", "baseId", "date"]   # date: release day, YYYY-MM-DD (SBC: oldest specials first)
+
+
+def day(v):
+    """The source's release date (ISO text or a timestamp) as YYYY-MM-DD, or None."""
+    import datetime, re
+    if v is None or v == "": return None
+    if isinstance(v, (int, float)):
+        t = v / 1000 if v > 1e11 else v
+        try: return datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d")
+        except Exception: return None
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", str(v))
+    return "-".join(m.groups()) if m else None
 
 
 def conv(v):
@@ -212,6 +224,7 @@ def main():
         hand = {(x["name"], x["rating"], x["color"]) for x in json.load(open(os.path.join(ROOT, "config", "extras.json")))["cards"]}
     except Exception:
         hand = set()
+    for p in by_id.values(): p["date"] = day(p.get("date"))
     cards = [[p.get(k, "" if k in ("altPositions", "specialChem") else None) for k in FIELDS]
              for p in by_id.values() if p.get("rating") is not None and p.get("attack") is not None
              and (p.get("name"), p.get("rating"), p.get("color")) not in hand]
