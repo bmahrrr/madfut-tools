@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261202d";
+const APP_V = "20261203a";
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
@@ -177,7 +177,7 @@ function search(q, limit = 12, cap = 0) {
   return out.sort((a, b) => score(a) - score(b) || b.rating - a.rating).slice(0, Math.max(limit, Math.min(exact, 40)));
 }
 // the site's cards plus every evolved card of the year (an opponent can have any Evo)
-const searchPool = () => EVOALL ? (EVOALL.pool || (EVOALL.pool = CARDS.concat(EVOALL.cards.filter(c => c._evx)))) : CARDS;
+const searchPool = () => EVOALL ? (EVOALL.pool || (EVOALL.pool = CARDS.concat(EVOALL.cards.filter(c => c._evx), EVOALL.partial))) : CARDS;
 const evoTag = c => c.evos && c.evos.length ? ` · <span class="gold">Evo: ${esc(c.evos.join(" → "))}</span>` : "";
 function cardLine(c) {
   return `<b>${esc(c.name)}</b> ${c.rating} <span class="muted">${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(String(cName(c.clubId)).trim())}</span>${evoTag(c)} <span class="small">${c.attack}/${c.control}/${c.defense}</span>`;
@@ -605,8 +605,25 @@ async function evoAll() {
     BYID.set(c.id, c); out.set(c.id, c);
   }
   own.forEach(c => out.set(c.id, c));                                  // own Evo cards the Evo data can't make (e.g. from a special card)
+  // part-done Evos (stopped after level 1 or 2 of an Evo): an opponent can have one, e.g. Pieper 79 two levels into
+  // Defender Control. Searchable in Head to Head and the Match helper only, never used in team builds
+  const UP = new Map(d.evos.map(e => [e.name, (e.up || []).map(u => String(u).split(",").map(x => +x || 0))])), partial = [];
+  for (const c of out.values()) {
+    const base = c._evx && BYID.get(c.base); if (!base || !c.evos.length) continue;
+    let cur = { rating: base.rating, attack: base.attack, control: base.control, defense: base.defense };
+    c.evos.forEach((n, ei) => {
+      const lv = UP.get(n) || [];
+      lv.forEach((u, li) => {
+        cur = { rating: Math.min(99, cur.rating + u[0]), attack: Math.min(99, cur.attack + u[1]), control: Math.min(99, cur.control + u[2]), defense: Math.min(99, cur.defense + u[3]) };
+        if (li === lv.length - 1) return;           // a finished Evo is a card of its own already
+        if (ei < c.evos.length - 1) return;         // only the last Evo of a chain is part-done (earlier ones are finished)
+        partial.push(Object.assign({}, c, cur, { id: c.id + "_l" + (li + 1), evos: c.evos.slice(0, ei).concat(`${n} (level ${li + 1}/${lv.length})`), _partial: true }));
+      });
+    });
+  }
+  partial.forEach(c => BYID.set(c.id, c));
   const names = d.evos.map(e => e.name); own.forEach(c => c.evos.forEach(n => { if (!names.includes(n)) names.push(n); }));
-  EVOALL = { evos: names, cards: [...out.values()] };
+  EVOALL = { evos: names, cards: [...out.values()], partial };
   return EVOALL;
 }
 const myEvos = () => { try { return JSON.parse(localStorage.getItem("myevos") || "[]"); } catch (e) { return []; } };
@@ -1457,7 +1474,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261202d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261203a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1483,7 +1500,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261202d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261203a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2451,7 +2468,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261202d");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261203a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
