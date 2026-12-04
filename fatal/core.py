@@ -19,7 +19,12 @@ class _IconTypes(frozenset):
         return frozenset.__contains__(self, c) or (isinstance(c, str) and c.endswith("_icon"))
 
 
-AUTO = _IconTypes({"icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"})   # HoF Upgraded: full chem, +1 nation, +1 league
+class _AutoTypes(frozenset):     # every Icon and Hero promo ("..._icon", "..._hero") is full chem
+    def __contains__(self, c):
+        return frozenset.__contains__(self, c) or (isinstance(c, str) and (c.endswith("_icon") or c.endswith("_hero")))
+
+
+AUTO = _AutoTypes({"icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"})   # HoF Upgraded: full chem, +1 nation, +1 league
 ICON = _IconTypes({"icon", "debut_icon", "thunderstruck_icon"})
 # boost groups: "icons" = every Icon card (Icon, Debut Icon, Thunderstruck Icon...), "heroes" = every Hero card;
 # "icon" / "hero" alone = the regular card only (owner, from the game). Same as docs/engine.js

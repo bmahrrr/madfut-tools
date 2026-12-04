@@ -6,7 +6,8 @@
 
 // every kind of Icon (Icon, Debut Icon, Thunderstruck Icon, and any new "..._icon" type the game adds) counts as an Icon (owner)
 class SbcIconTypeSet extends Set { has(c) { return super.has(c) || /(^|_)icon$/.test(String(c)); } }
-const SBC_AUTO = new SbcIconTypeSet(["icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"]);
+class SbcAutoTypeSet extends Set { has(c) { return super.has(c) || /(^|_)(icon|hero)$/.test(String(c)); } }   // every Icon and Hero promo (Barclaysmen Hero, Halloween Hero...)
+const SBC_AUTO = new SbcAutoTypeSet(["icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"]);
 const SBC_ICON = new SbcIconTypeSet(["icon", "debut_icon", "thunderstruck_icon"]);
 const SBC_HERO = new Set(["hero", "hall_of_fut"]);
 // Card types the game doesn't allow in SBCs.
@@ -1219,6 +1220,43 @@ function typeGuide(req) {
   return Object.assign({}, req, { rules: (req.rules || []).concat(rr) });
 }
 
+// ---------- cluster search ----------
+// A full-chem squad is usually two blocks: players of one club (club + league links) and players of one nation (with
+// club pairs). The exact model on just the cards of one club and one nation the SBC names (plus the rating window)
+// is small enough to solve exactly in seconds, where the model on every card can't finish.
+// e.g. Dortmund + Netherlands for "Netherlands, Dortmund, Villa, Roma, 85 rated, 33 chem".
+function clusterSBC(highs, req, pool, slots, ms, cutoff) {
+  if (!highs) return null;
+  const t0 = Date.now(), tr = req.min_rating || 0, pr = req.priority || "gold_first", rules = req.rules || [];
+  const inR = c => !tr || (c.rating >= tr - 8 && c.rating <= tr + 5);
+  const named = on => [...new Set(rules.filter(r => r.on === on && r.op !== "<=" && r.n > 0).map(r => r.id))];
+  const count = key => { const m = new Map(); for (const c of pool) if (inR(c)) m.set(c[key], (m.get(c[key]) || 0) + 1); return m; };
+  const nc = count("nationId"), cc = count("clubId");
+  const top = (m, k, skip) => [...m.entries()].filter(([g]) => !skip.includes(g)).sort((a, b) => b[1] - a[1]).slice(0, k).map(([g]) => g);
+  const clubs = named("club").map(Number), nats = named("nation").map(Number);
+  const C = clubs.concat(top(cc, Math.max(0, 3 - clubs.length), clubs)), N = nats.concat(top(nc, Math.max(0, 3 - nats.length), nats));
+  const pairs = []; for (const n of N) for (const c of C) pairs.push([c, n]);
+  pairs.sort((a, b) => (nats.includes(b[1]) + clubs.includes(b[0])) - (nats.includes(a[1]) + clubs.includes(a[0])));
+  let best = null;
+  for (const [cl, na] of pairs.slice(0, 6)) {
+    const left = ms - (Date.now() - t0); if (left < 1500) break;
+    let U = pool.filter(c => inR(c) && (c.clubId === cl || c.nationId === na));
+    if (!tr) U = U.sort((a, b) => sbcCost(a, pr) - sbcCost(b, pr)).slice(0, 160);
+    if (U.length < 11 || U.length > 400) continue;
+    const m = buildLP(req, U, slots, 0); if (!m) continue;
+    const o = { time_limit: Math.max(1, left / 1000), mip_rel_gap: 0, presolve: "on", output_flag: false };
+    const cut = best ? best.cost - 0.5 : cutoff; if (cut != null) o.objective_bound = cut;
+    let res; try { res = highs.solve(m.lp, o); } catch (e) { continue; }
+    if (!res.Columns) continue;
+    const sq = new Array(slots.length).fill(null);
+    for (const v of m.X) { const col = res.Columns[v.name]; if (col && col.Primal > 0.5) sq[v.k] = m.cands[v.i]; }
+    if (sq.includes(null) || !validSBC(req, sq)) continue;
+    const cost = sq.reduce((a, x) => a + sbcCost(x, pr), 0);
+    if (!best || cost < best.cost) best = { cost, sq };
+  }
+  return best;
+}
+
 function solveSBC(highs, req, cards, FORMS, progress = () => {}, timeLimit = 40, extraOpts = {}, onPartial = () => {}) {
   const forms = !req.formation || req.formation === "any" ? COMMON_FORMS.filter(f => FORMS[f]) : [req.formation];
   const pool = sbcPool(req, cards);
@@ -1237,6 +1275,11 @@ function solveSBC(highs, req, cards, FORMS, progress = () => {}, timeLimit = 40,
       progress(`Building linked groups ${form}${tag}…`);
       offer(hybridSBC(req, pool, slots, forms.length > 1 ? 800 : 2500));
       offer(recipeSBC(req, pool, slots, forms.length > 1 ? 600 : 2000));       // usually ~0.1 s; returns nothing when no recipe fits
+      // full chem with named clubs / nations: the exact model on one club + one nation at a time (needs ~10 s)
+      if (forms.length === 1 && (req.min_chem || 0) >= 30 && (req.rules || []).some(r => (r.on === "club" || r.on === "nation") && r.op !== "<=" && r.n > 0)) {
+        progress(`Building club and nation blocks ${form}${tag}…`);
+        offer(clusterSBC(highs, req, pool, slots, Math.max(12000, timeLimit * 1000 * 0.8), formBest ? formBest.cost - 0.5 : null));
+      }
       if (!formBest && !req.min_types && !req.max_types && !(req.include || []).length) {   // the hard ones (obscure nations / clubs, 4-5 leagues and nations, no Icons)
         progress(`Building high-chem squads ${form}${tag}…`);
         // with a squad rating: only cards at the rating or above (always enough); the steps after this make it cheaper

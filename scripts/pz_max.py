@@ -19,7 +19,9 @@ key = lambda c: c.get("baseId") or c["name"]
 # an Icon adds 1 to its nation and 1 to every league, a Hero 1 to its nation and 1 to its league (checked in game)
 class _IconTypes(frozenset):    # every kind of Icon ("..._icon") has base Icon chem (owner)
     def __contains__(self, c): return frozenset.__contains__(self, c) or (isinstance(c, str) and c.endswith("_icon"))
-AUTO = _IconTypes({"icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"}); ICON = _IconTypes({"icon", "debut_icon", "thunderstruck_icon"}); HERO = {"hero", "hall_of_fut"}
+class _AutoTypes(frozenset):    # every Icon and Hero promo is full chem
+    def __contains__(self, c): return frozenset.__contains__(self, c) or (isinstance(c, str) and (c.endswith("_icon") or c.endswith("_hero")))
+AUTO = _AutoTypes({"icon", "debut_icon", "thunderstruck_icon", "hero", "hall_of_fut", "hall_of_fut_upgraded"}); ICON = _IconTypes({"icon", "debut_icon", "thunderstruck_icon"}); HERO = {"hero", "hall_of_fut"}
 kind = lambda c: "I" if c["color"] in ICON else "A" if c["color"] in AUTO else ""
 
 
