@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MadFut Tools (Test)</title>
-<meta name="app-version" content="20261204c">
+<meta name="app-version" content="20261204d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#0f0b0d">
@@ -14,6 +14,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MadFut Tools">
+<script>/* embed: ?embed=sbc shows one tool inside another site (an iframe). Options: theme=light|dark, accent=hex, bg=hex|none, style=mt (keeps this site's look) */
+(function(){try{var q=new URLSearchParams(location.search),e=(q.get("embed")||"").replace(/[^a-z]/g,"");if(["sbc"].indexOf(e)<0)return;var h=document.documentElement;h.classList.add("embed");h.setAttribute("data-embed",e);if(q.get("style")==="mt")return;h.classList.add("mfd");h.setAttribute("data-mtheme",q.get("theme")==="dark"?"dark":"light");var a=(q.get("accent")||"").replace(/[^0-9a-f]/gi,"");if(a.length===3||a.length===6)h.style.setProperty("--mfd-accent","#"+a);var b=(q.get("bg")||"");if(b==="none")h.style.setProperty("--mfd-bg","transparent");else if(/^[0-9a-f]{3}([0-9a-f]{3})?$/i.test(b))h.style.setProperty("--mfd-bg","#"+b);var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap";document.head.appendChild(l)}catch(x){}})();</script>
 <style>
 /* MadFut Tools: Fatal Night: ember-on-ink, skewed broadcast chips, outlined series numbers */
 :root{
@@ -821,6 +823,75 @@ html.flagfont{--display:"Twemoji Country Flags","Saira Extra Condensed","Arial N
 .pzpitch .pc.t-sp{background:linear-gradient(165deg,color-mix(in srgb,var(--tint) 30%,#14100d) 0%,#14100d 60%);border-color:color-mix(in srgb,var(--tint) 75%,transparent)}
 .pzpitch .pc.bon{box-shadow:0 0 0 1.5px #ffd36b,0 0 14px rgba(255,200,80,.45),0 3px 8px rgba(0,0,0,.35)}
 #gameBox .pzpts small .off{color:#ffd36b;font-weight:700}
+/* ---------- embed (?embed=sbc): one tool inside another site. html.mfd = madfutdata.com's look ---------- */
+html.embed header,html.embed .navwrap,html.embed #tabbar,html.embed #moreSheet,html.embed #welcome,html.embed #installTip,html.embed .owneronly{display:none!important}
+html.embed body{min-height:0}
+html.embed main{padding:4px 2px 8px;max-width:none}
+.mtcredit{margin:10px 2px 0;font-size:12px;text-align:right}.mtcredit a{color:var(--muted);text-decoration:none}.mtcredit a:hover{color:var(--text)}
+html.mfd{
+  --bg:var(--mfd-bg,#f0f0f0);--panel:rgba(255,255,255,.78);--solid:#fff;--field:rgba(17,24,39,.045);--input:#f6f6f6;--hover:rgba(17,24,39,.06);
+  --line:rgba(17,24,39,.07);--line2:rgba(17,24,39,.12);--text:#262626;--mid:#424242;--muted:#787878;
+  --shine:rgba(255,255,255,1);--shadow:0 1px 2px rgba(17,24,39,.04),0 6px 18px rgba(17,24,39,.04);
+  --accent:var(--mfd-accent,#00a35a);--gold:var(--text);--fire:var(--text);--sim:#5163ff;--win:#00a35a;--draw:#787878;--loss:#d6453b;
+  --btn:#262626;--on-btn:#eceaea;--grad:var(--btn);--on-accent:var(--on-btn);
+  --display:"Roboto Condensed","Arial Narrow",sans-serif;--body:"Roboto",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --head:"Cruyff Sans Expanded","Archivo","Arial Black",sans-serif;
+  color-scheme:light;background:var(--bg)
+}
+html.mfd[data-mtheme="dark"]{
+  --bg:var(--mfd-bg,#0e0f12);--panel:rgba(255,255,255,.035);--solid:#17181c;--field:rgba(255,255,255,.04);--input:rgba(255,255,255,.05);--hover:rgba(255,255,255,.07);
+  --line:rgba(255,255,255,.06);--line2:rgba(255,255,255,.11);--text:#eceaea;--mid:#c9c9c9;--muted:#9f9f9f;
+  --shine:rgba(255,255,255,.04);--shadow:none;--accent:var(--mfd-accent,#3ddc84);--win:#3ddc84;--loss:#ff6b5e;--draw:#9f9f9f;
+  --btn:#eceaea;--on-btn:#262626;color-scheme:dark
+}
+html.mfd body{background:var(--bg);color:var(--text);font:400 15px/1.5 var(--body)}
+html.mfd .card{clip-path:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:inset 0 1px 0 var(--shine),var(--shadow);padding:16px;-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%)}
+html.mfd .card .num{display:none}
+html.mfd h2{font:900 20px/1.1 var(--head);font-stretch:125%;letter-spacing:.4px;text-transform:uppercase;font-style:normal;color:var(--text);margin:0 0 6px}
+html.mfd h3,html.mfd .card h3{font:700 10.5px/1.2 var(--display);letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+html.mfd .muted,html.mfd label{color:var(--muted)}
+html.mfd label{font:600 13px var(--display)}
+html.mfd a{color:var(--text)}
+html.mfd summary{color:var(--text);font:700 13px var(--display)}
+html.mfd input,html.mfd select,html.mfd textarea{background-color:var(--input);color:var(--text);border:1px solid var(--line2);border-radius:10px;font:400 15px var(--body);min-height:40px}
+html.mfd textarea{font-size:14px}
+html.mfd select{font:700 13px var(--display);padding:8px 34px 8px 12px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px}
+html.mfd input:focus,html.mfd select:focus,html.mfd textarea:focus{border-color:var(--muted)}
+html.mfd :focus-visible{outline:2px solid var(--text);outline-offset:2px}
+html.mfd input[type=checkbox]{accent-color:var(--accent);min-height:0}
+html.mfd button.btn{box-shadow:none;clip-path:none;border-radius:10px;background:var(--btn);color:var(--on-btn);font:700 14px/1 var(--display);letter-spacing:.3px;text-transform:none;padding:12px 20px;min-height:40px}
+html.mfd button.btn:hover{opacity:.88}
+html.mfd button.ghost,html.mfd button.nohave{background:var(--field);color:var(--text);border:1px solid var(--line2);border-radius:10px;font:700 13px/1 var(--display);padding:10px 14px}
+html.mfd button.nohave{white-space:nowrap;padding:5px 9px;font-size:11.5px;border-radius:999px;color:var(--muted)}
+html.mfd button.ghost:hover,html.mfd button.nohave:hover{border-color:var(--muted)}
+html.mfd .nohave.on{border-color:var(--loss);color:var(--loss);background:color-mix(in srgb,var(--loss) 8%,transparent)}
+html.mfd .pill{transform:none;border-radius:999px;font:700 11px/1.2 var(--display);padding:3px 9px}
+html.mfd .tag{color:var(--muted);border:1px solid var(--line2);border-radius:999px;font:700 10px/1.5 var(--display);padding:0 7px}
+html.mfd .rulebox{border:1px dashed var(--line2);border-radius:12px;background:var(--field)}
+html.mfd .sr{border:1px solid var(--line2);border-radius:10px;background:var(--solid);box-shadow:0 10px 28px rgba(0,0,0,.1)}
+html.mfd .sr li:hover{background:var(--hover)}
+html.mfd .chip,html.mfd .chipbtn{background:var(--field);border:1px solid var(--line2);border-radius:10px;color:var(--text)}
+html.mfd code{background:var(--field);color:var(--text);border-radius:4px}
+html.mfd #sbcList .rg,html.mfd .dgrp,html.mfd .sbchead>div{background:var(--field);border:1px solid var(--line);border-radius:12px}
+html.mfd #sbcList .rh{font:700 10.5px/1 var(--display);letter-spacing:.8px}
+html.mfd #sbcList .rh b{font:700 12px/1 var(--display);color:var(--accent)}
+html.mfd #sbcList .rc{background:var(--solid);border-color:var(--line2)}
+html.mfd #sbcList .x{background:var(--hover);color:var(--muted)}
+html.mfd .sbchead span{font:700 10.5px/1 var(--display);letter-spacing:.8px}
+html.mfd .sbchead b{font:900 22px/1.15 var(--head);font-stretch:125%}
+html.mfd .dgh b{font:700 11px/1 var(--display);letter-spacing:.8px}
+html.mfd .pitch{background:var(--field);border:1px solid var(--line)}
+html.mfd .pitch svg g{stroke:var(--line2)}
+html.mfd .pc{background:var(--solid);border:1px solid var(--line2);box-shadow:0 1px 2px rgba(17,24,39,.06),0 4px 12px rgba(17,24,39,.06);color:var(--text)}
+html.mfd .pc .r{font:900 18px/1 var(--head);font-stretch:125%}
+html.mfd .pc .pn{font:700 12.5px/1.15 var(--display)}
+html.mfd .pc .ps{font:700 9px/1.3 var(--display);color:var(--muted)}
+html.mfd .pc .pst i{background:var(--hover);color:var(--muted)}
+html.mfd .pc .pchem i{background:var(--line2)}html.mfd .pc .pchem i.on{background:#00c46c;box-shadow:none}
+html.mfd .slot,html.mfd .req,html.mfd .prow{border-color:var(--line)}
+html.mfd .prow .pos,html.mfd .slot .num{font:700 12px/1 var(--display);color:var(--muted)}
+html.mfd th{font:700 10.5px/1.2 var(--display);letter-spacing:.8px;color:var(--muted)}
+html.mfd .move,html.mfd .big{font-family:var(--head);font-style:normal;font-stretch:125%}
 </style>
 <script>
 // Flags: phones and Macs draw flag emoji, Windows shows two letters instead ("FR"). There, load a flag-only font.
@@ -1025,10 +1096,10 @@ html.flagfont{--display:"Twemoji Country Flags","Saira Extra Condensed","Arial N
   <small class="credit">Flag images on Windows: Twemoji, CC-BY 4.0</small>
 </div></div>
 
-<script src="test/engine.js?v=20261204c"></script>
-<script src="test/sbc-solver.js?v=20261204c"></script>
-<script src="test/puzzle-core.js?v=20261204c"></script>
-<script src="test/app.js?v=20261204c"></script>
+<script src="test/engine.js?v=20261204d"></script>
+<script src="test/sbc-solver.js?v=20261204d"></script>
+<script src="test/puzzle-core.js?v=20261204d"></script>
+<script src="test/app.js?v=20261204d"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "116c56738b8f45f5ba27853fc4d14947"}'></script>
 </body>
 </html>

@@ -55,13 +55,28 @@ document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
   document.querySelectorAll("main section").forEach(s => s.classList.toggle("on", s.id === b.dataset.t));
   tabbarSync(b.dataset.t); scrollTo(0, 0); hit(b.dataset.t);
 });
+// ---------- embed: ?embed=sbc puts one tool on another site (an iframe): no header or tabs, that site's look (set in index.html) ----------
+const EMBED = document.documentElement.dataset.embed || "";
+if (EMBED) (function embed() {
+  const s = $(EMBED); if (!s) return;
+  document.querySelectorAll("main section").forEach(x => x.classList.toggle("on", x === s));
+  const f = document.createElement("p"); f.className = "mtcredit";
+  f.innerHTML = `<a href="https://bmahrrr.github.io/madfut-tools/" target="_blank" rel="noopener">${{ sbc: "SBC Solver" }[EMBED] || "Tool"} by <b>MadFut Tools</b></a>`;
+  document.querySelector("main").appendChild(f);
+  // tell the page around it how tall this is, so the frame can fit it with no scroll bar
+  let last = 0; const tell = () => { const h = Math.ceil(document.documentElement.getBoundingClientRect().height); if (h !== last && parent !== window) { last = h; parent.postMessage({ type: "mt-height", tool: EMBED, height: h }, "*"); } };
+  try { new ResizeObserver(tell).observe(document.documentElement); } catch (e) { setInterval(tell, 500); }
+  addEventListener("load", tell);
+  // the site around it can switch light / dark: postMessage({type: "mt-theme", theme: "dark"})
+  addEventListener("message", e => { const d = e.data || {}; if (d.type === "mt-theme" && document.documentElement.classList.contains("mfd")) document.documentElement.dataset.mtheme = d.theme === "dark" ? "dark" : "light"; if (d.type === "mt-ping") tell(); });
+})();
 // visit counter: anonymous (a random id per browser and the tab that's open, nothing else); the owner's devices aren't counted
 const VID = (() => { try { let v = localStorage.getItem("vid"); if (!v) localStorage.setItem("vid", v = Math.random().toString(36).slice(2, 12) + Date.now().toString(36)); return v; } catch (e) { return Math.random().toString(36).slice(2, 14); } })();
 let HIT_TAB = (document.querySelector("#tabs button.on") || {}).dataset?.t || "teams";
 function hit(t, beat) {
   if (t) HIT_TAB = t;
   if (IS_OWNER) return;
-  try { fetch("https://madfut-puzzles.bmahrrr1.workers.dev/hit", { method: "POST", keepalive: true, body: JSON.stringify({ v: VID, p: HIT_TAB, s: (window.APPDIR || "").replace("/", "") || "live", b: beat ? 1 : 0 }) }).catch(() => {}); } catch (e) {}
+  try { fetch("https://madfut-puzzles.bmahrrr1.workers.dev/hit", { method: "POST", keepalive: true, body: JSON.stringify({ v: VID, p: (typeof EMBED !== "undefined" && EMBED) ? "embed-" + EMBED : HIT_TAB, s: (window.APPDIR || "").replace("/", "") || "live", b: beat ? 1 : 0 }) }).catch(() => {}); } catch (e) {}
 }
 hit(); setInterval(() => { if (document.visibilityState === "visible") hit(null, 1); }, 60e3);
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") hit(null, 1); });
@@ -87,19 +102,20 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261204c";
+const APP_V = "20261204d";
+const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
   if (htmlV !== APP_V) {
     let tried = null; try { tried = sessionStorage.getItem("triedHtml"); } catch (e) {}
-    if (tried !== APP_V) { try { sessionStorage.setItem("triedHtml", APP_V); } catch (e) {} location.replace(location.pathname + "?v=" + APP_V + "&t=" + Date.now()); return true; }
+    if (tried !== APP_V) { try { sessionStorage.setItem("triedHtml", APP_V); } catch (e) {} location.replace(keepQ(APP_V)); return true; }
   }
   try {
     const r = await fetch(APPDIR + "version.json?t=" + Date.now(), { cache: "no-store" }); const v = (await r.json()).v;
     if (v && v !== APP_V) {
       let tried = null; try { tried = sessionStorage.getItem("triedV"); } catch (e) {}
-      if (tried !== v) { try { sessionStorage.setItem("triedV", v); } catch (e) {} location.replace(location.pathname + "?v=" + v); return true; }
+      if (tried !== v) { try { sessionStorage.setItem("triedV", v); } catch (e) {} location.replace(keepQ(v)); return true; }
     }
   } catch (e) {}
   return false;
@@ -110,6 +126,7 @@ if ("serviceWorker" in navigator && !APPDIR) addEventListener("load", () => navi
 let INSTALL_EV = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); INSTALL_EV = e; const b = $("installTip"); if (b) b.remove(); installTip(); });
 function installTip() {
+  if (EMBED) return;
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   let off = false; try { off = localStorage.getItem("installTipOff") === "1"; } catch (e) {}
   if (standalone || off || !matchMedia("(max-width: 900px)").matches || $("installTip")) return;
@@ -123,6 +140,7 @@ function installTip() {
 }
 // first visit: a short welcome sheet pointing to the three main places (open it again any time from More)
 function welcome(force) {
+  if (EMBED) return;
   let seen = false; try { seen = localStorage.getItem("welcomeSeen") === "1"; } catch (e) {}
   if ((seen && !force) || $("welcome")) return;
   const o = document.createElement("div"); o.id = "welcome";
@@ -1457,7 +1475,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261204c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261204d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1483,7 +1501,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261204c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261204d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2452,7 +2470,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261204c");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261204d");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
