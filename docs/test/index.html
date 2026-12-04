@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MadFut Tools">
 <script>/* embed: ?embed=sbc shows one tool inside another site (an iframe). Options: theme=light|dark, accent=hex, bg=hex|none, style=mt (keeps this site's look) */
-(function(){try{var q=new URLSearchParams(location.search),e=(q.get("embed")||"").replace(/[^a-z]/g,"");if(["sbc"].indexOf(e)<0)return;var h=document.documentElement;h.classList.add("embed");h.setAttribute("data-embed",e);if(q.get("style")==="mt")return;h.classList.add("mfd");h.setAttribute("data-mtheme",q.get("theme")==="dark"?"dark":"light");var a=(q.get("accent")||"").replace(/[^0-9a-f]/gi,"");if(a.length===3||a.length===6)h.style.setProperty("--mfd-accent","#"+a);var b=(q.get("bg")||"");if(b==="none")h.style.setProperty("--mfd-bg","transparent");else if(/^[0-9a-f]{3}([0-9a-f]{3})?$/i.test(b))h.style.setProperty("--mfd-bg","#"+b);var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap";document.head.appendChild(l)}catch(x){}})();</script>
+(function(){try{var q=new URLSearchParams(location.search),e=(q.get("embed")||"").replace(/[^a-z]/g,"");if(["sbc"].indexOf(e)<0)return;var h=document.documentElement,own=false;try{own=!!(localStorage.getItem("ghToken")||localStorage.getItem("owner"))}catch(x){}if(!own){h.classList.add("embedno");return}h.classList.add("embed");h.setAttribute("data-embed",e);if(q.get("style")==="mt")return;h.classList.add("mfd");h.setAttribute("data-mtheme",q.get("theme")==="dark"?"dark":"light");var a=(q.get("accent")||"").replace(/[^0-9a-f]/gi,"");if(a.length===3||a.length===6)h.style.setProperty("--mfd-accent","#"+a);var b=(q.get("bg")||"");if(b==="none")h.style.setProperty("--mfd-bg","transparent");else if(/^[0-9a-f]{3}([0-9a-f]{3})?$/i.test(b))h.style.setProperty("--mfd-bg","#"+b);var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap";document.head.appendChild(l)}catch(x){}})();</script>
 <style>
 /* MadFut Tools: Fatal Night: ember-on-ink, skewed broadcast chips, outlined series numbers */
 :root{
@@ -825,6 +825,7 @@ html.flagfont{--display:"Twemoji Country Flags","Saira Extra Condensed","Arial N
 #gameBox .pzpts small .off{color:#ffd36b;font-weight:700}
 /* ---------- embed (?embed=sbc): one tool inside another site. html.mfd = madfutdata.com's look ---------- */
 html.embed header,html.embed .navwrap,html.embed #tabbar,html.embed #moreSheet,html.embed #welcome,html.embed #installTip,html.embed .owneronly{display:none!important}
+html.embedno body>*{display:none!important}html.embedno body::before{content:"Not available";display:block;padding:40px 16px;text-align:center;color:var(--muted)}
 html.embed body{min-height:0}
 html.embed main{padding:4px 2px 8px;max-width:none}
 .mtcredit{margin:10px 2px 0;font-size:12px;text-align:right}.mtcredit a{color:var(--muted);text-decoration:none}.mtcredit a:hover{color:var(--text)}
