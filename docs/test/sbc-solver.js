@@ -34,7 +34,7 @@ function sbcCost(c, pr) {
   let base = { gold: 0, silver: 400, bronze: 400, special: q >= 84 ? 1600 : 800 }[r];
   // specials: TOTW always first, then the oldest promos (released longest ago: more of them about, cheaper)
   if (r === "special") base = /^totw/.test(sbcType(c)) ? 450 + sbcAge(c) / 5 : base + sbcAge(c);
-  if (SBC_AUTO.has(c.color)) base = 2000;
+  if (SBC_AUTO.has(c.color)) base = 2000 + sbcAge(c);     // Icons and Heroes too: base Icons before a brand-new Icon promo
   return base + q * 10 + steep;
 }
 
