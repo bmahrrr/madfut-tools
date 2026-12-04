@@ -270,11 +270,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5081,
+    "ctrl_win": 0.5007,
     "control": 93.4,
     "attack": 93.62,
     "defence": 92.75,
-    "net": 0.1059,
+    "net": 0.1009,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -299,7 +299,7 @@
      89
     ],
     "p_att": 0.7649,
-    "p_def": 0.3184,
+    "p_def": 0.3073,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -309,8 +309,8 @@
     "att_total": 236.81,
     "def_total": 233.75,
     "round_robin": {
-     "wins": 31.0,
-     "margin": 3.5216
+     "wins": 32.0,
+     "margin": 3.3947
     }
    }
   },
@@ -363,28 +363,6 @@
      "slot": "CB"
     },
     {
-     "id": "id84025036",
-     "name": "Chiellini",
-     "rating": 90,
-     "color": "thunderstruck_icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      66,
-      64,
-      92
-     ],
-     "chem": 3,
-     "eff": [
-      68,
-      66,
-      94
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "ltm_comuzzo91",
      "name": "Comuzzo",
      "rating": 91,
@@ -403,6 +381,28 @@
       69,
       79,
       92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84025036",
+     "name": "Chiellini",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      66,
+      64,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      66,
+      94
      ],
      "slot": "CB"
     },
@@ -517,28 +517,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id67371395",
-     "name": "Claudia Pina",
-     "rating": 91,
-     "color": "thunderstruck",
-     "position": "LW",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 241,
-     "card": [
-      90,
-      87,
-      52
-     ],
-     "chem": 3,
-     "eff": [
-      94,
-      90,
-      54
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id50573494",
      "name": "Pajor",
      "rating": 90,
@@ -559,15 +537,37 @@
       33
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id67371395",
+     "name": "Claudia Pina",
+     "rating": 91,
+     "color": "thunderstruck",
+     "position": "LW",
+     "nationId": 45,
+     "leagueId": 2222,
+     "clubId": 241,
+     "card": [
+      90,
+      87,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      90,
+      54
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5081,
+    "ctrl_win": 0.5007,
     "control": 93.4,
     "attack": 93.62,
     "defence": 92.5,
-    "net": 0.0988,
+    "net": 0.095,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -592,7 +592,7 @@
      89
     ],
     "p_att": 0.7649,
-    "p_def": 0.3028,
+    "p_def": 0.2943,
     "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -604,7 +604,7 @@
    }
   },
   {
-   "formation": "3-1-4-2",
+   "formation": "3-4-1-2",
    "chem": 33,
    "players": [
     {
@@ -630,28 +630,6 @@
      "slot": "GK"
     },
     {
-     "id": "id166906",
-     "name": "Baresi",
-     "rating": 91,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      66,
-      75,
-      91
-     ],
-     "chem": 3,
-     "eff": [
-      68,
-      77,
-      93
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id84025036",
      "name": "Chiellini",
      "rating": 90,
@@ -674,48 +652,48 @@
      "slot": "CB"
     },
     {
-     "id": "id84154969",
-     "name": "Álvaro Carreras",
-     "rating": 88,
-     "color": "thunderstruck",
-     "position": "LB",
-     "nationId": 45,
-     "leagueId": 53,
-     "clubId": 243,
+     "id": "id166906",
+     "name": "Baresi",
+     "rating": 91,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      84,
-      84,
-      87
+      66,
+      75,
+      91
      ],
      "chem": 3,
      "eff": [
-      86,
-      86,
-      89
+      68,
+      77,
+      93
      ],
      "slot": "CB"
     },
     {
-     "id": "id50560350",
-     "name": "de Jong",
+     "id": "id190044",
+     "name": "Moore",
      "rating": 90,
-     "color": "thunderstruck",
-     "position": "CM",
-     "nationId": 34,
-     "leagueId": 53,
-     "clubId": 241,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      86,
-      90,
-      84
+      73,
+      79,
+      89
      ],
      "chem": 3,
      "eff": [
-      90,
-      93,
-      86
+      75,
+      81,
+      91
      ],
-     "slot": "CDM"
+     "slot": "CB"
     },
     {
      "id": "id029",
@@ -762,24 +740,24 @@
      "slot": "CM"
     },
     {
-     "id": "draft_Vanaken_91",
-     "name": "Vanaken",
+     "id": "id10535",
+     "name": "Xavi",
      "rating": 91,
-     "color": "draft_league",
-     "position": "CAM",
-     "nationId": 7,
-     "leagueId": 4,
-     "clubId": 231,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
+      87,
       91,
-      92,
-      73
+      68
      ],
      "chem": 3,
      "eff": [
+      89,
       93,
-      94,
-      75
+      70
      ],
      "slot": "CM"
     },
@@ -806,57 +784,79 @@
      "slot": "RM"
     },
     {
-     "id": "id67371395",
-     "name": "Claudia Pina",
+     "id": "draft_Vanaken_91",
+     "name": "Vanaken",
      "rating": 91,
-     "color": "thunderstruck",
-     "position": "LW",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 241,
+     "color": "draft_league",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 231,
      "card": [
-      90,
-      87,
-      52
+      91,
+      92,
+      73
      ],
      "chem": 3,
      "eff": [
+      93,
       94,
-      90,
-      54
+      75
      ],
-     "slot": "ST"
+     "slot": "CAM"
     },
     {
-     "id": "id50573494",
-     "name": "Pajor",
-     "rating": 90,
-     "color": "totw_gold",
+     "id": "id67310990",
+     "name": "Kane",
+     "rating": 91,
+     "color": "thunderstruck",
      "position": "ST",
-     "nationId": 37,
-     "leagueId": 2222,
-     "clubId": 241,
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
      "card": [
-      91,
-      76,
-      31
+      93,
+      86,
+      58
      ],
      "chem": 3,
      "eff": [
       95,
-      79,
-      33
+      88,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id047",
+     "name": "Šuker",
+     "rating": 91,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 10,
+     "leagueId": 53,
+     "clubId": 481,
+     "card": [
+      92,
+      89,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      91,
+      52
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5081,
+    "ctrl_win": 0.5007,
     "control": 93.4,
-    "attack": 93.66,
-    "defence": 91.4,
-    "net": 0.0825,
+    "attack": 93.61,
+    "defence": 93.25,
+    "net": 0.1136,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -872,30 +872,29 @@
      93,
      92,
      90,
-     90
+     89
     ],
     "defence_cards": [
      95,
      94,
      93,
-     89,
-     86
+     91
     ],
-    "p_att": 0.7751,
-    "p_def": 0.2547,
+    "p_att": 0.7799,
+    "p_def": 0.3172,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 262.8,
-    "att_total": 235.42,
-    "def_total": 240.8
+    "ctrl_total": 259.4,
+    "att_total": 247.32,
+    "def_total": 230.25
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-03 20:12 UTC",
+ "built": "2026-12-04 00:52 UTC",
  "week": "2026-11-30",
  "changed": "2026-11-29 11:32 UTC"
 }
