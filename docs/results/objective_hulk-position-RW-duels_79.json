@@ -3,7 +3,7 @@
  "obj_ids": [
   "id225201"
  ],
- "strength": 101.4,
+ "strength": 101.0,
  "group_cards": 6,
  "reddit": [
   {
@@ -12,31 +12,54 @@
   }
  ],
  "team": {
-  "formation": "3-4-3",
-  "chem": 27,
+  "formation": "4-1-4-1",
+  "chem": 28,
   "players": [
    {
     "slot": "GK",
-    "id": "id227186",
-    "name": "Batalla",
-    "rating": 79,
+    "id": "id224041",
+    "name": "Schwäbe",
+    "rating": 78,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 52,
-    "leagueId": 53,
-    "clubId": 480,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 31,
     "card": [
-     36,
-     34,
-     80
+     39,
+     40,
+     79
     ],
     "chem": 3,
     "eff": [
-     39,
-     37,
-     83
+     41,
+     42,
+     81
     ],
-    "tiebreak": 156
+    "tiebreak": 164
+   },
+   {
+    "slot": "LB",
+    "id": "id265072",
+    "name": "Müller",
+    "rating": 77,
+    "color": "rare_gold",
+    "position": "LB",
+    "nationId": 21,
+    "leagueId": 2221,
+    "clubId": 111140,
+    "card": [
+     74,
+     77,
+     76
+    ],
+    "chem": 3,
+    "eff": [
+     76,
+     79,
+     78
+    ],
+    "tiebreak": 233
    },
    {
     "slot": "CB",
@@ -53,82 +76,108 @@
      77,
      79
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     75,
-     79,
-     81
+     74,
+     78,
+     80
     ],
-    "tiebreak": 235
+    "tiebreak": 232
    },
    {
     "slot": "CB",
-    "id": "id236532",
-    "name": "Koch",
-    "rating": 79,
+    "id": "id212242",
+    "name": "Andrich",
+    "rating": 78,
     "color": "rare_gold",
     "position": "CB",
     "nationId": 21,
     "leagueId": 19,
-    "clubId": 1824,
+    "clubId": 32,
     "card": [
-     59,
-     63,
-     79
-    ],
-    "chem": 2,
-    "eff": [
-     60,
-     64,
-     80
-    ],
-    "tiebreak": 204
-   },
-   {
-    "slot": "CB",
-    "id": "id237221",
-    "name": "Foyth",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 52,
-    "leagueId": 53,
-    "clubId": 483,
-    "card": [
-     63,
+     70,
      71,
-     79
+     78
     ],
     "chem": 3,
     "eff": [
-     66,
-     74,
+     72,
+     73,
+     80
+    ],
+    "tiebreak": 225
+   },
+   {
+    "slot": "RB",
+    "id": "evo_Chandler_77",
+    "name": "Chandler",
+    "rating": 77,
+    "color": "evo",
+    "position": "RB",
+    "nationId": 95,
+    "leagueId": 19,
+    "clubId": 1824,
+    "card": [
+     77,
+     79,
+     80
+    ],
+    "chem": 3,
+    "eff": [
+     79,
+     81,
      82
     ],
-    "tiebreak": 219
+    "tiebreak": 242,
+    "evos": [
+     "Bronze Master-Shooter"
+    ]
+   },
+   {
+    "slot": "CDM",
+    "id": "id205157",
+    "name": "Ruiz de Galarreta",
+    "rating": 79,
+    "color": "rare_gold",
+    "position": "CDM",
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 448,
+    "card": [
+     74,
+     79,
+     75
+    ],
+    "chem": 3,
+    "eff": [
+     76,
+     81,
+     77
+    ],
+    "tiebreak": 234
    },
    {
     "slot": "LM",
-    "id": "id220651",
-    "name": "Angeliño",
-    "rating": 78,
+    "id": "id265860",
+    "name": "Dufour",
+    "rating": 79,
     "color": "rare_gold",
-    "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 242,
+    "position": "RW",
+    "nationId": 18,
+    "leagueId": 2221,
+    "clubId": 111140,
     "card": [
-     76,
-     79,
-     77
+     78,
+     78,
+     51
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
      78,
-     81,
-     79
+     78,
+     51
     ],
-    "tiebreak": 238
+    "tiebreak": 207
    },
    {
     "slot": "CM",
@@ -155,101 +204,29 @@
    },
    {
     "slot": "CM",
-    "id": "id241811",
-    "name": "Sergio Gómez",
-    "rating": 78,
+    "id": "id240709",
+    "name": "Baku",
+    "rating": 79,
     "color": "rare_gold",
-    "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 457,
+    "position": "RB",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 112172,
     "card": [
      77,
-     79,
-     76
+     76,
+     78
     ],
     "chem": 3,
     "eff": [
      79,
-     81,
-     78
+     78,
+     80
     ],
-    "tiebreak": 238
+    "tiebreak": 237
    },
    {
     "slot": "RM",
-    "id": "evo_Chandler_77",
-    "name": "Chandler",
-    "rating": 77,
-    "color": "evo",
-    "position": "RB",
-    "nationId": 95,
-    "leagueId": 19,
-    "clubId": 1824,
-    "card": [
-     77,
-     79,
-     80
-    ],
-    "chem": 3,
-    "eff": [
-     79,
-     81,
-     82
-    ],
-    "tiebreak": 242,
-    "evos": [
-     "Bronze Master-Shooter"
-    ]
-   },
-   {
-    "slot": "LW",
-    "id": "id265860",
-    "name": "Dufour",
-    "rating": 79,
-    "color": "rare_gold",
-    "position": "RW",
-    "nationId": 18,
-    "leagueId": 2221,
-    "clubId": 111140,
-    "card": [
-     78,
-     78,
-     51
-    ],
-    "chem": 1,
-    "eff": [
-     78,
-     78,
-     51
-    ],
-    "tiebreak": 207
-   },
-   {
-    "slot": "ST",
-    "id": "id236477",
-    "name": "Claude-Maurice",
-    "rating": 77,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 19,
-    "clubId": 100409,
-    "card": [
-     76,
-     76,
-     67
-    ],
-    "chem": 2,
-    "eff": [
-     77,
-     77,
-     68
-    ],
-    "tiebreak": 222
-   },
-   {
-    "slot": "RW",
     "id": "id225201",
     "name": "Berenguer",
     "rating": 79,
@@ -270,6 +247,29 @@
      68
     ],
     "tiebreak": 228
+   },
+   {
+    "slot": "ST",
+    "id": "id71178",
+    "name": "El Mala",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "LM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 31,
+    "card": [
+     80,
+     73,
+     45
+    ],
+    "chem": 3,
+    "eff": [
+     82,
+     75,
+     47
+    ],
+    "tiebreak": 204
    }
   ]
  },
@@ -305,18 +305,18 @@
  },
  "base_ids": [
   "id227186",
+  "id224196",
   "id237221",
   "id236804",
-  "id224196",
-  "id263370",
-  "id71178",
-  "id253157",
-  "id192318",
   "evo_Chandler_77",
-  "id50596345",
-  "id222041"
+  "id263370",
+  "id253157",
+  "id225659",
+  "id192318",
+  "id71178",
+  "id50596345"
  ],
- "built": "2026-11-29 07:11 UTC",
+ "built": "2026-12-04 00:03 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 07:11 UTC"
+ "changed": "2026-12-04 00:03 UTC"
 }

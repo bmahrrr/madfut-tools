@@ -1,11 +1,11 @@
 {
  "g": 3,
  "obj_ids": [
-  "id50598644",
   "id84137646",
+  "id50598644",
   "id222737"
  ],
- "strength": 99.8,
+ "strength": 100.6,
  "group_cards": 13,
  "reddit": [
   {
@@ -14,8 +14,8 @@
   }
  ],
  "team": {
-  "formation": "4-1-3-2",
-  "chem": 30,
+  "formation": "3-4-1-2",
+  "chem": 26,
   "players": [
    {
     "slot": "GK",
@@ -41,27 +41,50 @@
     "tiebreak": 164
    },
    {
-    "slot": "LB",
-    "id": "id227096",
-    "name": "Boattin",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "LB",
-    "nationId": 27,
-    "leagueId": 2221,
-    "clubId": 698,
+    "slot": "CB",
+    "id": "id50561316",
+    "name": "Mario Hermoso",
+    "rating": 83,
+    "color": "totw_gold",
+    "position": "CB",
+    "nationId": 45,
+    "leagueId": 31,
+    "clubId": 52,
     "card": [
-     80,
-     82,
-     81
+     69,
+     73,
+     83
     ],
     "chem": 3,
     "eff": [
-     84,
-     85,
-     83
+     71,
+     75,
+     85
     ],
-    "tiebreak": 249
+    "tiebreak": 231
+   },
+   {
+    "slot": "CB",
+    "id": "id67351699",
+    "name": "Balerdi",
+    "rating": 83,
+    "color": "totw_gold",
+    "position": "CB",
+    "nationId": 52,
+    "leagueId": 31,
+    "clubId": 52,
+    "card": [
+     68,
+     73,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     70,
+     75,
+     86
+    ],
+    "tiebreak": 231
    },
    {
     "slot": "CB",
@@ -85,75 +108,6 @@
      85
     ],
     "tiebreak": 247
-   },
-   {
-    "slot": "CB",
-    "id": "ltm_comuzzo83",
-    "name": "Comuzzo",
-    "rating": 83,
-    "color": "ltm",
-    "position": "CB",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 54,
-    "card": [
-     61,
-     68,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     63,
-     70,
-     86
-    ],
-    "tiebreak": 219
-   },
-   {
-    "slot": "RB",
-    "id": "id247257",
-    "name": "Ibañez",
-    "rating": 83,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 54,
-    "leagueId": 350,
-    "clubId": 112387,
-    "card": [
-     64,
-     63,
-     83
-    ],
-    "chem": 3,
-    "eff": [
-     67,
-     66,
-     86
-    ],
-    "tiebreak": 216
-   },
-   {
-    "slot": "CDM",
-    "id": "id266866",
-    "name": "Éderson",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 115845,
-    "card": [
-     77,
-     78,
-     80
-    ],
-    "chem": 3,
-    "eff": [
-     80,
-     81,
-     83
-    ],
-    "tiebreak": 241
    },
    {
     "slot": "LM",
@@ -180,52 +134,75 @@
    },
    {
     "slot": "CM",
-    "id": "id50598916",
-    "name": "DiBernardo",
+    "id": "id266866",
+    "name": "Éderson",
     "rating": 82,
-    "color": "totw_gold",
-    "position": "CDM",
-    "nationId": 95,
-    "leagueId": 2221,
-    "clubId": 116309,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 54,
+    "leagueId": 31,
+    "clubId": 115845,
     "card": [
-     83,
-     83,
-     70
+     77,
+     78,
+     80
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     85,
-     84,
-     70
+     80,
+     81,
+     83
     ],
-    "tiebreak": 236
+    "tiebreak": 241
    },
    {
-    "slot": "RM",
-    "id": "id50609517",
-    "name": "Kayode",
-    "rating": 83,
-    "color": "totw_gold",
-    "position": "RB",
-    "nationId": 27,
+    "slot": "CM",
+    "id": "id223334",
+    "name": "Joelinton",
+    "rating": 80,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 54,
     "leagueId": 13,
-    "clubId": 1925,
+    "clubId": 13,
     "card": [
-     72,
+     75,
      76,
      82
     ],
     "chem": 2,
     "eff": [
-     73,
      77,
-     83
+     78,
+     84
     ],
-    "tiebreak": 233
+    "tiebreak": 236
    },
    {
-    "slot": "ST",
+    "slot": "RM",
+    "id": "id272163",
+    "name": "Elena Julve",
+    "rating": 83,
+    "color": "rare_gold",
+    "position": "RW",
+    "nationId": 45,
+    "leagueId": 2222,
+    "clubId": 131125,
+    "card": [
+     83,
+     81,
+     64
+    ],
+    "chem": 1,
+    "eff": [
+     83,
+     81,
+     64
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CAM",
     "id": "id222737",
     "name": "Malcom",
     "rating": 82,
@@ -249,6 +226,29 @@
    },
    {
     "slot": "ST",
+    "id": "id192629",
+    "name": "Iago Aspas",
+    "rating": 81,
+    "color": "rare_gold",
+    "position": "RW",
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 450,
+    "card": [
+     82,
+     80,
+     41
+    ],
+    "chem": 1,
+    "eff": [
+     82,
+     80,
+     41
+    ],
+    "tiebreak": 203
+   },
+   {
+    "slot": "ST",
     "id": "id50598644",
     "name": "Cantore",
     "rating": 83,
@@ -262,13 +262,13 @@
      80,
      49
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
-     88,
-     83,
-     51
+     86,
+     81,
+     49
     ],
-    "tiebreak": 219
+    "tiebreak": 213
    }
   ]
  },
@@ -304,18 +304,18 @@
  },
  "base_ids": [
   "id50586951",
-  "id227096",
+  "id50590296",
   "ltm_comuzzo83",
   "id67351699",
-  "id80170",
-  "id50598916",
-  "id50590296",
-  "id50598644",
   "id67379904",
   "id262330",
-  "id67376538"
+  "id50598916",
+  "id50598644",
+  "id84151775",
+  "id67376538",
+  "id227073"
  ],
- "built": "2026-11-29 07:11 UTC",
+ "built": "2026-12-04 00:03 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 07:11 UTC"
+ "changed": "2026-12-04 00:03 UTC"
 }

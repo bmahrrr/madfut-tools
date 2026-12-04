@@ -2,13 +2,13 @@
  "g": 6,
  "obj_ids": [
   "id224987",
-  "id229237",
-  "id203574",
-  "id50608975",
   "id50590296",
+  "id203574",
+  "id229237",
+  "id50608975",
   "id50575350"
  ],
- "strength": 99.9,
+ "strength": 102.6,
  "group_cards": 6,
  "reddit": [
   {
@@ -18,7 +18,7 @@
  ],
  "team": {
   "formation": "4-1-3-2",
-  "chem": 32,
+  "chem": 30,
   "players": [
    {
     "slot": "GK",
@@ -58,36 +58,13 @@
      82,
      81
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
+     83,
      84,
-     85,
-     83
-    ],
-    "tiebreak": 249
-   },
-   {
-    "slot": "CB",
-    "id": "id203574",
-    "name": "Stones",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 14,
-    "leagueId": 31,
-    "clubId": 131682,
-    "card": [
-     67,
-     73,
      82
     ],
-    "chem": 3,
-    "eff": [
-     69,
-     75,
-     84
-    ],
-    "tiebreak": 228
+    "tiebreak": 246
    },
    {
     "slot": "CB",
@@ -111,6 +88,29 @@
      85
     ],
     "tiebreak": 224
+   },
+   {
+    "slot": "CB",
+    "id": "id203574",
+    "name": "Stones",
+    "rating": 82,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 14,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     67,
+     73,
+     82
+    ],
+    "chem": 3,
+    "eff": [
+     69,
+     75,
+     84
+    ],
+    "tiebreak": 228
    },
    {
     "slot": "RB",
@@ -137,26 +137,26 @@
    },
    {
     "slot": "CDM",
-    "id": "id245839",
-    "name": "Sugita",
-    "rating": 81,
-    "color": "rare_gold",
+    "id": "id50598916",
+    "name": "DiBernardo",
+    "rating": 82,
+    "color": "totw_gold",
     "position": "CDM",
-    "nationId": 163,
+    "nationId": 95,
     "leagueId": 2221,
-    "clubId": 116311,
+    "clubId": 116309,
     "card": [
-     81,
-     81,
-     75
-    ],
-    "chem": 2,
-    "eff": [
-     84,
      83,
-     76
+     83,
+     70
     ],
-    "tiebreak": 240
+    "chem": 3,
+    "eff": [
+     87,
+     86,
+     72
+    ],
+    "tiebreak": 242
    },
    {
     "slot": "LM",
@@ -183,72 +183,49 @@
    },
    {
     "slot": "CM",
-    "id": "id50598916",
-    "name": "DiBernardo",
-    "rating": 82,
-    "color": "totw_gold",
-    "position": "CDM",
+    "id": "id267336",
+    "name": "LaBonta",
+    "rating": 83,
+    "color": "rare_gold",
+    "position": "CM",
     "nationId": 95,
     "leagueId": 2221,
     "clubId": 116309,
     "card": [
-     83,
-     83,
-     70
+     81,
+     80,
+     69
     ],
     "chem": 3,
     "eff": [
-     87,
-     86,
-     72
+     85,
+     83,
+     71
     ],
-    "tiebreak": 242
+    "tiebreak": 236
    },
    {
     "slot": "RM",
-    "id": "id50598644",
-    "name": "Cantore",
+    "id": "id210514",
+    "name": "João Cancelo",
     "rating": 83,
-    "color": "totw_gold",
-    "position": "RW",
-    "nationId": 27,
-    "leagueId": 2221,
-    "clubId": 116304,
+    "color": "rare_gold",
+    "position": "LB",
+    "nationId": 38,
+    "leagueId": 53,
+    "clubId": 241,
     "card": [
-     84,
      80,
-     49
-    ],
-    "chem": 3,
-    "eff": [
-     88,
      83,
-     51
+     81
     ],
-    "tiebreak": 219
-   },
-   {
-    "slot": "ST",
-    "id": "id67379904",
-    "name": "Shaw",
-    "rating": 82,
-    "color": "totw_gold",
-    "position": "LM",
-    "nationId": 95,
-    "leagueId": 2221,
-    "clubId": 116310,
-    "card": [
-     82,
-     82,
-     49
-    ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     86,
-     85,
-     51
+     81,
+     84,
+     82
     ],
-    "tiebreak": 219
+    "tiebreak": 247
    },
    {
     "slot": "ST",
@@ -272,6 +249,29 @@
      49
     ],
     "tiebreak": 212
+   },
+   {
+    "slot": "ST",
+    "id": "id261855",
+    "name": "Kika Nazareth",
+    "rating": 83,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 38,
+    "leagueId": 2222,
+    "clubId": 241,
+    "card": [
+     83,
+     82,
+     63
+    ],
+    "chem": 2,
+    "eff": [
+     84,
+     83,
+     64
+    ],
+    "tiebreak": 231
    }
   ]
  },
@@ -307,18 +307,18 @@
  },
  "base_ids": [
   "id50586951",
-  "id227096",
+  "id50590296",
   "ltm_comuzzo83",
   "id67351699",
-  "id80170",
-  "id50598916",
-  "id50590296",
-  "id50598644",
   "id67379904",
   "id262330",
-  "id67376538"
+  "id50598916",
+  "id50598644",
+  "id84151775",
+  "id67376538",
+  "id227073"
  ],
- "built": "2026-11-29 07:11 UTC",
+ "built": "2026-12-04 00:03 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-12-04 00:03 UTC"
 }

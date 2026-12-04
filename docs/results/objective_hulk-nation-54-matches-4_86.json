@@ -1,63 +1,45 @@
 {
  "g": 4,
  "obj_ids": [
-  "id179944",
+  "id273136",
   "id67375554",
-  "id67335759",
-  "id189362"
+  "id179944",
+  "id184943"
  ],
- "strength": 99.9,
- "group_cards": 501,
- "reddit": [],
+ "strength": 99.7,
+ "group_cards": 503,
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
   "formation": "3-4-2-1",
-  "chem": 31,
+  "chem": 30,
   "players": [
    {
     "slot": "GK",
-    "id": "id50586451",
-    "name": "Lammens",
-    "rating": 86,
-    "color": "ucl_rttk",
-    "position": "GK",
-    "nationId": 7,
-    "leagueId": 13,
-    "clubId": 11,
-    "card": [
-     40,
-     37,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     42,
-     39,
-     90
-    ],
-    "tiebreak": 171
-   },
-   {
-    "slot": "CB",
-    "id": "id67375554",
-    "name": "Lúcio",
+    "id": "id273136",
+    "name": "Lorena",
     "rating": 85,
-    "color": "debut_icon",
-    "position": "CB",
+    "color": "rare_gold",
+    "position": "GK",
     "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "leagueId": 2221,
+    "clubId": 116309,
     "card": [
-     71,
-     71,
-     84
+     37,
+     41,
+     85
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
-     73,
-     73,
-     86
+     37,
+     41,
+     85
     ],
-    "tiebreak": 232
+    "tiebreak": 163
    },
    {
     "slot": "CB",
@@ -106,6 +88,29 @@
     "tiebreak": 250
    },
    {
+    "slot": "CB",
+    "id": "id67375554",
+    "name": "Lúcio",
+    "rating": 85,
+    "color": "debut_icon",
+    "position": "CB",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     71,
+     71,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     73,
+     73,
+     86
+    ],
+    "tiebreak": 232
+   },
+   {
     "slot": "LM",
     "id": "id50593753",
     "name": "Duranville",
@@ -130,102 +135,6 @@
    },
    {
     "slot": "CM",
-    "id": "id84105763",
-    "name": "Tolisso",
-    "rating": 86,
-    "color": "halloween",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 66,
-    "card": [
-     86,
-     85,
-     82
-    ],
-    "chem": 3,
-    "eff": [
-     89,
-     88,
-     85
-    ],
-    "tiebreak": 259
-   },
-   {
-    "slot": "CM",
-    "id": "id67335759",
-    "name": "Formiga",
-    "rating": 85,
-    "color": "debut_icon",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     79,
-     82,
-     83
-    ],
-    "chem": 3,
-    "eff": [
-     81,
-     84,
-     85
-    ],
-    "tiebreak": 250
-   },
-   {
-    "slot": "RM",
-    "id": "evo_Mollet_85",
-    "name": "Mollet",
-    "rating": 85,
-    "color": "evo",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 189,
-    "clubId": 1862,
-    "card": [
-     87,
-     88,
-     69
-    ],
-    "chem": 2,
-    "eff": [
-     88,
-     89,
-     70
-    ],
-    "tiebreak": 247,
-    "evos": [
-     "Swiss Super League Silver",
-     "Midfielder Attack Upgrade"
-    ]
-   },
-   {
-    "slot": "CAM",
-    "id": "id50402434",
-    "name": "King",
-    "rating": 85,
-    "color": "future_stars",
-    "position": "CAM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 144,
-    "card": [
-     86,
-     87,
-     69
-    ],
-    "chem": 3,
-    "eff": [
-     88,
-     91,
-     72
-    ],
-    "tiebreak": 248
-   },
-   {
-    "slot": "CAM",
     "id": "id50592947",
     "name": "Scott",
     "rating": 86,
@@ -248,27 +157,119 @@
     "tiebreak": 260
    },
    {
-    "slot": "ST",
-    "id": "id189362",
-    "name": "Hulk",
-    "rating": 85,
-    "color": "hall_of_fut",
-    "position": "RW",
+    "slot": "CM",
+    "id": "id184943",
+    "name": "Ramires",
+    "rating": 86,
+    "color": "hero",
+    "position": "CDM",
     "nationId": 54,
-    "leagueId": 308,
-    "clubId": 132794,
+    "leagueId": 13,
+    "clubId": 114605,
     "card": [
-     85,
+     81,
      82,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     84,
+     86
+    ],
+    "tiebreak": 253
+   },
+   {
+    "slot": "RM",
+    "id": "id50566260",
+    "name": "Ikoné",
+    "rating": 86,
+    "color": "thunderstruck",
+    "position": "RM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 111817,
+    "card": [
+     86,
+     86,
      51
     ],
     "chem": 3,
     "eff": [
-     87,
-     84,
-     53
+     89,
+     89,
+     54
     ],
-    "tiebreak": 224
+    "tiebreak": 229
+   },
+   {
+    "slot": "CAM",
+    "id": "id50552345",
+    "name": "Maddison",
+    "rating": 86,
+    "color": "totw_gold",
+    "position": "CAM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 18,
+    "card": [
+     86,
+     88,
+     60
+    ],
+    "chem": 3,
+    "eff": [
+     88,
+     92,
+     63
+    ],
+    "tiebreak": 240
+   },
+   {
+    "slot": "CAM",
+    "id": "id84105763",
+    "name": "Tolisso",
+    "rating": 86,
+    "color": "halloween",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 66,
+    "card": [
+     86,
+     85,
+     82
+    ],
+    "chem": 3,
+    "eff": [
+     89,
+     88,
+     85
+    ],
+    "tiebreak": 259
+   },
+   {
+    "slot": "ST",
+    "id": "id134468898",
+    "name": "Sinayoko",
+    "rating": 86,
+    "color": "ligue1_potm",
+    "position": "ST",
+    "nationId": 126,
+    "leagueId": 16,
+    "clubId": 111817,
+    "card": [
+     87,
+     82,
+     57
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     85,
+     60
+    ],
+    "tiebreak": 232
    }
   ]
  },
@@ -305,18 +306,18 @@
  },
  "base_ids": [
   "id50586451",
-  "id50752",
-  "id50559326",
   "id50509061",
+  "id83891547",
+  "id50752",
   "id134468898",
-  "id50592947",
-  "id50596510",
-  "id50566260",
   "id50402434",
   "id84105763",
-  "id50487969"
+  "id50566260",
+  "id50552345",
+  "id50592947",
+  "id50510157"
  ],
- "built": "2026-11-29 01:04 UTC",
+ "built": "2026-12-04 00:03 UTC",
  "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "changed": "2026-12-04 00:03 UTC"
 }
