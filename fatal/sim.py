@@ -920,6 +920,9 @@ def _slot_rows(sq, series):
             for i, x in enumerate(sq)]
 
 
+CTRL_WINDOW = 0.5
+
+
 def best_of(series, cards, teams, log=print):
     """The better of several searches' teams (each a published team dict: formation, players). Same order as the builder:
     control cards on full chem, then the highest control (owner: control first, strictly); among teams level there the
@@ -951,8 +954,13 @@ def best_of(series, cards, teams, log=print):
             rows.append((e2, t2, _side(sq, sl, series)))
     full = [r for r in rows if r[0]["ctrl_not_full"] == 0] or rows
     unb = [r for r in full if r[0].get("def_unbeatable")] or full
+    # never a team that loses to a team it must beat (Reddit or reported teams), when one doesn't
+    unb = [r for r in unb if r[0].get("vs_reddit") is None or r[0]["vs_reddit"] >= -0.0005] or unb
     cmax = max(round(r[0]["control"], 2) for r in unb)
-    fin = [r for r in unb if round(r[0]["control"], 2) == cmax]
+    # owner (Dec 2026): average control alone misleads, the game plays card against card. In 68 a 72.4 team lost to
+    # 72.2 teams by 15-20% (its 65 GK) and 73/73/73/72/69 beat 73/73/72/72/72 (76 too). Every team within 0.5 of
+    # the best average control plays the head-to-head final; most wins decides
+    fin = [r for r in unb if round(r[0]["control"], 2) >= cmax - CTRL_WINDOW]
     if all(r[0].get("attack_short", 0) > 0 for r in fin):
         ok = [r for r in unb if not r[0].get("attack_short", 0)]
         if ok: fin.append(max(ok, key=lambda r: (round(r[0]["control"], 2), r[0]["attack"])))

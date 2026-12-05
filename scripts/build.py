@@ -416,7 +416,9 @@ def main():
                         save(f"sim_{key}.json", full); return
             except FileNotFoundError:
                 full = None
-        refs = [resolve_team(t, by_id, allc) for t in s.get("opponents", [])]
+        # opponents: Reddit teams (shown on the site, credited); beat: other teams to beat (e.g. one the owner lost to in
+        # game), not shown. The builder treats both the same: the published team must not lose to either head to head
+        refs = [resolve_team(t, by_id, allc) for t in s.get("opponents", []) + s.get("beat", [])]
         n_reddit = len(refs)
         if variant and variant.get("include"):     # All Evos: the main team is a starting point, so it is never weaker
             try:
@@ -440,7 +442,9 @@ def main():
             raws = [json.load(open(f))["teams"] for f in sorted(_g.glob(os.path.join(RES, f"sim_{key}.*.raw")))]
             raws = [r for r in raws if r]
             if not raws: print("no searches finished for", key); return
-            pick = best_of(s, owned, [r[0] for r in raws])
+            from fatal.sim import set_reddit
+            set_reddit(refs[:n_reddit], s)     # the pick (and the safety net below) also never loses to them
+            pick = best_of(s, owned, [tm for r in raws for tm in r])     # every team each search kept, not just its first
             seen = {(pick["formation"], tuple(p["id"] for p in pick["players"]))}; teams = [pick]
             for r in raws:
                 for tm in r:
