@@ -1,0 +1,921 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "81",
+  "cap": 81,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 2,
+    "att": 2,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "club",
+    "id": 73,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id67371523",
+     "name": "Atubolu",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      33,
+      24,
+      83
+     ],
+     "chem": 2,
+     "eff": [
+      34,
+      25,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id236804",
+     "name": "Medina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      64,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241464",
+     "name": "Pau Torres",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      62,
+      71,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id247802",
+     "name": "González",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 60,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      59,
+      62,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      64,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Acuña_81",
+     "name": "Acuña",
+     "rating": 81,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      83
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Lucas Vázquez_80",
+     "name": "Lucas Vázquez",
+     "rating": 80,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      82,
+      83,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      85,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50589048",
+     "name": "Ayari",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      81,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      83,
+      77
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50572311",
+     "name": "Merentiel",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 60,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      82,
+      73,
+      46
+     ],
+     "chem": 2,
+     "eff": [
+      83,
+      74,
+      47
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67368061",
+     "name": "Jackson",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 136,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      82,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      77,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5613,
+    "control": 84.4,
+    "attack": 83.89,
+    "defence": 80.5,
+    "net": 0.1745,
+    "vs_reddit": null,
+    "control_cards": [
+     85,
+     85,
+     85,
+     84,
+     83
+    ],
+    "attack_cards": [
+     86,
+     84,
+     83,
+     83,
+     82,
+     82
+    ],
+    "defence_cards": [
+     84,
+     84,
+     81,
+     73
+    ],
+    "p_att": 0.7571,
+    "p_def": 0.2555,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 243.2,
+    "att_total": 223.15,
+    "def_total": 196.0,
+    "swaps_checked": 47414,
+    "round_robin": {
+     "wins": 25.5,
+     "margin": 4.8518
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id67371523",
+     "name": "Atubolu",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      33,
+      24,
+      83
+     ],
+     "chem": 2,
+     "eff": [
+      34,
+      25,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id241464",
+     "name": "Pau Torres",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      62,
+      71,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id236804",
+     "name": "Medina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      64,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id247802",
+     "name": "González",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 60,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      59,
+      62,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      64,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Acuña_81",
+     "name": "Acuña",
+     "rating": 81,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      83
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Lucas Vázquez_80",
+     "name": "Lucas Vázquez",
+     "rating": 80,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      82,
+      83,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      85,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50589048",
+     "name": "Ayari",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      81,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      83,
+      77
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67368061",
+     "name": "Jackson",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 136,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      82,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      77,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50572311",
+     "name": "Merentiel",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 60,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      82,
+      73,
+      46
+     ],
+     "chem": 2,
+     "eff": [
+      83,
+      74,
+      47
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.56,
+    "control": 84.4,
+    "attack": 83.89,
+    "defence": 80.5,
+    "net": 0.1656,
+    "vs_reddit": null,
+    "control_cards": [
+     85,
+     85,
+     85,
+     84,
+     83
+    ],
+    "attack_cards": [
+     86,
+     84,
+     83,
+     83,
+     82,
+     82
+    ],
+    "defence_cards": [
+     84,
+     84,
+     81,
+     73
+    ],
+    "p_att": 0.7427,
+    "p_def": 0.2552,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 243.2,
+    "att_total": 223.15,
+    "def_total": 196.0,
+    "swaps_checked": 47414,
+    "round_robin": {
+     "wins": 25.5,
+     "margin": 5.3745
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id67371523",
+     "name": "Atubolu",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      33,
+      24,
+      83
+     ],
+     "chem": 2,
+     "eff": [
+      34,
+      25,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id241464",
+     "name": "Pau Torres",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      62,
+      71,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id236804",
+     "name": "Medina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      64,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192366",
+     "name": "Otamendi",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      60,
+      63,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Acuña_81",
+     "name": "Acuña",
+     "rating": 81,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      83
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Lucas Vázquez_80",
+     "name": "Lucas Vázquez",
+     "rating": 80,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      82,
+      83,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      85,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50589048",
+     "name": "Ayari",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      81,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      83,
+      77
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67368061",
+     "name": "Jackson",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 136,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      82,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      77,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50572311",
+     "name": "Merentiel",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 60,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      82,
+      73,
+      46
+     ],
+     "chem": 1,
+     "eff": [
+      82,
+      73,
+      46
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.56,
+    "control": 84.4,
+    "attack": 83.58,
+    "defence": 82.5,
+    "net": 0.1474,
+    "vs_reddit": null,
+    "control_cards": [
+     85,
+     85,
+     85,
+     84,
+     83
+    ],
+    "attack_cards": [
+     86,
+     84,
+     83,
+     82,
+     82,
+     82
+    ],
+    "defence_cards": [
+     84,
+     84,
+     81,
+     81
+    ],
+    "p_att": 0.7072,
+    "p_def": 0.2643,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 243.2,
+    "att_total": 222.22,
+    "def_total": 198.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-05 20:10 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 20:10 UTC"
+}
