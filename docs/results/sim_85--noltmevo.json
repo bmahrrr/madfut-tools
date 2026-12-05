@@ -1,0 +1,956 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "85",
+  "cap": 85,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 243,
+    "att": 2,
+    "ctl": 2,
+    "def": 0
+   },
+   {
+    "on": "club",
+    "id": 10,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238212",
+     "name": "Campbell",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      38,
+      39,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50583165",
+     "name": "Gvardiol",
+     "rating": 85,
+     "color": "partners",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      74,
+      75,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241159",
+     "name": "Guéhi",
+     "rating": 85,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      63,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      75,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67229397",
+     "name": "Pepe",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      59,
+      61,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      63,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      58
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      70
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117704821",
+     "name": "Güler",
+     "rating": 85,
+     "color": "star_performer",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      85,
+      86,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      61
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50402434",
+     "name": "King",
+     "rating": 85,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      86,
+      87,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      89,
+      71
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50416920",
+     "name": "Schröder",
+     "rating": 82,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 46,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      84,
+      74,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      78,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50572365",
+     "name": "Beerensteyn",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      85,
+      78,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      57
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4813,
+    "control": 88.6,
+    "attack": 88.19,
+    "defence": 86.75,
+    "net": 0.1682,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     88
+    ],
+    "attack_cards": [
+     89,
+     89,
+     88,
+     88,
+     88,
+     86
+    ],
+    "defence_cards": [
+     88,
+     88,
+     87,
+     84
+    ],
+    "p_att": 0.8273,
+    "p_def": 0.2946,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 235.4,
+    "att_total": 222.67,
+    "def_total": 212.75,
+    "round_robin": {
+     "wins": 26.5,
+     "margin": 3.0137
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238212",
+     "name": "Campbell",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      38,
+      39,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id241159",
+     "name": "Guéhi",
+     "rating": 85,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      63,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      75,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67229397",
+     "name": "Pepe",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      59,
+      61,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      63,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id251517",
+     "name": "Gvardiol",
+     "rating": 85,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      74,
+      75,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      70
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      58
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117704821",
+     "name": "Güler",
+     "rating": 85,
+     "color": "star_performer",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      85,
+      86,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      61
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50402434",
+     "name": "King",
+     "rating": 85,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      86,
+      87,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      89,
+      71
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50572365",
+     "name": "Beerensteyn",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      85,
+      78,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      57
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50416920",
+     "name": "Schröder",
+     "rating": 82,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 46,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      84,
+      74,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      78,
+      38
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4813,
+    "control": 88.6,
+    "attack": 88.19,
+    "defence": 86.75,
+    "net": 0.1682,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     88
+    ],
+    "attack_cards": [
+     89,
+     89,
+     88,
+     88,
+     88,
+     86
+    ],
+    "defence_cards": [
+     88,
+     88,
+     87,
+     84
+    ],
+    "p_att": 0.8273,
+    "p_def": 0.2946,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 235.4,
+    "att_total": 222.67,
+    "def_total": 212.75
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238212",
+     "name": "Campbell",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      38,
+      39,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50604626",
+     "name": "Hato",
+     "rating": 85,
+     "color": "future_stars",
+     "position": "LB",
+     "nationId": 34,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      72,
+      77,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      79,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67229397",
+     "name": "Pepe",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      59,
+      61,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      63,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50583165",
+     "name": "Gvardiol",
+     "rating": 85,
+     "color": "partners",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      74,
+      75,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      79,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      70
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      58
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117704821",
+     "name": "Güler",
+     "rating": 85,
+     "color": "star_performer",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      85,
+      86,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      61
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50402434",
+     "name": "King",
+     "rating": 85,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      86,
+      87,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      89,
+      71
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50402615",
+     "name": "Carlos Espí",
+     "rating": 85,
+     "color": "future_stars",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      84,
+      76,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      80,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50572365",
+     "name": "Beerensteyn",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      85,
+      78,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      57
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4813,
+    "control": 88.6,
+    "attack": 88.19,
+    "defence": 86.25,
+    "net": 0.1616,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     88
+    ],
+    "attack_cards": [
+     89,
+     89,
+     88,
+     88,
+     88,
+     86
+    ],
+    "defence_cards": [
+     88,
+     87,
+     86,
+     84
+    ],
+    "p_att": 0.8476,
+    "p_def": 0.2523,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 235.4,
+    "att_total": 228.52,
+    "def_total": 215.0,
+    "swaps_checked": 49079
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Jerdea Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-05 20:27 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 20:27 UTC"
+}
