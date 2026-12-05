@@ -1,0 +1,942 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "68",
+  "cap": 68,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 189,
+    "att": 2,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "league",
+    "id": 2149,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id269943",
+     "name": "Marques",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 132861,
+     "card": [
+      29,
+      22,
+      68
+     ],
+     "chem": 2,
+     "eff": [
+      30,
+      23,
+      69
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id252753",
+     "name": "Kızıldağ",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 110776,
+     "card": [
+      49,
+      50,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      50,
+      51,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83351",
+     "name": "Álvarez",
+     "rating": 60,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 56,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      44,
+      48,
+      60
+     ],
+     "chem": 2,
+     "eff": [
+      45,
+      49,
+      61
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id74348",
+     "name": "Bouland",
+     "rating": 61,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      46,
+      48,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      50,
+      62
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255010",
+     "name": "Ünüvar",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 48,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      66,
+      70,
+      38
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      72,
+      40
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id271452",
+     "name": "Bouchouari",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 129,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      68,
+      71,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id275411",
+     "name": "Land",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      66,
+      71,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      73,
+      53
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id50559412_2",
+     "name": "Jones",
+     "rating": 68,
+     "color": "rare_bronze",
+     "position": "LB",
+     "nationId": 32,
+     "leagueId": 60,
+     "clubId": 112764,
+     "card": [
+      71,
+      69,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      71,
+      68
+     ],
+     "evos": [
+      "Pacy Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id275400",
+     "name": "Bamenga",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      68,
+      71,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id275418",
+     "name": "Taha",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      71,
+      67,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      69,
+      41
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id263389",
+     "name": "Mimaroğlu",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      68,
+      64,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      66,
+      43
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.59,
+    "control": 72.4,
+    "attack": 71.01,
+    "defence": 65.5,
+    "net": 0.2316,
+    "vs_reddit": null,
+    "control_cards": [
+     73,
+     73,
+     73,
+     72,
+     71
+    ],
+    "attack_cards": [
+     73,
+     73,
+     70,
+     70,
+     70,
+     68,
+     68
+    ],
+    "defence_cards": [
+     70,
+     69,
+     62,
+     61
+    ],
+    "p_att": 0.8869,
+    "p_def": 0.1038,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.6,
+    "att_total": 186.9,
+    "def_total": 152.0,
+    "swaps_checked": 59373,
+    "round_robin": {
+     "wins": 17.5,
+     "margin": 3.1302
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id270558",
+     "name": "N'Gazi",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 97,
+     "leagueId": 2218,
+     "clubId": 116036,
+     "card": [
+      29,
+      24,
+      69
+     ],
+     "chem": 1,
+     "eff": [
+      29,
+      24,
+      69
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id74348",
+     "name": "Bouland",
+     "rating": 61,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      46,
+      48,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      50,
+      62
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id78620",
+     "name": "Gobert",
+     "rating": 58,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      41,
+      43,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      45,
+      59
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id252753",
+     "name": "Kızıldağ",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 110776,
+     "card": [
+      49,
+      50,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      50,
+      51,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255010",
+     "name": "Ünüvar",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 48,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      66,
+      70,
+      38
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      72,
+      40
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id271452",
+     "name": "Bouchouari",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 129,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      68,
+      71,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id275411",
+     "name": "Land",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      66,
+      71,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      73,
+      53
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id50559412_2",
+     "name": "Jones",
+     "rating": 68,
+     "color": "rare_bronze",
+     "position": "LB",
+     "nationId": 32,
+     "leagueId": 60,
+     "clubId": 112764,
+     "card": [
+      71,
+      69,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      71,
+      68
+     ],
+     "evos": [
+      "Pacy Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id275400",
+     "name": "Bamenga",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      68,
+      71,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id275418",
+     "name": "Taha",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      71,
+      67,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      69,
+      41
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id263389",
+     "name": "Mimaroğlu",
+     "rating": 67,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      68,
+      64,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      66,
+      43
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.59,
+    "control": 72.4,
+    "attack": 71.01,
+    "defence": 65.0,
+    "net": 0.2316,
+    "vs_reddit": null,
+    "control_cards": [
+     73,
+     73,
+     73,
+     72,
+     71
+    ],
+    "attack_cards": [
+     73,
+     73,
+     70,
+     70,
+     70,
+     68,
+     68
+    ],
+    "defence_cards": [
+     70,
+     69,
+     62,
+     59
+    ],
+    "p_att": 0.8869,
+    "p_def": 0.1038,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.6,
+    "att_total": 186.9,
+    "def_total": 150.0
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id279001",
+     "name": "Çevikkan",
+     "rating": 62,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      29,
+      25,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      31,
+      27,
+      65
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id252753",
+     "name": "Kızıldağ",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 110776,
+     "card": [
+      49,
+      50,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      50,
+      51,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id265895",
+     "name": "Notel",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 64,
+     "card": [
+      58,
+      64,
+      67
+     ],
+     "chem": 2,
+     "eff": [
+      59,
+      65,
+      68
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83351",
+     "name": "Álvarez",
+     "rating": 60,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 56,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      44,
+      48,
+      60
+     ],
+     "chem": 2,
+     "eff": [
+      45,
+      49,
+      61
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255010",
+     "name": "Ünüvar",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 48,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      66,
+      70,
+      38
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      72,
+      40
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id271452",
+     "name": "Bouchouari",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 129,
+     "leagueId": 68,
+     "clubId": 436,
+     "card": [
+      68,
+      71,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id275411",
+     "name": "Land",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      66,
+      71,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      73,
+      53
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id50559412_2",
+     "name": "Jones",
+     "rating": 68,
+     "color": "rare_bronze",
+     "position": "LB",
+     "nationId": 32,
+     "leagueId": 60,
+     "clubId": 112764,
+     "card": [
+      71,
+      69,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      71,
+      68
+     ],
+     "evos": [
+      "Pacy Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id275400",
+     "name": "Bamenga",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 219,
+     "card": [
+      68,
+      71,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id271932",
+     "name": "van Bergen",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1915,
+     "card": [
+      68,
+      61,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      63,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id275418",
+     "name": "Taha",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 1908,
+     "card": [
+      71,
+      67,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      69,
+      41
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.59,
+    "control": 72.4,
+    "attack": 71.01,
+    "defence": 66.0,
+    "net": 0.2261,
+    "vs_reddit": null,
+    "control_cards": [
+     73,
+     73,
+     73,
+     72,
+     71
+    ],
+    "attack_cards": [
+     73,
+     73,
+     70,
+     70,
+     70,
+     68,
+     68
+    ],
+    "defence_cards": [
+     70,
+     68,
+     65,
+     61
+    ],
+    "p_att": 0.8869,
+    "p_def": 0.0887,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.6,
+    "att_total": 188.44,
+    "def_total": 160.25
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver"
+ ],
+ "built": "2026-12-05 20:49 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 20:49 UTC"
+}
