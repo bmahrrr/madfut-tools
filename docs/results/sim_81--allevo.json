@@ -1,0 +1,978 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "81",
+  "cap": 81,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 2,
+    "att": 2,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "club",
+    "id": 73,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id50547170",
+     "name": "Schlager",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      34,
+      26,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      36,
+      28,
+      83
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id257784",
+     "name": "Lira",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 83,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      69,
+      69,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      70,
+      70,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262955",
+     "name": "Wimmer",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      52,
+      54,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      56,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257876",
+     "name": "Seiwald",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      72,
+      77,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      79,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50574463_5",
+     "name": "Fitz",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      81,
+      83,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      85,
+      61
+     ],
+     "evos": [
+      "Austrian Bundesliga Silver"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id204497_1",
+     "name": "Stöger",
+     "rating": 80,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      79,
+      83,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      69
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id67354218",
+     "name": "Paradela",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "RW",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      81,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id209288_18",
+     "name": "Mollet",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      81,
+      84,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      67
+     ],
+     "evos": [
+      "Swiss Super League Silver"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evx_id247450_12",
+     "name": "Palavecino",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      83,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      73
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67302212",
+     "name": "Shaqiri",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 896,
+     "card": [
+      81,
+      81,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      81,
+      81,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "evo_Molebe_79",
+     "name": "Molebe",
+     "rating": 79,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      83,
+      73,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      75,
+      43
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5787,
+    "control": 84.8,
+    "attack": 82.7,
+    "defence": 78.25,
+    "net": 0.2329,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "attack_cards": [
+     85,
+     83,
+     83,
+     81,
+     81,
+     81
+    ],
+    "defence_cards": [
+     83,
+     81,
+     77,
+     72
+    ],
+    "p_att": 0.77,
+    "p_def": 0.1422,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 233.4,
+    "att_total": 217.38,
+    "def_total": 195.0,
+    "swaps_checked": 52949,
+    "round_robin": {
+     "wins": 6.0,
+     "margin": 2.1338
+    }
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id50547170",
+     "name": "Schlager",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      34,
+      26,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      36,
+      28,
+      83
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id257876",
+     "name": "Seiwald",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      72,
+      77,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      79,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262955",
+     "name": "Wimmer",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      52,
+      54,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      56,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257784",
+     "name": "Lira",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 83,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      69,
+      69,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      70,
+      70,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id247450_12",
+     "name": "Palavecino",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      83,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      73
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evx_id50574463_5",
+     "name": "Fitz",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      81,
+      83,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      85,
+      61
+     ],
+     "evos": [
+      "Austrian Bundesliga Silver"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id204497_1",
+     "name": "Stöger",
+     "rating": 80,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      79,
+      83,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      69
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id67354218",
+     "name": "Paradela",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "RW",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      81,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id209288_18",
+     "name": "Mollet",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      81,
+      84,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      67
+     ],
+     "evos": [
+      "Swiss Super League Silver"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id67302212",
+     "name": "Shaqiri",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 896,
+     "card": [
+      81,
+      81,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      81,
+      81,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "evo_Molebe_79",
+     "name": "Molebe",
+     "rating": 79,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      83,
+      73,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      75,
+      43
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5787,
+    "control": 84.8,
+    "attack": 82.8,
+    "defence": 77.2,
+    "net": 0.2293,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "attack_cards": [
+     85,
+     83,
+     83,
+     81,
+     81,
+     81
+    ],
+    "defence_cards": [
+     83,
+     81,
+     77,
+     73,
+     72
+    ],
+    "p_att": 0.7784,
+    "p_def": 0.1144,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 233.4,
+    "att_total": 215.71,
+    "def_total": 203.8
+   }
+  },
+  {
+   "formation": "3-5-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id50547170",
+     "name": "Schlager",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "GK",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      34,
+      26,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      36,
+      28,
+      83
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id257876",
+     "name": "Seiwald",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      72,
+      77,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      79,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262955",
+     "name": "Wimmer",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      52,
+      54,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      56,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257784",
+     "name": "Lira",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 83,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      69,
+      69,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      70,
+      70,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id204497_1",
+     "name": "Stöger",
+     "rating": 80,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      79,
+      83,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      69
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evx_id247450_12",
+     "name": "Palavecino",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      83,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      73
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evx_id50574463_5",
+     "name": "Fitz",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 80,
+     "clubId": 111822,
+     "card": [
+      81,
+      83,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      85,
+      61
+     ],
+     "evos": [
+      "Austrian Bundesliga Silver"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id209288_18",
+     "name": "Mollet",
+     "rating": 81,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      81,
+      84,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      67
+     ],
+     "evos": [
+      "Swiss Super League Silver"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67354218",
+     "name": "Paradela",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "RW",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      79,
+      81,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      64
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Molebe_79",
+     "name": "Molebe",
+     "rating": 79,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 189,
+     "clubId": 1862,
+     "card": [
+      83,
+      73,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      75,
+      43
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67302212",
+     "name": "Shaqiri",
+     "rating": 80,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 896,
+     "card": [
+      81,
+      81,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      81,
+      81,
+      49
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5787,
+    "control": 84.8,
+    "attack": 82.7,
+    "defence": 75.83,
+    "net": 0.2159,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "attack_cards": [
+     85,
+     83,
+     83,
+     81,
+     81,
+     81
+    ],
+    "defence_cards": [
+     83,
+     81,
+     77,
+     73,
+     72,
+     69
+    ],
+    "p_att": 0.7675,
+    "p_def": 0.0959,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 233.4,
+    "att_total": 216.33,
+    "def_total": 209.0
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver"
+ ],
+ "built": "2026-12-05 20:51 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 20:51 UTC"
+}
