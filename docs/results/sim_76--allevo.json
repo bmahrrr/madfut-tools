@@ -1,0 +1,947 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "76",
+  "cap": 76,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 38,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "leagues",
+    "min": 8,
+    "att": 0,
+    "ctl": 2,
+    "def": 0
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "evx_id193107_4",
+     "name": "Paulo Victor",
+     "rating": 76,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 113142,
+     "card": [
+      46,
+      43,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      47,
+      80
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id83910_22",
+     "name": "Carbone",
+     "rating": 75,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 189,
+     "clubId": 10032,
+     "card": [
+      64,
+      65,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      77
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      71,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id232805",
+     "name": "Bernardo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 54,
+     "leagueId": 19,
+     "clubId": 10029,
+     "card": [
+      64,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      68,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id272829",
+     "name": "Ângelo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 350,
+     "clubId": 112139,
+     "card": [
+      76,
+      77,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      64
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      82,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id181019",
+     "name": "Éverton Ribeiro",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      75,
+      77,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id195093",
+     "name": "Willian José",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      76,
+      66,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      70,
+      48
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id230601",
+     "name": "Cryzan",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2012,
+     "clubId": 111724,
+     "card": [
+      76,
+      73,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      38
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6387,
+    "control": 82.0,
+    "attack": 77.7,
+    "defence": 77.75,
+    "net": 0.3233,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     81,
+     81
+    ],
+    "attack_cards": [
+     78,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     80,
+     77,
+     77,
+     77
+    ],
+    "p_att": 0.7161,
+    "p_def": 0.4731,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 220.6,
+    "att_total": 202.34,
+    "def_total": 202.75,
+    "swaps_checked": 47056,
+    "round_robin": {
+     "wins": 8.5,
+     "margin": 3.0768
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "evx_id193107_4",
+     "name": "Paulo Victor",
+     "rating": 76,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 113142,
+     "card": [
+      46,
+      43,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      47,
+      80
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id232805",
+     "name": "Bernardo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 54,
+     "leagueId": 19,
+     "clubId": 10029,
+     "card": [
+      64,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      68,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      71,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id83910_22",
+     "name": "Carbone",
+     "rating": 75,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 189,
+     "clubId": 10032,
+     "card": [
+      64,
+      65,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      77
+     ],
+     "evos": [
+      "Swiss Super League Bronze"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id272829",
+     "name": "Ângelo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 350,
+     "clubId": 112139,
+     "card": [
+      76,
+      77,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      64
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      82,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id181019",
+     "name": "Éverton Ribeiro",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      75,
+      77,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id230601",
+     "name": "Cryzan",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2012,
+     "clubId": 111724,
+     "card": [
+      76,
+      73,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id198635",
+     "name": "Silva",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "LM",
+     "nationId": 54,
+     "leagueId": 2012,
+     "clubId": 116360,
+     "card": [
+      76,
+      70,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      74,
+      38
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6387,
+    "control": 82.0,
+    "attack": 77.7,
+    "defence": 77.75,
+    "net": 0.3138,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     81,
+     81
+    ],
+    "attack_cards": [
+     78,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     80,
+     77,
+     77,
+     77
+    ],
+    "p_att": 0.7022,
+    "p_def": 0.4731,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 220.6,
+    "att_total": 200.49,
+    "def_total": 202.75
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "evx_id193107_4",
+     "name": "Paulo Victor",
+     "rating": 76,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 113142,
+     "card": [
+      46,
+      43,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      47,
+      80
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id76624",
+     "name": "Vitor Reis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      56,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      68,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id232805",
+     "name": "Bernardo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 54,
+     "leagueId": 19,
+     "clubId": 10029,
+     "card": [
+      64,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      68,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      71,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id272829",
+     "name": "Ângelo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 350,
+     "clubId": 112139,
+     "card": [
+      76,
+      77,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      64
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      83,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      82,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id181019",
+     "name": "Éverton Ribeiro",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      75,
+      77,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id230601",
+     "name": "Cryzan",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2012,
+     "clubId": 111724,
+     "card": [
+      76,
+      73,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id195093",
+     "name": "Willian José",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      76,
+      66,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      70,
+      48
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6387,
+    "control": 82.0,
+    "attack": 77.7,
+    "defence": 77.75,
+    "net": 0.3198,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     81,
+     81
+    ],
+    "attack_cards": [
+     78,
+     78,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     80,
+     77,
+     77,
+     77
+    ],
+    "p_att": 0.7161,
+    "p_def": 0.462,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 220.6,
+    "att_total": 202.34,
+    "def_total": 200.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver"
+ ],
+ "built": "2026-12-05 21:02 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 21:02 UTC"
+}
