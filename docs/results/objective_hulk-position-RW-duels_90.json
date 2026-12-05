@@ -14,8 +14,8 @@
   }
  ],
  "team": {
-  "formation": "4-2-1-3",
-  "chem": 32,
+  "formation": "3-4-3",
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
@@ -39,29 +39,6 @@
      91
     ],
     "tiebreak": 239
-   },
-   {
-    "slot": "LB",
-    "id": "id029",
-    "name": "Grimaldo",
-    "rating": 90,
-    "color": "world_potm_nominee",
-    "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 240,
-    "card": [
-     88,
-     91,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     91,
-     94,
-     87
-    ],
-    "tiebreak": 269
    },
    {
     "slot": "CB",
@@ -110,7 +87,99 @@
     "tiebreak": 228
    },
    {
-    "slot": "RB",
+    "slot": "CB",
+    "id": "id84124523",
+    "name": "Blanc",
+    "rating": 90,
+    "color": "thunderstruck_icon",
+    "position": "CDM",
+    "nationId": 18,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     80,
+     83,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     86,
+     93
+    ],
+    "tiebreak": 259
+   },
+   {
+    "slot": "LM",
+    "id": "id191190",
+    "name": "Rivellino",
+    "rating": 90,
+    "color": "icon",
+    "position": "CAM",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     89,
+     90,
+     50
+    ],
+    "chem": 3,
+    "eff": [
+     92,
+     93,
+     53
+    ],
+    "tiebreak": 235
+   },
+   {
+    "slot": "CM",
+    "id": "evo_Can_89",
+    "name": "Can",
+    "rating": 89,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     80,
+     89,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     92,
+     93
+    ],
+    "tiebreak": 265
+   },
+   {
+    "slot": "CM",
+    "id": "id024",
+    "name": "Reijnders",
+    "rating": 89,
+    "color": "world_potm_nominee",
+    "position": "CM",
+    "nationId": 34,
+    "leagueId": 350,
+    "clubId": 112391,
+    "card": [
+     86,
+     90,
+     87
+    ],
+    "chem": 2,
+    "eff": [
+     88,
+     92,
+     89
+    ],
+    "tiebreak": 266
+   },
+   {
+    "slot": "RM",
     "id": "evo_Clauss_88",
     "name": "Clauss",
     "rating": 88,
@@ -135,75 +204,6 @@
      "Defender Control Upgrade",
      "Les Bleus Defender"
     ]
-   },
-   {
-    "slot": "CDM",
-    "id": "id50560350",
-    "name": "de Jong",
-    "rating": 90,
-    "color": "thunderstruck",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     86,
-     90,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     89,
-     93,
-     87
-    ],
-    "tiebreak": 266
-   },
-   {
-    "slot": "CDM",
-    "id": "id226895",
-    "name": "Formiga",
-    "rating": 90,
-    "color": "icon",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     83,
-     86,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     86,
-     89,
-     91
-    ],
-    "tiebreak": 263
-   },
-   {
-    "slot": "CAM",
-    "id": "id227324",
-    "name": "Abily",
-    "rating": 90,
-    "color": "icon",
-    "position": "CM",
-    "nationId": 18,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     88,
-     89,
-     78
-    ],
-    "chem": 3,
-    "eff": [
-     91,
-     92,
-     81
-    ],
-    "tiebreak": 261
    },
    {
     "slot": "LW",
@@ -310,18 +310,18 @@
  },
  "base_ids": [
   "id67329765",
-  "id84025036",
+  "id84026681",
   "id030",
-  "id120533",
-  "id013",
+  "id84025036",
   "id50560350",
+  "id013",
   "id029",
   "id025",
   "id50579283",
-  "evo_Giroud_89",
-  "id243075"
+  "id243075",
+  "evo_Giroud_89"
  ],
- "built": "2026-12-04 04:47 UTC",
+ "built": "2026-12-05 05:27 UTC",
  "week": "2026-11-30",
- "changed": "2026-12-04 04:47 UTC"
+ "changed": "2026-12-05 05:27 UTC"
 }
