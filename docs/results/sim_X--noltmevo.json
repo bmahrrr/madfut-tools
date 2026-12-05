@@ -1,0 +1,955 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "X",
+  "cap": 99,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 18,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   },
+   {
+    "on": "nation",
+    "id": 52,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id032",
+     "name": "Wölfli",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 114605,
+     "card": [
+      43,
+      47,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      45,
+      49,
+      96
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id045",
+     "name": "Wadoo",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "RB",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 114605,
+     "card": [
+      71,
+      86,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      88,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id014",
+     "name": "David Luiz",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      76,
+      85,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      87,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      86,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Rogers_93",
+     "name": "Rogers",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      93,
+      93,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      95,
+      75
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      96,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      99,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id019",
+     "name": "Olise",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      89,
+      93,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      96,
+      59
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id190042",
+     "name": "Maradona",
+     "rating": 95,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      93,
+      92,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      51
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      96,
+      73
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id052",
+     "name": "Malen",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      95,
+      91,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      93,
+      59
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5524,
+    "control": 96.4,
+    "attack": 96.46,
+    "defence": 95.75,
+    "net": 0.2303,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     96,
+     96,
+     96,
+     95
+    ],
+    "attack_cards": [
+     98,
+     98,
+     97,
+     97,
+     95,
+     94,
+     92
+    ],
+    "defence_cards": [
+     97,
+     96,
+     95,
+     95
+    ],
+    "p_att": 0.7941,
+    "p_def": 0.2644,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 258.4,
+    "att_total": 256.23,
+    "def_total": 242.0,
+    "swaps_checked": 50913
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id032",
+     "name": "Wölfli",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 114605,
+     "card": [
+      43,
+      47,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      45,
+      49,
+      96
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id014",
+     "name": "David Luiz",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      76,
+      85,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      87,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      86,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id045",
+     "name": "Wadoo",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "RB",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 114605,
+     "card": [
+      71,
+      86,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      88,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Rogers_93",
+     "name": "Rogers",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      93,
+      93,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      95,
+      75
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      96,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      99,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id019",
+     "name": "Olise",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      89,
+      93,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      96,
+      59
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id190042",
+     "name": "Maradona",
+     "rating": 95,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      93,
+      92,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      51
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id052",
+     "name": "Malen",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      95,
+      91,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      93,
+      59
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      96,
+      73
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5524,
+    "control": 96.4,
+    "attack": 96.46,
+    "defence": 95.75,
+    "net": 0.2303,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     96,
+     96,
+     96,
+     95
+    ],
+    "attack_cards": [
+     98,
+     98,
+     97,
+     97,
+     95,
+     94,
+     92
+    ],
+    "defence_cards": [
+     97,
+     96,
+     95,
+     95
+    ],
+    "p_att": 0.7941,
+    "p_def": 0.2644,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 258.4,
+    "att_total": 256.23,
+    "def_total": 242.0
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id032",
+     "name": "Wölfli",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 114605,
+     "card": [
+      43,
+      47,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      45,
+      49,
+      96
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id045",
+     "name": "Wadoo",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "RB",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 114605,
+     "card": [
+      71,
+      86,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      88,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      86,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id014",
+     "name": "David Luiz",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      76,
+      85,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      87,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Rogers_93",
+     "name": "Rogers",
+     "rating": 93,
+     "color": "elite_evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      93,
+      93,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      95,
+      75
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      96,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      99,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id019",
+     "name": "Olise",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      89,
+      93,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      96,
+      59
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id190042",
+     "name": "Maradona",
+     "rating": 95,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      93,
+      92,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      51
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id052",
+     "name": "Malen",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      95,
+      91,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      93,
+      59
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      96,
+      73
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5524,
+    "control": 96.4,
+    "attack": 96.46,
+    "defence": 95.75,
+    "net": 0.2303,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     96,
+     96,
+     96,
+     95
+    ],
+    "attack_cards": [
+     98,
+     98,
+     97,
+     97,
+     95,
+     94,
+     92
+    ],
+    "defence_cards": [
+     97,
+     96,
+     95,
+     95
+    ],
+    "p_att": 0.7941,
+    "p_def": 0.2644,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 258.4,
+    "att_total": 256.23,
+    "def_total": 242.0
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Jerdea Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-05 20:15 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-05 20:15 UTC"
+}
