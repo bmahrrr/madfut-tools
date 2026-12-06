@@ -63,7 +63,8 @@ def _max_attack(pool, series):
 OPP = None      # profile of the strongest teams in the series (set by build_sim): what our team plays against
 MAXA = None     # the highest in-game attack any card in the series can reach (set by build_sim)
 FIELD = None    # the strongest teams found (set by build_sim), as match sides: the simulated-match tie-break plays each
-MATCH_TB = __import__("os").environ.get("SIM_TB") == "match"     # test: after control, rank by simulated matches vs FIELD
+MATCH_TB = __import__("os").environ.get("SIM_TB") == "match"
+CARD_DUEL = False   # set by build_sim: search a ranks control by duels won card against card (see rank_key)     # test: after control, rank by simulated matches vs FIELD
 REDDIT = []     # the Reddit teams in every Sim formation they fit (set by build_sim): a team must not lose to them
 
 
@@ -239,6 +240,8 @@ def rank_key(ev):
     defence loss, so a tiny attack gain can't cost a big defence drop). Then Attack, its total, Defence, its total,
     match strength against the strongest teams, chem."""
     a, d = ev["attack"], ev["defence"]
+    if CARD_DUEL and ev.get("ctrl_win") is not None:     # search a: control duels won, card against card
+        ev = dict(ev, control=round(100 * ev["ctrl_win"], 2))
     if MATCH_TB and ev.get("h2h") is not None:     # test: control, then simulated matches, then attack, defence
         return (round(ev["control"], 2), ev["h2h"], round(a + d / 3, 2), round(a, 2), round(ev.get("att_total", 0), 2),
                 round(d, 2), round(ev.get("def_total", 0), 2), ev["chem"])
@@ -265,6 +268,51 @@ def sim_key(ev):
     # Arsenal boost in 88), use it; the rest of the team fills in around it. Rare, boost-dependent.
     vr = ev.get("vs_reddit")
     return (ev["ctrl_not_full"] == 0, ev.get("def_unbeatable", False), -ev.get("attack_short", 0), min(vr, 0) if vr is not None else 0, rank_key(ev))
+
+
+def polish_chain(team, slots, series, pool, seconds=300, per=25, beam=3, key=None, stats=None):
+    """Three-card changes (owner, Dec 2026): one card in, then the best two follow-up changes anywhere (usually chem
+    links), each step keeping the best few even when they are worse for now. Finds what pairs can't: a Swiss trio up
+    front needs all three cards in before any of them is on chem. key: the ranking (sim_key by default)."""
+    key = key or (lambda t: sim_key(evaluate(t, slots, series)))
+    t0 = time.time()
+    role = lambda s: 1 if s in CTRL else 0 if s in ATT else 2
+    B = series.get("boosts", [])
+    team = list(team); best = key(team)
+    def cands(tm, j, n):
+        E, _ = effective(tm, series); r = role(slots[j]); used = {pid(x) for k, x in enumerate(tm) if k != j}
+        keys = {(f, x.get(f)) for x in tm for f in ("nationId", "leagueId", "clubId")}
+        out = [c for c in pool if slots[j] in c["P"] and c["id"] != tm[j]["id"] and pid(c) not in used
+               and (boosted(c, B)[r] + 2 >= E[j][r] - 1 or any((f, c.get(f)) in keys for f in ("nationId", "leagueId", "clubId")))]
+        out.sort(key=lambda c: -(boosted(c, B)[r] * 10 + sum(boosted(c, B)) / 10))
+        return out[:n]
+    def step(tm, skip):
+        """the best single changes of tm (any slot not in skip), best `beam` kept"""
+        found = []
+        for j in range(len(slots)):
+            if j in skip: continue
+            for d in cands(tm, j, per):
+                t2 = tm[:j] + [d] + tm[j + 1:]
+                if _evo_clash(t2): continue
+                found.append((key(t2), j, t2))
+        found.sort(key=lambda r: r[0], reverse=True)
+        return found[:beam]
+    def scan(i, tm=tuple(team)):
+        tm = list(tm); top = None
+        for c in cands(tm, i, per):
+            if time.time() - t0 > seconds: break
+            t1 = tm[:i] + [c] + tm[i + 1:]
+            if _evo_clash(t1): continue
+            for k2, j, t2 in step(t1, {i}):
+                for k3, _, t3 in step(t2, {i, j}):
+                    if k3 > best and (top is None or k3 > top[0]): top = (k3, t3)
+        return top
+    found = [r for r in pmap(scan, len(slots)) if r]
+    if stats is not None: stats["chains"] = stats.get("chains", 0) + 1
+    if found:
+        k, t3 = max(found, key=lambda r: r[0])
+        if k > best: return t3
+    return team
 
 
 def _evo_clash(team):
@@ -502,7 +550,7 @@ def polish_pairs(team, slots, series, pool, seconds=300, per=40, stats=None):
     return team
 
 
-def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200, log=print, refs=(), polish_seconds=90, n_reddit=None):
+def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300, log=print, refs=(), polish_seconds=150, n_reddit=None):
     """refs: Reddit teams (lists of cards). Each is tried in every formation, and the best teams found (theirs and
     ours) are then polished by single-card swaps over the whole series, so the result is never worse than theirs."""
     """margin: control-position shortlist = every card within `margin` control of the best (2 was too narrow:
@@ -511,9 +559,15 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200,
     # longer and through more link cards; the better of A and B is published (best_of). One search alone can miss the
     # top team by luck (this week: the 72.4 André Moreira 68, the Koulierakis X back line).
     search_b = int(__import__("os").environ.get("SIM_SEARCH") or 0) == 1
+    # owner (Dec 2026): search a ranks control by duels won card against card (vs the strongest teams), search b by
+    # the average; the pick between the two searches is head to head
+    global CARD_DUEL
+    CARD_DUEL = not search_b
     XL = (24, 200, 10) if search_b else (20, 150, 6)       # exact back line / strikers: cards per slot, seconds, link cards
     CV = (6, 6) if search_b else (4, 5)                    # control variants: teams, cards per slot
     if search_b: margin, topk, time_limit = margin + 1, int(topk * 1.5), int(time_limit * 1.2)
+    if __import__("os").environ.get("SMOKE"):           # crash test after a Season Setup save: every step, tiny limits
+        topk, time_limit, polish_seconds, XL, CV = 4, 5, 5, (6, 5, 2), (2, 3)
     formations = formations or series.get("formations") or SIM_FORMATIONS
     pool = _pool(series, cards)
     _byid = {c["id"]: c for c in pool}
@@ -813,84 +867,155 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=200,
                 results.append((qe, f2, q))
             if len(done) == 3: break
         results.sort(key=lambda r: sim_key(r[0]), reverse=True)
-    # final pick by results, not proxies: the best teams that are level on every hard rule (full chem in control,
-    # unbeatable defence when possible, attack floor, never losing to the Reddit team) and on the highest control
-    # play each other and the field (other players' styles, the Reddit teams 3x). The best total margin is published.
-    if results:
-        top = results[0][0]
-        hard = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), -e.get("attack_short", 0),
-                          min(e.get("vs_reddit") or 0, 0), round(e["control"], 2))
-        fin, sigs4 = [], set()
-        for ev, form, sq in results:
-            sg = (form, frozenset(c["id"] for c in sq))
-            if sg in sigs4 or hard(ev) != hard(top): continue
-            sigs4.add(sg); fin.append((ev, form, sq))
-            if len(fin) == 12: break
-        # the best control variants always play the final too: the ranking can put them just below 12 others on attack
-        # proxies while they win head to head (81: the Lucas Vázquez team beats the Yassine team 51.9% to 38.5%)
-        for ev, form, sq in sorted(variants, key=lambda r: sim_key(r[0]), reverse=True):
-            sg = (form, frozenset(c["id"] for c in sq))
-            if sg in sigs4 or hard(ev) != hard(top): continue
-            sigs4.add(sg); fin.append((ev, form, sq))
-            if len(fin) >= 16: break
-        # owner: the attack floor against control is settled head to head. The best teams with the highest control play
-        # the final even when an attacker is under the floor (89: Karetsas, 87 attack, gives +0.2 control and wins)
-        base = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), min(e.get("vs_reddit") or 0, 0))
-        cmax = max(round(e["control"], 2) for e, f, q in results + totals if base(e) == base(top))
-        extra = [r for r in results + totals if base(r[0]) == base(top) and round(r[0]["control"], 2) == cmax and cmax > round(top["control"], 2)]
-        n0 = len(fin)
-        for ev, form, sq in extra + sorted(totals, key=lambda r: sim_key(r[0]), reverse=True):
-            sg = (form, frozenset(c["id"] for c in sq))
-            if sg in sigs4 or base(ev) != base(top): continue
-            if hard(ev) != hard(top) and round(ev["control"], 2) != cmax: continue
-            sigs4.add(sg); fin.append((ev, form, sq))
-            if len(fin) >= n0 + 6: break
-        # the best teams on each part of the game also play the final: the overall ranking cut the live 68 layout (lower
-        # attack chance) and the live X team (weaker CB) before the final, yet both win head to head through control
-        level = [r for r in results + totals if hard(r[0]) == hard(top)]
-        for part in (lambda e: e.get("ctrl_win") or 0, lambda e: e.get("p_def") or 0, lambda e: e.get("p_att") or 0,
-                     lambda e: (e.get("attack") or 0) + (e.get("defence") or 0)):
-            k = 0
-            for ev, form, sq in sorted(level, key=lambda r: part(r[0]), reverse=True):
+    def final(results):
+        results = sorted(results, key=lambda r: sim_key(r[0]), reverse=True)
+        # final pick by results, not proxies: the best teams that are level on every hard rule (full chem in control,
+        # unbeatable defence when possible, attack floor, never losing to the Reddit team) and on the highest control
+        # play each other and the field (other players' styles, the Reddit teams 3x). The best total margin is published.
+        if results:
+            top = results[0][0]
+            # owner (Dec 2026): not the highest average control, head to head decides (an average can hide a weak
+            # attack or defence). Hard rules left: control on full chem, an unbeatable defence when possible, never
+            # losing to the Reddit team. The attack floor is settled head to head too (owner's rule)
+            hard = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), min(e.get("vs_reddit") or 0, 0))
+            fin, sigs4 = [], set()
+            for ev, form, sq in results:
                 sg = (form, frozenset(c["id"] for c in sq))
-                if sg in sigs4: continue
-                sigs4.add(sg); fin.append((ev, form, sq)); k += 1
-                if k == 4: break
-        if len(fin) > 1:
-            sides = [_side(sq, FORMATIONS[form], series) for ev, form, sq in fin]
-            opp = [(_side(sq, FORMATIONS[form], series), 1) for ev, form, sq in style_teams]
-            for groups in REDDIT:            # the Reddit teams, in every formation they fit, 3x in all
-                opp += [(g, 3 / len(groups)) for g in groups]
-            score = []
-            # owner: the team that beats the most other finalists head to head wins (how he compares teams himself);
-            # the total margin against the finalists and the field only splits teams with as many wins. By margin alone,
-            # 90 published a team that edged one finalist but lost to another.
-            for i, a in enumerate(sides):
-                wins, t = 0.0, 0.0
-                for j, b in enumerate(sides):
-                    if j == i: continue
-                    _, x, y = _match(a, b); t += x - y
-                    wins += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
-                t += sum(w * (x - y) for b, w in opp for _, x, y in [_match(a, b)])
-                score.append((wins, round(t, 6)))
-            # level head to head (same wins and margin): the ranking decides (65: Fröling's higher total over Fatar)
-            order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
-            if __import__("os").environ.get("SIM_DEBUG"):
-                for i in order: log(f"  final {fin[i][1]} {score[i]} {','.join(c['id'] for c in fin[i][2])}")
-            if order[0] != 0:
-                log(f"  round robin: {fin[order[0]][1]} beats the ranking's pick ({score[order[0]][0]} wins {score[order[0]][1]:+.3f} vs {score[0][0]} wins {score[0][1]:+.3f})")
-            w_ev, w_form, w_sq = fin[order[0]]
-            w_slots = FORMATIONS[w_form]
-            t2 = tie_cleanup(w_sq, w_slots, series, pool, log)
-            if t2 != w_sq: w_sq = t2; w_ev = evaluate(t2, w_slots, series)
-            w_ev["round_robin"] = {"wins": score[order[0]][0], "margin": round(score[order[0]][1], 4)}
-            rest = [fin[i] for i in order[1:]]
-            results = [(w_ev, w_form, w_sq)] + rest + [r for r in results if r not in fin]
+                if sg in sigs4 or hard(ev) != hard(top): continue
+                sigs4.add(sg); fin.append((ev, form, sq))
+                if len(fin) == 12: break
+            # the best control variants always play the final too: the ranking can put them just below 12 others on attack
+            # proxies while they win head to head (81: the Lucas Vázquez team beats the Yassine team 51.9% to 38.5%)
+            for ev, form, sq in sorted(variants, key=lambda r: sim_key(r[0]), reverse=True):
+                sg = (form, frozenset(c["id"] for c in sq))
+                if sg in sigs4 or hard(ev) != hard(top): continue
+                sigs4.add(sg); fin.append((ev, form, sq))
+                if len(fin) >= 16: break
+            # owner: the attack floor against control is settled head to head. The best teams with the highest control play
+            # the final even when an attacker is under the floor (89: Karetsas, 87 attack, gives +0.2 control and wins)
+            base = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), min(e.get("vs_reddit") or 0, 0))
+            cmax = max(round(e["control"], 2) for e, f, q in results + totals if base(e) == base(top))
+            extra = [r for r in results + totals if base(r[0]) == base(top) and round(r[0]["control"], 2) == cmax and cmax > round(top["control"], 2)]
+            n0 = len(fin)
+            for ev, form, sq in extra + sorted(totals, key=lambda r: sim_key(r[0]), reverse=True):
+                sg = (form, frozenset(c["id"] for c in sq))
+                if sg in sigs4 or base(ev) != base(top): continue
+                if hard(ev) != hard(top) and round(ev["control"], 2) != cmax: continue
+                sigs4.add(sg); fin.append((ev, form, sq))
+                if len(fin) >= n0 + 6: break
+            # the best teams on each part of the game also play the final: the overall ranking cut the live 68 layout (lower
+            # attack chance) and the live X team (weaker CB) before the final, yet both win head to head through control
+            level = [r for r in results + totals if hard(r[0]) == hard(top)]
+            for part in (lambda e: e.get("ctrl_win") or 0, lambda e: e.get("p_def") or 0, lambda e: e.get("p_att") or 0,
+                         lambda e: (e.get("attack") or 0) + (e.get("defence") or 0)):
+                k = 0
+                for ev, form, sq in sorted(level, key=lambda r: part(r[0]), reverse=True):
+                    sg = (form, frozenset(c["id"] for c in sq))
+                    if sg in sigs4: continue
+                    sigs4.add(sg); fin.append((ev, form, sq)); k += 1
+                    if k == 4: break
+            # the best team of every formation (owner, Dec 2026), whatever its average control: head to head decides
+            for ev, form, sq in form_best.values():
+                sg = (form, frozenset(c["id"] for c in sq))
+                if sg in sigs4 or base(ev) != base(top): continue
+                sigs4.add(sg); fin.append((ev, form, sq))
+            if len(fin) > 1:
+                sides = [_side(sq, FORMATIONS[form], series) for ev, form, sq in fin]
+                opp = [(_side(sq, FORMATIONS[form], series), 1) for ev, form, sq in style_teams]
+                for groups in REDDIT:            # the Reddit teams, in every formation they fit, 3x in all
+                    opp += [(g, 3 / len(groups)) for g in groups]
+                score = []
+                # owner: the team that beats the most other finalists head to head wins (how he compares teams himself);
+                # the total margin against the finalists and the field only splits teams with as many wins. By margin alone,
+                # 90 published a team that edged one finalist but lost to another.
+                for i, a in enumerate(sides):
+                    wins, t = 0.0, 0.0
+                    for j, b in enumerate(sides):
+                        if j == i: continue
+                        _, x, y = _match(a, b); t += x - y
+                        wins += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
+                    t += sum(w * (x - y) for b, w in opp for _, x, y in [_match(a, b)])
+                    score.append((wins, round(t, 6)))
+                # level head to head (same wins and margin): the ranking decides (65: Fröling's higher total over Fatar)
+                order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
+                if __import__("os").environ.get("SIM_DEBUG"):
+                    for i in order: log(f"  final {fin[i][1]} {score[i]} {','.join(c['id'] for c in fin[i][2])}")
+                if order[0] != 0:
+                    log(f"  round robin: {fin[order[0]][1]} beats the ranking's pick ({score[order[0]][0]} wins {score[order[0]][1]:+.3f} vs {score[0][0]} wins {score[0][1]:+.3f})")
+                w_ev, w_form, w_sq = fin[order[0]]
+                w_slots = FORMATIONS[w_form]
+                t2 = tie_cleanup(w_sq, w_slots, series, pool, log)
+                if t2 != w_sq: w_sq = t2; w_ev = evaluate(t2, w_slots, series)
+                w_ev["round_robin"] = {"wins": score[order[0]][0], "margin": round(score[order[0]][1], 4)}
+                rest = [fin[i] for i in order[1:]]
+                results = [(w_ev, w_form, w_sq)] + rest + [r for r in results if r not in fin]
+        return results
+
+    # owner (Dec 2026): the best team of every formation plays the final too (3-4-1-2 should have to prove itself)
+    form_best = {}
+    for r in results + totals:
+        if r[0]["ctrl_not_full"] == 0 and (r[1] not in form_best or sim_key(r[0]) > sim_key(form_best[r[1]][0])): form_best[r[1]] = r
+    results = final(results)
+    # counter-team test (owner, Dec 2026; My Club already does it): build the strongest team in every formation aimed at
+    # beating the pick (each card valued by its duels against the pick's own cards). A counter that beats it joins the
+    # field and the final as a candidate, and the final is played again; repeated until nothing beats the pick. A
+    # counter that only beats our pick but loses to the rest can't win the final (most wins decides)
+    counters_found = []
+    for rnd in range(1 if SMOKE else COUNTER_ROUNDS):
+        if not results: break
+        ev0, f0, sq0 = results[0]; W = _side(sq0, FORMATIONS[f0], series)
+        prof1 = opp_profile([(sq0, FORMATIONS[f0], series)])
+        cjobs = [(form, job(form, cfg, prof1)) for form in formations for cfg in CONFIGS[:2]]
+        def crun(i):
+            form, (slots, cards_f, value, chem_w, full) = cjobs[i]
+            sq = build(cards_f, slots, value, chem_weight=chem_w, force_full=full, time_limit=min(time_limit, 150))
+            if not sq: return None
+            sq = polish(sq, slots, series, pool, 20)
+            _, x, y = _match(_side(sq, slots, series), W)
+            return (evaluate(sq, slots, series), form, sq, x - y)
+        beat = [r for r in pmap(crun, len(cjobs)) if r and r[3] > 0.0005]
+        if not beat:
+            log(f"  counter test {rnd + 1}: nothing beats {f0}"); break
+        beat.sort(key=lambda r: -r[3])
+        log(f"  counter test {rnd + 1}: {len(beat)} teams beat {f0} (best {beat[0][1]} by {beat[0][3]:+.3f}), final again")
+        new = [(e, f, q) for e, f, q, _ in beat[:6]]
+        counters_found += new; style_teams.extend(new); results = results + new
+        for r in new:
+            if r[0]["ctrl_not_full"] == 0 and (r[1] not in form_best or sim_key(r[0]) > sim_key(form_best[r[1]][0])): form_best[r[1]] = r
+        results = final(results)
+    # owner (Dec 2026): aim for every control card on 3 chem; one may stay on 2 chem only when that makes the team much
+    # stronger (a very strong card). Search the published team's 1-3 card changes with that allowed; publish it only if
+    # it beats the pick head to head by OP_MARGIN per possession and does at least as well against the whole field
+    if results:
+        ev0, f0, sq0 = results[0]; sl0 = FORMATIONS[f0]
+        def relaxed(t):
+            e = evaluate(t, sl0, series); ch = effective(t, series)[1]
+            ok = e["ctrl_not_full"] <= 1 and min(c for c, s_ in zip(ch, sl0) if s_ in CTRL) >= 2
+            vr = e.get("vs_reddit")
+            return (ok, e.get("def_unbeatable", False), -e.get("attack_short", 0), min(vr, 0) if vr is not None else 0, rank_key(e))
+        op = polish_chain(sq0, sl0, series, pool, 20 if SMOKE else 300, key=relaxed)
+        oe = evaluate(op, sl0, series)
+        if op != sq0 and oe["ctrl_not_full"] == 1:
+            A_, W_ = _side(op, sl0, series), _side(sq0, sl0, series)
+            _, x, y = _match(A_, W_)
+            field = [_side(q, FORMATIONS[f], series) for _, f, q in style_teams] + [g for groups in REDDIT for g in groups]
+            fs = lambda S: sum(a - b for _, a, b in (_match(S, o) for o in field))
+            vr0, vr1 = min(ev0.get("vs_reddit") or 0, 0), min(oe.get("vs_reddit") or 0, 0)
+            if x - y >= OP_MARGIN and fs(A_) >= fs(W_) and vr1 >= vr0:
+                log("  2-chem control card worth it: " + ", ".join(f"{a['name']} -> {b['name']}" for a, b in zip(sq0, op) if a["id"] != b["id"]) + f" (beats the pick {x - y:+.3f})")
+                oe["two_chem"] = True
+                results[0] = (oe, f0, op)
+            else:
+                log(f"  2-chem option not worth it ({x - y:+.3f} vs the pick)")
     # last: two-card swaps on the published team itself (after the final). Kept only when it ranks higher and doesn't
     # lose to the team it replaces head to head (65: Fröling and Pedro for Fatar and M'Bahia, same attack, higher total)
     if results:
         ev0, f0, sq0 = results[0]; sl0 = FORMATIONS[f0]
         q = tie_cleanup(polish(polish_pairs(sq0, sl0, series, pool, 300), sl0, series, pool, 60), sl0, series, pool)
+        q3 = polish_chain(q, sl0, series, pool, 20 if SMOKE else 420)        # three-card changes
+        if q3 != q:
+            log("  three-card change: " + ", ".join(f"{a['name']} -> {b['name']}" for a, b in zip(q, q3) if a["id"] != b["id"]))
+            q = tie_cleanup(polish(q3, sl0, series, pool, 60), sl0, series, pool)
         qe = evaluate(q, sl0, series)
         if q != sq0 and sim_key(qe) > sim_key(ev0):
             _, x, y = _match(_side(q, sl0, series), _side(sq0, sl0, series))
@@ -920,7 +1045,10 @@ def _slot_rows(sq, series):
             for i, x in enumerate(sq)]
 
 
-CTRL_WINDOW = 0.5
+CTRL_WINDOW = 99        # owner (Dec 2026): no average-control limit, head to head decides between the searches' teams
+OP_MARGIN = 0.03         # a 2-chem control card must make the team this much better per possession (owner: "much stronger")
+COUNTER_ROUNDS = 3       # counter-team test rounds (stops early when nothing beats the pick)
+SMOKE = bool(__import__("os").environ.get("SMOKE"))     # crash test: every step, tiny limits
 
 
 def best_of(series, cards, teams, log=print):

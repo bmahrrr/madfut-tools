@@ -160,29 +160,27 @@ class Unbeat:
         return best
 
     def full_key(self, E, per):
-        """Ranking used everywhere (owner's order): 5 unbeatable in one stat + an unlosable tiebreak first; then the
-        result against the Reddit team(s) (most players copy them); then the worst result against every test team;
-        then total results and stats. per[:n_ref] are the Reddit teams' scores."""
+        """Ranking used everywhere (owner's order, Dec 2026): 5 unbeatable in one stat + an unlosable tiebreak first;
+        then the worst result against every test team (the Reddit team(s) included); then not losing to the Reddit
+        team (W/D and D/W count the same); then total results and stats. per[:n_ref] are the Reddit teams' scores.
+        Before: the Reddit result came before the worst result, so a team could lose to several test teams just to
+        beat the Reddit team (owner: it shouldn't)."""
         k = self.key(E); w, s = (min(per), sum(per)) if per else (0, 0)
-        ref = sum(per[:self.n_ref]) if self.n_ref else 0
-        return (1, k[2], ref, w, s, secondary(E)) if k[0] else (0, ref, w, k[1], s, secondary(E))
+        ref = min(min(per[:self.n_ref]), 0) if self.n_ref and per else 0       # 0 = doesn't lose to it, either lead
+        return (1, k[2], w, ref, s, secondary(E)) if k[0] else (0, w, ref, k[1], s, secondary(E))
 
     def full_key_min(self, E, opps, need):
-        """full_key(E, scores vs opps), or None as soon as it can't reach need[:5] (a worse team usually fails within
+        """full_key(E, scores vs opps), or None as soon as it can't reach need (a worse team usually fails within
         a few games instead of playing every test team: each game is a solver run of up to ~2 s)."""
         k = self.key(E)
         head = (1, k[2]) if k[0] else (0,)
         nh = tuple(need[:len(head)])
         if head < nh: return None
-        eq, ri = head == nh, len(head)          # ri: where the Reddit result sits in the key; the worst result follows
-        per = [pscore(E, O) for O in opps[:self.n_ref]]
-        if eq:
-            if sum(per) < need[ri]: return None
-            eq = sum(per) == need[ri]
-            if eq and per and min(per) < need[ri + 1]: return None
-        for O in opps[self.n_ref:]:
+        eq, wi = head == nh, len(head)          # wi: where the worst result sits in the key
+        per = []
+        for O in opps:
             per.append(pscore(E, O))
-            if eq and per[-1] < need[ri + 1]: return None
+            if eq and per[-1] < need[wi]: return None
         return self.full_key(E, per)
 
 

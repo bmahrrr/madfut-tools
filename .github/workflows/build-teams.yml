@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  issues: write      # a build that fails twice opens an issue (GitHub emails / notifies the owner)
 
 concurrency:                 # never cancel a running build (a later save or the nightly run waits its turn)
   group: build-teams
@@ -35,6 +36,7 @@ jobs:
       sim: ${{ steps.list.outputs.sim }}
       myclub: ${{ steps.list.outputs.myclub }}
       variants: ${{ steps.list.outputs.variants }}
+      smoke: ${{ steps.list.outputs.smoke }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -73,6 +75,46 @@ jobs:
           echo "sim=$(python3 -c "import json;print(json.dumps(json.load(open('keys.json'))['sim']))")" >> $GITHUB_OUTPUT
           echo "myclub=$(python3 -c "import json;print(json.dumps(json.load(open('keys.json'))['myclub']))")" >> $GITHUB_OUTPUT
           echo "variants=$(python3 -c "import json;print(json.dumps(json.load(open('keys.json'))['variants']))")" >> $GITHUB_OUTPUT
+          echo "smoke=$(python3 -c "import json;k=json.load(open('keys.json'));print(json.dumps(['myclub:'+x for x in k['myclub']]+['sim:'+x for x in k['sim']]))")" >> $GITHUB_OUTPUT
+
+  # crash test right after a Season Setup save: every series runs once with tiny time limits (My Club 2 minutes), so a
+  # crash shows up within minutes (smoke_alert opens an issue) instead of hours later. Nothing it makes is kept
+  smoke:
+    needs: plan
+    if: ${{ github.event_name == 'push' && (needs.plan.outputs.myclub != '[]' || needs.plan.outputs.sim != '[]') }}
+    runs-on: ubuntu-26.04   # pinned (ubuntu-latest moves without notice)
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.smoke) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          SMOKE: "1"
+        run: |
+          M="${{ matrix.job }}"; K="${M#*:}"
+          if [ "${M%%:*}" = myclub ]; then timeout 1800 python scripts/build.py myclub "$K" 2 a
+          else timeout 1800 python scripts/build.py sim "$K" a; fi
+
+  smoke_alert:
+    needs: smoke
+    if: ${{ always() && needs.smoke.result == 'failure' }}
+    runs-on: ubuntu-26.04   # pinned (ubuntu-latest moves without notice)
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          FAILED=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs?per_page=100" --jq '.jobs[] | select(.conclusion=="failure" and (.name|startswith("smoke"))) | "- " + .name')
+          printf 'The crash test after the Season Setup save failed for:\n\n%s\n\nThe full builds of these will likely fail too. Details: %s\n' "$FAILED" "$RUN" > body.md
+          gh issue create -R "${{ github.repository }}" --title "Crash test failed $(TZ=Australia/Brisbane date '+%a %d %b %H:%M')" --body-file body.md
 
   # two independent searches per Sim series, side by side on separate machines (search b looks wider); sim_pick then
   # publishes the better of the two (control first, then head to head)
@@ -93,7 +135,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scripts/build.py sim "${{ matrix.key }}" ${{ matrix.search }}
+      - run: scripts/retry.sh python scripts/build.py sim "${{ matrix.key }}" ${{ matrix.search }}
       - uses: actions/upload-artifact@v4
         with:
           name: simraw_${{ matrix.key }}_${{ matrix.search }}
@@ -120,7 +162,7 @@ jobs:
           pattern: simraw_${{ matrix.key }}_*
           path: raw
           merge-multiple: true
-      - run: cp raw/*.raw docs/results/ && python scripts/build.py simpick "${{ matrix.key }}"
+      - run: cp raw/*.raw docs/results/ && scripts/retry.sh python scripts/build.py simpick "${{ matrix.key }}"
       - uses: actions/upload-artifact@v4
         with:
           name: sim_${{ matrix.key }}
@@ -150,7 +192,7 @@ jobs:
       - run: pip install -r requirements.txt
       # every build is a deep search (public repo: Actions minutes are free): 165 minutes per series for a new season or a
       # Reddit team, 150 for the nightly run, or the minutes typed in when started by hand
-      - run: python scripts/build.py myclub "${{ matrix.key }}" ${{ github.event_name == 'workflow_run' && '150' || inputs.minutes || '165' }} ${{ matrix.search }}
+      - run: scripts/retry.sh python scripts/build.py myclub "${{ matrix.key }}" ${{ github.event_name == 'workflow_run' && '150' || inputs.minutes || '165' }} ${{ matrix.search }}
       - uses: actions/upload-artifact@v4
         with:
           name: mcraw_${{ matrix.key }}_${{ matrix.search }}
@@ -178,7 +220,7 @@ jobs:
           pattern: mcraw_${{ matrix.key }}_*
           path: raw
           merge-multiple: true
-      - run: cp raw/*.raw docs/results/ 2>/dev/null; python scripts/build.py mcpick "${{ matrix.key }}"
+      - run: cp raw/*.raw docs/results/ 2>/dev/null; scripts/retry.sh python scripts/build.py mcpick "${{ matrix.key }}"
       - name: Game plan
         run: node scripts/plan.js "docs/results/myclub_${{ matrix.key }}.json" || echo "game plan failed; the team is still saved"
       - uses: actions/upload-artifact@v4
@@ -217,8 +259,8 @@ jobs:
           echo "M=${K%%|*}" >> $GITHUB_ENV
           echo "K=${K#*|}" >> $GITHUB_ENV
       - run: |
-          if [ "$M" = myclub ]; then python scripts/build.py myclub "$K" ${{ github.event_name == 'workflow_run' && '150' || inputs.minutes || '165' }}
-          else python scripts/build.py sim "$K"; fi
+          if [ "$M" = myclub ]; then scripts/retry.sh python scripts/build.py myclub "$K" ${{ github.event_name == 'workflow_run' && '150' || inputs.minutes || '165' }}
+          else scripts/retry.sh python scripts/build.py sim "$K"; fi
       - name: Game plan
         if: ${{ env.M == 'myclub' }}
         run: node scripts/plan.js "docs/results/myclub_${K}.json" || echo "game plan failed; the team is still saved"
@@ -282,3 +324,18 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A docs/results docs/vault data/seasons docs/usage.json
           git diff --cached --quiet || (git commit -m "Update team results (no LTMs / Evos versions)" && git pull --rebase && git push)
+
+  # a build that failed twice (it retries once on its own): open an issue naming it, so the owner gets an email / app
+  # notification instead of finding a missing team later
+  alert:
+    needs: [plan, sim, sim_pick, myclub, myclub_pick, variants, publish, publish_variants]
+    if: ${{ always() && contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-26.04   # pinned (ubuntu-latest moves without notice)
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          FAILED=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs?per_page=100" --jq '.jobs[] | select(.conclusion=="failure") | "- " + .name')
+          printf 'These builds failed twice (each one tries again on its own first):\n\n%s\n\nDetails: %s\n' "$FAILED" "$RUN" > body.md
+          gh issue create -R "${{ github.repository }}" --title "Team build failed $(TZ=Australia/Brisbane date '+%a %d %b %H:%M')" --body-file body.md
