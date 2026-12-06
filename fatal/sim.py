@@ -63,7 +63,8 @@ def _max_attack(pool, series):
 OPP = None      # profile of the strongest teams in the series (set by build_sim): what our team plays against
 MAXA = None     # the highest in-game attack any card in the series can reach (set by build_sim)
 FIELD = None    # the strongest teams found (set by build_sim), as match sides: the simulated-match tie-break plays each
-MATCH_TB = __import__("os").environ.get("SIM_TB") == "match"     # test: after control, rank by simulated matches vs FIELD
+MATCH_TB = __import__("os").environ.get("SIM_TB") == "match"
+CARD_DUEL = False   # set by build_sim: search a ranks control by duels won card against card (see rank_key)     # test: after control, rank by simulated matches vs FIELD
 REDDIT = []     # the Reddit teams in every Sim formation they fit (set by build_sim): a team must not lose to them
 
 
@@ -239,6 +240,8 @@ def rank_key(ev):
     defence loss, so a tiny attack gain can't cost a big defence drop). Then Attack, its total, Defence, its total,
     match strength against the strongest teams, chem."""
     a, d = ev["attack"], ev["defence"]
+    if CARD_DUEL and ev.get("ctrl_win") is not None:     # search a: control duels won, card against card
+        ev = dict(ev, control=round(100 * ev["ctrl_win"], 2))
     if MATCH_TB and ev.get("h2h") is not None:     # test: control, then simulated matches, then attack, defence
         return (round(ev["control"], 2), ev["h2h"], round(a + d / 3, 2), round(a, 2), round(ev.get("att_total", 0), 2),
                 round(d, 2), round(ev.get("def_total", 0), 2), ev["chem"])
@@ -556,6 +559,10 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
     # longer and through more link cards; the better of A and B is published (best_of). One search alone can miss the
     # top team by luck (this week: the 72.4 André Moreira 68, the Koulierakis X back line).
     search_b = int(__import__("os").environ.get("SIM_SEARCH") or 0) == 1
+    # owner (Dec 2026): search a ranks control by duels won card against card (vs the strongest teams), search b by
+    # the average; the pick between the two searches is head to head
+    global CARD_DUEL
+    CARD_DUEL = not search_b
     XL = (24, 200, 10) if search_b else (20, 150, 6)       # exact back line / strikers: cards per slot, seconds, link cards
     CV = (6, 6) if search_b else (4, 5)                    # control variants: teams, cards per slot
     if search_b: margin, topk, time_limit = margin + 1, int(topk * 1.5), int(time_limit * 1.2)
@@ -867,8 +874,10 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
         # play each other and the field (other players' styles, the Reddit teams 3x). The best total margin is published.
         if results:
             top = results[0][0]
-            hard = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), -e.get("attack_short", 0),
-                              min(e.get("vs_reddit") or 0, 0), round(e["control"], 2))
+            # owner (Dec 2026): not the highest average control, head to head decides (an average can hide a weak
+            # attack or defence). Hard rules left: control on full chem, an unbeatable defence when possible, never
+            # losing to the Reddit team. The attack floor is settled head to head too (owner's rule)
+            hard = lambda e: (e["ctrl_not_full"] == 0, e.get("def_unbeatable", False), min(e.get("vs_reddit") or 0, 0))
             fin, sigs4 = [], set()
             for ev, form, sq in results:
                 sg = (form, frozenset(c["id"] for c in sq))
@@ -1036,7 +1045,7 @@ def _slot_rows(sq, series):
             for i, x in enumerate(sq)]
 
 
-CTRL_WINDOW = 0.5
+CTRL_WINDOW = 99        # owner (Dec 2026): no average-control limit, head to head decides between the searches' teams
 OP_MARGIN = 0.03         # a 2-chem control card must make the team this much better per possession (owner: "much stronger")
 COUNTER_ROUNDS = 3       # counter-team test rounds (stops early when nothing beats the pick)
 SMOKE = bool(__import__("os").environ.get("SMOKE"))     # crash test: every step, tiny limits
