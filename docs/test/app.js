@@ -102,7 +102,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261206a";
+const APP_V = "20261206b";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
@@ -1300,6 +1300,63 @@ function loadButtons(side) {
   savedTeams().forEach((t, i) => out.push({ k: "saved" + i, t: "★ " + t.name, d: short(t.ids), del: i }));
   return out;
 }
+// ---------- Enter Hints: their formation, then the hint on each position (nation, club, league); most likely card first ----------
+const HINT_FORM_KEY = "mt_hintform";
+function hintStart() {
+  let f = "4-4-2"; try { f = localStorage.getItem(HINT_FORM_KEY) || f; } catch (e) {}
+  if (FORMS_CACHE && !FORMS_CACHE[f]) f = Object.keys(FORMS_CACHE)[0];
+  state.hintForm = f; state.hintSlots = (FORMS_CACHE && FORMS_CACHE[f]) || Array(11).fill("");
+  state.hintPicks = Array(11).fill(null); state.hintSlot = 0;
+}
+// cards for position i: the hint must fit; cards that can play that position first, then the usual order
+function likelySlot(i, text) {
+  const q = norm(String(text || "").trim()); if (q.length < 2) return null;
+  const s = mcSeries(), cap = s.cap || 99, pos = state.hintSlots[i], match = hintMatcher(q), seen = (s.key && SEEN[s.key]) || new Map();
+  const picked = state.hintPicks.filter((c, k) => c && k !== i), names = new Set(picked.map(c => c.name));
+  return CARDS.filter(c => c.rating <= cap && !names.has(c.name) && match(c)).map(c => {
+    const t = [...picked, c], e = effective(t, s)[t.length - 1];
+    return { c, e, fits: c.P && c.P.has(pos) ? 1 : 0, best: Math.max(e.a, e.c, e.d), seen: seen.get(c.id) || 0 };
+  }).sort((x, y) => y.fits - x.fits || y.best - x.best || y.seen - x.seen || y.e.t - x.e.t).slice(0, 6);
+}
+function hintPanel() {
+  const F = Object.keys(FORMS_CACHE || {}), P = state.hintPicks, S = state.hintSlots;
+  let h = `<div class="hintbox"><div class="row" style="gap:8px;align-items:center"><span class="small muted">Their formation</span>
+    <select id="hform" style="width:auto">${F.map(f => `<option${f === state.hintForm ? " selected" : ""}>${esc(f)}</option>`).join("")}</select></div>
+    <p class="small muted" style="margin:6px 0">Tap a position and type the hint you see (nation, club or league). The most likely card for that position comes first.</p>`;
+  h += S.map((pos, i) => {
+    const c = P[i];
+    if (c) return `<div class="slot"><span class="hpos">${esc(pos)}</span><span class="who"><b>${esc(c.name)}</b> ${c.rating}<br><span class="muted small">${esc(nName(c.nationId))} · ${esc(cName(c.clubId))}</span></span><button class="x" data-hclr="${i}">✕</button></div>`;
+    if (i === state.hintSlot) return `<div class="slot hs-on"><span class="hpos">${esc(pos)}</span><span class="who" style="flex:1"><input type="text" id="hqa" placeholder="${esc(pos)} hint, e.g. fra om" autocomplete="off"><span id="hra" style="display:block"></span></span></div>`;
+    return `<div class="slot"><span class="hpos">${esc(pos)}</span><span class="who"><button class="x" data-hset="${i}" style="font-size:12.5px">Enter hint</button></span></div>`;
+  }).join("");
+  return h + `<button class="x" data-hintoff="1" style="font-size:12px;margin-top:6px">Add by name instead</button></div>`;
+}
+function hintWire() {
+  if ($("hform")) $("hform").onchange = () => {
+    const f = $("hform").value; try { localStorage.setItem(HINT_FORM_KEY, f); } catch (e) {}
+    state.hintForm = f; state.hintSlots = FORMS_CACHE[f]; drawMC();
+  };
+  document.querySelectorAll("[data-hset]").forEach(b => b.onclick = () => { state.hintSlot = +b.dataset.hset; drawMC(); });
+  document.querySelectorAll("[data-hclr]").forEach(b => b.onclick = () => { state.hintPicks[+b.dataset.hclr] = null; state.hintSlot = +b.dataset.hclr; drawMC(); });
+  if (!$("hqa")) return;
+  const i = state.hintSlot, key = mcSeries().key;
+  if (key && !SEEN[key]) seenIn(key).then(() => $("hqa") && $("hqa").value.trim().length >= 2 && $("hqa").oninput());
+  const pick = id => {
+    state.hintPicks[i] = BYID.get(id);
+    const next = state.hintPicks.findIndex(c => !c);
+    if (next < 0) { state.B = state.hintPicks.slice(); state.hintMode = false; $("solveOut").innerHTML = ""; }   // all 11 in: their team
+    else state.hintSlot = next;
+    drawMC();
+  };
+  $("hqa").oninput = () => {
+    const L = likelySlot(i, $("hqa").value);
+    $("hra").innerHTML = L == null ? "" : L.length ? L.map(({ c, fits }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" data-pick="${esc(c.id)}"><b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)}${fits ? "" : " (out of position)"} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))}</span></button>`).join("")
+      : `<p class="small muted" style="margin:6px 0">No card up to ${mcSeries().cap || 99} matches.</p>`;
+    $("hra").querySelectorAll("[data-pick]").forEach(b => b.onclick = () => pick(b.dataset.pick));
+  };
+  $("hqa").onkeydown = e => { if (e.key === "Enter") { const b = $("hra").querySelector("[data-pick]"); if (b) pick(b.dataset.pick); } };
+  $("hqa").focus();
+}
 // their card in spot i isn't the one listed: the most likely card for a hint (nation, club, league, position or name)
 // within the cap. Worked out in their team as it is (chem with their other cards, this series' boosts): strongest
 // stat first, then cards seen in this series' strong teams (Reddit team included), then the higher total
@@ -1315,7 +1372,8 @@ function likelyFor(i, text) {
 function panelHtml(side) {
   const team = state[side], s = serOf(side), E = team.length ? effective(team, s) : [];
   const btns = loadButtons(side);
-  let h = `<div class="row" style="justify-content:space-between"><h2 style="margin:0">${SIDE[side]} <span class="muted small">${team.length}/11${team.length ? " · chem " + E.reduce((a, e) => a + e.chem, 0) : ""}</span></h2>
+  const nIn = side === "B" && state.hintMode ? state.hintPicks.filter(Boolean).length : team.length;
+  let h = `<div class="row" style="justify-content:space-between"><h2 style="margin:0">${SIDE[side]} <span class="muted small">${nIn}/11${team.length ? " · chem " + E.reduce((a, e) => a + e.chem, 0) : ""}</span></h2>
     ${team.length ? `<button class="ghost" data-clear="${side}" style="padding:4px 9px;font-size:12px">Clear</button>` : ""}</div>`;
   if (btns.length) h += `<div class="small muted" style="margin-top:8px">Load</div><div class="chips">${btns.map(b => `<button class="chipbtn" data-load="${side}:${b.k}"><b>${esc(b.t)}</b><span>${esc(cap(b.d))}</span></button>${b.del != null ? `<button class="x" data-unsave="${b.del}" title="Delete saved team">✕</button>` : ""}`).join("")}</div>`;
   h += `<div>${Array.from({ length: 11 }, (_, i) => {
@@ -1329,9 +1387,7 @@ function panelHtml(side) {
       + (hintable && state.hintAt === i ? `<div class="hintbox"><input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
   }).join("")}</div>`;
   if (side === "B" && team.length === 11) h = h.replace(`<div>`, `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
-  if (team.length < 11 && side === "B" && state.hintMode) h += `<div class="hintbox"><p class="small muted" style="margin:0 0 6px">Card ${team.length + 1} of 11: type the hint you see (nation, club, league or position, e.g. <code>fra om cb</code>). The most likely card comes first.</p>
-    <input type="text" id="hqa" placeholder="Hint for card ${team.length + 1}" autocomplete="off"><div id="hra"></div>
-    <button class="x" data-hintoff="1" style="font-size:12px;margin-top:6px">Add by name instead</button></div>`;
+  if (side === "B" && state.hintMode) h += hintPanel();
   else if (team.length < 11) h += `<input type="text" id="q${side}" placeholder="Add a player" style="margin-top:10px"><ul class="sr" id="r${side}" hidden></ul>
     <details style="margin-top:8px"><summary class="small">Paste names</summary>
       <p class="small muted" style="margin:6px 0">Commas or new lines. Add a rating or club if needed, e.g. <code>Costa 67</code>. Tap ⇄ to switch version.</p>
@@ -1347,20 +1403,7 @@ function drawMC() {
   for (const side of ["A", "B", "T"]) if ($("panel" + side)) $("panel" + side).innerHTML = panelHtml(side);
   document.querySelectorAll("[data-clear]").forEach(b => b.onclick = () => { state[b.dataset.clear] = []; drawMC(); });
   document.querySelectorAll("[data-hintoff]").forEach(b => b.onclick = () => { state.hintMode = false; drawMC(); });
-  if ($("hqa")) {          // Enter Hints: build their team card by card from the hints in game
-    const i = state.B.length, key = mcSeries().key;
-    if (key && !SEEN[key]) seenIn(key).then(() => $("hqa") && $("hqa").value.trim().length >= 2 && $("hqa").oninput());
-    const pick = id => { addToTeam("B", BYID.get(id)); if ($("hqa")) $("hqa").focus(); };
-    $("hqa").oninput = () => {
-      const L = likelyFor(i, $("hqa").value);
-      $("hra").innerHTML = L == null ? `<p class="small muted" style="margin:6px 0">Type 2+ letters.</p>`
-        : L.length ? L.map(({ c }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" data-pick="${esc(c.id)}"><b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))}</span></button>`).join("")
-        : `<p class="small muted" style="margin:6px 0">No card up to ${mcSeries().cap || 99} matches.</p>`;
-      $("hra").querySelectorAll("[data-pick]").forEach(b => b.onclick = () => pick(b.dataset.pick));
-    };
-    $("hqa").onkeydown = e => { if (e.key === "Enter") { const b = $("hra").querySelector("[data-pick]"); if (b) pick(b.dataset.pick); } };
-    $("hqa").oninput();
-  }
+  if (state.hintMode) hintWire();
   document.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => {
     const [sd, i] = b.dataset.alt.split(":"), c = state[sd][+i], L = versions(c, sd).filter(x => x.id === c.id || !state[sd].some(y => y.id === x.id));
     state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; $("solveOut").innerHTML = ""; drawMC();
@@ -1416,7 +1459,7 @@ function addToTeam(side, c) {
 async function loadTeam(side, k) {
   const s = serOf(side); let ids = null;
   if (side === "B") state.hintMode = k === "hints";
-  if (k === "hints") { state.B = []; state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); if ($("hqa")) $("hqa").focus(); return; }
+  if (k === "hints") { state.B = []; state.hintAt = null; hintStart(); $("solveOut").innerHTML = ""; drawMC(); return; }
   if (k === "mine") ids = MYTEAMS[s.key].ids;
   else if (k === "built") { try { ids = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players.map(p => p.id); } catch (e) { alert("Couldn't load the built team."); return; } }
   else if (k.startsWith("ref")) ids = s.opponents[+k.slice(3)];
@@ -1496,7 +1539,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206b"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1522,7 +1565,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206b"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1719,7 +1762,12 @@ window.undoMove = async () => {
 const POS_WORDS = { striker: ["ST", "CF"], st: ["ST"], cf: ["CF"], forward: ["ST", "CF", "LW", "RW"], winger: ["LW", "RW", "LM", "RM"], wing: ["LW", "RW", "LM", "RM"],
   lw: ["LW"], rw: ["RW"], lm: ["LM"], rm: ["RM"], cam: ["CAM"], cm: ["CM"], cdm: ["CDM"], mid: ["CM", "CDM", "CAM", "LM", "RM"], midfielder: ["CM", "CDM", "CAM", "LM", "RM"],
   defender: ["CB", "LB", "RB"], cb: ["CB"], lb: ["LB"], rb: ["RB"], fullback: ["LB", "RB"], back: ["CB", "LB", "RB"], gk: ["GK"], keeper: ["GK"], goalkeeper: ["GK"] };
+// short forms people type for a flag / badge: "usa", "ned", "ksa"
+const HINT_ALIAS = { usa: "united states", us: "united states", ned: "netherlands", nl: "netherlands", hol: "netherlands", holland: "netherlands",
+  esp: "spain", ger: "germany", sui: "switzerland", swiss: "switzerland", cro: "croatia", den: "denmark", kor: "korea", ksa: "saudi", uae: "emirates",
+  civ: "ivoire", rsa: "south africa", cze: "czech", uk: "england", man: "manchester", utd: "united", psg: "paris", rma: "real madrid", barca: "barcelona" };
 function hintMatcher(q) {
+  q = q.split(/\s+/).filter(Boolean).map(w => HINT_ALIAS[w] || w).join(" ");
   const words = q.split(/\s+/).filter(Boolean);
   const fields = c => [c._n, norm(nName(c.nationId)), norm(lName(c.leagueId)), norm(cName(c.clubId))];
   return c => {
@@ -2491,7 +2539,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206a");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206b");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
