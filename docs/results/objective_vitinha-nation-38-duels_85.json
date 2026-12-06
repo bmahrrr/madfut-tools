@@ -1,20 +1,16 @@
 {
- "g": 7,
+ "g": 3,
  "obj_ids": [
-  "id50602505",
   "id67229397",
-  "id50414596",
-  "evo_Gerso_84",
-  "id218667",
-  "id50542162",
-  "id20801"
+  "id50602505",
+  "evo_Gerso_84"
  ],
- "strength": 100.4,
- "group_cards": 7,
+ "strength": 99.9,
+ "group_cards": 5,
  "reddit": [],
  "team": {
   "formation": "4-1-4-1",
-  "chem": 33,
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
@@ -41,49 +37,49 @@
    },
    {
     "slot": "LB",
-    "id": "id50542162",
-    "name": "João Cancelo",
-    "rating": 84,
-    "color": "totw_gold",
-    "position": "RB",
-    "nationId": 38,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     82,
-     84,
-     83
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     87,
-     86
-    ],
-    "tiebreak": 255
-   },
-   {
-    "slot": "CB",
-    "id": "id50542103",
-    "name": "Jonny",
+    "id": "id50555345",
+    "name": "Gosens",
     "rating": 85,
-    "color": "halloween",
+    "color": "destined_for_glory",
     "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 463,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 34,
     "card": [
-     79,
      83,
+     81,
      84
     ],
     "chem": 3,
     "eff": [
-     82,
      86,
-     87
+     86,
+     88
     ],
-    "tiebreak": 252
+    "tiebreak": 254
+   },
+   {
+    "slot": "CB",
+    "id": "evo_Can_85",
+    "name": "Can",
+    "rating": 85,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 13,
+    "clubId": 9,
+    "card": [
+     76,
+     86,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     78,
+     90,
+     88
+    ],
+    "tiebreak": 253
    },
    {
     "slot": "CB",
@@ -110,75 +106,29 @@
    },
    {
     "slot": "RB",
-    "id": "ltm_espart85",
-    "name": "Xavi Espart",
+    "id": "id67359754",
+    "name": "Zambrotta",
     "rating": 85,
-    "color": "ltm",
+    "color": "debut_icon",
     "position": "RB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 241,
+    "nationId": 27,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
+     75,
      77,
-     83,
      84
     ],
     "chem": 3,
     "eff": [
-     80,
-     86,
-     87
+     77,
+     79,
+     86
     ],
-    "tiebreak": 250
+    "tiebreak": 242
    },
    {
     "slot": "CDM",
-    "id": "id218667",
-    "name": "Bernardo Silva",
-    "rating": 84,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 38,
-    "leagueId": 53,
-    "clubId": 243,
-    "card": [
-     81,
-     84,
-     68
-    ],
-    "chem": 3,
-    "eff": [
-     84,
-     87,
-     71
-    ],
-    "tiebreak": 239
-   },
-   {
-    "slot": "LM",
-    "id": "id50414596",
-    "name": "Flávio Gonçalves",
-    "rating": 84,
-    "color": "future_stars",
-    "position": "CAM",
-    "nationId": 38,
-    "leagueId": 308,
-    "clubId": 237,
-    "card": [
-     83,
-     85,
-     58
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     87,
-     60
-    ],
-    "tiebreak": 232
-   },
-   {
-    "slot": "CM",
     "id": "id50602505",
     "name": "Mateus Fernandes",
     "rating": 85,
@@ -201,27 +151,73 @@
     "tiebreak": 252
    },
    {
-    "slot": "CM",
-    "id": "id67335759",
-    "name": "Formiga",
+    "slot": "LM",
+    "id": "id67370604",
+    "name": "Brand",
     "rating": 85,
-    "color": "debut_icon",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "totw_gold",
+    "position": "LB",
+    "nationId": 21,
+    "leagueId": 2218,
+    "clubId": 66,
     "card": [
-     79,
+     84,
      82,
+     82
+    ],
+    "chem": 3,
+    "eff": [
+     86,
+     86,
+     85
+    ],
+    "tiebreak": 254
+   },
+   {
+    "slot": "CM",
+    "id": "id50414596",
+    "name": "Flávio Gonçalves",
+    "rating": 84,
+    "color": "future_stars",
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 308,
+    "clubId": 237,
+    "card": [
+     83,
+     85,
+     58
+    ],
+    "chem": 2,
+    "eff": [
+     84,
+     86,
+     59
+    ],
+    "tiebreak": 229
+   },
+   {
+    "slot": "CM",
+    "id": "id50602173",
+    "name": "Kett",
+    "rating": 84,
+    "color": "showdown_plus",
+    "position": "LB",
+    "nationId": 21,
+    "leagueId": 2215,
+    "clubId": 21,
+    "card": [
+     81,
+     83,
      83
     ],
     "chem": 3,
     "eff": [
-     81,
-     84,
-     85
+     83,
+     87,
+     86
     ],
-    "tiebreak": 250
+    "tiebreak": 253
    },
    {
     "slot": "RM",
@@ -238,39 +234,39 @@
      79,
      61
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     89,
-     81,
-     63
+     88,
+     80,
+     62
     ],
-    "tiebreak": 233,
+    "tiebreak": 230,
     "evos": [
      "K League 1 Silver"
     ]
    },
    {
     "slot": "ST",
-    "id": "id20801",
-    "name": "Cristiano Ronaldo",
-    "rating": 84,
-    "color": "rare_gold",
+    "id": "id67314295",
+    "name": "Füllkrug",
+    "rating": 85,
+    "color": "bundesliga_potm",
     "position": "ST",
-    "nationId": 38,
-    "leagueId": 350,
-    "clubId": 112139,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 38,
     "card": [
-     85,
-     75,
-     41
+     87,
+     80,
+     63
     ],
     "chem": 3,
     "eff": [
-     87,
-     77,
-     43
+     90,
+     85,
+     67
     ],
-    "tiebreak": 207
+    "tiebreak": 236
    }
   ]
  },
@@ -289,36 +285,35 @@
   "boosts": [
    {
     "on": "nation",
-    "id": 27,
+    "id": 21,
     "att": 0,
-    "ctl": 3,
+    "ctl": 2,
     "def": 1
    },
    {
     "on": "league",
-    "id": 53,
+    "id": 19,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+  "minutes": 30
  },
  "base_ids": [
-  "id50524753",
-  "id50608873",
+  "id193698",
+  "id50555345",
+  "id50610428",
   "evo_Can_85",
-  "id67229397",
   "id67359754",
-  "id67335759",
-  "id67116627",
-  "evo_Gerso_84",
-  "evo_Mollet_85",
-  "id84150468",
+  "id84076845",
+  "id50589819",
+  "id246863",
+  "id50402434",
+  "id50540478",
   "id67314295"
  ],
- "built": "2026-11-26 07:24 UTC",
- "week": "2026-11-23",
- "changed": "2026-11-26 03:12 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

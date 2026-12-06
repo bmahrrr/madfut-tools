@@ -1,6 +1,7 @@
 {
- "skip": "too weak",
- "group_cards": 0,
+ "skip": "not safe",
+ "group_cards": 1,
+ "most": 0,
  "mode": "objective",
  "objective": {
   "player": "Djed Spence",
@@ -16,14 +17,14 @@
   "boosts": [
    {
     "on": "nation",
-    "id": 13,
-    "att": 1,
-    "ctl": 1,
-    "def": 1
+    "id": 8,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
    },
    {
-    "on": "league",
-    "id": 50,
+    "on": "nation",
+    "id": 13,
     "att": 0,
     "ctl": 1,
     "def": 2
@@ -32,19 +33,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id258983",
-  "id266736",
+  "id225280",
+  "id224511",
+  "id228757",
   "id246352",
-  "id253111",
+  "id229640",
   "id74835",
+  "id278020",
   "id256885",
   "id184144",
-  "id205633",
   "id82264",
-  "evo_Jerdea_70",
   "id253908"
  ],
- "built": "2026-11-14 02:45 UTC",
- "week": "2026-11-09",
- "changed": "2026-11-08 07:54 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

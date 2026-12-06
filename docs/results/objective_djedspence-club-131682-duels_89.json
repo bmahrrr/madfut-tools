@@ -13,19 +13,20 @@
  "series": {
   "key": "89",
   "cap": 89,
-  "boosts": [],
+  "boosts": [
+   {
+    "on": "league",
+    "id": 53,
+    "att": 1,
+    "ctl": 2,
+    "def": 0
+   }
+  ],
   "minutes": 30,
   "bonuses": [
    {
-    "kind": "types",
-    "min": 5,
-    "att": 0,
-    "ctl": 3,
-    "def": 0
-   },
-   {
-    "kind": "clubs",
-    "min": 8,
+    "kind": "nations",
+    "min": 10,
     "att": 1,
     "ctl": 1,
     "def": 1
@@ -33,18 +34,19 @@
   ]
  },
  "base_ids": [
-  "id230621",
-  "id50595413",
+  "id83937619",
   "id1183",
-  "id138956",
-  "id261593",
-  "id1615",
-  "evo_Can_89",
-  "evo_Groß_88",
+  "id84026681",
+  "id257876",
+  "id84119499",
+  "id50568420",
+  "ltm_espart89",
+  "evo_Clauss_88",
   "evo_Diomande_89",
-  "id167134",
-  "ltm_karetsas89"
+  "evo_Giroud_89",
+  "id50499553"
  ],
- "built": "2026-10-23 23:28 UTC",
- "week": "2026-10-19"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

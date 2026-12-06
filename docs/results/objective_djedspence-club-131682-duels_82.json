@@ -1,42 +1,61 @@
 {
- "g": 1,
+ "g": 2,
  "obj_ids": [
+  "id50608975",
   "id203574"
  ],
- "strength": 100.6,
+ "strength": 101.8,
  "group_cards": 2,
- "reddit": [
-  {
-   "you_lead_first": "LOSS",
-   "they_lead_first": "LOSS"
-  }
- ],
+ "reddit": [],
  "team": {
-  "formation": "3-4-2-1",
-  "chem": 29,
+  "formation": "4-1-4-1",
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
-    "id": "id258498",
-    "name": "Verbruggen",
-    "rating": 81,
+    "id": "id233306",
+    "name": "Henderson",
+    "rating": 82,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 34,
+    "nationId": 14,
     "leagueId": 13,
-    "clubId": 1808,
+    "clubId": 1799,
     "card": [
      39,
-     40,
-     82
+     36,
+     83
     ],
     "chem": 3,
     "eff": [
-     41,
      42,
+     39,
      86
     ],
-    "tiebreak": 167
+    "tiebreak": 164
+   },
+   {
+    "slot": "LB",
+    "id": "id50593513",
+    "name": "Miguel Gutiérrez",
+    "rating": 82,
+    "color": "totw_gold",
+    "position": "LB",
+    "nationId": 45,
+    "leagueId": 19,
+    "clubId": 32,
+    "card": [
+     79,
+     80,
+     81
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     83,
+     83
+    ],
+    "tiebreak": 246
    },
    {
     "slot": "CB",
@@ -53,24 +72,24 @@
      73,
      82
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     67,
-     73,
-     84
+     70,
+     76,
+     85
     ],
-    "tiebreak": 222
+    "tiebreak": 228
    },
    {
     "slot": "CB",
-    "id": "id198176",
-    "name": "de Vrij",
+    "id": "id203263",
+    "name": "Maguire",
     "rating": 82,
     "color": "rare_gold",
     "position": "CB",
-    "nationId": 34,
-    "leagueId": 63,
-    "clubId": 1884,
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 11,
     "card": [
      61,
      67,
@@ -78,195 +97,175 @@
     ],
     "chem": 3,
     "eff": [
-     63,
-     69,
-     86
+     64,
+     70,
+     85
     ],
     "tiebreak": 216
    },
    {
-    "slot": "CB",
-    "id": "id233747",
-    "name": "Spitse",
+    "slot": "RB",
+    "id": "id264725",
+    "name": "Eva Navarro",
     "rating": 82,
     "color": "rare_gold",
-    "position": "CB",
-    "nationId": 34,
-    "leagueId": 2229,
-    "clubId": 245,
-    "card": [
-     72,
-     76,
-     82
-    ],
-    "chem": 3,
-    "eff": [
-     74,
-     78,
-     86
-    ],
-    "tiebreak": 236
-   },
-   {
-    "slot": "LM",
-    "id": "id83966456",
-    "name": "Ngumoha",
-    "rating": 82,
-    "color": "totw_gold",
-    "position": "LW",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 9,
-    "card": [
-     84,
-     80,
-     45
-    ],
-    "chem": 2,
-    "eff": [
-     85,
-     81,
-     48
-    ],
-    "tiebreak": 212
-   },
-   {
-    "slot": "CM",
-    "id": "id50535131",
-    "name": "Klaassen",
-    "rating": 80,
-    "color": "totw_gold",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 10,
-    "clubId": 245,
-    "card": [
-     81,
-     78,
-     77
-    ],
-    "chem": 3,
-    "eff": [
-     83,
-     80,
-     81
-    ],
-    "tiebreak": 242
-   },
-   {
-    "slot": "CM",
-    "id": "id233852",
-    "name": "Groenen",
-    "rating": 81,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 2218,
-    "clubId": 73,
-    "card": [
-     77,
-     81,
-     72
-    ],
-    "chem": 3,
-    "eff": [
-     79,
-     83,
-     76
-    ],
-    "tiebreak": 236
-   },
-   {
-    "slot": "RM",
-    "id": "id50609600",
-    "name": "Keukelaar",
-    "rating": 82,
-    "color": "totw_gold",
-    "position": "RW",
-    "nationId": 34,
+    "position": "RB",
+    "nationId": 45,
     "leagueId": 2222,
     "clubId": 243,
     "card": [
-     83,
      81,
-     47
+     78,
+     81
     ],
     "chem": 3,
     "eff": [
-     85,
      83,
-     51
+     80,
+     83
     ],
-    "tiebreak": 217
+    "tiebreak": 246
    },
    {
-    "slot": "CAM",
-    "id": "id50407849",
-    "name": "Peddemors",
+    "slot": "CDM",
+    "id": "id50608535",
+    "name": "Isina Corte",
     "rating": 82,
     "color": "totw_gold",
-    "position": "CAM",
-    "nationId": 34,
-    "leagueId": 2215,
-    "clubId": 175,
+    "position": "LW",
+    "nationId": 45,
+    "leagueId": 2222,
+    "clubId": 132629,
     "card": [
-     80,
+     83,
+     81,
+     44
+    ],
+    "chem": 3,
+    "eff": [
+     87,
+     84,
+     46
+    ],
+    "tiebreak": 214
+   },
+   {
+    "slot": "LM",
+    "id": "id50603848",
+    "name": "Cecilia Marcos",
+    "rating": 80,
+    "color": "totw_gold",
+    "position": "LB",
+    "nationId": 45,
+    "leagueId": 2222,
+    "clubId": 457,
+    "card": [
+     82,
      81,
      77
     ],
     "chem": 3,
     "eff": [
-     82,
-     83,
-     81
+     86,
+     84,
+     79
     ],
-    "tiebreak": 244
+    "tiebreak": 246
    },
    {
-    "slot": "CAM",
-    "id": "id50589048",
-    "name": "Ayari",
-    "rating": 81,
+    "slot": "CM",
+    "id": "id50515359",
+    "name": "Henderson",
+    "rating": 80,
     "color": "totw_gold",
-    "position": "CAM",
-    "nationId": 46,
-    "leagueId": 13,
-    "clubId": 1808,
-    "card": [
-     81,
-     81,
-     75
-    ],
-    "chem": 2,
-    "eff": [
-     82,
-     82,
-     78
-    ],
-    "tiebreak": 240
-   },
-   {
-    "slot": "ST",
-    "id": "id233751",
-    "name": "van de Donk",
-    "rating": 81,
-    "color": "rare_gold",
     "position": "CM",
-    "nationId": 34,
-    "leagueId": 2216,
-    "clubId": 132176,
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 5,
     "card": [
-     80,
-     82,
-     67
+     77,
+     79,
+     79
     ],
     "chem": 3,
     "eff": [
      82,
-     84,
-     71
+     83,
+     82
     ],
-    "tiebreak": 235
+    "tiebreak": 241
+   },
+   {
+    "slot": "CM",
+    "id": "id220697",
+    "name": "Maddison",
+    "rating": 82,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 18,
+    "card": [
+     81,
+     84,
+     55
+    ],
+    "chem": 3,
+    "eff": [
+     84,
+     87,
+     58
+    ],
+    "tiebreak": 226
+   },
+   {
+    "slot": "RM",
+    "id": "evo_Lucas Vázquez_80",
+    "name": "Lucas Vázquez",
+    "rating": 80,
+    "color": "evo",
+    "position": "RB",
+    "nationId": 45,
+    "leagueId": 19,
+    "clubId": 32,
+    "card": [
+     82,
+     83,
+     78
+    ],
+    "chem": 3,
+    "eff": [
+     84,
+     85,
+     80
+    ],
+    "tiebreak": 249,
+    "evos": [
+     "Silver Maestro"
+    ]
+   },
+   {
+    "slot": "ST",
+    "id": "id50608975",
+    "name": "Esposito",
+    "rating": 80,
+    "color": "totw_gold",
+    "position": "ST",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     83,
+     76,
+     47
+    ],
+    "chem": 1,
+    "eff": [
+     85,
+     77,
+     47
+    ],
+    "tiebreak": 206
    }
   ]
  },
@@ -284,39 +283,36 @@
   "cap": 82,
   "boosts": [
    {
+    "on": "color",
+    "id": "totw_gold",
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
     "on": "nation",
-    "id": 38,
+    "id": 14,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "bonuses": [
-   {
-    "kind": "leagues",
-    "min": 9,
-    "att": 0,
-    "ctl": 0,
-    "def": 2
-   }
-  ],
-  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+  "minutes": 30
  },
  "base_ids": [
-  "id258498",
-  "id233747",
-  "id233756",
-  "id198176",
-  "id50407849",
-  "id268470",
-  "evo_Bruno Costa_81",
-  "id50561039",
+  "id214979",
+  "id50603848",
+  "id232488",
+  "id192366",
+  "id50603785",
+  "id50608535",
+  "evo_Acuña_81",
   "id50609600",
-  "id233751",
-  "id50555337"
+  "id50556849",
+  "id50416920",
+  "id183898"
  ],
- "built": "2026-11-26 07:24 UTC",
- "week": "2026-11-23",
- "changed": "2026-11-26 07:24 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

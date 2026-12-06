@@ -1,42 +1,39 @@
 {
- "g": 1,
+ "g": 3,
  "obj_ids": [
-  "id50609600"
+  "id50609600",
+  "id192629",
+  "id183898"
  ],
- "strength": 100.4,
- "group_cards": 8,
- "reddit": [
-  {
-   "you_lead_first": "LOSS",
-   "they_lead_first": "LOSS"
-  }
- ],
+ "strength": 100.9,
+ "group_cards": 12,
+ "reddit": [],
  "team": {
   "formation": "4-1-2-1-2",
-  "chem": 20,
+  "chem": 28,
   "players": [
    {
     "slot": "GK",
-    "id": "id209981",
-    "name": "Bounou",
+    "id": "id192448",
+    "name": "ter Stegen",
     "rating": 82,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 129,
-    "leagueId": 350,
-    "clubId": 605,
+    "nationId": 21,
+    "leagueId": 10,
+    "clubId": 245,
     "card": [
-     33,
-     33,
+     38,
+     43,
      83
     ],
     "chem": 1,
     "eff": [
-     33,
-     33,
-     85
+     38,
+     43,
+     83
     ],
-    "tiebreak": 149
+    "tiebreak": 164
    },
    {
     "slot": "LB",
@@ -53,39 +50,39 @@
      83,
      81
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     80,
-     83,
+     82,
+     85,
      83
     ],
-    "tiebreak": 244,
+    "tiebreak": 250,
     "evos": [
      "Albiceleste Upgrade"
     ]
    },
    {
     "slot": "CB",
-    "id": "id233756",
-    "name": "Janssen",
+    "id": "id50610675",
+    "name": "Javi Rodríguez",
     "rating": 82,
-    "color": "rare_gold",
+    "color": "totw_gold",
     "position": "CB",
-    "nationId": 34,
-    "leagueId": 2216,
-    "clubId": 11,
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 450,
     "card": [
-     69,
-     73,
-     82
+     71,
+     76,
+     81
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
-     70,
-     74,
-     85
+     75,
+     79,
+     83
     ],
-    "tiebreak": 227
+    "tiebreak": 234
    },
    {
     "slot": "CB",
@@ -102,13 +99,13 @@
      76,
      82
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     74,
-     78,
-     86
+     73,
+     77,
+     83
     ],
-    "tiebreak": 236
+    "tiebreak": 233
    },
    {
     "slot": "RB",
@@ -125,39 +122,62 @@
      78,
      81
     ],
-    "chem": 2,
-    "eff": [
-     82,
-     79,
-     84
-    ],
-    "tiebreak": 243
-   },
-   {
-    "slot": "CDM",
-    "id": "id50535131",
-    "name": "Klaassen",
-    "rating": 80,
-    "color": "totw_gold",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 10,
-    "clubId": 245,
-    "card": [
-     81,
-     78,
-     77
-    ],
     "chem": 3,
     "eff": [
      83,
      80,
-     81
+     83
     ],
-    "tiebreak": 242
+    "tiebreak": 246
+   },
+   {
+    "slot": "CDM",
+    "id": "id232665",
+    "name": "Arambarri",
+    "rating": 80,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 60,
+    "leagueId": 353,
+    "clubId": 1876,
+    "card": [
+     77,
+     76,
+     78
+    ],
+    "chem": 2,
+    "eff": [
+     78,
+     77,
+     79
+    ],
+    "tiebreak": 234
    },
    {
     "slot": "LM",
+    "id": "id50603848",
+    "name": "Cecilia Marcos",
+    "rating": 80,
+    "color": "totw_gold",
+    "position": "LB",
+    "nationId": 45,
+    "leagueId": 2222,
+    "clubId": 457,
+    "card": [
+     82,
+     81,
+     77
+    ],
+    "chem": 3,
+    "eff": [
+     86,
+     84,
+     79
+    ],
+    "tiebreak": 246
+   },
+   {
+    "slot": "RM",
     "id": "id50609600",
     "name": "Keukelaar",
     "rating": 82,
@@ -173,80 +193,34 @@
     ],
     "chem": 3,
     "eff": [
-     85,
-     83,
-     51
+     87,
+     84,
+     49
     ],
     "tiebreak": 217
    },
    {
-    "slot": "RM",
-    "id": "id50401665",
-    "name": "Yassine",
-    "rating": 80,
-    "color": "totw_gold",
-    "position": "RW",
-    "nationId": 129,
-    "leagueId": 16,
-    "clubId": 76,
-    "card": [
-     82,
-     83,
-     53
-    ],
-    "chem": 1,
-    "eff": [
-     82,
-     83,
-     55
-    ],
-    "tiebreak": 218
-   },
-   {
     "slot": "CAM",
-    "id": "id50407849",
-    "name": "Peddemors",
-    "rating": 82,
+    "id": "id50556849",
+    "name": "Berenguer",
+    "rating": 81,
     "color": "totw_gold",
     "position": "CAM",
-    "nationId": 34,
-    "leagueId": 2215,
-    "clubId": 175,
-    "card": [
-     80,
-     81,
-     77
-    ],
-    "chem": 2,
-    "eff": [
-     81,
-     82,
-     80
-    ],
-    "tiebreak": 241
-   },
-   {
-    "slot": "ST",
-    "id": "id192629",
-    "name": "Iago Aspas",
-    "rating": 81,
-    "color": "rare_gold",
-    "position": "RW",
     "nationId": 45,
     "leagueId": 53,
-    "clubId": 450,
+    "clubId": 448,
     "card": [
      82,
      80,
-     41
+     68
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     82,
-     80,
-     43
+     86,
+     83,
+     70
     ],
-    "tiebreak": 203
+    "tiebreak": 236
    },
    {
     "slot": "ST",
@@ -263,13 +237,36 @@
      83,
      46
     ],
-    "chem": 1,
+    "chem": 2,
     "eff": [
-     81,
-     83,
-     48
+     82,
+     84,
+     47
     ],
-    "tiebreak": 210
+    "tiebreak": 213
+   },
+   {
+    "slot": "ST",
+    "id": "id192629",
+    "name": "Iago Aspas",
+    "rating": 81,
+    "color": "rare_gold",
+    "position": "RW",
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 450,
+    "card": [
+     82,
+     80,
+     41
+    ],
+    "chem": 3,
+    "eff": [
+     84,
+     82,
+     43
+    ],
+    "tiebreak": 209
    }
   ]
  },
@@ -287,39 +284,36 @@
   "cap": 82,
   "boosts": [
    {
+    "on": "color",
+    "id": "totw_gold",
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
     "on": "nation",
-    "id": 38,
+    "id": 14,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "bonuses": [
-   {
-    "kind": "leagues",
-    "min": 9,
-    "att": 0,
-    "ctl": 0,
-    "def": 2
-   }
-  ],
-  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+  "minutes": 30
  },
  "base_ids": [
-  "id258498",
-  "id233747",
-  "id233756",
-  "id198176",
-  "id50407849",
-  "id268470",
-  "evo_Bruno Costa_81",
-  "id50561039",
+  "id214979",
+  "id50603848",
+  "id232488",
+  "id192366",
+  "id50603785",
+  "id50608535",
+  "evo_Acuña_81",
   "id50609600",
-  "id233751",
-  "id50555337"
+  "id50556849",
+  "id50416920",
+  "id183898"
  ],
- "built": "2026-11-26 07:24 UTC",
- "week": "2026-11-23",
- "changed": "2026-11-26 07:24 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

@@ -2,16 +2,16 @@
  "g": 4,
  "obj_ids": [
   "id273136",
-  "id67375554",
+  "id179944",
   "id67335759",
-  "id50590296"
+  "id189362"
  ],
- "strength": 101.1,
- "group_cards": 496,
+ "strength": 99.8,
+ "group_cards": 498,
  "reddit": [],
  "team": {
-  "formation": "4-3-2-1",
-  "chem": 33,
+  "formation": "4-2-3-1",
+  "chem": 29,
   "players": [
    {
     "slot": "GK",
@@ -28,131 +28,131 @@
      41,
      85
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     39,
-     43,
-     87
+     38,
+     42,
+     86
     ],
-    "tiebreak": 169
+    "tiebreak": 166
    },
    {
     "slot": "LB",
-    "id": "id033",
-    "name": "Digne",
-    "rating": 84,
-    "color": "evo",
-    "position": "LB",
-    "nationId": 18,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     79,
-     82,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     82,
-     85,
-     87
-    ],
-    "tiebreak": 251
-   },
-   {
-    "slot": "CB",
-    "id": "id50590296",
-    "name": "Carlos Augusto",
-    "rating": 83,
-    "color": "showdown",
-    "position": "LB",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 131682,
-    "card": [
-     79,
-     80,
-     82
-    ],
-    "chem": 3,
-    "eff": [
-     81,
-     82,
-     84
-    ],
-    "tiebreak": 247
-   },
-   {
-    "slot": "CB",
-    "id": "id67375554",
-    "name": "Lúcio",
+    "id": "id50555345",
+    "name": "Gosens",
     "rating": 85,
-    "color": "debut_icon",
+    "color": "destined_for_glory",
+    "position": "LB",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 34,
+    "card": [
+     83,
+     81,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     86,
+     86,
+     88
+    ],
+    "tiebreak": 254
+   },
+   {
+    "slot": "CB",
+    "id": "evo_Can_85",
+    "name": "Can",
+    "rating": 85,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 13,
+    "clubId": 9,
+    "card": [
+     76,
+     86,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     78,
+     90,
+     88
+    ],
+    "tiebreak": 253
+   },
+   {
+    "slot": "CB",
+    "id": "id179944",
+    "name": "David Luiz",
+    "rating": 85,
+    "color": "hall_of_fut",
     "position": "CB",
     "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "leagueId": 13,
+    "clubId": 132794,
     "card": [
-     71,
-     71,
+     73,
+     76,
      84
     ],
     "chem": 3,
     "eff": [
-     73,
-     73,
+     75,
+     78,
      86
     ],
-    "tiebreak": 232
+    "tiebreak": 239
    },
    {
     "slot": "RB",
-    "id": "id50542162",
-    "name": "João Cancelo",
-    "rating": 84,
-    "color": "totw_gold",
-    "position": "RB",
-    "nationId": 38,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     82,
-     84,
-     83
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     87,
-     86
-    ],
-    "tiebreak": 255
-   },
-   {
-    "slot": "CM",
-    "id": "id67116627",
-    "name": "Pirlo",
+    "id": "id67359754",
+    "name": "Zambrotta",
     "rating": 85,
     "color": "debut_icon",
-    "position": "CM",
+    "position": "RB",
     "nationId": 27,
     "leagueId": 2118,
     "clubId": 112658,
     "card": [
-     81,
-     85,
-     68
+     75,
+     77,
+     84
     ],
     "chem": 3,
     "eff": [
-     83,
-     90,
-     71
+     77,
+     79,
+     86
     ],
-    "tiebreak": 240
+    "tiebreak": 242
    },
    {
-    "slot": "CM",
+    "slot": "CDM",
+    "id": "id246863",
+    "name": "Nmecha",
+    "rating": 85,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
+     81,
+     80,
+     83
+    ],
+    "chem": 3,
+    "eff": [
+     84,
+     85,
+     87
+    ],
+    "tiebreak": 250
+   },
+   {
+    "slot": "CDM",
     "id": "id67335759",
     "name": "Formiga",
     "rating": 85,
@@ -175,27 +175,50 @@
     "tiebreak": 250
    },
    {
-    "slot": "CM",
-    "id": "id50583417",
-    "name": "Calò",
+    "slot": "CAM",
+    "id": "id50402434",
+    "name": "King",
     "rating": 85,
-    "color": "seriea_potm",
-    "position": "CDM",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 111657,
+    "color": "future_stars",
+    "position": "CAM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 144,
     "card": [
-     78,
+     86,
+     87,
+     69
+    ],
+    "chem": 2,
+    "eff": [
+     87,
+     88,
+     70
+    ],
+    "tiebreak": 245
+   },
+   {
+    "slot": "CAM",
+    "id": "id50584757",
+    "name": "Veerman",
+    "rating": 85,
+    "color": "destined_for_glory",
+    "position": "CM",
+    "nationId": 34,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
      84,
-     84
+     86,
+     69
     ],
     "chem": 3,
     "eff": [
-     80,
+     87,
      89,
-     87
+     72
     ],
-    "tiebreak": 252
+    "tiebreak": 245
    },
    {
     "slot": "CAM",
@@ -212,63 +235,40 @@
      88,
      69
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
-     89,
-     90,
-     71
+     87,
+     88,
+     69
     ],
-    "tiebreak": 250,
+    "tiebreak": 244,
     "evos": [
      "Swiss Super League Silver",
      "Midfielder Attack Upgrade"
     ]
    },
    {
-    "slot": "CAM",
-    "id": "id67193279",
-    "name": "Riise",
-    "rating": 85,
-    "color": "debut_icon",
-    "position": "CM",
-    "nationId": 36,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     83,
-     84,
-     69
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     86,
-     71
-    ],
-    "tiebreak": 242
-   },
-   {
     "slot": "ST",
-    "id": "id50526413",
-    "name": "Griezmann",
+    "id": "id189362",
+    "name": "Hulk",
     "rating": 85,
-    "color": "totw_gold",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 39,
-    "clubId": 112606,
+    "color": "hall_of_fut",
+    "position": "RW",
+    "nationId": 54,
+    "leagueId": 308,
+    "clubId": 132794,
     "card": [
      85,
-     86,
-     64
+     82,
+     51
     ],
     "chem": 3,
     "eff": [
      87,
-     88,
-     66
+     84,
+     53
     ],
-    "tiebreak": 241
+    "tiebreak": 224
    }
   ]
  },
@@ -288,36 +288,35 @@
   "boosts": [
    {
     "on": "nation",
-    "id": 27,
+    "id": 21,
     "att": 0,
-    "ctl": 3,
+    "ctl": 2,
     "def": 1
    },
    {
     "on": "league",
-    "id": 53,
+    "id": 19,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+  "minutes": 30
  },
  "base_ids": [
-  "id50524753",
-  "id50608873",
+  "id193698",
+  "id50555345",
+  "id50610428",
   "evo_Can_85",
-  "id67229397",
   "id67359754",
-  "id67335759",
-  "id67116627",
-  "evo_Gerso_84",
-  "evo_Mollet_85",
-  "id84150468",
+  "id84076845",
+  "id50589819",
+  "id246863",
+  "id50402434",
+  "id50540478",
   "id67314295"
  ],
- "built": "2026-11-26 07:24 UTC",
- "week": "2026-11-23",
- "changed": "2026-11-26 07:24 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

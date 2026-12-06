@@ -1,92 +1,63 @@
 {
- "g": 5,
+ "g": 4,
  "obj_ids": [
-  "id207899",
   "id271562",
-  "id83757",
+  "id241629",
   "id207734",
-  "id78971"
+  "id263789"
  ],
- "strength": 100.6,
+ "strength": 99.2,
  "group_cards": 261,
- "reddit": [
-  {
-   "you_lead_first": "LOSS",
-   "they_lead_first": "LOSS"
-  }
- ],
+ "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2 (2)",
-  "chem": 27,
+  "formation": "4-1-2-1-2",
+  "chem": 26,
   "players": [
    {
     "slot": "GK",
-    "id": "id207899",
-    "name": "Neto Volpi",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "GK",
-    "nationId": 54,
-    "leagueId": 1003,
-    "clubId": 111722,
-    "card": [
-     35,
-     32,
-     71
-    ],
-    "chem": 3,
-    "eff": [
-     37,
-     34,
-     73
-    ],
-    "tiebreak": 144
-   },
-   {
-    "slot": "LB",
-    "id": "id255098",
-    "name": "Carabalí",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "LB",
-    "nationId": 57,
-    "leagueId": 1003,
-    "clubId": 110986,
-    "card": [
-     68,
-     65,
-     68
-    ],
-    "chem": 2,
-    "eff": [
-     69,
-     66,
-     69
-    ],
-    "tiebreak": 204
-   },
-   {
-    "slot": "CB",
-    "id": "id253111",
-    "name": "McEntee",
+    "id": "id225280",
+    "name": "Mitov",
     "rating": 69,
     "color": "rare_silver",
-    "position": "CM",
-    "nationId": 25,
-    "leagueId": 50,
-    "clubId": 80,
+    "position": "GK",
+    "nationId": 9,
+    "leagueId": 20,
+    "clubId": 110329,
     "card": [
-     60,
-     65,
+     37,
+     30,
      70
     ],
     "chem": 2,
     "eff": [
-     61,
-     67,
-     73
+     38,
+     31,
+     71
     ],
-    "tiebreak": 198
+    "tiebreak": 140
+   },
+   {
+    "slot": "LB",
+    "id": "id241629",
+    "name": "Rogério",
+    "rating": 69,
+    "color": "rare_silver",
+    "position": "LB",
+    "nationId": 54,
+    "leagueId": 20,
+    "clubId": 175,
+    "card": [
+     65,
+     69,
+     68
+    ],
+    "chem": 2,
+    "eff": [
+     66,
+     70,
+     69
+    ],
+    "tiebreak": 205
    },
    {
     "slot": "CB",
@@ -103,62 +74,131 @@
      67,
      68
     ],
-    "chem": 2,
+    "chem": 1,
     "eff": [
-     68,
-     68,
-     69
-    ],
-    "tiebreak": 205
-   },
-   {
-    "slot": "RB",
-    "id": "id83757",
-    "name": "Cristiano",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "LB",
-    "nationId": 54,
-    "leagueId": 1003,
-    "clubId": 111013,
-    "card": [
-     66,
-     67,
-     69
-    ],
-    "chem": 3,
-    "eff": [
-     68,
-     69,
-     71
-    ],
-    "tiebreak": 208
-   },
-   {
-    "slot": "CDM",
-    "id": "id78971",
-    "name": "Ageu",
-    "rating": 69,
-    "color": "rare_silver",
-    "position": "CM",
-    "nationId": 54,
-    "leagueId": 50,
-    "clubId": 80,
-    "card": [
      67,
      67,
-     62
-    ],
-    "chem": 3,
-    "eff": [
-     69,
-     70,
-     66
+     68
     ],
     "tiebreak": 202
    },
    {
-    "slot": "CM",
+    "slot": "CB",
+    "id": "id228757",
+    "name": "Mathisen",
+    "rating": 70,
+    "color": "rare_silver",
+    "position": "CB",
+    "nationId": 13,
+    "leagueId": 20,
+    "clubId": 110329,
+    "card": [
+     60,
+     60,
+     70
+    ],
+    "chem": 2,
+    "eff": [
+     61,
+     62,
+     73
+    ],
+    "tiebreak": 193
+   },
+   {
+    "slot": "RB",
+    "id": "id224511",
+    "name": "Bonifacio",
+    "rating": 70,
+    "color": "rare_silver",
+    "position": "RB",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 111020,
+    "card": [
+     68,
+     68,
+     69
+    ],
+    "chem": 3,
+    "eff": [
+     70,
+     70,
+     71
+    ],
+    "tiebreak": 211
+   },
+   {
+    "slot": "CDM",
+    "id": "id253908",
+    "name": "Luna Diale",
+    "rating": 70,
+    "color": "rare_silver",
+    "position": "CM",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 111716,
+    "card": [
+     73,
+     68,
+     63
+    ],
+    "chem": 3,
+    "eff": [
+     75,
+     70,
+     65
+    ],
+    "tiebreak": 210
+   },
+   {
+    "slot": "LM",
+    "id": "id278020",
+    "name": "Galarza",
+    "rating": 69,
+    "color": "rare_silver",
+    "position": "CM",
+    "nationId": 58,
+    "leagueId": 353,
+    "clubId": 1876,
+    "card": [
+     72,
+     67,
+     67
+    ],
+    "chem": 3,
+    "eff": [
+     74,
+     69,
+     69
+    ],
+    "tiebreak": 212
+   },
+   {
+    "slot": "RM",
+    "id": "id82264",
+    "name": "Freitas",
+    "rating": 70,
+    "color": "rare_silver",
+    "position": "ST",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 1876,
+    "card": [
+     73,
+     67,
+     40
+    ],
+    "chem": 3,
+    "eff": [
+     75,
+     69,
+     42
+    ],
+    "tiebreak": 186
+   },
+   {
+    "slot": "CAM",
     "id": "id205633",
     "name": "Castro",
     "rating": 70,
@@ -179,75 +219,6 @@
      68
     ],
     "tiebreak": 211
-   },
-   {
-    "slot": "CM",
-    "id": "id255137",
-    "name": "Cifuentes",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "CM",
-    "nationId": 57,
-    "leagueId": 50,
-    "clubId": 86,
-    "card": [
-     70,
-     69,
-     69
-    ],
-    "chem": 2,
-    "eff": [
-     71,
-     71,
-     72
-    ],
-    "tiebreak": 211
-   },
-   {
-    "slot": "CAM",
-    "id": "id184144",
-    "name": "Gaitán",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "CAM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 111707,
-    "card": [
-     69,
-     72,
-     49
-    ],
-    "chem": 3,
-    "eff": [
-     71,
-     74,
-     51
-    ],
-    "tiebreak": 196
-   },
-   {
-    "slot": "ST",
-    "id": "id253908",
-    "name": "Luna Diale",
-    "rating": 70,
-    "color": "rare_silver",
-    "position": "CM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 111716,
-    "card": [
-     73,
-     68,
-     63
-    ],
-    "chem": 2,
-    "eff": [
-     74,
-     69,
-     64
-    ],
-    "tiebreak": 207
    },
    {
     "slot": "ST",
@@ -271,6 +242,29 @@
      48
     ],
     "tiebreak": 194
+   },
+   {
+    "slot": "ST",
+    "id": "id263789",
+    "name": "Darlan",
+    "rating": 68,
+    "color": "rare_silver",
+    "position": "CM",
+    "nationId": 54,
+    "leagueId": 2271,
+    "clubId": 112638,
+    "card": [
+     68,
+     66,
+     57
+    ],
+    "chem": 2,
+    "eff": [
+     69,
+     67,
+     58
+    ],
+    "tiebreak": 194
    }
   ]
  },
@@ -290,14 +284,14 @@
   "boosts": [
    {
     "on": "nation",
-    "id": 13,
-    "att": 1,
-    "ctl": 1,
-    "def": 1
+    "id": 8,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
    },
    {
-    "on": "league",
-    "id": 50,
+    "on": "nation",
+    "id": 13,
     "att": 0,
     "ctl": 1,
     "def": 2
@@ -306,19 +300,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id258983",
-  "id266736",
+  "id225280",
+  "id224511",
+  "id228757",
   "id246352",
-  "id253111",
+  "id229640",
   "id74835",
+  "id278020",
   "id256885",
   "id184144",
-  "id205633",
   "id82264",
-  "evo_Jerdea_70",
   "id253908"
  ],
- "built": "2026-11-14 02:46 UTC",
- "week": "2026-11-09",
- "changed": "2026-11-14 02:46 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }

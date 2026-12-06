@@ -2,19 +2,14 @@
  "g": 2,
  "obj_ids": [
   "id231478",
-  "id67316992"
+  "id049"
  ],
- "strength": 100.5,
+ "strength": 101.2,
  "group_cards": 2,
- "reddit": [
-  {
-   "you_lead_first": "LOSS",
-   "they_lead_first": "LOSS"
-  }
- ],
+ "reddit": [],
  "team": {
-  "formation": "4-2-3-1",
-  "chem": 33,
+  "formation": "4-1-2-1-2",
+  "chem": 32,
   "players": [
    {
     "slot": "GK",
@@ -41,72 +36,72 @@
    },
    {
     "slot": "LB",
-    "id": "id275092",
-    "name": "Bompastor",
+    "id": "id265674",
+    "name": "Bacha",
     "rating": 86,
-    "color": "hero",
+    "color": "rare_gold",
     "position": "LB",
     "nationId": 18,
     "leagueId": 2218,
-    "clubId": 114605,
+    "clubId": 66,
     "card": [
+     82,
      83,
-     84,
      84
     ],
     "chem": 3,
     "eff": [
-     86,
-     86,
+     84,
+     87,
      88
     ],
-    "tiebreak": 257
+    "tiebreak": 255
    },
    {
     "slot": "CB",
-    "id": "evo_Can_85",
-    "name": "Can",
-    "rating": 85,
-    "color": "evo",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 9,
-    "card": [
-     76,
-     86,
-     85
-    ],
-    "chem": 3,
-    "eff": [
-     78,
-     88,
-     87
-    ],
-    "tiebreak": 253
-   },
-   {
-    "slot": "CB",
-    "id": "id67310399",
-    "name": "Varane",
-    "rating": 86,
-    "color": "debut_icon",
+    "id": "id227315",
+    "name": "Georges",
+    "rating": 87,
+    "color": "hero",
     "position": "CB",
     "nationId": 18,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "leagueId": 2218,
+    "clubId": 114605,
     "card": [
-     64,
-     67,
-     85
+     65,
+     66,
+     87
     ],
     "chem": 3,
     "eff": [
      67,
-     69,
-     89
+     70,
+     91
     ],
-    "tiebreak": 222
+    "tiebreak": 224
+   },
+   {
+    "slot": "CB",
+    "id": "ltm_comuzzo87",
+    "name": "Comuzzo",
+    "rating": 87,
+    "color": "ltm",
+    "position": "CB",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 54,
+    "card": [
+     65,
+     74,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     67,
+     76,
+     90
+    ],
+    "tiebreak": 233
    },
    {
     "slot": "RB",
@@ -133,118 +128,122 @@
    },
    {
     "slot": "CDM",
-    "id": "id53302",
-    "name": "De Rossi",
+    "id": "id50578894",
+    "name": "Thuram",
     "rating": 87,
-    "color": "hero",
-    "position": "CDM",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 114605,
-    "card": [
-     81,
-     81,
-     86
-    ],
-    "chem": 3,
-    "eff": [
-     83,
-     83,
-     88
-    ],
-    "tiebreak": 254
-   },
-   {
-    "slot": "CDM",
-    "id": "id84095738",
-    "name": "Goretzka",
-    "rating": 86,
-    "color": "heritage",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 2,
-    "card": [
-     84,
-     84,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     86,
-     86,
-     86
-    ],
-    "tiebreak": 258
-   },
-   {
-    "slot": "CAM",
-    "id": "id50592947",
-    "name": "Scott",
-    "rating": 86,
-    "color": "future_stars",
+    "color": "thunderstruck",
     "position": "CM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 1943,
+    "nationId": 18,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     82,
+     84,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     84,
+     88,
+     89
+    ],
+    "tiebreak": 257
+   },
+   {
+    "slot": "LM",
+    "id": "id233662",
+    "name": "Karchaoui",
+    "rating": 87,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 18,
+    "leagueId": 2218,
+    "clubId": 73,
     "card": [
      85,
-     88,
+     87,
+     77
+    ],
+    "chem": 3,
+    "eff": [
+     87,
+     91,
      81
     ],
-    "chem": 3,
-    "eff": [
-     87,
-     90,
-     83
-    ],
-    "tiebreak": 260
+    "tiebreak": 255
    },
    {
-    "slot": "CAM",
-    "id": "id50569340",
-    "name": "Foden",
-    "rating": 87,
-    "color": "star_performer",
-    "position": "RW",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 10,
+    "slot": "RM",
+    "id": "evo_Mollet_85",
+    "name": "Mollet",
+    "rating": 85,
+    "color": "evo",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 189,
+    "clubId": 1862,
     "card": [
-     88,
      87,
-     58
+     88,
+     69
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     90,
-     89,
-     60
+     88,
+     91,
+     72
     ],
-    "tiebreak": 239
+    "tiebreak": 247,
+    "evos": [
+     "Swiss Super League Silver",
+     "Midfielder Attack Upgrade"
+    ]
    },
    {
     "slot": "CAM",
-    "id": "id67316992",
-    "name": "Çalhanoğlu",
+    "id": "id84105763",
+    "name": "Tolisso",
     "rating": 86,
     "color": "halloween",
     "position": "CAM",
-    "nationId": 48,
-    "leagueId": 31,
-    "clubId": 131682,
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 66,
     "card": [
      86,
-     86,
-     80
+     85,
+     82
     ],
     "chem": 3,
     "eff": [
      88,
-     88,
-     82
+     89,
+     86
     ],
-    "tiebreak": 258
+    "tiebreak": 259
+   },
+   {
+    "slot": "ST",
+    "id": "id049",
+    "name": "Esposito",
+    "rating": 86,
+    "color": "world_potm_nominee",
+    "position": "ST",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     88,
+     83,
+     50
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     85,
+     52
+    ],
+    "tiebreak": 227
    },
    {
     "slot": "ST",
@@ -287,35 +286,34 @@
    {
     "on": "nation",
     "id": 18,
-    "att": 1,
-    "ctl": 0,
+    "att": 0,
+    "ctl": 2,
     "def": 2
    },
    {
     "on": "club",
-    "id": 73,
+    "id": 10,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
   ],
-  "minutes": 30,
-  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+  "minutes": 30
  },
  "base_ids": [
   "id215698",
+  "id83936832",
+  "id229558",
   "id227315",
-  "id67310399",
-  "id012",
-  "evo_Oxlade-Chamberlain_87",
+  "id226362",
+  "id251570",
+  "id50578894",
+  "id83901803",
   "evo_Mollet_85",
-  "id50575052",
-  "id50603069",
-  "id50592947",
   "id50569340",
-  "id67336134"
+  "id50510157"
  ],
- "built": "2026-11-27 05:56 UTC",
- "week": "2026-11-23",
- "changed": "2026-11-27 05:56 UTC"
+ "built": "2026-12-06 00:13 UTC",
+ "week": "2026-12-07",
+ "changed": "2026-12-06 00:13 UTC"
 }
