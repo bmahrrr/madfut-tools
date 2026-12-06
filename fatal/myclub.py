@@ -621,7 +621,7 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
         return ub.key(pool.eff(sq))[0] == 1
     for q in (0, 2, 1):
         ableq = [x for x in able if need_of(x, q) is not None]
-        pids = sorted({x["pid"] for x in ableq})
+        pids = sorted({x["pid"] for x in ableq}, key=str)   # a pid is a number or, for cards with no base id (Draft League), a name
         if len(pids) < 5:
             continue                      # fewer than 5 players in the series can be unbeatable in this stat
         # Lock-in: every group of 5 such players (closest-linked groups first), each forced into the team on the chem
