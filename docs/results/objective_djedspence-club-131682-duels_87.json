@@ -1,84 +1,65 @@
 {
- "g": 2,
+ "g": 1,
  "obj_ids": [
-  "id231478",
   "id049"
  ],
- "strength": 100.9,
+ "strength": 100.6,
  "group_cards": 2,
- "reddit": [],
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
-  "formation": "4-1-2-1-2 (2)",
-  "chem": 31,
+  "formation": "4-2-3-1",
+  "chem": 33,
   "players": [
    {
     "slot": "GK",
-    "id": "id215698",
-    "name": "Maignan",
+    "id": "id191694",
+    "name": "Campos",
     "rating": 87,
-    "color": "rare_gold",
+    "color": "hero",
     "position": "GK",
-    "nationId": 18,
-    "leagueId": 31,
-    "clubId": 131681,
+    "nationId": 83,
+    "leagueId": 341,
+    "clubId": 114605,
     "card": [
-     46,
-     45,
-     87
+     77,
+     68,
+     88
     ],
     "chem": 3,
     "eff": [
-     48,
-     49,
-     91
+     79,
+     70,
+     90
     ],
-    "tiebreak": 184
+    "tiebreak": 239
    },
    {
     "slot": "LB",
-    "id": "id67272495",
-    "name": "Baines",
-    "rating": 87,
-    "color": "barclaysmen_hero",
-    "position": "LB",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 114605,
-    "card": [
-     83,
-     84,
-     86
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     86,
-     88
-    ],
-    "tiebreak": 259
-   },
-   {
-    "slot": "CB",
-    "id": "id227315",
-    "name": "Georges",
-    "rating": 87,
+    "id": "id275092",
+    "name": "Bompastor",
+    "rating": 86,
     "color": "hero",
-    "position": "CB",
+    "position": "LB",
     "nationId": 18,
     "leagueId": 2218,
     "clubId": 114605,
     "card": [
-     65,
-     66,
-     87
+     83,
+     84,
+     84
     ],
     "chem": 3,
     "eff": [
-     67,
-     70,
-     91
+     85,
+     88,
+     88
     ],
-    "tiebreak": 224
+    "tiebreak": 257
    },
    {
     "slot": "CB",
@@ -102,6 +83,29 @@
      90
     ],
     "tiebreak": 237
+   },
+   {
+    "slot": "CB",
+    "id": "id67310399",
+    "name": "Varane",
+    "rating": 86,
+    "color": "debut_icon",
+    "position": "CB",
+    "nationId": 18,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     64,
+     67,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     66,
+     71,
+     89
+    ],
+    "tiebreak": 222
    },
    {
     "slot": "RB",
@@ -128,33 +132,29 @@
    },
    {
     "slot": "CDM",
-    "id": "evo_Mollet_85",
-    "name": "Mollet",
-    "rating": 85,
-    "color": "evo",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 189,
-    "clubId": 1862,
+    "id": "id50590888",
+    "name": "Wharton",
+    "rating": 87,
+    "color": "thunderstruck",
+    "position": "CM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 1799,
     "card": [
+     85,
+     86,
+     87
+    ],
+    "chem": 3,
+    "eff": [
      87,
      88,
-     69
+     89
     ],
-    "chem": 2,
-    "eff": [
-     88,
-     91,
-     72
-    ],
-    "tiebreak": 247,
-    "evos": [
-     "Swiss Super League Silver",
-     "Midfielder Attack Upgrade"
-    ]
+    "tiebreak": 264
    },
    {
-    "slot": "CM",
+    "slot": "CDM",
     "id": "id50578894",
     "name": "Thuram",
     "rating": 87,
@@ -177,50 +177,77 @@
     "tiebreak": 257
    },
    {
-    "slot": "CM",
-    "id": "id50590888",
-    "name": "Wharton",
-    "rating": 87,
-    "color": "thunderstruck",
-    "position": "CM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 1799,
-    "card": [
-     85,
-     86,
-     87
-    ],
-    "chem": 2,
-    "eff": [
-     86,
-     87,
-     88
-    ],
-    "tiebreak": 261
-   },
-   {
     "slot": "CAM",
-    "id": "id226362",
-    "name": "Necib",
-    "rating": 87,
-    "color": "hero",
-    "position": "LM",
+    "id": "id67110261",
+    "name": "Zidane",
+    "rating": 86,
+    "color": "debut_icon",
+    "position": "CAM",
     "nationId": 18,
-    "leagueId": 2218,
-    "clubId": 114605,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
+     83,
      86,
-     88,
-     47
+     69
     ],
     "chem": 3,
     "eff": [
-     88,
-     92,
-     51
+     85,
+     90,
+     73
     ],
-    "tiebreak": 227
+    "tiebreak": 244
+   },
+   {
+    "slot": "CAM",
+    "id": "id50569340",
+    "name": "Foden",
+    "rating": 87,
+    "color": "star_performer",
+    "position": "RW",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 10,
+    "card": [
+     88,
+     87,
+     58
+    ],
+    "chem": 3,
+    "eff": [
+     91,
+     90,
+     61
+    ],
+    "tiebreak": 239
+   },
+   {
+    "slot": "CAM",
+    "id": "evo_Mollet_85",
+    "name": "Mollet",
+    "rating": 85,
+    "color": "evo",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 189,
+    "clubId": 1862,
+    "card": [
+     87,
+     88,
+     69
+    ],
+    "chem": 3,
+    "eff": [
+     89,
+     92,
+     73
+    ],
+    "tiebreak": 250,
+    "evos": [
+     "Swiss Super League Silver",
+     "Midfielder Attack Upgrade"
+    ]
    },
    {
     "slot": "ST",
@@ -244,29 +271,6 @@
      52
     ],
     "tiebreak": 227
-   },
-   {
-    "slot": "ST",
-    "id": "id231478",
-    "name": "Martínez",
-    "rating": 87,
-    "color": "rare_gold",
-    "position": "ST",
-    "nationId": 52,
-    "leagueId": 31,
-    "clubId": 131682,
-    "card": [
-     87,
-     78,
-     55
-    ],
-    "chem": 3,
-    "eff": [
-     89,
-     80,
-     57
-    ],
-    "tiebreak": 226
    }
   ]
  },
@@ -302,18 +306,18 @@
  },
  "base_ids": [
   "id215698",
+  "id67310399",
   "id83936832",
-  "id229558",
   "id227315",
-  "id226362",
-  "id251570",
-  "id50578894",
-  "id83901803",
-  "evo_Mollet_85",
+  "evo_Oxlade-Chamberlain_87",
   "id50569340",
-  "id50510157"
+  "id50590888",
+  "evo_Mollet_85",
+  "id226362",
+  "id67322429",
+  "id67336134"
  ],
- "built": "2026-12-06 00:15 UTC",
+ "built": "2026-12-06 05:57 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 00:15 UTC"
+ "changed": "2026-12-06 05:57 UTC"
 }
