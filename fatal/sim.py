@@ -108,6 +108,29 @@ def _match(A, B):
     return pc, pc * pa(A, D2), (1 - pc - po) * pa(B, D1)
 
 
+def match_odds(p, q):
+    """(win, draw, loss) of a real match from the goal chances per possession (us p, them q): real matches have 5 or 6
+    possessions (logged: 6 in 14 of 20, 5 in 6), like the site's Sim Odds."""
+    from math import comb
+    def one(n):
+        W = D = L = 0.0
+        for a in range(n + 1):
+            for b in range(n - a + 1):
+                pr = comb(n, a) * comb(n - a, b) * p ** a * q ** b * (1 - p - q) ** (n - a - b)
+                if a > b: W += pr
+                elif a == b: D += pr
+                else: L += pr
+        return W, D, L
+    six, five = one(6), one(5)
+    return tuple(0.7 * x + 0.3 * y for x, y in zip(six, five))
+
+
+def points(A, B):
+    """Expected points per match of side A against side B (3 a win, 1 a draw)."""
+    _, x, y = _match(A, B); w, d, _ = match_odds(x, y)
+    return 3 * w + d
+
+
 def _side(sq, slots, series, E=None):
     if E is None: E, _ = effective(sq, series)
     return {"slots": slots, "E": [tuple(e[:3]) for e in E], "W": attack_weights(slots, [x["position"] for x in sq])}
@@ -700,12 +723,15 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
     def style_job(i):
         form, style = STYLES[i]
         slots, cards_f, _, chem_w, full = job(form, CONFIGS[1])
-        wt = {"attack": (100, 10000, 100), "defence": (100, 100, 10000), "balanced": (100, 100, 100)}[style]
+        wt = {"attack": (100, 10000, 100), "defence": (100, 100, 10000), "balanced": (100, 100, 100), "control": (10000, 100, 100),
+              "mid control, strong defence": (1, 100, 10000)}[style]
         def value(c, s):
             return (wt[0] * c["C"] if s in CTRL else 0) + (wt[1] * c["A"] if s in ATT else 0) + (wt[2] * c["D"] if s in DEF else 0)
-        sq = build(cards_f, slots, value, chem_weight=lambda c, s: 1, force_full=full, time_limit=min(time_limit, 120))
+        sq = build(cards_f, slots, value, chem_weight=lambda c, s: 1, force_full=full, time_limit=min(time_limit, 60))
         return (evaluate(sq, slots, series), form, sq) if sq else None
-    STYLES = [(f, st) for f in ("3-4-1-2", "3-1-4-2") if f in formations for st in ("attack", "balanced")]
+    # owner (Dec 2026): the team should do best across every kind of opponent, not just the strongest: other players'
+    # teams of every style in every formation (blueyoshi's 76: 77+ attackers beat ordinary defences ours only tied)
+    STYLES = [(f, st) for f in formations for st in ("attack", "balanced", "defence", "control", "mid control, strong defence")]
     for r in pmap(style_job, len(STYLES)):
         if r: results.append(r); style_teams.append(r)
     # Reddit teams: their 11 cards placed in each formation (the same program, just on those 11 cards)
@@ -925,28 +951,29 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                 for groups in REDDIT:            # the Reddit teams, in every formation they fit, 3x in all
                     opp += [(g, 3 / len(groups)) for g in groups]
                 score = []
-                # owner: the team that beats the most other finalists head to head wins (how he compares teams himself);
-                # the total margin against the finalists and the field only splits teams with as many wins. By margin alone,
-                # 90 published a team that edged one finalist but lost to another.
+                # owner (Dec 2026): the most points per match across every kind of opponent: the other finalists (the
+                # strongest teams), the field (every style in every formation, and the counter teams built to beat the
+                # pick) and the Reddit teams (3x). Real-match odds (5-6 possessions), so a 1% edge is close to a coin
+                # flip and a big edge over ordinary teams counts (before: most finalists beaten, by any margin)
                 for i, a in enumerate(sides):
-                    wins, t = 0.0, 0.0
+                    tot = wt = 0.0
                     for j, b in enumerate(sides):
-                        if j == i: continue
-                        _, x, y = _match(a, b); t += x - y
-                        wins += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
-                    t += sum(w * (x - y) for b, w in opp for _, x, y in [_match(a, b)])
-                    score.append((wins, round(t, 6)))
+                        if j != i: tot += points(a, b); wt += 1
+                    for b, w in opp: tot += w * points(a, b); wt += w
+                    score.append((round(tot / wt, 4) if wt else 0, 0))
                 # level head to head (same wins and margin): the ranking decides (65: Fröling's higher total over Fatar)
                 order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
                 if __import__("os").environ.get("SIM_DEBUG"):
                     for i in order: log(f"  final {fin[i][1]} {score[i]} {','.join(c['id'] for c in fin[i][2])}")
                 if order[0] != 0:
-                    log(f"  round robin: {fin[order[0]][1]} beats the ranking's pick ({score[order[0]][0]} wins {score[order[0]][1]:+.3f} vs {score[0][0]} wins {score[0][1]:+.3f})")
+                    log(f"  final: {fin[order[0]][1]} over the ranking's pick ({score[order[0]][0]:.3f} vs {score[0][0]:.3f} points per match)")
                 w_ev, w_form, w_sq = fin[order[0]]
                 w_slots = FORMATIONS[w_form]
                 t2 = tie_cleanup(w_sq, w_slots, series, pool, log)
                 if t2 != w_sq: w_sq = t2; w_ev = evaluate(t2, w_slots, series)
-                w_ev["round_robin"] = {"wins": score[order[0]][0], "margin": round(score[order[0]][1], 4)}
+                w_ev["round_robin"] = {"points": score[order[0]][0], "teams": len(sides) - 1 + len(opp)}
+                # the field it was judged against goes with it, so the pick between searches judges the same way
+                w_ev["field"] = [[f, [c["id"] for c in q]] for _, f, q in style_teams]
                 rest = [fin[i] for i in order[1:]]
                 results = [(w_ev, w_form, w_sq)] + rest + [r for r in results if r not in fin]
         return results
@@ -983,6 +1010,11 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
         for r in new:
             if r[0]["ctrl_not_full"] == 0 and (r[1] not in form_best or sim_key(r[0]) > sim_key(form_best[r[1]][0])): form_best[r[1]] = r
         results = final(results)
+    def field_points(S):
+        """S's points per match against the field (every style, the counter teams) and the Reddit teams (3x)"""
+        opp = [(_side(q, FORMATIONS[f], series), 1) for _, f, q in style_teams] + [(g, 3 / len(gr)) for gr in REDDIT for g in gr]
+        wt = sum(w for _, w in opp)
+        return sum(w * points(S, b) for b, w in opp) / wt if wt else 0
     # owner (Dec 2026): aim for every control card on 3 chem; one may stay on 2 chem only when that makes the team much
     # stronger (a very strong card). Search the published team's 1-3 card changes with that allowed; publish it only if
     # it beats the pick head to head by OP_MARGIN per possession and does at least as well against the whole field
@@ -998,10 +1030,8 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
         if op != sq0 and oe["ctrl_not_full"] == 1:
             A_, W_ = _side(op, sl0, series), _side(sq0, sl0, series)
             _, x, y = _match(A_, W_)
-            field = [_side(q, FORMATIONS[f], series) for _, f, q in style_teams] + [g for groups in REDDIT for g in groups]
-            fs = lambda S: sum(a - b for _, a, b in (_match(S, o) for o in field))
             vr0, vr1 = min(ev0.get("vs_reddit") or 0, 0), min(oe.get("vs_reddit") or 0, 0)
-            if x - y >= OP_MARGIN and fs(A_) >= fs(W_) and vr1 >= vr0:
+            if x - y >= OP_MARGIN and field_points(A_) >= field_points(W_) and vr1 >= vr0:
                 log("  2-chem control card worth it: " + ", ".join(f"{a['name']} -> {b['name']}" for a, b in zip(sq0, op) if a["id"] != b["id"]) + f" (beats the pick {x - y:+.3f})")
                 oe["two_chem"] = True
                 results[0] = (oe, f0, op)
@@ -1019,11 +1049,13 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
         qe = evaluate(q, sl0, series)
         if q != sq0 and sim_key(qe) > sim_key(ev0):
             _, x, y = _match(_side(q, sl0, series), _side(sq0, sl0, series))
-            if x >= y - 0.0005:
+            if x >= y - 0.0005 and field_points(_side(q, sl0, series)) >= field_points(_side(sq0, sl0, series)) - 0.0005:
                 log(f"  final pair swaps: " + ", ".join(f"{a['name']} -> {b['name']}" for a, b in zip(sq0, q) if a["id"] != b["id"]) + f" (head to head {x:.3f} vs {y:.3f})")
                 for k_ in ("round_robin", "swaps_checked"):
                     if k_ in ev0: qe[k_] = ev0[k_]
                 results[0] = (qe, f0, q)
+    if results:      # the field it was judged against goes with it, so the pick between searches judges the same way
+        results[0][0]["field"] = [[f, [c["id"] for c in q]] for _, f, q in style_teams]
     out = []
     for ev, form, sq in results[:3]:
         d = describe(sq, series)
@@ -1083,23 +1115,24 @@ def best_of(series, cards, teams, log=print):
     full = [r for r in rows if r[0]["ctrl_not_full"] == 0] or rows
     unb = [r for r in full if r[0].get("def_unbeatable")] or full
     # never a team that loses to a team it must beat (Reddit or reported teams), when one doesn't
-    unb = [r for r in unb if r[0].get("vs_reddit") is None or r[0]["vs_reddit"] >= -0.0005] or unb
-    cmax = max(round(r[0]["control"], 2) for r in unb)
-    # owner (Dec 2026): average control alone misleads, the game plays card against card. In 68 a 72.4 team lost to
-    # 72.2 teams by 15-20% (its 65 GK) and 73/73/73/72/69 beat 73/73/72/72/72 (76 too). Every team within 0.5 of
-    # the best average control plays the head-to-head final; most wins decides
-    fin = [r for r in unb if round(r[0]["control"], 2) >= cmax - CTRL_WINDOW]
-    if all(r[0].get("attack_short", 0) > 0 for r in fin):
-        ok = [r for r in unb if not r[0].get("attack_short", 0)]
-        if ok: fin.append(max(ok, key=lambda r: (round(r[0]["control"], 2), r[0]["attack"])))
+    fin = [r for r in unb if r[0].get("vs_reddit") is None or r[0]["vs_reddit"] >= -0.0005] or unb
     if len(fin) == 1: return fin[0][1]
+    # owner (Dec 2026): the most points per match across every kind of opponent (real-match odds): the other searches'
+    # teams, every search's field (all styles, all formations, its counter teams) and the Reddit teams (3x)
+    field, fs = [], set()
+    for t in teams:
+        for f, ids in (t.get("metrics") or {}).get("field") or []:
+            sq = [by.get(i) for i in ids]
+            if f in FORMATIONS and all(sq) and (f, frozenset(ids)) not in fs:
+                fs.add((f, frozenset(ids))); field.append((_side(sq, FORMATIONS[f], series), 1))
+    field += [(g, 3 / len(gr)) for gr in REDDIT for g in gr]
     score = []
     for i, a in enumerate(fin):
-        w = m = 0.0
+        tot = wt = 0.0
         for j, b in enumerate(fin):
-            if i == j: continue
-            _, x, y = _match(a[2], b[2]); m += x - y; w += 1 if x - y > 0.0005 else 0 if y - x > 0.0005 else 0.5
-        score.append((w, m))
-    i = max(range(len(fin)), key=lambda k: (score[k], sim_key(fin[k][0])))     # level head to head: the ranking decides
-    log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i][0]} wins)")
+            if i != j: tot += points(a[2], b[2]); wt += 1
+        for b, w in field: tot += w * points(a[2], b); wt += w
+        score.append(round(tot / wt, 4) if wt else 0)
+    i = max(range(len(fin)), key=lambda k: (score[k], sim_key(fin[k][0])))     # level: the ranking decides
+    log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i]:.3f} points per match against {len(fin) - 1} teams + a field of {len(field)})")
     return fin[i][1]

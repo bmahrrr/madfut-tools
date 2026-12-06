@@ -444,7 +444,17 @@ def main():
             if not raws: print("no searches finished for", key); return
             from fatal.sim import set_reddit
             set_reddit(refs[:n_reddit], s)     # the pick (and the safety net below) also never loses to them
-            pick = best_of(s, owned, [tm for r in raws for tm in r])     # every team each search kept, not just its first
+            cand = [tm for r in raws for tm in r]                         # every team each search kept, not just its first
+            try:          # this season's published team competes too (owner: kept only if the new ones do no better)
+                prev = json.load(open(os.path.join(RES, f"sim_{key}.json")))
+                if prev.get("week") == week().get("week") and prev.get("teams"):
+                    pt = prev["teams"][0]
+                    if all(p["id"] in by_id and p["id"] not in NO for p in pt["players"]):
+                        cand.append(dict(pt, source="Previous Best", metrics=dict(pt.get("metrics") or {}, field=(cand[0].get("metrics") or {}).get("field"))))
+            except FileNotFoundError:
+                pass
+            pick = best_of(s, owned, cand)
+            if pick.get("source") == "Previous Best": print("previous team is still the best")
             seen = {(pick["formation"], tuple(p["id"] for p in pick["players"]))}; teams = [pick]
             for r in raws:
                 for tm in r:
@@ -457,35 +467,7 @@ def main():
             print("dropped", sum(_clash(t) for t in teams), "team(s) using an Evo twice")
             teams = [t for t in teams if not _clash(t)]
             if not teams: print("no valid team for", key); return
-        try:                                # keep this season's previous team if the new search did worse
-            from fatal.sim import evaluate, _slot_rows
-            from fatal.core import FORMATIONS
-            prev = json.load(open(os.path.join(RES, f"sim_{key}.json")))
-            if prev.get("week") == week().get("week") and prev.get("teams") and teams:
-                pt = prev["teams"][0]; sq = [by_id[p["id"]] for p in pt["players"] if p["id"] in by_id]
-                if len(sq) == 11 and all(c["id"] not in NO for c in sq):
-                    slots = FORMATIONS[pt["formation"]]; ev = evaluate(sq, slots, s)
-                    from fatal.sim import sim_key as k     # includes "never lose to the Reddit team" (set by build_sim)
-                    # safety net: level on the hard rules and control, the new team must not lose to the published one head
-                    # to head (the same test as the builder's final round robin), or the published team stays
-                    from fatal.sim import _side, _match
-                    nt = teams[0]; nsq = [by_id[p["id"]] for p in nt["players"]]
-                    _, a, b = _match(_side(nsq, FORMATIONS[nt["formation"]], s), _side(sq, slots, s))
-                    kp, kn = k(ev), k(nt["metrics"])
-                    cp, cn = round(ev["control"], 2), round(nt["metrics"]["control"], 2)
-                    # level: same hard rules and control, or one has higher control and the other meets the attack floor
-                    # better (owner: the floor against control is settled head to head)
-                    level = (kp[0], kp[1], kp[3]) == (kn[0], kn[1], kn[3]) and (
-                        (cp == cn and kp[2] == kn[2]) or (cp > cn and kp[2] < kn[2]) or (cp < cn and kp[2] > kn[2]))
-                    if level and nsq != sq: print(f"new team vs published: scores {a:.3f}, concedes {b:.3f}")
-                    if k(ev) > k(nt["metrics"]) and not (level and a > b) or (level and b > a):
-                        print("previous team is better:", ev["control"], "vs", teams[0]["metrics"]["control"])
-                        pt = dict(pt, metrics=ev, players=[dict(r, slot=sl) for r, sl in zip(_slot_rows(sq, s), slots)], source="Previous Best")
-                        teams = [pt] + teams[:2]
-        except FileNotFoundError:
-            pass
-        except Exception as e:
-            print("previous sim team not compared:", e)
+        # (the published team already competed in best_of: points per match decide, not control)
         out = {"mode": "sim", "series": s, "teams": teams, "not_owned": no_names}
         if variant: out["variant"] = {"id": vid, "label": variant["label"], "exclude": variant.get("exclude", []), "include": variant.get("include")}
         if variant and variant.get("include"): out["evos_seen"] = evos_seen()
