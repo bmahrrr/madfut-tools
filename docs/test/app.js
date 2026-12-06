@@ -102,7 +102,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261206d";
+const APP_V = "20261206e";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
@@ -1356,6 +1356,20 @@ function hintCount(i) {
   const cap = mcSeries().cap || 99, match = hintMatcher(q);
   return CARDS.filter(c => c.rating <= cap && match(c)).length;
 }
+// a team worked out from hints: the other cards that fit position i's hint, most likely first (with the rest of
+// their team as it is), so a card revealed in game is one tap to fix
+function hintAlts(i) {
+  const s = mcSeries(), seen = (s.key && SEEN[s.key]) || new Map(), pos = state.hintSlots[i], hint = state.hintTexts[i] || "";
+  const others = new Set(state.B.filter((_, k) => k !== i).map(c => c.name));
+  const L = hintCands(i, 30).filter(c => c.id !== state.B[i].id && !others.has(c.name)).map(c => {
+    const t = state.B.slice(); t[i] = c; const e = effective(t, s)[i];
+    return { c, e, v: (c.P && c.P.has(pos) ? 1e6 : 0) + 1000 * Math.max(e.a, e.c, e.d) + 10 * Math.min(seen.get(c.id) || 0, 9) + e.t / 100 };
+  }).sort((x, y) => y.v - x.v).slice(0, 6);
+  if (!L.length) return `<p class="small muted" style="margin:0 0 6px">No other card fits the ${esc(pos)} hint${hint ? ` "${esc(hint)}"` : ""}.</p>`;
+  return `<p class="small muted" style="margin:0 0 4px">Other cards that fit the ${esc(pos)} hint${hint ? ` "${esc(hint)}"` : ""}: tap the one you see</p>`
+    + L.map(({ c, e }) => `<button class="chipbtn" style="display:flex;width:100%;justify-content:space-between;gap:8px;margin:4px 0;text-align:left" data-alt2="${i}|${esc(c.id)}"><b>${esc(c.name)} ${c.rating}</b><span>${esc(c.position)} · ${esc(cName(c.clubId))} · A ${e.a} C ${e.c} D ${e.d}</span></button>`).join("")
+    + `<p class="small muted" style="margin:8px 0 4px">Or type a different hint:</p>`;
+}
 function hintPanel() {
   const F = Object.keys(FORMS_CACHE || {}), S = state.hintSlots;
   let h = `<div class="hintbox"><div class="row" style="gap:8px;align-items:center"><span class="small muted">Their formation</span>
@@ -1393,7 +1407,7 @@ function hintWire() {
     if (key && !SEEN[key]) { $("hmsg").textContent = "Loading this series' strong teams…"; await seenIn(key); }
     const r = hintSolve();
     if (r.miss != null) { $("hmsg").innerHTML = `<span class="bad">No card up to ${mcSeries().cap || 99} fits the ${esc(state.hintSlots[r.miss])} hint.</span>`; return; }
-    state.B = r.team; state.hintMode = false; $("solveOut").innerHTML = ""; drawMC();
+    state.B = r.team; state.hintMode = false; state.hintSolved = true; state.hintAt = null; $("solveOut").innerHTML = ""; drawMC();
   };
 }
 // their card in spot i isn't the one listed: the most likely card for a hint (nation, club, league, position or name)
@@ -1423,9 +1437,11 @@ function panelHtml(side) {
     const hintable = side === "B" && team.length === 11;
     return `<div class="slot"><span class="num">${i + 1}</span><span class="who"><b>${esc(c.name)}</b> ${c.rating}${alts ? ` <button class="x" data-alt="${side}:${i}" title="Other versions of this player" style="font-size:13px;color:var(--accent)">⇄</button>` : ""}<br><span class="muted small">${hintable ? `${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))}` : `${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(cName(c.clubId))}`}</span></span>
       <span class="st">A ${e.a} · C ${e.c} · D ${e.d}<br>TB ${e.t}</span>${hintable ? `<button class="x hintbtn" data-hint="${i}" title="Different card? Type the hint you see">✎</button>` : ""}<button class="x" data-del="${side}:${i}">✕</button></div>`
-      + (hintable && state.hintAt === i ? `<div class="hintbox"><input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
+      + (hintable && state.hintAt === i ? `<div class="hintbox">${state.hintSolved ? hintAlts(i) : ""}<input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
   }).join("")}</div>`;
-  if (side === "B" && team.length === 11) h = h.replace(`<div>`, `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
+  if (side === "B" && team.length === 11) h = h.replace(`<div>`, state.hintSolved
+    ? `<p class="small muted" style="margin:8px 0 0">Worked out from your hints. When one of their cards is revealed, tap ✎ on it to pick the right card.</p><div>`
+    : `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
   if (side === "B" && state.hintMode) h += hintPanel();
   else if (team.length < 11) h += `<input type="text" id="q${side}" placeholder="Add a player" style="margin-top:10px"><ul class="sr" id="r${side}" hidden></ul>
     <details style="margin-top:8px"><summary class="small">Paste names</summary>
@@ -1447,7 +1463,8 @@ function drawMC() {
     const [sd, i] = b.dataset.alt.split(":"), c = state[sd][+i], L = versions(c, sd).filter(x => x.id === c.id || !state[sd].some(y => y.id === x.id));
     state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; $("solveOut").innerHTML = ""; drawMC();
   });
-  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); drawMC(); });
+  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); if (sd === "B") state.hintSolved = false; drawMC(); });
+  document.querySelectorAll("[data-alt2]").forEach(b => b.onclick = () => { const [i, id] = b.dataset.alt2.split("|"); state.B[+i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); });
   document.querySelectorAll("[data-hint]").forEach(b => b.onclick = () => { const i = +b.dataset.hint; state.hintAt = state.hintAt === i ? null : i; drawMC(); });
   if ($("hq")) {
     const i = state.hintAt, key = mcSeries().key;
@@ -1497,7 +1514,7 @@ function addToTeam(side, c) {
 }
 async function loadTeam(side, k) {
   const s = serOf(side); let ids = null;
-  if (side === "B") state.hintMode = k === "hints";
+  if (side === "B") { state.hintMode = k === "hints"; state.hintSolved = false; }
   if (k === "hints") { state.B = []; state.hintAt = null; hintStart(); $("solveOut").innerHTML = ""; drawMC(); return; }
   if (k === "mine") ids = MYTEAMS[s.key].ids;
   else if (k === "built") { try { ids = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players.map(p => p.id); } catch (e) { alert("Couldn't load the built team."); return; } }
@@ -1578,7 +1595,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206e"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1604,7 +1621,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206e"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1804,7 +1821,7 @@ const POS_WORDS = { striker: ["ST", "CF"], st: ["ST"], cf: ["CF"], forward: ["ST
 // short forms people type for a flag / badge: "usa", "ned", "ksa"
 const HINT_ALIAS = { usa: "united states", us: "united states", ned: "netherlands", nl: "netherlands", hol: "netherlands", holland: "netherlands",
   esp: "spain", ger: "germany", sui: "switzerland", swiss: "switzerland", cro: "croatia", den: "denmark", kor: "korea", ksa: "saudi", uae: "emirates",
-  civ: "ivoire", rsa: "south africa", cze: "czech", uk: "england", man: "manchester", utd: "united", psg: "paris", rma: "real madrid", barca: "barcelona" };
+  civ: "ivoire", rsa: "south africa", austria: "osterreich", aut: "osterreich", mls: "major league soccer", epl: "premier league", pl: "premier league", turkey: "turkiye", tur: "turkiye", mex: "mexico", cze: "czech", uk: "england", man: "manchester", utd: "united", psg: "paris", rma: "real madrid", barca: "barcelona" };
 function hintMatcher(q) {
   q = q.split(/\s+/).filter(Boolean).map(w => HINT_ALIAS[w] || w).join(" ");
   const words = q.split(/\s+/).filter(Boolean);
@@ -2578,7 +2595,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206d");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206e");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
