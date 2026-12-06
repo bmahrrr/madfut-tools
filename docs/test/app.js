@@ -102,7 +102,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261206c";
+const APP_V = "20261206d";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
@@ -1339,12 +1339,29 @@ function hintSolve() {
   }
   return { team };
 }
+// every nation, league and club name (Icon and Hero are clubs), with how many cards within the cap have it
+let HINT_NAMES = null;
+function hintNames(q) {
+  const cap = mcSeries().cap || 99;
+  if (!HINT_NAMES || HINT_NAMES.cap !== cap) {
+    const m = new Map(), add = (n, k) => { if (!n) return; const key = k + "|" + n; const e = m.get(key) || { n, k, c: 0, _n: norm(n) }; e.c++; m.set(key, e); };
+    CARDS.forEach(c => { if (c.rating > cap) return; add(nName(c.nationId), "nation"); add(lName(c.leagueId), "league"); add(cName(c.clubId), "club"); });
+    HINT_NAMES = { cap, list: [...m.values()] };
+  }
+  return HINT_NAMES.list.filter(x => x._n.includes(q))
+    .sort((a, b) => (b._n.startsWith(q) - a._n.startsWith(q)) || (b._n.split(" ").some(w => w.startsWith(q)) - a._n.split(" ").some(w => w.startsWith(q))) || b.c - a.c).slice(0, 5);
+}
+function hintCount(i) {
+  const q = norm(String(state.hintTexts[i] || "").trim()); if (q.length < 2) return 0;
+  const cap = mcSeries().cap || 99, match = hintMatcher(q);
+  return CARDS.filter(c => c.rating <= cap && match(c)).length;
+}
 function hintPanel() {
   const F = Object.keys(FORMS_CACHE || {}), S = state.hintSlots;
   let h = `<div class="hintbox"><div class="row" style="gap:8px;align-items:center"><span class="small muted">Their formation</span>
     <select id="hform" style="width:auto">${F.map(f => `<option${f === state.hintForm ? " selected" : ""}>${esc(f)}</option>`).join("")}</select></div>
     <p class="small muted" style="margin:6px 0">Type the hint on each position (nation, club or league, e.g. <code>fra om</code>). Leave one blank if you can't see it. Then work out their team: the cards are picked together, so their links count.</p>`;
-  h += S.map((pos, i) => `<div class="slot"><span class="hpos">${esc(pos)}</span><span class="who" style="flex:1"><input type="text" class="hq" data-hq="${i}" value="${esc(state.hintTexts[i] || "")}" placeholder="${esc(pos)} hint" autocomplete="off"></span></div>`).join("");
+  h += S.map((pos, i) => `<div class="slot"><span class="hpos">${esc(pos)}</span><span class="who" style="flex:1"><input type="text" class="hq" data-hq="${i}" value="${esc(state.hintTexts[i] || "")}" placeholder="${esc(pos)} hint" autocomplete="off"><span class="hsug" data-hs="${i}"></span></span></div>`).join("");
   return h + `<div class="row" style="margin-top:10px;gap:8px"><button class="btn" id="hgo">Work out their team</button><button class="x" data-hintoff="1" style="font-size:12px">Add by name instead</button></div><p id="hmsg" class="small"></p></div>`;
 }
 function hintWire() {
@@ -1354,7 +1371,20 @@ function hintWire() {
   };
   const ins = [...document.querySelectorAll("[data-hq]")];
   ins.forEach((el, k) => {
-    el.oninput = () => { state.hintTexts[+el.dataset.hq] = el.value; };
+    const box = document.querySelector(`[data-hs="${el.dataset.hq}"]`);
+    const show = () => {      // the nations, clubs and leagues the last word could be, to tap and confirm; and how many cards fit
+      state.hintTexts[+el.dataset.hq] = el.value;
+      const words = el.value.split(/\s+/), last = norm(words[words.length - 1] || "");
+      const L = last.length >= 2 ? hintNames(last) : [];
+      const n = hintCount(+el.dataset.hq);
+      box.innerHTML = (L.length ? L.map(x => `<button class="chipbtn" data-hn="${esc(x.n)}"><b>${esc(x.n)}</b><span>${x.k} · ${x.c} card${x.c === 1 ? "" : "s"}</span></button>`).join("") : "")
+        + (el.value.trim().length >= 2 ? `<span class="small ${n ? "muted" : "bad"}" style="display:block;margin-top:4px">${n ? `${n} card${n === 1 ? "" : "s"} fit this hint` : "No card fits this hint"}</span>` : "");
+      box.querySelectorAll("[data-hn]").forEach(b => b.onmousedown = e => {      // mousedown: before the box loses focus
+        e.preventDefault(); words[words.length - 1] = b.dataset.hn.toLowerCase(); el.value = words.join(" ") + " "; show(); el.focus();
+      });
+    };
+    el.oninput = show; el.onfocus = show;
+    el.onblur = () => setTimeout(() => { if (document.activeElement !== el) box.innerHTML = ""; }, 150);
     el.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); if (ins[k + 1]) ins[k + 1].focus(); else $("hgo").click(); } };
   });
   const key = mcSeries().key;
@@ -1548,7 +1578,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261206d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1574,7 +1604,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261206d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2548,7 +2578,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206c");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261206d");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
