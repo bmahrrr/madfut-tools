@@ -87,19 +87,20 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261204c";
+const APP_V = "20261207a";
+const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping the page's options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
   if (htmlV !== APP_V) {
     let tried = null; try { tried = sessionStorage.getItem("triedHtml"); } catch (e) {}
-    if (tried !== APP_V) { try { sessionStorage.setItem("triedHtml", APP_V); } catch (e) {} location.replace(location.pathname + "?v=" + APP_V + "&t=" + Date.now()); return true; }
+    if (tried !== APP_V) { try { sessionStorage.setItem("triedHtml", APP_V); } catch (e) {} location.replace(keepQ(APP_V)); return true; }
   }
   try {
     const r = await fetch(APPDIR + "version.json?t=" + Date.now(), { cache: "no-store" }); const v = (await r.json()).v;
     if (v && v !== APP_V) {
       let tried = null; try { tried = sessionStorage.getItem("triedV"); } catch (e) {}
-      if (tried !== v) { try { sessionStorage.setItem("triedV", v); } catch (e) {} location.replace(location.pathname + "?v=" + v); return true; }
+      if (tried !== v) { try { sessionStorage.setItem("triedV", v); } catch (e) {} location.replace(keepQ(v)); return true; }
     }
   } catch (e) {}
   return false;
@@ -769,6 +770,15 @@ const mcFunnel = () => funnel("How My Club teams are built", MC_STEPS);
 const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
+  { day: "2026-12-07", items: [
+    { p: 1, t: "<b>Enter Hints:</b> in Head to Head, pick their formation and type the hint on each position (nation, club or league). It suggests names as you type, then works out their whole team at once, links included. When a card is revealed, tap ✎ and pick it from the cards that fit." },
+    { p: 1, t: "<b>Sim teams:</b> picked by the most points per match against every kind of team (every style, every formation, and teams built to beat ours), not by the highest control. Most teams changed, and 85 is now a 5-2-1-2." },
+    "<b>Sim Odds:</b> now assume 6 possessions a match, like real games."
+  ] },
+  { day: "2026-12-04", items: [
+    "<b>SBC:</b> squads that need full chem search by club and nation blocks, so they come out cheaper. Every Icon and Hero promo also goes oldest first.",
+    "<b>SBC paste:</b> reads formations with a number, like 4-3-3 (4)."
+  ] },
   { day: "2026-12-02", items: [
     { p: 1, t: "<b>DOTD Checker:</b> new in the SBC tab. Add your starting 11, subs and reserves, and it checks every way to rearrange them against the requirements, then shows what to move." },
     "<b>SBC:</b> when a squad needs special cards, it uses TOTW first, then the oldest promos, so it's cheaper."
@@ -1278,8 +1288,119 @@ function loadButtons(side) {
   if (side === "A" && !vault && MYTEAMS[s.key]) out.push({ k: "mine", t: `Hand-Built ${s.key} Team`, d: (MYTEAMS[s.key].note ? MYTEAMS[s.key].note + " · " : "") + short(MYTEAMS[s.key].ids) });
   if ((side === "A" || side === "B") && MCW.files.includes(`myclub_${s.key}.json`)) out.push({ k: "built", t: `Site-Built ${s.key} Team`, d: vault ? "From that season's build" : "From this season's build" });
   (s.opponents || []).forEach((ids, i) => out.push({ k: "ref" + i, t: `Reddit Team ${(s.opponents.length > 1 ? i + 1 : "")}`.trim(), d: `By u/${MC_CREDIT}: ` + short(ids) }));
+  if (side === "B") out.push({ k: "hints", t: "Enter Hints", d: "Type the hint on each of their cards" });
   savedTeams().forEach((t, i) => out.push({ k: "saved" + i, t: "★ " + t.name, d: short(t.ids), del: i }));
   return out;
+}
+// ---------- Enter Hints: their formation and the hint on each position (nation, club, league), all typed first; then
+// the most likely whole team is worked out at once: every position's card fits its hint, and the cards are picked
+// together (their chem with each other counts), strongest first, then cards seen in this series' strong teams ----------
+const HINT_FORM_KEY = "mt_hintform";
+function hintStart() {
+  let f = "4-4-2"; try { f = localStorage.getItem(HINT_FORM_KEY) || f; } catch (e) {}
+  if (FORMS_CACHE && !FORMS_CACHE[f]) f = Object.keys(FORMS_CACHE)[0];
+  state.hintForm = f; state.hintSlots = (FORMS_CACHE && FORMS_CACHE[f]) || Array(11).fill("");
+  if (!state.hintTexts) state.hintTexts = Array(11).fill("");
+}
+// the cards that fit position i's hint: can play the position first, then strongest, then seen in strong teams
+function hintCands(i, n = 12) {
+  const s = mcSeries(), cap = s.cap || 99, pos = state.hintSlots[i], seen = (s.key && SEEN[s.key]) || new Map();
+  const q = norm(String(state.hintTexts[i] || "").trim()), match = q.length >= 2 ? hintMatcher(q) : null;
+  const best = c => Math.max(c.attack, c.control, c.defense);
+  return CARDS.filter(c => c.rating <= cap && (match ? match(c) : c.P && c.P.has(pos)))
+    .map(c => ({ c, fits: c.P && c.P.has(pos) ? 1 : 0, b: best(c), seen: seen.get(c.id) || 0 }))
+    .sort((x, y) => y.fits - x.fits || y.b - x.b || y.seen - x.seen).slice(0, n).map(x => x.c);
+}
+function hintSolve() {
+  const s = mcSeries(), seen = (s.key && SEEN[s.key]) || new Map();
+  const C = state.hintSlots.map((_, i) => hintCands(i));
+  const empty = C.findIndex(L => !L.length); if (empty >= 0) return { miss: empty };
+  const S = state.hintSlots, fits = (c, k) => c.P && c.P.has(S[k]) ? 1e6 : 0;      // a card that can play the position first
+  const score = t => effective(t, s).reduce((a, e, k) => a + fits(t[k], k) + 1000 * Math.max(e.a, e.c, e.d) + 10 * Math.min(seen.get(t[k].id) || 0, 9) + e.t / 100, 0);
+  const team = [], used = new Set();
+  C.forEach(L => { const c = L.find(x => !used.has(x.name)) || L[0]; team.push(c); used.add(c.name); });
+  let best = score(team);
+  for (let pass = 0; pass < 6; pass++) {          // each position in turn: its best card with the others as they are
+    let changed = false;
+    for (let i = 0; i < 11; i++) for (const c of C[i]) {
+      if (c.id === team[i].id || team.some((x, k) => k !== i && x.name === c.name)) continue;
+      const t = team.slice(); t[i] = c; const v = score(t);
+      if (v > best) { best = v; team[i] = c; changed = true; }
+    }
+    if (!changed) break;
+  }
+  return { team };
+}
+// every nation, league and club name (Icon and Hero are clubs), with how many cards within the cap have it
+let HINT_NAMES = null;
+function hintNames(q) {
+  const cap = mcSeries().cap || 99;
+  if (!HINT_NAMES || HINT_NAMES.cap !== cap) {
+    const m = new Map(), add = (n, k) => { if (!n) return; const key = k + "|" + n; const e = m.get(key) || { n, k, c: 0, _n: norm(n) }; e.c++; m.set(key, e); };
+    CARDS.forEach(c => { if (c.rating > cap) return; add(nName(c.nationId), "nation"); add(lName(c.leagueId), "league"); add(cName(c.clubId), "club"); });
+    HINT_NAMES = { cap, list: [...m.values()] };
+  }
+  return HINT_NAMES.list.filter(x => x._n.includes(q))
+    .sort((a, b) => (b._n.startsWith(q) - a._n.startsWith(q)) || (b._n.split(" ").some(w => w.startsWith(q)) - a._n.split(" ").some(w => w.startsWith(q))) || b.c - a.c).slice(0, 5);
+}
+function hintCount(i) {
+  const q = norm(String(state.hintTexts[i] || "").trim()); if (q.length < 2) return 0;
+  const cap = mcSeries().cap || 99, match = hintMatcher(q);
+  return CARDS.filter(c => c.rating <= cap && match(c)).length;
+}
+// a team worked out from hints: the other cards that fit position i's hint, most likely first (with the rest of
+// their team as it is), so a card revealed in game is one tap to fix
+function hintAlts(i) {
+  const s = mcSeries(), seen = (s.key && SEEN[s.key]) || new Map(), pos = state.hintSlots[i], hint = state.hintTexts[i] || "";
+  const others = new Set(state.B.filter((_, k) => k !== i).map(c => c.name));
+  const L = hintCands(i, 30).filter(c => c.id !== state.B[i].id && !others.has(c.name)).map(c => {
+    const t = state.B.slice(); t[i] = c; const e = effective(t, s)[i];
+    return { c, e, v: (c.P && c.P.has(pos) ? 1e6 : 0) + 1000 * Math.max(e.a, e.c, e.d) + 10 * Math.min(seen.get(c.id) || 0, 9) + e.t / 100 };
+  }).sort((x, y) => y.v - x.v).slice(0, 6);
+  if (!L.length) return `<p class="small muted" style="margin:0 0 6px">No other card fits the ${esc(pos)} hint${hint ? ` "${esc(hint)}"` : ""}.</p>`;
+  return `<p class="small muted" style="margin:0 0 4px">Other cards that fit the ${esc(pos)} hint${hint ? ` "${esc(hint)}"` : ""}: tap the one you see</p>`
+    + L.map(({ c, e }) => `<button class="chipbtn" style="display:flex;width:100%;justify-content:space-between;gap:8px;margin:4px 0;text-align:left" data-alt2="${i}|${esc(c.id)}"><b>${esc(c.name)} ${c.rating}</b><span>${esc(c.position)} · ${esc(cName(c.clubId))} · A ${e.a} C ${e.c} D ${e.d}</span></button>`).join("")
+    + `<p class="small muted" style="margin:8px 0 4px">Or type a different hint:</p>`;
+}
+function hintPanel() {
+  const F = Object.keys(FORMS_CACHE || {}), S = state.hintSlots;
+  let h = `<div class="hintbox"><div class="row" style="gap:8px;align-items:center"><span class="small muted">Their formation</span>
+    <select id="hform" style="width:auto">${F.map(f => `<option${f === state.hintForm ? " selected" : ""}>${esc(f)}</option>`).join("")}</select></div>
+    <p class="small muted" style="margin:6px 0">Type the hint on each position (nation, club or league, e.g. <code>fra om</code>). Leave one blank if you can't see it. Then work out their team: the cards are picked together, so their links count.</p>`;
+  h += S.map((pos, i) => `<div class="slot"><span class="hpos">${esc(pos)}</span><span class="who" style="flex:1"><input type="text" class="hq" data-hq="${i}" value="${esc(state.hintTexts[i] || "")}" placeholder="${esc(pos)} hint" autocomplete="off"><span class="hsug" data-hs="${i}"></span></span></div>`).join("");
+  return h + `<div class="row" style="margin-top:10px;gap:8px"><button class="btn" id="hgo">Work out their team</button><button class="x" data-hintoff="1" style="font-size:12px">Add by name instead</button></div><p id="hmsg" class="small"></p></div>`;
+}
+function hintWire() {
+  if ($("hform")) $("hform").onchange = () => {
+    const f = $("hform").value; try { localStorage.setItem(HINT_FORM_KEY, f); } catch (e) {}
+    state.hintForm = f; state.hintSlots = FORMS_CACHE[f]; drawMC();
+  };
+  const ins = [...document.querySelectorAll("[data-hq]")];
+  ins.forEach((el, k) => {
+    const box = document.querySelector(`[data-hs="${el.dataset.hq}"]`);
+    const show = () => {      // the nations, clubs and leagues the last word could be, to tap and confirm; and how many cards fit
+      state.hintTexts[+el.dataset.hq] = el.value;
+      const words = el.value.split(/\s+/), last = norm(words[words.length - 1] || "");
+      const L = last.length >= 2 ? hintNames(last) : [];
+      const n = hintCount(+el.dataset.hq);
+      box.innerHTML = (L.length ? L.map(x => `<button class="chipbtn" data-hn="${esc(x.n)}"><b>${esc(x.n)}</b><span>${x.k} · ${x.c} card${x.c === 1 ? "" : "s"}</span></button>`).join("") : "")
+        + (el.value.trim().length >= 2 ? `<span class="small ${n ? "muted" : "bad"}" style="display:block;margin-top:4px">${n ? `${n} card${n === 1 ? "" : "s"} fit this hint` : "No card fits this hint"}</span>` : "");
+      box.querySelectorAll("[data-hn]").forEach(b => b.onmousedown = e => {      // mousedown: before the box loses focus
+        e.preventDefault(); words[words.length - 1] = b.dataset.hn.toLowerCase(); el.value = words.join(" ") + " "; show(); el.focus();
+      });
+    };
+    el.oninput = show; el.onfocus = show;
+    el.onblur = () => setTimeout(() => { if (document.activeElement !== el) box.innerHTML = ""; }, 150);
+    el.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); if (ins[k + 1]) ins[k + 1].focus(); else $("hgo").click(); } };
+  });
+  const key = mcSeries().key;
+  if (key && !SEEN[key]) seenIn(key);
+  if ($("hgo")) $("hgo").onclick = async () => {
+    if (key && !SEEN[key]) { $("hmsg").textContent = "Loading this series' strong teams…"; await seenIn(key); }
+    const r = hintSolve();
+    if (r.miss != null) { $("hmsg").innerHTML = `<span class="bad">No card up to ${mcSeries().cap || 99} fits the ${esc(state.hintSlots[r.miss])} hint.</span>`; return; }
+    state.B = r.team; state.hintMode = false; state.hintSolved = true; state.hintAt = null; $("solveOut").innerHTML = ""; drawMC();
+  };
 }
 // their card in spot i isn't the one listed: the most likely card for a hint (nation, club, league, position or name)
 // within the cap. Worked out in their team as it is (chem with their other cards, this series' boosts): strongest
@@ -1296,21 +1417,25 @@ function likelyFor(i, text) {
 function panelHtml(side) {
   const team = state[side], s = serOf(side), E = team.length ? effective(team, s) : [];
   const btns = loadButtons(side);
-  let h = `<div class="row" style="justify-content:space-between"><h2 style="margin:0">${SIDE[side]} <span class="muted small">${team.length}/11${team.length ? " · chem " + E.reduce((a, e) => a + e.chem, 0) : ""}</span></h2>
+  const nIn = team.length;
+  let h = `<div class="row" style="justify-content:space-between"><h2 style="margin:0">${SIDE[side]} <span class="muted small">${nIn}/11${team.length ? " · chem " + E.reduce((a, e) => a + e.chem, 0) : ""}</span></h2>
     ${team.length ? `<button class="ghost" data-clear="${side}" style="padding:4px 9px;font-size:12px">Clear</button>` : ""}</div>`;
   if (btns.length) h += `<div class="small muted" style="margin-top:8px">Load</div><div class="chips">${btns.map(b => `<button class="chipbtn" data-load="${side}:${b.k}"><b>${esc(b.t)}</b><span>${esc(cap(b.d))}</span></button>${b.del != null ? `<button class="x" data-unsave="${b.del}" title="Delete saved team">✕</button>` : ""}`).join("")}</div>`;
   h += `<div>${Array.from({ length: 11 }, (_, i) => {
     const c = team[i];
-    if (!c) return `<div class="slot"><span class="num">${i + 1}</span><span class="who muted">-</span></div>`;
+    if (!c) return side === "B" && state.hintMode ? "" : `<div class="slot"><span class="num">${i + 1}</span><span class="who muted">-</span></div>`;   // Enter Hints: the hint box sits right under the last card
     const e = E[i];
     const alts = versions(c, side).length > 1;
     const hintable = side === "B" && team.length === 11;
     return `<div class="slot"><span class="num">${i + 1}</span><span class="who"><b>${esc(c.name)}</b> ${c.rating}${alts ? ` <button class="x" data-alt="${side}:${i}" title="Other versions of this player" style="font-size:13px;color:var(--accent)">⇄</button>` : ""}<br><span class="muted small">${hintable ? `${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · ${esc(lName(c.leagueId))}` : `${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(cName(c.clubId))}`}</span></span>
       <span class="st">A ${e.a} · C ${e.c} · D ${e.d}<br>TB ${e.t}</span>${hintable ? `<button class="x hintbtn" data-hint="${i}" title="Different card? Type the hint you see">✎</button>` : ""}<button class="x" data-del="${side}:${i}">✕</button></div>`
-      + (hintable && state.hintAt === i ? `<div class="hintbox"><input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
+      + (hintable && state.hintAt === i ? `<div class="hintbox">${state.hintSolved ? hintAlts(i) : ""}<input type="text" id="hq" placeholder="Hint you see: nation, club or league (e.g. nor, barca)" autocomplete="off"><div id="hr"></div></div>` : "");
   }).join("")}</div>`;
-  if (side === "B" && team.length === 11) h = h.replace(`<div>`, `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
-  if (team.length < 11) h += `<input type="text" id="q${side}" placeholder="Add a player" style="margin-top:10px"><ul class="sr" id="r${side}" hidden></ul>
+  if (side === "B" && team.length === 11) h = h.replace(`<div>`, state.hintSolved
+    ? `<p class="small muted" style="margin:8px 0 0">Worked out from your hints. When one of their cards is revealed, tap ✎ on it to pick the right card.</p><div>`
+    : `<p class="small muted" style="margin:8px 0 0">Their cards show nation · club · league. If a hint in game doesn't match, tap ✎ on that card and type the hint.</p><div>`);
+  if (side === "B" && state.hintMode) h += hintPanel();
+  else if (team.length < 11) h += `<input type="text" id="q${side}" placeholder="Add a player" style="margin-top:10px"><ul class="sr" id="r${side}" hidden></ul>
     <details style="margin-top:8px"><summary class="small">Paste names</summary>
       <p class="small muted" style="margin:6px 0">Commas or new lines. Add a rating or club if needed, e.g. <code>Costa 67</code>. Tap ⇄ to switch version.</p>
       <textarea id="p${side}" placeholder="Radelet, Pupe, Coulibaly, …"></textarea>
@@ -1324,11 +1449,14 @@ function drawMC() {
   if ($("beatInfo")) $("beatInfo").innerHTML = seriesInfo(beatSeries());
   for (const side of ["A", "B", "T"]) if ($("panel" + side)) $("panel" + side).innerHTML = panelHtml(side);
   document.querySelectorAll("[data-clear]").forEach(b => b.onclick = () => { state[b.dataset.clear] = []; drawMC(); });
+  document.querySelectorAll("[data-hintoff]").forEach(b => b.onclick = () => { state.hintMode = false; drawMC(); });
+  if (state.hintMode) hintWire();
   document.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => {
     const [sd, i] = b.dataset.alt.split(":"), c = state[sd][+i], L = versions(c, sd).filter(x => x.id === c.id || !state[sd].some(y => y.id === x.id));
     state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; $("solveOut").innerHTML = ""; drawMC();
   });
-  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); drawMC(); });
+  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); if (sd === "B") state.hintSolved = false; drawMC(); });
+  document.querySelectorAll("[data-alt2]").forEach(b => b.onclick = () => { const [i, id] = b.dataset.alt2.split("|"); state.B[+i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); });
   document.querySelectorAll("[data-hint]").forEach(b => b.onclick = () => { const i = +b.dataset.hint; state.hintAt = state.hintAt === i ? null : i; drawMC(); });
   if ($("hq")) {
     const i = state.hintAt, key = mcSeries().key;
@@ -1378,6 +1506,8 @@ function addToTeam(side, c) {
 }
 async function loadTeam(side, k) {
   const s = serOf(side); let ids = null;
+  if (side === "B") { state.hintMode = k === "hints"; state.hintSolved = false; }
+  if (k === "hints") { state.B = []; state.hintAt = null; hintStart(); $("solveOut").innerHTML = ""; drawMC(); return; }
   if (k === "mine") ids = MYTEAMS[s.key].ids;
   else if (k === "built") { try { ids = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players.map(p => p.id); } catch (e) { alert("Couldn't load the built team."); return; } }
   else if (k.startsWith("ref")) ids = s.opponents[+k.slice(3)];
@@ -1457,7 +1587,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261204c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261207a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1483,7 +1613,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261204c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261207a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1680,7 +1810,12 @@ window.undoMove = async () => {
 const POS_WORDS = { striker: ["ST", "CF"], st: ["ST"], cf: ["CF"], forward: ["ST", "CF", "LW", "RW"], winger: ["LW", "RW", "LM", "RM"], wing: ["LW", "RW", "LM", "RM"],
   lw: ["LW"], rw: ["RW"], lm: ["LM"], rm: ["RM"], cam: ["CAM"], cm: ["CM"], cdm: ["CDM"], mid: ["CM", "CDM", "CAM", "LM", "RM"], midfielder: ["CM", "CDM", "CAM", "LM", "RM"],
   defender: ["CB", "LB", "RB"], cb: ["CB"], lb: ["LB"], rb: ["RB"], fullback: ["LB", "RB"], back: ["CB", "LB", "RB"], gk: ["GK"], keeper: ["GK"], goalkeeper: ["GK"] };
+// short forms people type for a flag / badge: "usa", "ned", "ksa"
+const HINT_ALIAS = { usa: "united states", us: "united states", ned: "netherlands", nl: "netherlands", hol: "netherlands", holland: "netherlands",
+  esp: "spain", ger: "germany", sui: "switzerland", swiss: "switzerland", cro: "croatia", den: "denmark", kor: "korea", ksa: "saudi", uae: "emirates",
+  civ: "ivoire", rsa: "south africa", austria: "osterreich", aut: "osterreich", mls: "major league soccer", epl: "premier league", pl: "premier league", turkey: "turkiye", tur: "turkiye", mex: "mexico", cze: "czech", uk: "england", man: "manchester", utd: "united", psg: "paris", rma: "real madrid", barca: "barcelona" };
 function hintMatcher(q) {
+  q = q.split(/\s+/).filter(Boolean).map(w => HINT_ALIAS[w] || w).join(" ");
   const words = q.split(/\s+/).filter(Boolean);
   const fields = c => [c._n, norm(nName(c.nationId)), norm(lName(c.leagueId)), norm(cName(c.clubId))];
   return c => {
@@ -1911,18 +2046,17 @@ function runSim() {
   const cell = (v, o) => `<td class="n${v > o + 0.05 ? " up" : v < o - 0.05 ? " dn" : ""}">${v.toFixed(1)}</td>`;
   X.a = X.a.filter(x => x[2] >= 5); Y.a = Y.a.filter(x => x[2] >= 5);      // cards that attack in 5%+ of possessions
   $("simOut").innerHTML = `<div class="score odds"><div class="sc"><span>Win</span><b class="bignum w">${odds[0]}%</b></div><div class="sc"><span>Draw</span><b class="bignum">${odds[1]}%</b></div><div class="sc"><span>Loss</span><b class="bignum l">${odds[2]}%</b></div></div>
-    <p class="small muted" style="margin:-4px 0 12px">You score on <b>${(m.scoreA * 100).toFixed(1)}%</b> of possessions, they score on <b>${(m.scoreB * 100).toFixed(1)}%</b>. Control duels won: <b>${(m.control * 100).toFixed(0)}%</b>. Odds assume 5 or 6 possessions a match, like real games.</p>
+    <p class="small muted" style="margin:-4px 0 12px">You score on <b>${(m.scoreA * 100).toFixed(1)}%</b> of possessions, they score on <b>${(m.scoreB * 100).toFixed(1)}%</b>. Control duels won: <b>${(m.control * 100).toFixed(0)}%</b>. Odds assume 6 possessions a match, like real games.</p>
     <table class="svals"><tr><th></th><th class="n">You</th><th class="n">Them</th></tr>${vals.map(([l, x, y]) => `<tr><td>${l}</td>${cell(x, y)}${cell(y, x)}</tr>`).join("")}</table>
     <details class="howres vsd"><summary>Show the Cards</summary><table class="vst"><colgroup><col><col class="cv"><col class="cv"><col></colgroup><tr class="vtop"><th colspan="2">You</th><th colspan="2" class="r">Them</th></tr>${vs("Control", "c", [vals[0][1], vals[0][2]])}${vs("Attack", "a", [vals[1][1], vals[1][2]])}${vs("Defence", "d", [vals[2][1], vals[2][2]])}</table><p class="small muted" style="margin:8px 0 0">Attack lists the cards that attack in at least 5% of possessions, most often first.</p></details>`;
 }
-// real matches have 5 or 6 possessions (logged: 6 in 14 of 20, 5 in 6), out of bounds included
+// real matches have 6 possessions (owner: almost always 6), out of bounds included
 function matchOdds(p, q) {
   const C = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
   const one = n => { let W = 0, D = 0, L = 0;
     for (let a = 0; a <= n; a++) for (let b = 0; b <= n - a; b++) { const pr = C(n, a) * C(n - a, b) * p ** a * q ** b * (1 - p - q) ** (n - a - b); if (a > b) W += pr; else if (a === b) D += pr; else L += pr; }
     return [W, D, L]; };
-  const six = one(6), five = one(5);
-  return six.map((x, i) => Math.round((0.7 * x + 0.3 * five[i]) * 100));
+  return one(6).map(x => Math.round(x * 100));
 }
 
 // ---------- SBC ----------
@@ -2452,7 +2586,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261204c");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261207a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {

@@ -787,6 +787,15 @@ const mcFunnel = () => funnel("How My Club teams are built", MC_STEPS);
 const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
+  { day: "2026-12-07", items: [
+    { p: 1, t: "<b>Enter Hints:</b> in Head to Head, pick their formation and type the hint on each position (nation, club or league). It suggests names as you type, then works out their whole team at once, links included. When a card is revealed, tap ✎ and pick it from the cards that fit." },
+    { p: 1, t: "<b>Sim teams:</b> picked by the most points per match against every kind of team (every style, every formation, and teams built to beat ours), not by the highest control. Most teams changed, and 85 is now a 5-2-1-2." },
+    "<b>Sim Odds:</b> now assume 6 possessions a match, like real games."
+  ] },
+  { day: "2026-12-04", items: [
+    "<b>SBC:</b> squads that need full chem search by club and nation blocks, so they come out cheaper. Every Icon and Hero promo also goes oldest first.",
+    "<b>SBC paste:</b> reads formations with a number, like 4-3-3 (4)."
+  ] },
   { day: "2026-12-02", items: [
     { p: 1, t: "<b>DOTD Checker:</b> new in the SBC tab. Add your starting 11, subs and reserves, and it checks every way to rearrange them against the requirements, then shows what to move." },
     "<b>SBC:</b> when a squad needs special cards, it uses TOTW first, then the oldest promos, so it's cheaper."
