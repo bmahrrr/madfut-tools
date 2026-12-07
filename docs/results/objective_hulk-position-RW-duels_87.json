@@ -1,12 +1,13 @@
 {
- "g": 3,
+ "g": 4,
  "obj_ids": [
   "id50569340",
-  "id50542583",
-  "id251570"
+  "id251570",
+  "id50589182",
+  "id50536618"
  ],
- "strength": 100.0,
- "group_cards": 3,
+ "strength": 101.0,
+ "group_cards": 7,
  "reddit": [
   {
    "you_lead_first": "LOSS",
@@ -14,54 +15,77 @@
   }
  ],
  "team": {
-  "formation": "3-4-2-1",
+  "formation": "4-2-3-1",
   "chem": 33,
   "players": [
    {
     "slot": "GK",
-    "id": "id215698",
-    "name": "Maignan",
+    "id": "id191694",
+    "name": "Campos",
     "rating": 87,
-    "color": "rare_gold",
+    "color": "hero",
     "position": "GK",
-    "nationId": 18,
-    "leagueId": 31,
-    "clubId": 131681,
+    "nationId": 83,
+    "leagueId": 341,
+    "clubId": 114605,
     "card": [
-     46,
-     45,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     48,
-     49,
-     91
-    ],
-    "tiebreak": 184
-   },
-   {
-    "slot": "CB",
-    "id": "ltm_comuzzo87",
-    "name": "Comuzzo",
-    "rating": 87,
-    "color": "ltm",
-    "position": "CB",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 54,
-    "card": [
-     65,
-     74,
+     77,
+     68,
      88
     ],
     "chem": 3,
     "eff": [
-     67,
-     76,
+     79,
+     70,
      90
     ],
-    "tiebreak": 233
+    "tiebreak": 239
+   },
+   {
+    "slot": "LB",
+    "id": "id275092",
+    "name": "Bompastor",
+    "rating": 86,
+    "color": "hero",
+    "position": "LB",
+    "nationId": 18,
+    "leagueId": 2218,
+    "clubId": 114605,
+    "card": [
+     83,
+     84,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     85,
+     88,
+     88
+    ],
+    "tiebreak": 257
+   },
+   {
+    "slot": "CB",
+    "id": "id67310399",
+    "name": "Varane",
+    "rating": 86,
+    "color": "debut_icon",
+    "position": "CB",
+    "nationId": 18,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     64,
+     67,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     66,
+     71,
+     89
+    ],
+    "tiebreak": 222
    },
    {
     "slot": "CB",
@@ -87,76 +111,30 @@
     "tiebreak": 237
    },
    {
-    "slot": "CB",
-    "id": "id16619",
-    "name": "Córdoba",
+    "slot": "RB",
+    "id": "id50535199",
+    "name": "Florenzi",
     "rating": 87,
-    "color": "hero",
-    "position": "CB",
-    "nationId": 56,
+    "color": "hall_of_fut_upgraded",
+    "position": "RB",
+    "nationId": 27,
     "leagueId": 31,
-    "clubId": 114605,
+    "clubId": 132794,
     "card": [
-     70,
-     66,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     72,
-     68,
-     90
-    ],
-    "tiebreak": 230
-   },
-   {
-    "slot": "LM",
-    "id": "id275092",
-    "name": "Bompastor",
-    "rating": 86,
-    "color": "hero",
-    "position": "LB",
-    "nationId": 18,
-    "leagueId": 2218,
-    "clubId": 114605,
-    "card": [
+     85,
      83,
-     84,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     88,
-     88
-    ],
-    "tiebreak": 257
-   },
-   {
-    "slot": "CM",
-    "id": "id50592947",
-    "name": "Scott",
-    "rating": 86,
-    "color": "future_stars",
-    "position": "CM",
-    "nationId": 14,
-    "leagueId": 13,
-    "clubId": 1943,
-    "card": [
-     85,
-     88,
-     81
+     86
     ],
     "chem": 3,
     "eff": [
      87,
-     90,
-     83
+     85,
+     88
     ],
     "tiebreak": 260
    },
    {
-    "slot": "CM",
+    "slot": "CDM",
     "id": "id50590888",
     "name": "Wharton",
     "rating": 87,
@@ -179,27 +157,50 @@
     "tiebreak": 264
    },
    {
-    "slot": "RM",
-    "id": "id50542583",
-    "name": "Berardi",
-    "rating": 87,
-    "color": "thunderstruck",
-    "position": "RW",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 111974,
+    "slot": "CDM",
+    "id": "id84105763",
+    "name": "Tolisso",
+    "rating": 86,
+    "color": "halloween",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 66,
     "card": [
-     87,
      86,
-     49
+     85,
+     82
     ],
     "chem": 3,
     "eff": [
-     89,
      88,
-     51
+     89,
+     86
     ],
-    "tiebreak": 228
+    "tiebreak": 259
+   },
+   {
+    "slot": "CAM",
+    "id": "id50589182",
+    "name": "Palmer",
+    "rating": 87,
+    "color": "halloween",
+    "position": "RW",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 5,
+    "card": [
+     86,
+     86,
+     55
+    ],
+    "chem": 3,
+    "eff": [
+     88,
+     88,
+     57
+    ],
+    "tiebreak": 233
    },
    {
     "slot": "CAM",
@@ -249,26 +250,26 @@
    },
    {
     "slot": "ST",
-    "id": "id049",
-    "name": "Esposito",
-    "rating": 86,
-    "color": "world_potm_nominee",
-    "position": "ST",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 131682,
+    "id": "id50536618",
+    "name": "Thauvin",
+    "rating": 84,
+    "color": "totw_gold",
+    "position": "RW",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 64,
     "card": [
-     88,
-     83,
-     50
+     84,
+     84,
+     52
     ],
     "chem": 3,
     "eff": [
-     90,
-     85,
-     52
+     86,
+     88,
+     56
     ],
-    "tiebreak": 227
+    "tiebreak": 226
    }
   ]
  },
@@ -304,18 +305,18 @@
  },
  "base_ids": [
   "id215698",
-  "id67310399",
-  "id83936832",
   "id227315",
+  "id83936832",
+  "id67310399",
   "evo_Oxlade-Chamberlain_87",
   "id50569340",
   "id50590888",
-  "evo_Mollet_85",
+  "id83901803",
   "id226362",
-  "id67322429",
+  "evo_Mollet_85",
   "id67336134"
  ],
- "built": "2026-12-06 05:57 UTC",
+ "built": "2026-12-07 04:35 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 05:57 UTC"
+ "changed": "2026-12-07 04:35 UTC"
 }

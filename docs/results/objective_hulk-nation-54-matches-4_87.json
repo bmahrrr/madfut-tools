@@ -1,12 +1,12 @@
 {
  "g": 4,
  "obj_ids": [
+  "id212831",
   "id012",
-  "id47390",
-  "id84071023",
-  "id50571891"
+  "id67375554",
+  "id84071023"
  ],
- "strength": 100.0,
+ "strength": 100.8,
  "group_cards": 514,
  "reddit": [
   {
@@ -16,53 +16,76 @@
  ],
  "team": {
   "formation": "3-4-2-1",
-  "chem": 33,
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
-    "id": "id215698",
-    "name": "Maignan",
+    "id": "id212831",
+    "name": "Alisson",
     "rating": 87,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 18,
-    "leagueId": 31,
-    "clubId": 131681,
+    "nationId": 54,
+    "leagueId": 13,
+    "clubId": 9,
     "card": [
-     46,
-     45,
+     41,
+     44,
      87
     ],
     "chem": 3,
     "eff": [
-     48,
-     49,
-     91
+     43,
+     46,
+     89
     ],
-    "tiebreak": 184
+    "tiebreak": 178
    },
    {
     "slot": "CB",
-    "id": "id47390",
-    "name": "Gilberto Silva",
-    "rating": 87,
-    "color": "hero",
-    "position": "CDM",
+    "id": "id67375554",
+    "name": "Lúcio",
+    "rating": 85,
+    "color": "debut_icon",
+    "position": "CB",
     "nationId": 54,
-    "leagueId": 13,
-    "clubId": 114605,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
-     77,
-     81,
+     71,
+     71,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     73,
+     73,
+     86
+    ],
+    "tiebreak": 232
+   },
+   {
+    "slot": "CB",
+    "id": "evo_Can_85",
+    "name": "Can",
+    "rating": 85,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 13,
+    "clubId": 9,
+    "card": [
+     76,
+     86,
      85
     ],
     "chem": 3,
     "eff": [
-     79,
-     83,
+     78,
+     88,
      87
     ],
-    "tiebreak": 249
+    "tiebreak": 253
    },
    {
     "slot": "CB",
@@ -88,73 +111,50 @@
     "tiebreak": 248
    },
    {
-    "slot": "CB",
-    "id": "id241486",
-    "name": "Koundé",
-    "rating": 85,
-    "color": "rare_gold",
-    "position": "RB",
+    "slot": "LM",
+    "id": "id275092",
+    "name": "Bompastor",
+    "rating": 86,
+    "color": "hero",
+    "position": "LB",
     "nationId": 18,
-    "leagueId": 53,
-    "clubId": 241,
+    "leagueId": 2218,
+    "clubId": 114605,
     "card": [
-     71,
-     75,
+     83,
+     84,
      84
     ],
     "chem": 3,
     "eff": [
-     73,
-     79,
-     88
-    ],
-    "tiebreak": 236
-   },
-   {
-    "slot": "LM",
-    "id": "id67322429",
-    "name": "Lemar",
-    "rating": 87,
-    "color": "thunderstruck",
-    "position": "CM",
-    "nationId": 18,
-    "leagueId": 53,
-    "clubId": 468,
-    "card": [
-     86,
-     87,
-     78
-    ],
-    "chem": 3,
-    "eff": [
+     85,
      88,
-     91,
-     82
+     88
     ],
     "tiebreak": 257
    },
    {
     "slot": "CM",
-    "id": "id50578894",
-    "name": "Thuram",
-    "rating": 87,
-    "color": "thunderstruck",
+    "id": "id50595413",
+    "name": "Bischof",
+    "rating": 86,
+    "color": "future_stars",
     "position": "CM",
-    "nationId": 18,
-    "leagueId": 31,
-    "clubId": 45,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 21,
     "card": [
-     82,
-     84,
-     85
-    ],
-    "chem": 3,
-    "eff": [
-     84,
+     87,
      88,
-     89
+     78
     ],
-    "tiebreak": 257
+    "chem": 2,
+    "eff": [
+     88,
+     89,
+     79
+    ],
+    "tiebreak": 256
    },
    {
     "slot": "CM",
@@ -204,26 +204,26 @@
    },
    {
     "slot": "CAM",
-    "id": "id67110261",
-    "name": "Zidane",
+    "id": "id50592947",
+    "name": "Scott",
     "rating": 86,
-    "color": "debut_icon",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "future_stars",
+    "position": "CM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 1943,
     "card": [
-     83,
-     86,
-     69
+     85,
+     88,
+     81
     ],
     "chem": 3,
     "eff": [
-     85,
+     87,
      90,
-     73
+     83
     ],
-    "tiebreak": 244
+    "tiebreak": 260
    },
    {
     "slot": "CAM",
@@ -250,26 +250,26 @@
    },
    {
     "slot": "ST",
-    "id": "id50571891",
-    "name": "Matheus Cunha",
+    "id": "id50568125",
+    "name": "Claude-Maurice",
     "rating": 87,
-    "color": "halloween",
-    "position": "ST",
-    "nationId": 54,
-    "leagueId": 13,
-    "clubId": 11,
+    "color": "thunderstruck",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 19,
+    "clubId": 100409,
     "card": [
      87,
-     83,
-     51
+     86,
+     77
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
+     88,
      89,
-     85,
-     53
+     80
     ],
-    "tiebreak": 227
+    "tiebreak": 253
    }
   ]
  },
@@ -306,18 +306,18 @@
  },
  "base_ids": [
   "id215698",
-  "id67310399",
-  "id83936832",
   "id227315",
+  "id83936832",
+  "id67310399",
   "evo_Oxlade-Chamberlain_87",
   "id50569340",
   "id50590888",
-  "evo_Mollet_85",
+  "id83901803",
   "id226362",
-  "id67322429",
+  "evo_Mollet_85",
   "id67336134"
  ],
- "built": "2026-12-06 05:57 UTC",
+ "built": "2026-12-07 04:35 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 05:57 UTC"
+ "changed": "2026-12-07 04:35 UTC"
 }
