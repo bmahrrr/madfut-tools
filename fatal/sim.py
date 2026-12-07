@@ -109,8 +109,8 @@ def _match(A, B):
 
 
 def match_odds(p, q):
-    """(win, draw, loss) of a real match from the goal chances per possession (us p, them q): real matches have 5 or 6
-    possessions (logged: 6 in 14 of 20, 5 in 6), like the site's Sim Odds."""
+    """(win, draw, loss) of a real match from the goal chances per possession (us p, them q): 6 possessions (owner, Dec
+    2026: almost always 6; an early log had 5 in 6 of 20)."""
     from math import comb
     def one(n):
         W = D = L = 0.0
@@ -121,8 +121,7 @@ def match_odds(p, q):
                 elif a == b: D += pr
                 else: L += pr
         return W, D, L
-    six, five = one(6), one(5)
-    return tuple(0.7 * x + 0.3 * y for x, y in zip(six, five))
+    return one(6)
 
 
 def points(A, B):
