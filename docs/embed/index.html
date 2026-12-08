@@ -19,6 +19,7 @@
 (function(){try{var q=new URLSearchParams(location.search),h=document.documentElement,ok=false;
 try{if(location.hash==="#owner")localStorage.setItem("owner","1");ok=!!(localStorage.getItem("ghToken")||localStorage.getItem("owner"))}catch(x){}
 try{var ao=location.ancestorOrigins,par=ao&&ao.length?ao[0]:(window.top!==window?document.referrer:"");if(window.top!==window&&/^https:\/\/([a-z0-9-]+\.)*madfutdata\.com(\/|:|$)/i.test(par||""))ok=true}catch(x){}
+if(!ok&&q.get("preview")==="4c125318"&&Date.now()<Date.UTC(2026,11,15))ok=true;   /* a preview link for madfutdata's owner, until 15 Dec 2026 */
 if(!ok){h.classList.add("embedno");return}
 h.classList.add("embed");h.setAttribute("data-embed","sbc");h.classList.add("mfd");h.setAttribute("data-mtheme",q.get("theme")==="dark"?"dark":"light");
 var a=(q.get("accent")||"").replace(/[^0-9a-f]/gi,"");if(a.length===3||a.length===6)h.style.setProperty("--mfd-accent","#"+a);
