@@ -788,7 +788,8 @@ const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
   { day: "2026-12-09", items: [
-    "<b>SBC:</b> position requirements, like <i>LW Cards: Min 1</i>: paste them or add them with + Add. <i>Rare</i> lines are understood too (every card is rare)."
+    "<b>SBC:</b> position requirements, like <i>LW Cards: Min 1</i>: paste them or add them with + Add. <i>Rare</i> lines are understood too (every card is rare).",
+    "<b>Match Helper:</b> no needless throwaway leads. Of the leads that keep the best result, it picks one that can't lose the round, with your weakest card that does it."
   ] },
   { day: "2026-12-07", items: [
     { p: 1, t: "<b>Enter Hints:</b> in Head to Head, pick their formation and type the hint on each position (nation, club or league). It suggests names as you type, then works out their whole team at once, links included. When a card is revealed, tap ✎ and pick it from the cards that fit." },

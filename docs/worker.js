@@ -1,5 +1,5 @@
 // Runs the exact My Club solver off the main thread so the page stays responsive.
-importScripts("engine.js?v=20261209a");
+importScripts("engine.js?v=20261209c");
 let S = null;
 // The C solver compiled to WebAssembly: same answers as Solver, about 3x faster. Falls back to Solver if it can't load.
 let WX = null;
@@ -106,12 +106,18 @@ onmessage = async (e) => {
       for (let i = 0; i < 11; i++) {
         if (!(ma >> i & 1)) continue;
         for (let s = 0; s < 3; s++) {
-          let ok = true;
-          for (let k = 0; k < 11 && ok; k++) if (mb >> k & 1) ok = S.win(ma & ~(1 << i), mb & ~(1 << k), d + S.duel(i, k, s, true), thr);
-          out.push({ i, s, value: ok ? V : V - 1 });
+          let ok = true, worst = 1, wins = 0, n = 0;
+          for (let k = 0; k < 11; k++) if (mb >> k & 1) {
+            const r = S.duel(i, k, s, true); n++; if (r > 0) wins++; if (r < worst) worst = r;
+            if (ok) ok = S.win(ma & ~(1 << i), mb & ~(1 << k), d + r, thr);
+          }
+          out.push({ i, s, value: ok ? V : V - 1, worst, share: n ? wins / n : 0 });
         }
       }
-      out.sort((x, y) => (y.value - x.value) || (S.TA[x.i] - S.TA[y.i]));   // keep high tiebreak cards for later
+      // owner (Dec 2026): among leads that keep the best result, no needless throwaways: a lead that can't lose this
+      // round (whatever they answer) comes before one that can, and among those the weakest card that does it, so the
+      // strong cards are still kept for later. A throwaway only when nothing else keeps the result.
+      out.sort((x, y) => (y.value - x.value) || ((y.worst >= 0) - (x.worst >= 0)) || (S.TA[x.i] - S.TA[y.i]) || (y.share - x.share));
       postMessage({ id: m.id, ok: true, result: out });
     } else if (m.type === "answers") {        // answers for side A to B's lead (j, s)
       const { ma, mb, d, j, s } = m; const out = [];
