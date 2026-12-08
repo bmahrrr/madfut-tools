@@ -659,14 +659,14 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
                             if nd and not full_chem(x): prob += H[i] >= nd * Y[i]
                         elif x["pid"] not in gset:
                             T[i] = pulp.LpVariable(f"t_{i}", cat="Binary"); prob += T[i] <= Y[i]; prob += H[i] >= 3 * T[i]
-                            obj.append(10000 * (tot0(x) + 6) * T[i])
+                            obj.append((tot0(x) + 6) * T[i])
                             # owner (Dec 2026): after the tiebreak card, more cards that can't lose a lead in another
                             # stat (82's Reddit team: Maddison's control on top of 5 unbeatable attackers)
                             nds = [need_of(x, r) for r in range(3) if r != q]; nds = [n for n in nds if n]
                             if nds:
                                 Xu = pulp.LpVariable(f"xu_{i}", cat="Binary"); prob += Xu <= Y[i]; prob += Xu + T[i] <= 1
                                 if not full_chem(x): prob += H[i] >= min(nds) * Xu
-                                obj.append(5000 * Xu)
+                                obj.append(0.9 * Xu)     # under one tiebreak point, over a card's strength difference
                     prob += pulp.lpSum(T.values()) == 1
                 rules = ICON_RULE + [(lambda c, p=p, ids=ids: c["pid"] == p and c["id"] in ids, ">=", 1) for p in g]
                 sq = build(cards, slots, lambda c, s: c["T3"] / 50, chem_weight=lambda c, s: 0.01, time_limit=8,
