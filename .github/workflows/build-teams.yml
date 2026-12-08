@@ -22,6 +22,7 @@ on:
 permissions:
   contents: write
   issues: write      # a build that fails twice opens an issue (GitHub emails / notifies the owner)
+  actions: read      # the nightly checks whether today's nightly build already ran
 
 concurrency:                 # never cancel a running build (a later save or the nightly run waits its turn)
   group: build-teams
@@ -64,6 +65,15 @@ jobs:
           # e.g. so a long job elsewhere gets the machines
           if [ "${{ github.event_name }}" = "workflow_run" ] && grep -qx "$(TZ=Australia/Brisbane date +%F)" config/pause_nightly.txt 2>/dev/null; then
             ONLY=""; echo "nightly build paused today"
+          fi
+          # the card update is scheduled at 04:17, 05:17 and 06:17 Brisbane (GitHub runs schedules late, sometimes
+          # 12 hours): the first to finish starts the nightly build, the rest find it already ran today and skip
+          if [ "${{ github.event_name }}" = "workflow_run" ] && [ -n "$ONLY" ]; then
+            DAY=$(TZ=Australia/Brisbane date -d '4 hours ago' +%F)
+            SINCE=$(date -u -d "$DAY 04:00 +1000" +%FT%TZ)
+            N=$(GH_TOKEN="${{ github.token }}" gh api "repos/${{ github.repository }}/actions/workflows/build-teams.yml/runs?event=workflow_run&per_page=20&created=>=$SINCE" \
+                --jq '[.workflow_runs[] | select(.id < ${{ github.run_id }} and .conclusion != "cancelled")] | length' || echo 0)
+            if [ "${N:-0}" -gt 0 ]; then ONLY=""; echo "today's nightly build already ran"; fi
           fi
           # a save in Season Setup: a new season builds everything; later edits (e.g. a Reddit team added) only rebuild
           # the series that changed. A change to the cards (extras.json) rebuilds everything.

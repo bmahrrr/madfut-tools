@@ -2,7 +2,12 @@ name: Update card data
 
 on:
   schedule:
-    - cron: "17 18 * * *"    # every day at 04:17 Brisbane: after the game's 4am reset, then the nightly build starts as soon as this finishes
+    # every day at 04:17 Brisbane, after the game's 4am reset; the nightly build starts as soon as this finishes.
+    # GitHub runs schedules late (12 hours on 8 Dec), so two backups: the first to finish starts the nightly build,
+    # the build skips when today's already ran (see build-teams plan)
+    - cron: "17 18 * * *"
+    - cron: "17 19 * * *"
+    - cron: "17 20 * * *"
   workflow_dispatch:
   push:
     branches: [main]
