@@ -145,18 +145,23 @@ class Unbeat:
         """(tier, unbeatable count in the best stat, tiebreak total, stat). tier 1 = at least 5 unbeatable in one
         stat AND a tiebreak card that can't lose the tiebreak; the tiebreak is the best total among the cards left
         after keeping the 5 (lowest-total) unbeatables."""
-        best = (0, 0, 0, -1)
+        best = (0, 0, 0, -1, 0, -99)
         for q in range(3):
             U = sorted((i for i, e in enumerate(E) if self.ok(q, e[q], e[3])), key=lambda i: E[i][3])
             if len(U) >= 5:
                 keep = set(U[:5]); tb = max(e[3] for i, e in enumerate(E) if i not in keep)
+                # owner (Dec 2026, 82 Reddit team): then more leads that can't lose, in the other stats (its Maddison:
+                # the series' best control on top of 5 unbeatable attackers), then the closest to the best there
+                rest = [i for i in range(len(E)) if i not in keep]
+                xu = sum(1 for i in rest if any(self.ok(r, E[i][r], E[i][3]) for r in range(3) if r != q))
+                close = max(E[i][r] - self.maxV[r] for i in rest for r in range(3) if r != q)
                 # tier 1 only when the tiebreak card can't lose the tiebreak (no card totals more than 5 above it):
                 # 5 unbeatable leads only guarantee 5 points, the last card has to hold the rest (72 lost 38 of 124
                 # test teams with a 217 tiebreak against a 232 best total)
-                k = (1, min(len(U), 6), tb, q) if tb >= self.maxTotal - 5 else (0, len(U), 0, q)
+                k = (1, min(len(U), 6), tb, q, xu, close) if tb >= self.maxTotal - 5 else (0, len(U), 0, q, 0, -99)
             else:
-                k = (0, len(U), 0, q)
-            if k[:3] > best[:3]: best = k
+                k = (0, len(U), 0, q, 0, -99)
+            if k[:3] + k[4:] > best[:3] + best[4:]: best = k
         return best
 
     def full_key(self, E, per):
@@ -167,13 +172,13 @@ class Unbeat:
         beat the Reddit team (owner: it shouldn't)."""
         k = self.key(E); w, s = (min(per), sum(per)) if per else (0, 0)
         ref = min(min(per[:self.n_ref]), 0) if self.n_ref and per else 0       # 0 = doesn't lose to it, either lead
-        return (1, k[2], w, ref, s, secondary(E)) if k[0] else (0, w, ref, k[1], s, secondary(E))
+        return (1, k[2], k[4], k[5], w, ref, s, secondary(E)) if k[0] else (0, w, ref, k[1], s, secondary(E))
 
     def full_key_min(self, E, opps, need):
         """full_key(E, scores vs opps), or None as soon as it can't reach need (a worse team usually fails within
         a few games instead of playing every test team: each game is a solver run of up to ~2 s)."""
         k = self.key(E)
-        head = (1, k[2]) if k[0] else (0,)
+        head = (1, k[2], k[4], k[5]) if k[0] else (0,)
         nh = tuple(need[:len(head)])
         if head < nh: return None
         eq, wi = head == nh, len(head)          # wi: where the worst result sits in the key
@@ -655,6 +660,13 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
                         elif x["pid"] not in gset:
                             T[i] = pulp.LpVariable(f"t_{i}", cat="Binary"); prob += T[i] <= Y[i]; prob += H[i] >= 3 * T[i]
                             obj.append((tot0(x) + 6) * T[i])
+                            # owner (Dec 2026): after the tiebreak card, more cards that can't lose a lead in another
+                            # stat (82's Reddit team: Maddison's control on top of 5 unbeatable attackers)
+                            nds = [need_of(x, r) for r in range(3) if r != q]; nds = [n for n in nds if n]
+                            if nds:
+                                Xu = pulp.LpVariable(f"xu_{i}", cat="Binary"); prob += Xu <= Y[i]; prob += Xu + T[i] <= 1
+                                if not full_chem(x): prob += H[i] >= min(nds) * Xu
+                                obj.append(0.9 * Xu)     # under one tiebreak point, over a card's strength difference
                     prob += pulp.lpSum(T.values()) == 1
                 rules = ICON_RULE + [(lambda c, p=p, ids=ids: c["pid"] == p and c["id"] in ids, ">=", 1) for p in g]
                 sq = build(cards, slots, lambda c, s: c["T3"] / 50, chem_weight=lambda c, s: 0.01, time_limit=8,
@@ -781,7 +793,7 @@ def build_myclub(series, owned_cards, all_cards, opponents=(), minutes=30, round
     pop += useeds
     mine = pop if same_pool else cat_seeds(me, series, seconds=min(T * 0.08, 900), log=log) + milp_seeds(me, series, log=log) + \
         chain_seeds(me, series, seconds=min(T * 0.06, 600), log=log) + unbeat_seeds(me, series, ub, seconds=min(T * 0.08, 900), log=log)
-    shape = lambda E: (lambda k: (k[0], k[2] if k[0] else k[1]))(ub.key(E))   # guard: tier, then tiebreak (or count)
+    shape = lambda E: (lambda k: (k[0], k[2], k[4], k[5]) if k[0] else (k[0], k[1]))(ub.key(E))   # guard: tier, tiebreak, extra unbeatable leads (or count)
     if mode != "beat":
         # 2) every population team is also an opponent: a team must hold up against all of them, not just against
         #    teams found by improving one starting team (that missed simple strong teams)
@@ -973,7 +985,8 @@ def build_myclub(series, owned_cards, all_cards, opponents=(), minutes=30, round
     out["results"] = res
     out["source"] = source
     k = ub.key(me.eff(team))
-    out["shape"] = {"unbeatable": k[1], "stat": ("attack", "control", "defence")[k[3]] if k[3] >= 0 else None, "tiebreak": k[2] if k[0] else None}
+    out["shape"] = {"unbeatable": k[1], "stat": ("attack", "control", "defence")[k[3]] if k[3] >= 0 else None, "tiebreak": k[2] if k[0] else None,
+                    "extra_unbeatable": k[4] if k[0] else 0}
     out["mode"] = mode
     out["opponent_teams"] = {}
     for n, cards in opp_cards.items():
