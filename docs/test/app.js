@@ -102,7 +102,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261209c";
+const APP_V = "20261209d";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
@@ -1155,9 +1155,44 @@ function beatSeries() { const k = $("beatSeries").value; return (WEEK && WEEK.my
 const serOf = side => side === "T" ? beatSeries() : mcSeries();
 const SIDE = { A: "1. Your team", B: "2. Their team", T: "Team to beat" };
 const short = ids => ids.map(id => BYID.get(id)).filter(Boolean).slice(0, 3).map(c => c.name).join(", ") + "…";
-function savedTeams() { try { return JSON.parse(localStorage.getItem("mcSaved") || "[]"); } catch (e) { return []; } }
-function setSaved(list) { try { localStorage.setItem("mcSaved", JSON.stringify(list)); } catch (e) {} }
+// Saved teams: each under the series it was saved in. On the owner's devices (GitHub key saved) they're also kept in
+// the repo (config/saved_teams.json), so a team saved on the phone shows on the computer and back. Deletions are kept
+// as markers so a deleted team doesn't come back from another device.
+const SAVED_FILE = "config/saved_teams.json";
+const newSid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+function savedAll() {
+  let l = []; try { l = JSON.parse(localStorage.getItem("mcSaved") || "[]"); } catch (e) {}
+  let fix = false; l.forEach(t => { if (!t.id) { t.id = newSid(); t.t = t.t || 1; fix = true; } });     // older saves: give them an id
+  if (fix) try { localStorage.setItem("mcSaved", JSON.stringify(l)); } catch (e) {}
+  return l;
+}
+const savedTeams = () => savedAll().filter(t => !t.del);
+function setSaved(list) { try { localStorage.setItem("mcSaved", JSON.stringify(list)); } catch (e) {} if (ghToken()) syncSaved(); }
+function mergeSaved(a, b) {             // by id, the newest change wins (a deletion is a change)
+  const m = new Map(); for (const t of [...a, ...b]) { const o = m.get(t.id); if (!o || (t.t || 0) > (o.t || 0)) m.set(t.id, t); }
+  return [...m.values()].sort((x, y) => (x.c || x.t || 0) - (y.c || y.t || 0));
+}
+let SAVE_SYNC = null;
+function syncSaved() {                  // owner only: merge this device's saved teams with the repo's, both ways
+  if (!ghToken()) return Promise.resolve();
+  if (SAVE_SYNC) return SAVE_SYNC.then(() => syncSaved());
+  SAVE_SYNC = (async () => {
+    for (let tries = 0; tries < 3; tries++) {
+      try {
+        const f = await ghGetFile(SAVED_FILE), remote = f ? (JSON.parse(f.text).teams || []) : [];
+        const local = savedAll(), merged = mergeSaved(remote, local), txt = JSON.stringify({ teams: merged }, null, 1) + "\n";
+        const before = JSON.stringify(local);
+        try { localStorage.setItem("mcSaved", JSON.stringify(merged)); } catch (e) {}
+        if (!f || f.text !== txt) await ghPutFile(SAVED_FILE, txt, "Saved teams", f && f.sha);
+        if (JSON.stringify(merged) !== before && $("mc") && $("mc").classList.contains("on")) drawMC();
+        return;
+      } catch (e) { if (!/409|422/.test(String(e))) return; }      // someone else saved at the same moment: try again
+    }
+  })().finally(() => { SAVE_SYNC = null; });
+  return SAVE_SYNC;
+}
 async function setupMC() {
+  syncSaved();                          // owner: bring in teams saved on other devices
   for (const f of ((INDEX && INDEX.files) || []).filter(f => f.startsWith("custom_"))) { try { CUSTOM.push(await getJSON("results/" + f)); } catch (e) {} }
   try { const mt = await getJSON("myteams.json"); if (WEEK && mt.week === WEEK.week) MYTEAMS = mt.teams || {}; } catch (e) {}
   const ser = (WEEK && WEEK.myclub) || [];
@@ -1310,7 +1345,7 @@ function loadButtons(side) {
   if ((side === "A" || side === "B") && MCW.files.includes(`myclub_${s.key}.json`)) out.push({ k: "built", t: `Site-Built ${s.key} Team`, d: vault ? "From that season's build" : "From this season's build" });
   (s.opponents || []).forEach((ids, i) => out.push({ k: "ref" + i, t: `Reddit Team ${(s.opponents.length > 1 ? i + 1 : "")}`.trim(), d: `By u/${MC_CREDIT}: ` + short(ids) }));
   if (side === "B") out.push({ k: "hints", t: "Enter Hints", d: "Type the hint on each of their cards" });
-  savedTeams().forEach((t, i) => out.push({ k: "saved" + i, t: "★ " + t.name, d: short(t.ids), del: i }));
+  savedTeams().filter(t => !t.key || t.key === s.key).forEach(t => out.push({ k: "saved" + t.id, t: "★ " + t.name, d: short(t.ids), del: t.id }));   // only this series' saved teams
   return out;
 }
 // ---------- Enter Hints: their formation and the hint on each position (nation, club, league), all typed first; then
@@ -1494,10 +1529,13 @@ function drawMC() {
     $("hq").oninput(); $("hq").focus();
   }
   document.querySelectorAll("[data-load]").forEach(b => b.onclick = () => loadTeam(...b.dataset.load.split(":")));
-  document.querySelectorAll("[data-unsave]").forEach(b => b.onclick = () => { const l = savedTeams(); if (confirm(`Delete saved team "${l[+b.dataset.unsave].name}"?`)) { l.splice(+b.dataset.unsave, 1); setSaved(l); drawMC(); } });
+  document.querySelectorAll("[data-unsave]").forEach(b => b.onclick = () => {
+    const l = savedAll(), t = l.find(x => x.id === b.dataset.unsave); if (!t || !confirm(`Delete saved team "${t.name}"?`)) return;
+    Object.assign(t, { del: true, t: Date.now() }); setSaved(l); drawMC();
+  });
   document.querySelectorAll("[data-save]").forEach(b => b.onclick = () => {
     const n = prompt("Name for this team (e.g. Jake's 79):"); if (!n) return;
-    const l = savedTeams(); l.push({ name: n.trim(), ids: state[b.dataset.save].map(c => c.id), key: serOf(b.dataset.save).key }); setSaved(l); drawMC();
+    const l = savedAll(), now = Date.now(); l.push({ id: newSid(), name: n.trim(), ids: state[b.dataset.save].map(c => c.id), key: serOf(b.dataset.save).key, c: now, t: now }); setSaved(l); drawMC();
   });
   document.querySelectorAll("[data-paste]").forEach(b => b.onclick = () => pasteNames(b.dataset.paste));
   document.querySelectorAll("[data-beat]").forEach(b => b.onclick = () => {   // send "their team" to the Beat a team tab
@@ -1532,7 +1570,7 @@ async function loadTeam(side, k) {
   if (k === "mine") ids = MYTEAMS[s.key].ids;
   else if (k === "built") { try { ids = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players.map(p => p.id); } catch (e) { alert("Couldn't load the built team."); return; } }
   else if (k.startsWith("ref")) ids = s.opponents[+k.slice(3)];
-  else if (k.startsWith("saved")) ids = savedTeams()[+k.slice(5)].ids;
+  else if (k.startsWith("saved")) ids = (savedTeams().find(t => t.id === k.slice(5)) || {}).ids;
   else if (k.startsWith("custom")) ids = CUSTOM[+k.slice(6)].team.players.map(p => p.id);
   state[side] = (ids || []).map(id => BYID.get(id)).filter(Boolean).slice(0, 11);
   if (side !== "T") $("solveOut").innerHTML = ""; drawMC();
@@ -1608,7 +1646,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209c"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209d"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1634,7 +1672,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209c"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209d"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2618,7 +2656,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209c");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209d");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
