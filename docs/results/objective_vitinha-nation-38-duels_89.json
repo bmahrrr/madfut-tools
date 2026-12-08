@@ -3,35 +3,35 @@
  "obj_ids": [
   "id120533"
  ],
- "strength": 100.8,
+ "strength": 100.7,
  "group_cards": 1,
  "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 32,
+  "formation": "4-1-2-1-2 (2)",
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
-    "id": "id191694",
-    "name": "Campos",
-    "rating": 87,
-    "color": "hero",
+    "id": "id028",
+    "name": "Verbruggen",
+    "rating": 89,
+    "color": "world_potm_nominee",
     "position": "GK",
-    "nationId": 83,
-    "leagueId": 341,
-    "clubId": 114605,
+    "nationId": 34,
+    "leagueId": 13,
+    "clubId": 1808,
     "card": [
-     77,
-     68,
-     88
+     49,
+     50,
+     90
     ],
     "chem": 3,
     "eff": [
-     80,
-     71,
-     91
+     52,
+     53,
+     93
     ],
-    "tiebreak": 239
+    "tiebreak": 195
    },
    {
     "slot": "LB",
@@ -58,6 +58,29 @@
    },
    {
     "slot": "CB",
+    "id": "id84026681",
+    "name": "Vidić",
+    "rating": 89,
+    "color": "barclaysmen_icon",
+    "position": "CB",
+    "nationId": 51,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     64,
+     68,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     67,
+     71,
+     93
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CB",
     "id": "id120533",
     "name": "Pepe",
     "rating": 89,
@@ -80,53 +103,57 @@
     "tiebreak": 219
    },
    {
-    "slot": "CB",
-    "id": "id167680",
-    "name": "Koeman",
-    "rating": 89,
-    "color": "icon",
-    "position": "CB",
-    "nationId": 34,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     82,
-     82,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     85,
-     91
-    ],
-    "tiebreak": 258
-   },
-   {
     "slot": "RB",
-    "id": "ltm_espart89",
-    "name": "Xavi Espart",
-    "rating": 89,
-    "color": "ltm",
+    "id": "evo_Clauss_88",
+    "name": "Clauss",
+    "rating": 88,
+    "color": "evo",
     "position": "RB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 241,
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 72,
     "card": [
-     80,
      87,
-     88
+     90,
+     87
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     84,
+     89,
      92,
-     91
+     89
     ],
-    "tiebreak": 261
+    "tiebreak": 267,
+    "evos": [
+     "Defender Control Upgrade",
+     "Les Bleus Defender"
+    ]
    },
    {
     "slot": "CDM",
+    "id": "id024",
+    "name": "Reijnders",
+    "rating": 89,
+    "color": "world_potm_nominee",
+    "position": "CM",
+    "nationId": 34,
+    "leagueId": 350,
+    "clubId": 112391,
+    "card": [
+     86,
+     90,
+     87
+    ],
+    "chem": 3,
+    "eff": [
+     89,
+     93,
+     90
+    ],
+    "tiebreak": 269
+   },
+   {
+    "slot": "CM",
     "id": "evo_Can_89",
     "name": "Can",
     "rating": 89,
@@ -149,54 +176,27 @@
     "tiebreak": 262
    },
    {
-    "slot": "LM",
-    "id": "id67322429",
-    "name": "Lemar",
-    "rating": 87,
-    "color": "thunderstruck",
+    "slot": "CM",
+    "id": "id50568937",
+    "name": "Patri Guijarro",
+    "rating": 89,
+    "color": "totw_gold",
     "position": "CM",
-    "nationId": 18,
-    "leagueId": 53,
-    "clubId": 468,
+    "nationId": 45,
+    "leagueId": 2222,
+    "clubId": 241,
     "card": [
+     87,
      86,
-     87,
-     78
+     85
     ],
     "chem": 3,
     "eff": [
      90,
-     92,
-     81
+     89,
+     88
     ],
-    "tiebreak": 257
-   },
-   {
-    "slot": "RM",
-    "id": "evo_Clauss_88",
-    "name": "Clauss",
-    "rating": 88,
-    "color": "evo",
-    "position": "RB",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 72,
-    "card": [
-     87,
-     90,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     93,
-     90
-    ],
-    "tiebreak": 270,
-    "evos": [
-     "Defender Control Upgrade",
-     "Les Bleus Defender"
-    ]
+    "tiebreak": 264
    },
    {
     "slot": "CAM",
@@ -223,29 +223,6 @@
    },
    {
     "slot": "ST",
-    "id": "id84119499",
-    "name": "Raphinha",
-    "rating": 89,
-    "color": "laliga_potm",
-    "position": "ST",
-    "nationId": 54,
-    "leagueId": 53,
-    "clubId": 241,
-    "card": [
-     88,
-     87,
-     57
-    ],
-    "chem": 3,
-    "eff": [
-     92,
-     92,
-     60
-    ],
-    "tiebreak": 238
-   },
-   {
-    "slot": "ST",
     "id": "id1238",
     "name": "Totti",
     "rating": 89,
@@ -266,6 +243,29 @@
      48
     ],
     "tiebreak": 229
+   },
+   {
+    "slot": "ST",
+    "id": "id84119499",
+    "name": "Raphinha",
+    "rating": 89,
+    "color": "laliga_potm",
+    "position": "ST",
+    "nationId": 54,
+    "leagueId": 53,
+    "clubId": 241,
+    "card": [
+     88,
+     87,
+     57
+    ],
+    "chem": 3,
+    "eff": [
+     92,
+     92,
+     60
+    ],
+    "tiebreak": 238
    }
   ]
  },
@@ -303,18 +303,18 @@
  },
  "base_ids": [
   "id83937619",
-  "id1183",
-  "id84026681",
   "id257876",
+  "id84026681",
+  "id1183",
   "id84119499",
-  "id50568420",
   "ltm_espart89",
+  "id83886326",
   "evo_Clauss_88",
   "evo_Diomande_89",
   "evo_Giroud_89",
   "id50499553"
  ],
- "built": "2026-12-06 00:15 UTC",
+ "built": "2026-12-08 10:19 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 00:15 UTC"
+ "changed": "2026-12-08 10:19 UTC"
 }
