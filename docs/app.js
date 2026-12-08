@@ -87,7 +87,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261207a";
+const APP_V = "20261209a";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping the page's options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
@@ -770,6 +770,9 @@ const mcFunnel = () => funnel("How My Club teams are built", MC_STEPS);
 const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
+  { day: "2026-12-09", items: [
+    "<b>SBC:</b> position requirements, like <i>LW Cards: Min 1</i>: paste them or add them with + Add. <i>Rare</i> lines are understood too (every card is rare)."
+  ] },
   { day: "2026-12-07", items: [
     { p: 1, t: "<b>Enter Hints:</b> in Head to Head, pick their formation and type the hint on each position (nation, club or league). It suggests names as you type, then works out their whole team at once, links included. When a card is revealed, tap ✎ and pick it from the cards that fit." },
     { p: 1, t: "<b>Sim teams:</b> picked by the most points per match against every kind of team (every style, every formation, and teams built to beat ours), not by the highest control. Most teams changed, and 85 is now a 5-2-1-2." },
@@ -1587,7 +1590,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261207a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1613,7 +1616,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261207a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2084,6 +2087,7 @@ function groupLabel(kind, id) {
   if (kind === "club" && CLUBS[id]) return CLUBS[id];
   if (kind === "color") return TYPE(id);
   if (kind === "rarity") return id[0].toUpperCase() + id.slice(1);
+  if (kind === "position") return id + " Cards";
   return groupSample(kind, id).join(", ") || `${kind} ${id}`;
 }
 const NICE = { "LALIGA EA SPORTS": "LaLiga EA Sports", "LALIGA HYPERMOTION": "LaLiga Hypermotion", "SUPERLIGA": "Superliga" };
@@ -2094,6 +2098,7 @@ function ruleText(r) {              // the game's own wording: "Olympiacos FC: M
   if (r.on === "rarity" && r.id === "special") return `Special Cards${tail}`;
   if (r.on === "player") return `${esc(r.name || r.id)} Cards${tail}`;
   if (r.on === "rating") return `Rated ${esc(r.id)}+${tail}`;
+  if (r.on === "position") return `${esc(r.id)} Cards${tail}`;
   if (r.on === "color" || r.on === "rarity") return `${esc(["icon", "hero"].includes(String(r.id)) ? String(r.id).toUpperCase() : groupLabel(r.on, r.id))}${tail}`;
   const known = (r.on === "nation" && NATIONS[r.id]) || (r.on === "league" && LEAGUES[r.id]) || (r.on === "club" && CLUBS[r.id]);
   if (known) return `${esc(niceName(known))}${tail}`;
@@ -2116,7 +2121,7 @@ const ADD_TYPES = [
   ["min_rating", "Squad rating"], ["min_chem", "Team chemistry"],
   ["from", "Club, nation or league"], ["ctype", "Card type (TOTW, Icon…)"], ["pcards", "Any version of a player"],
   ["count", "Number of nations, leagues or clubs"], ["same", "Same nation, league or club"],
-  ["rated", "Cards rated X or higher"], ["types", "Number of card types"],
+  ["rated", "Cards rated X or higher"], ["pos", "Cards in a position (e.g. LW Cards)"], ["types", "Number of card types"],
   ["inc", "Must include a player"]];
 function setupSBC() {
   $("sbcForm").innerHTML = Object.keys(FORMS_CACHE || {}).map(f => `<option>${f}</option>`).join("") + `<option value="any">Any (slower)</option>`;
@@ -2174,6 +2179,10 @@ function drawAddBody() {
   } else if (t === "rated") {               // "Rated 84+: Min 4"
     box.innerHTML = `<div class="row"><select id="aOp"><option value=">=">Min</option><option value="<=">Max</option><option value="=">Exactly</option></select> ${numBox("aN", 1)} <span class="small">cards rated</span> ${numBox("aR", 84)}<span class="small">+</span> ${addBtn}</div>`; done();
     $("aOk").onclick = () => { const r = +$("aR").value, n = +$("aN").value; if (r > 0 && n >= 0) addItem({ t: "rule", rule: { on: "rating", id: r, op: $("aOp").value, n } }); };
+  } else if (t === "pos") {                 // "LW Cards: Min 1"
+    const P = ["GK", "RB", "RWB", "CB", "LB", "LWB", "CDM", "CM", "CAM", "RM", "LM", "RW", "LW", "CF", "ST"];
+    box.innerHTML = `<div class="row"><select id="aOp"><option value=">=">Min</option><option value="<=">Max</option><option value="=">Exactly</option></select> ${numBox("aN", 1)} <select id="aP">${P.map(x => `<option>${x}</option>`).join("")}</select> <span class="small">cards</span> ${addBtn}</div>`; done();
+    $("aOk").onclick = () => { const n = +$("aN").value; if (n >= 0) addItem({ t: "rule", rule: { on: "position", id: $("aP").value, op: $("aOp").value, n } }); };
   } else if (t === "prating") {
     box.innerHTML = `<div class="row">${minMax("aM")} ${numBox("aN")} ${addBtn}</div>`; done();
     $("aOk").onclick = () => { const v = +$("aN").value; if (v > 0) addItem({ t: "num", key: $("aM").value + "_card_rating", v }); };
@@ -2352,6 +2361,10 @@ function parseSBCText(text, picks = {}) {
       if (/^heroe?s?$/.test(L)) { if (op === "<=" && n === 0) return; out.icons = true; return rule("color", "hero", op, n); }
       if (/^special( cards?)?$|^specials$/.test(L)) { if (op === "<=" && n === 0) out.specials = false; else { if (op !== "<=") out.specials = true; rule("rarity", "special", op, n); } return; }
       if ((m = L.match(/^(rare )?(gold|silver|bronze)( cards?)?$/))) return rule("rarity", m[2], op, n);
+      // "LW Cards: Min 1", "Players in position ST: Min 2", "CB players: Max 3": cards whose position is that one
+      if ((m = L.match(/^(?:players? in position |position |cards? in position )?(gk|rb|rwb|cb|lb|lwb|cdm|cm|cam|rm|lm|rw|lw|cf|st)(?: cards?| players?)?$/)))
+        return rule("position", m[1].toUpperCase(), op, n);
+      if (/^rare( cards?| players?)?$/.test(L)) { out.notes.push(`${label}: every card in MadFut is rare, so this is always met`); return; }
       const L2 = L.replace(/ cards?$/, "");
       const ct = types.find(t => [L, L2].includes(nkey(TYPE(t))) || [L, L2].includes(nkey(t)));
       if (ct) { if (op !== "<=") out.specials = true; return rule("color", ct, op, n); }
@@ -2380,6 +2393,7 @@ function drawPaste() {
   if (p.icons === false) lines.push(`<li class="ok">✓ No Icons or Heroes</li>`);
   if (p.specials === false) lines.push(`<li class="ok">✓ No special cards</li>`);
   p.amb.forEach(a => lines.push(`<li>Which <b>${esc(a.text)}</b>? ${a.opts.map((o, i) => `<button class="ghost" style="padding:3px 8px;font-size:12px;margin:2px" data-pick="${esc(a.key)}" data-i="${i}">${esc(o.label)} <span class="muted">(${esc(o.lg || o.kind)})</span></button>`).join("")}</li>`));
+  p.notes.forEach(x => lines.push(`<li class="ok">✓ ${esc(x)}</li>`));
   p.skipped.forEach(x => lines.push(`<li class="bad">✗ Not understood: ${esc(x)}</li>`));
   box.innerHTML = lines.length ? `<ul class="small" style="padding-left:18px;margin:6px 0">${lines.join("")}</ul>` : "";
   box.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { const a = p.amb.find(x => x.key === b.dataset.pick); PASTE.picks[a.key] = a.opts[+b.dataset.i]; drawPaste(); });
@@ -2586,7 +2600,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261207a");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
