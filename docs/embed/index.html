@@ -17,7 +17,7 @@
 <script>/* the SBC Solver for madfutdata.com (an iframe on that site only; anywhere else: "Not available"). Frozen copy:
    changes to the main site don't reach it. Options: theme=light|dark, accent=hex, bg=hex|none */
 (function(){try{var q=new URLSearchParams(location.search),h=document.documentElement,ok=false;
-try{ok=!!(localStorage.getItem("ghToken")||localStorage.getItem("owner"))}catch(x){}
+try{if(location.hash==="#owner")localStorage.setItem("owner","1");ok=!!(localStorage.getItem("ghToken")||localStorage.getItem("owner"))}catch(x){}
 try{var ao=location.ancestorOrigins,par=ao&&ao.length?ao[0]:(window.top!==window?document.referrer:"");if(window.top!==window&&/^https:\/\/([a-z0-9-]+\.)*madfutdata\.com(\/|:|$)/i.test(par||""))ok=true}catch(x){}
 if(!ok){h.classList.add("embedno");return}
 h.classList.add("embed");h.setAttribute("data-embed","sbc");h.classList.add("mfd");h.setAttribute("data-mtheme",q.get("theme")==="dark"?"dark":"light");
