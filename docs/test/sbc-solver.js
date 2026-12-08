@@ -52,6 +52,7 @@ function ruleMatch(c, r) {
     case "rarity": return rarity(c) === r.id;
     case "player": return playerKey(c) === r.id;       // "C. Ronaldo Cards: Min 1": any version of that player
     case "rating": return c.rating >= +r.id;           // "Rated 84+: Min 4": cards rated 84 or higher
+    case "position": return c.position === r.id;       // "LW Cards: Min 1": cards whose position is LW
   }
   return false;
 }
