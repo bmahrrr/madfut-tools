@@ -65,28 +65,6 @@
      "slot": "GK"
     },
     {
-     "id": "id76624",
-     "name": "Vitor Reis",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 54,
-     "leagueId": 13,
-     "clubId": 10,
-     "card": [
-      56,
-      64,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      58,
-      68,
-      77
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id232805",
      "name": "Bernardo",
      "rating": 75,
@@ -127,6 +105,28 @@
       54,
       59,
       78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id76624",
+     "name": "Vitor Reis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      56,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      68,
+      77
      ],
      "slot": "CB"
     },
@@ -241,28 +241,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id264422",
-     "name": "Abline",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 69,
-     "card": [
-      78,
-      71,
-      36
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      75,
-      38
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id230601",
      "name": "Cryzan",
      "rating": 75,
@@ -283,15 +261,37 @@
       38
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id264422",
+     "name": "Abline",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      78,
+      71,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      75,
+      38
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7767,
+    "ctrl_win": 0.7827,
     "control": 81.4,
     "attack": 78.35,
     "defence": 77.75,
-    "net": 0.4043,
+    "net": 0.4118,
     "vs_reddit": 0.021,
     "control_cards": [
      83,
@@ -314,8 +314,8 @@
      77,
      77
     ],
-    "p_att": 0.6822,
-    "p_def": 0.4017,
+    "p_att": 0.6818,
+    "p_def": 0.3981,
     "chem": 32,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -324,9 +324,10 @@
     "ctrl_total": 224.4,
     "att_total": 205.27,
     "def_total": 188.25,
+    "swaps_checked": 43834,
     "round_robin": {
-     "points": 2.5265,
-     "teams": 37
+     "points": 2.5949,
+     "teams": 35
     },
     "field": [
      [
@@ -349,9 +350,9 @@
       "3-1-4-2",
       [
        "id199482",
-       "evo_Lim Dug Keun_75",
-       "id241847",
        "id246836",
+       "id241847",
+       "evo_Lim Dug Keun_75",
        "id230658",
        "id251530",
        "id195864",
@@ -381,16 +382,16 @@
       "3-1-4-2",
       [
        "id232229",
-       "id265408",
        "id258826",
        "id211320",
+       "id202201",
        "id230658",
        "id234741",
        "id260823",
        "id190815",
        "id200260",
-       "id256102",
-       "id236276"
+       "id252021",
+       "id256102"
       ]
      ],
      [
@@ -469,24 +470,24 @@
        "id230658",
        "id257290",
        "id272783",
-       "id221125",
-       "id245461"
+       "id245461",
+       "id221125"
       ]
      ],
      [
       "3-4-1-2",
       [
        "id242818",
-       "id246836",
-       "evo_Lim Dug Keun_75",
        "id241847",
-       "id264422",
+       "evo_Lim Dug Keun_75",
+       "id246836",
+       "id257073",
+       "id241390",
        "id195864",
-       "id224030",
-       "id234239",
+       "id264422",
        "id276602",
-       "id212188",
-       "id193301"
+       "id261837",
+       "id234239"
       ]
      ],
      [
@@ -734,13 +735,13 @@
       [
        "id199482",
        "id190815",
+       "id241847",
        "id246836",
        "id241854",
-       "id241847",
        "id270559",
        "id264422",
-       "id200260",
        "id195864",
+       "id200260",
        "id234239",
        "id193301"
       ]
@@ -750,13 +751,13 @@
       [
        "id199833",
        "id190815",
-       "id266551",
-       "id241847",
        "id246836",
+       "id241847",
+       "evo_Lim Dug Keun_75",
        "id257290",
        "id251530",
-       "id260823",
        "id230658",
+       "id260823",
        "id200260",
        "id205175"
       ]
@@ -767,14 +768,14 @@
        "id263339",
        "id266551",
        "id241847",
-       "evo_Lim Dug Keun_75",
        "id246836",
+       "evo_Lim Dug Keun_75",
        "id232938",
        "ltm_ngumoha76",
        "id266918",
        "id270892",
        "id243282",
-       "id193301"
+       "id264422"
       ]
      ],
      [
@@ -782,13 +783,13 @@
       [
        "id216065",
        "id190815",
-       "ltm_comuzzo76",
        "id241854",
        "id220523",
+       "ltm_comuzzo76",
        "id235374",
        "id251530",
-       "id230658",
        "id260823",
+       "id230658",
        "id200260",
        "id277839"
       ]
@@ -796,309 +797,20 @@
      [
       "5-4-1",
       [
-       "id200059",
-       "id231554",
-       "id50584905",
-       "id207599",
-       "id241847",
-       "id265060",
-       "id270013",
-       "id224252",
-       "id264986",
-       "id251156",
-       "id230084"
+       "evo_Olschowsky_74",
+       "id258168",
+       "id202201",
+       "id244206",
+       "id267235",
+       "id210455",
+       "id264001",
+       "id205192",
+       "id252544",
+       "id243133",
+       "id241463"
       ]
      ]
     ]
-   }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 32,
-   "players": [
-    {
-     "id": "id50562318",
-     "name": "Lucas Perri",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "GK",
-     "nationId": 54,
-     "leagueId": 31,
-     "clubId": 54,
-     "card": [
-      32,
-      31,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      34,
-      35,
-      79
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id76624",
-     "name": "Vitor Reis",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 54,
-     "leagueId": 13,
-     "clubId": 10,
-     "card": [
-      56,
-      64,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      58,
-      68,
-      77
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id232805",
-     "name": "Bernardo",
-     "rating": 75,
-     "color": "rare_gold",
-     "position": "LB",
-     "nationId": 54,
-     "leagueId": 19,
-     "clubId": 10029,
-     "card": [
-      64,
-      64,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      68,
-      77
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id241854",
-     "name": "Schuurs",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 1910,
-     "card": [
-      64,
-      68,
-      76
-     ],
-     "chem": 2,
-     "eff": [
-      65,
-      71,
-      77
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id212462",
-     "name": "Alex Telles",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "LB",
-     "nationId": 54,
-     "leagueId": 1014,
-     "clubId": 517,
-     "card": [
-      75,
-      75,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      79,
-      77
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id190815",
-     "name": "Blind",
-     "rating": 75,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 245,
-     "card": [
-      70,
-      78,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      72,
-      82,
-      77
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id230658",
-     "name": "Arthur",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CDM",
-     "nationId": 54,
-     "leagueId": 31,
-     "clubId": 45,
-     "card": [
-      74,
-      79,
-      71
-     ],
-     "chem": 3,
-     "eff": [
-      76,
-      83,
-      73
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id272829",
-     "name": "Ângelo",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 54,
-     "leagueId": 350,
-     "clubId": 112139,
-     "card": [
-      76,
-      77,
-      62
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      81,
-      64
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id200260",
-     "name": "Berghuis",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "RW",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 245,
-     "card": [
-      75,
-      79,
-      44
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      83,
-      46
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id195093",
-     "name": "Willian José",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 54,
-     "leagueId": 2267,
-     "clubId": 1598,
-     "card": [
-      76,
-      66,
-      46
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      70,
-      48
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id230601",
-     "name": "Cryzan",
-     "rating": 75,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 54,
-     "leagueId": 2012,
-     "clubId": 111724,
-     "card": [
-      76,
-      73,
-      36
-     ],
-     "chem": 3,
-     "eff": [
-      78,
-      77,
-      38
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.8118,
-    "control": 81.6,
-    "attack": 77.7,
-    "defence": 77.5,
-    "net": 0.3466,
-    "vs_reddit": 0.0322,
-    "control_cards": [
-     83,
-     83,
-     82,
-     81,
-     79
-    ],
-    "attack_cards": [
-     78,
-     78,
-     78,
-     77,
-     77,
-     76
-    ],
-    "defence_cards": [
-     79,
-     77,
-     77,
-     77
-    ],
-    "p_att": 0.5705,
-    "p_def": 0.3709,
-    "chem": 32,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 225.0,
-    "att_total": 204.91,
-    "def_total": 193.75,
-    "swaps_checked": 43833
    }
   },
   {
@@ -1128,6 +840,28 @@
      "slot": "GK"
     },
     {
+     "id": "id215410",
+     "name": "Chardonnet",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 378,
+     "card": [
+      53,
+      56,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      59,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id76624",
      "name": "Vitor Reis",
      "rating": 76,
@@ -1167,28 +901,6 @@
      "eff": [
       66,
       68,
-      77
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id241854",
-     "name": "Schuurs",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 1910,
-     "card": [
-      64,
-      68,
-      76
-     ],
-     "chem": 2,
-     "eff": [
-      65,
-      71,
       77
      ],
      "slot": "CB"
@@ -1238,48 +950,337 @@
      "slot": "LM"
     },
     {
-     "id": "id190815",
-     "name": "Blind",
-     "rating": 75,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 245,
-     "card": [
-      70,
-      78,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      72,
-      82,
-      77
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id200260",
-     "name": "Berghuis",
+     "id": "id195864",
+     "name": "Pogba",
      "rating": 76,
      "color": "rare_gold",
-     "position": "RW",
-     "nationId": 34,
-     "leagueId": 10,
-     "clubId": 245,
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
      "card": [
       75,
       79,
-      44
+      61
      ],
      "chem": 3,
      "eff": [
       77,
       83,
-      46
+      63
      ],
      "slot": "CM"
+    },
+    {
+     "id": "id181019",
+     "name": "Éverton Ribeiro",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      75,
+      77,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      53
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id272829",
+     "name": "Ângelo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 350,
+     "clubId": 112139,
+     "card": [
+      76,
+      77,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      64
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id264422",
+     "name": "Abline",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      78,
+      71,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      75,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id230601",
+     "name": "Cryzan",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2012,
+     "clubId": 111724,
+     "card": [
+      76,
+      73,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      38
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7827,
+    "control": 81.4,
+    "attack": 78.43,
+    "defence": 76.8,
+    "net": 0.4107,
+    "vs_reddit": 0.0013,
+    "control_cards": [
+     83,
+     83,
+     81,
+     81,
+     79
+    ],
+    "attack_cards": [
+     80,
+     78,
+     78,
+     77,
+     77,
+     77
+    ],
+    "defence_cards": [
+     79,
+     78,
+     77,
+     77,
+     73
+    ],
+    "p_att": 0.6982,
+    "p_def": 0.3317,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 224.4,
+    "att_total": 204.15,
+    "def_total": 197.0
+   }
+  },
+  {
+   "formation": "3-5-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id50562318",
+     "name": "Lucas Perri",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      32,
+      31,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      35,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id232805",
+     "name": "Bernardo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 54,
+     "leagueId": 19,
+     "clubId": 10029,
+     "card": [
+      64,
+      64,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      68,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id215410",
+     "name": "Chardonnet",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 378,
+     "card": [
+      53,
+      56,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      59,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id244915",
+     "name": "Salisu",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 117,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      48,
+      51,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      49,
+      54,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id274759",
+     "name": "Yaya",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2218,
+     "clubId": 73,
+     "card": [
+      73,
+      76,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      80,
+      63
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      83,
+      73
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id212462",
+     "name": "Alex Telles",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 54,
+     "leagueId": 1014,
+     "clubId": 517,
+     "card": [
+      75,
+      75,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      79,
+      77
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id195864",
+     "name": "Pogba",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      75,
+      79,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      83,
+      63
+     ],
+     "slot": "CAM"
     },
     {
      "id": "id272829",
@@ -1350,17 +1351,17 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.8118,
-    "control": 81.6,
-    "attack": 77.74,
-    "defence": 76.6,
-    "net": 0.3448,
-    "vs_reddit": 0.0189,
+    "ctrl_win": 0.7514,
+    "control": 81.2,
+    "attack": 77.67,
+    "defence": 74.67,
+    "net": 0.2547,
+    "vs_reddit": 0.0013,
     "control_cards": [
      83,
      83,
-     82,
      81,
+     80,
      79
     ],
     "attack_cards": [
@@ -1369,30 +1370,31 @@
      78,
      77,
      77,
-     76
+     75
     ],
     "defence_cards": [
      79,
+     78,
+     78,
      77,
-     77,
-     77,
-     73
+     73,
+     63
     ],
-    "p_att": 0.5831,
-    "p_def": 0.3065,
-    "chem": 32,
+    "p_att": 0.5727,
+    "p_def": 0.3032,
+    "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 225.0,
-    "att_total": 204.89,
-    "def_total": 201.4
+    "ctrl_total": 225.8,
+    "att_total": 206.43,
+    "def_total": 196.83
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-07 02:00 UTC",
+ "built": "2026-12-08 08:01 UTC",
  "week": "2026-12-07",
  "changed": "2026-12-07 02:00 UTC"
 }
