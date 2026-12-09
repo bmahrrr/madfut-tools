@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MadFut Tools (Test)</title>
-<meta name="app-version" content="20261209g">
+<meta name="app-version" content="20261209h">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#0f0b0d">
@@ -394,6 +394,25 @@ body.simmode .pc{background:rgba(10,14,22,.93)}
 .pc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:10px 10px 0 0;background:var(--tint)}
 .pc .r{font:800 20px/1 var(--display)}
 .pc.off{opacity:.28;filter:grayscale(1)}
+.pc[data-k],.pc.hslot{cursor:pointer}
+.pc.sug{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 0 18px rgba(255,140,40,.6);animation:pcsug 1.3s ease-in-out infinite}
+@keyframes pcsug{50%{box-shadow:0 0 0 2px var(--accent),0 0 6px rgba(255,140,40,.25)}}
+.pc.sel{box-shadow:0 0 0 2px #fff}
+.pc.their{box-shadow:0 0 0 2px #ff5a5a,0 0 14px rgba(255,90,90,.5)}
+.pcpop{position:absolute;z-index:5;min-width:150px;display:flex;flex-direction:column;gap:6px;padding:9px;border-radius:12px;background:rgba(22,16,12,.98);border:1px solid var(--line2);box-shadow:0 8px 24px rgba(0,0,0,.6)}
+.pcpop .ghost{padding:8px 10px;font-size:14px;display:flex;justify-content:space-between;gap:10px}
+.pcpop .ghost.a b{color:#5bd27a}.pcpop .ghost.c b{color:#58a6ff}.pcpop .ghost.d b{color:#ff6b6b}
+.pcpop .x{font-size:12.5px;color:var(--muted)}
+.pc.hslot{border:1px dashed var(--line2);background:rgba(18,13,10,.75);min-height:46px;display:flex;flex-direction:column;justify-content:center}
+.pc.hslot.filled{border-style:solid;border-color:rgba(255,140,40,.45)}
+.pc.hslot .ph{font:600 11px/1.2 var(--body);color:var(--text,#fff);word-break:break-word;margin-top:2px}
+.pc.hslot:not(.filled) .ph{color:var(--muted);font-size:16px}
+.mvseg{margin:10px 0 6px !important}
+.mvseg button{font-size:14px !important;padding:8px 0 7px !important}
+.minfo{font-size:13px;padding:0 4px;vertical-align:middle}
+#mInfo{margin:6px 0 0}
+.mstart{margin-top:12px;padding-top:10px;border-top:1px solid var(--line2)}
+.mtip{margin:2px 0 0}
 .pc .ps{font:700 9px/1.3 var(--body);color:var(--muted);letter-spacing:.5px}
 .pc .pn{font:700 13px/1.15 var(--display);letter-spacing:.2px;max-width:100%;white-space:nowrap;overflow:hidden;margin:1px 0 3px}
 .pc .pst{display:flex;gap:2px}
@@ -978,18 +997,12 @@ html.mfd .move,html.mfd .big{font-family:var(--head);font-style:normal;font-stre
     <div class="card" id="matchSetup">
       <div class="seg mseg"><button data-mm="help" class="on">Match Helper</button><button data-mm="play">Play vs AI</button></div>
       <div data-mmp="help">
-        <p class="small muted" style="margin:0 0 10px">Tells you the best move every round of a real match, using the two teams from <b>Head to Head</b>. Tap what they play and it works out your next move.</p>
-        <div class="row mgo"><button class="btn" id="iFirst">I lead first</button><button class="ghost" id="theyFirst">They lead first</button></div>
-        <details class="howres" style="margin-top:10px"><summary class="small">How results work</summary>
-          <p class="small muted">Every result assumes you both play perfectly. Each lead and reply is checked, including holding cards back.</p>
-          <ul class="upd small muted"><li><b>Win:</b> you win whatever they do, as long as you follow the moves here.</li><li><b>Draw:</b> perfect play from both sides ends level.</li><li><b>Loss:</b> they win if they play perfectly. A mistake from them can still hand you the game.</li></ul>
-          <p class="small muted">It only holds against that exact team. A different team, or a mistake from you, can change it.</p></details>
+        <p class="small muted" style="margin:0 0 10px">Tells you the best move every round of a real match. Tap what they play on their pitch; the card for you to play glows on yours.</p>
       </div>
       <div data-mmp="play" hidden>
         <p class="small muted" style="margin:0 0 10px">Practise against their team. You make every move and the AI plays theirs.</p>
         <p class="small" style="margin:0 0 6px"><b>AI style</b></p>
         <div class="aistyle"><button data-ai="human" class="on"><b>Human</b><small>Mixes up its openings, can slip early</small></button><button data-ai="varied"><b>Varied</b><small>Never makes a mistake, but varies its moves</small></button><button data-ai="perfect"><b>Perfect</b><small>Always the strongest line</small></button></div>
-        <div class="row mgo"><button class="btn" id="playMe">I lead first</button><button class="ghost" id="playThem">They lead first</button></div>
       </div>
       <div hidden><select id="mObj"><option value="">None</option></select><p id="mObjNote"></p></div>
     </div>
@@ -1103,10 +1116,10 @@ html.mfd .move,html.mfd .big{font-family:var(--head);font-style:normal;font-stre
   <small class="credit">Flag images on Windows: Twemoji, CC-BY 4.0</small>
 </div></div>
 
-<script src="test/engine.js?v=20261209g"></script>
-<script src="test/sbc-solver.js?v=20261209g"></script>
-<script src="test/puzzle-core.js?v=20261209g"></script>
-<script src="test/app.js?v=20261209g"></script>
+<script src="test/engine.js?v=20261209h"></script>
+<script src="test/sbc-solver.js?v=20261209h"></script>
+<script src="test/puzzle-core.js?v=20261209h"></script>
+<script src="test/app.js?v=20261209h"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "116c56738b8f45f5ba27853fc4d14947"}'></script>
 </body>
 </html>
