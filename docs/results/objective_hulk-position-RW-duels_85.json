@@ -3,7 +3,7 @@
  "obj_ids": [
   "id189362"
  ],
- "strength": 99.8,
+ "strength": 100.1,
  "group_cards": 2,
  "reddit": [],
  "team": {
@@ -12,26 +12,26 @@
   "players": [
    {
     "slot": "GK",
-    "id": "id50534459",
-    "name": "Martínez",
-    "rating": 85,
+    "id": "id193698",
+    "name": "Baumann",
+    "rating": 84,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 52,
-    "leagueId": 13,
-    "clubId": 5,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 10029,
     "card": [
-     42,
-     46,
+     33,
+     30,
      85
     ],
     "chem": 3,
     "eff": [
-     44,
-     48,
-     87
+     36,
+     35,
+     89
     ],
-    "tiebreak": 179
+    "tiebreak": 154
    },
    {
     "slot": "LB",
@@ -58,29 +58,6 @@
    },
    {
     "slot": "CB",
-    "id": "evo_Can_85",
-    "name": "Can",
-    "rating": 85,
-    "color": "evo",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 9,
-    "card": [
-     76,
-     86,
-     85
-    ],
-    "chem": 3,
-    "eff": [
-     78,
-     90,
-     88
-    ],
-    "tiebreak": 253
-   },
-   {
-    "slot": "CB",
     "id": "id50610428",
     "name": "Jeltsch",
     "rating": 85,
@@ -101,6 +78,29 @@
      89
     ],
     "tiebreak": 231
+   },
+   {
+    "slot": "CB",
+    "id": "evo_Can_85",
+    "name": "Can",
+    "rating": 85,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 13,
+    "clubId": 9,
+    "card": [
+     76,
+     86,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     78,
+     90,
+     88
+    ],
+    "tiebreak": 253
    },
    {
     "slot": "RB",
@@ -127,26 +127,49 @@
    },
    {
     "slot": "CDM",
-    "id": "id50402434",
-    "name": "King",
+    "id": "id50608342",
+    "name": "Manzambi",
     "rating": 85,
     "color": "future_stars",
-    "position": "CAM",
-    "nationId": 14,
+    "position": "CM",
+    "nationId": 47,
     "leagueId": 13,
-    "clubId": 144,
+    "clubId": 2,
     "card": [
      86,
-     87,
-     69
+     85,
+     76
     ],
     "chem": 3,
     "eff": [
      88,
-     89,
-     71
+     87,
+     78
     ],
-    "tiebreak": 248
+    "tiebreak": 253
+   },
+   {
+    "slot": "CM",
+    "id": "id50557810",
+    "name": "Buendía",
+    "rating": 84,
+    "color": "ucl_rttk",
+    "position": "CAM",
+    "nationId": 52,
+    "leagueId": 13,
+    "clubId": 2,
+    "card": [
+     85,
+     84,
+     70
+    ],
+    "chem": 3,
+    "eff": [
+     87,
+     86,
+     72
+    ],
+    "tiebreak": 245
    },
    {
     "slot": "CM",
@@ -172,30 +195,30 @@
     "tiebreak": 250
    },
    {
-    "slot": "CM",
-    "id": "id84076845",
-    "name": "Groß",
-    "rating": 84,
-    "color": "epl_potm",
-    "position": "CDM",
-    "nationId": 21,
+    "slot": "CAM",
+    "id": "id50402434",
+    "name": "King",
+    "rating": 85,
+    "color": "future_stars",
+    "position": "CAM",
+    "nationId": 14,
     "leagueId": 13,
-    "clubId": 1808,
+    "clubId": 144,
     "card": [
-     81,
-     85,
-     78
+     86,
+     87,
+     69
     ],
     "chem": 3,
     "eff": [
-     83,
+     88,
      89,
-     81
+     71
     ],
-    "tiebreak": 250
+    "tiebreak": 248
    },
    {
-    "slot": "CAM",
+    "slot": "ST",
     "id": "id50597343",
     "name": "Soulé",
     "rating": 85,
@@ -239,29 +262,6 @@
      53
     ],
     "tiebreak": 224
-   },
-   {
-    "slot": "ST",
-    "id": "id67314295",
-    "name": "Füllkrug",
-    "rating": 85,
-    "color": "bundesliga_potm",
-    "position": "ST",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 38,
-    "card": [
-     87,
-     80,
-     63
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     85,
-     67
-    ],
-    "tiebreak": 236
    }
   ]
  },
@@ -298,17 +298,17 @@
  "base_ids": [
   "id193698",
   "id50555345",
-  "id50610428",
   "evo_Can_85",
+  "id50610428",
   "id67359754",
-  "id84076845",
-  "id50589819",
-  "id246863",
   "id50402434",
-  "id50540478",
-  "id67314295"
+  "id50608342",
+  "id84076845",
+  "id50594290",
+  "id67314295",
+  "id50540478"
  ],
- "built": "2026-12-06 00:15 UTC",
+ "built": "2026-12-09 09:25 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 00:15 UTC"
+ "changed": "2026-12-09 09:25 UTC"
 }

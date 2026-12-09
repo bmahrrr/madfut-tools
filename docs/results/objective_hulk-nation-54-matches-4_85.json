@@ -2,16 +2,16 @@
  "g": 4,
  "obj_ids": [
   "id273136",
-  "id179944",
+  "id67375554",
   "id67335759",
-  "id189362"
+  "id179944"
  ],
- "strength": 99.8,
+ "strength": 100.0,
  "group_cards": 498,
  "reddit": [],
  "team": {
   "formation": "4-2-3-1",
-  "chem": 29,
+  "chem": 32,
   "players": [
    {
     "slot": "GK",
@@ -61,29 +61,6 @@
    },
    {
     "slot": "CB",
-    "id": "evo_Can_85",
-    "name": "Can",
-    "rating": 85,
-    "color": "evo",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 9,
-    "card": [
-     76,
-     86,
-     85
-    ],
-    "chem": 3,
-    "eff": [
-     78,
-     90,
-     88
-    ],
-    "tiebreak": 253
-   },
-   {
-    "slot": "CB",
     "id": "id179944",
     "name": "David Luiz",
     "rating": 85,
@@ -104,6 +81,29 @@
      86
     ],
     "tiebreak": 239
+   },
+   {
+    "slot": "CB",
+    "id": "id67375554",
+    "name": "Lúcio",
+    "rating": 85,
+    "color": "debut_icon",
+    "position": "CB",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     71,
+     71,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     73,
+     73,
+     86
+    ],
+    "tiebreak": 232
    },
    {
     "slot": "RB",
@@ -130,26 +130,26 @@
    },
    {
     "slot": "CDM",
-    "id": "id246863",
-    "name": "Nmecha",
+    "id": "evo_Can_85",
+    "name": "Can",
     "rating": 85,
-    "color": "rare_gold",
-    "position": "CM",
+    "color": "evo",
+    "position": "CDM",
     "nationId": 21,
-    "leagueId": 19,
-    "clubId": 22,
+    "leagueId": 13,
+    "clubId": 9,
     "card": [
-     81,
-     80,
-     83
+     76,
+     86,
+     85
     ],
     "chem": 3,
     "eff": [
-     84,
-     85,
-     87
+     78,
+     90,
+     88
     ],
-    "tiebreak": 250
+    "tiebreak": 253
    },
    {
     "slot": "CDM",
@@ -176,30 +176,49 @@
    },
    {
     "slot": "CAM",
-    "id": "evo_Mollet_85",
-    "name": "Mollet",
+    "id": "id50602505",
+    "name": "Mateus Fernandes",
     "rating": 85,
-    "color": "evo",
+    "color": "destined_for_glory",
     "position": "CAM",
-    "nationId": 18,
-    "leagueId": 189,
-    "clubId": 1862,
+    "nationId": 38,
+    "leagueId": 13,
+    "clubId": 18,
     "card": [
-     87,
-     88,
-     69
+     85,
+     85,
+     76
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
      87,
-     88,
-     69
+     87,
+     78
     ],
-    "tiebreak": 244,
-    "evos": [
-     "Swiss Super League Silver",
-     "Midfielder Attack Upgrade"
-    ]
+    "tiebreak": 252
+   },
+   {
+    "slot": "CAM",
+    "id": "id50608342",
+    "name": "Manzambi",
+    "rating": 85,
+    "color": "future_stars",
+    "position": "CM",
+    "nationId": 47,
+    "leagueId": 13,
+    "clubId": 2,
+    "card": [
+     86,
+     85,
+     76
+    ],
+    "chem": 3,
+    "eff": [
+     88,
+     87,
+     78
+    ],
+    "tiebreak": 253
    },
    {
     "slot": "CAM",
@@ -216,59 +235,36 @@
      87,
      69
     ],
-    "chem": 2,
-    "eff": [
-     87,
-     88,
-     70
-    ],
-    "tiebreak": 245
-   },
-   {
-    "slot": "CAM",
-    "id": "id50584757",
-    "name": "Veerman",
-    "rating": 85,
-    "color": "destined_for_glory",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 19,
-    "clubId": 22,
-    "card": [
-     84,
-     86,
-     69
-    ],
     "chem": 3,
     "eff": [
-     87,
+     88,
      89,
-     72
+     71
     ],
-    "tiebreak": 245
+    "tiebreak": 248
    },
    {
     "slot": "ST",
-    "id": "id189362",
-    "name": "Hulk",
+    "id": "id67314295",
+    "name": "Füllkrug",
     "rating": 85,
-    "color": "hall_of_fut",
-    "position": "RW",
-    "nationId": 54,
-    "leagueId": 308,
-    "clubId": 132794,
+    "color": "bundesliga_potm",
+    "position": "ST",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 38,
     "card": [
-     85,
-     82,
-     51
+     87,
+     80,
+     63
     ],
     "chem": 3,
     "eff": [
-     87,
-     84,
-     53
+     90,
+     85,
+     67
     ],
-    "tiebreak": 224
+    "tiebreak": 236
    }
   ]
  },
@@ -306,17 +302,17 @@
  "base_ids": [
   "id193698",
   "id50555345",
-  "id50610428",
   "evo_Can_85",
+  "id50610428",
   "id67359754",
-  "id84076845",
-  "id50589819",
-  "id246863",
   "id50402434",
-  "id50540478",
-  "id67314295"
+  "id50608342",
+  "id84076845",
+  "id50594290",
+  "id67314295",
+  "id50540478"
  ],
- "built": "2026-12-06 00:15 UTC",
+ "built": "2026-12-09 09:25 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-06 00:15 UTC"
+ "changed": "2026-12-09 09:25 UTC"
 }
