@@ -1,0 +1,33 @@
+# After any change to the site's pages or scripts: check live loads only its own files, has no embed code, and that
+# live and test are each on one version. A failure opens an issue (GitHub notifies the owner).
+name: check-live
+on:
+  push:
+    paths:
+      - "docs/*.html"
+      - "docs/*.js"
+      - "docs/version.json"
+      - "docs/test/*.html"
+      - "docs/test/*.js"
+      - "docs/test/version.json"
+      - "scripts/check_live.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the site
+        id: check
+        run: python3 scripts/check_live.py | tee out.txt
+      - name: Open an issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          { echo "The site check failed after commit ${{ github.sha }}:"; echo; cat out.txt; echo; echo "Details: $RUN"; } > body.md
+          gh issue create -R "${{ github.repository }}" --title "Site check failed $(TZ=Australia/Brisbane date '+%a %d %b %H:%M')" --body-file body.md
