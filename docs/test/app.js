@@ -54,6 +54,7 @@ document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
   document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
   document.querySelectorAll("main section").forEach(s => s.classList.toggle("on", s.id === b.dataset.t));
   tabbarSync(b.dataset.t); scrollTo(0, 0); hit(b.dataset.t);
+  if (b.dataset.t === "match") drawMatchPitch();
 });
 // ---------- embed: ?embed=sbc puts one tool on another site (an iframe): no header or tabs, that site's look (set in index.html) ----------
 const EMBED = document.documentElement.dataset.embed || "";
@@ -1100,15 +1101,15 @@ function pitchXY(slots) {                     // where each spot of a formation 
   return xy;
 }
 const PITCH_SVG = `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g><rect x="3" y="2" width="94" height="96" rx="1"/><line x1="3" y1="50" x2="97" y2="50"/><ellipse cx="50" cy="50" rx="13" ry="6.5"/><rect x="28" y="84" width="44" height="14"/><rect x="28" y="2" width="44" height="14"/></g></svg>`;
-function pitchHTML(ps, mode, cap) {
-  const xy = pitchXY(ps.map(p => p.slot));
+function pitchHTML(ps, mode, cap, fixedXY) {
+  const xy = fixedXY || pitchXY(ps.map(p => p.slot));
   // lit stats: My Club = its best stat, plus any other within 3 of it; Sim = the stat that slot uses (a second one only within 3 of it)
   const lit = p => { if (mode === "sbc") return []; if (mode !== "sim") { const v = p.eff, top = Math.max(...v); return v.map(x => top - x <= 3); }   // by the numbers shown (boosts and chem in)
     if (p.slot === "ST") return [1, 0, 0]; if (p.slot === "GK" || p.slot === "CB") return [0, 0, 1];
     return [(["LB", "RB", "CDM"].includes(p.slot) ? 0 : p.eff[0] >= cap - 1 && Math.abs(p.eff[0] - p.eff[1]) <= 3), 1, 0]; };
   const seen = new Map(); ps.forEach(p => seen.set(typeOf(p), tintOf(p)));
   return `<div class="pitch"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g><rect x="3" y="2" width="94" height="96" rx="1"/><line x1="3" y1="50" x2="97" y2="50"/><ellipse cx="50" cy="50" rx="13" ry="6.5"/><rect x="28" y="84" width="44" height="14"/><rect x="28" y="2" width="44" height="14"/></g></svg>${ps.map((p, i) => { const L = lit(p);
-    return `<div class="pc" style="left:${xy[i][0]}%;top:${xy[i][1] + 3}%;--tint:${tintOf(p)}"><b class="r">${p.rating}</b><span class="ps">${esc(p.slot)}</span>${(([nm, z]) => `<span class="pn" style="font-size:${z}px">${esc(nm)}</span>`)(pnFit(p.name))}${mode === "sbc"
+    return `<div class="pc${p._off ? " off" : ""}" style="left:${xy[i][0]}%;top:${xy[i][1] + 3}%;--tint:${tintOf(p)}"><b class="r">${p.rating}</b><span class="ps">${esc(p.slot)}</span>${(([nm, z]) => `<span class="pn" style="font-size:${z}px">${esc(nm)}</span>`)(pnFit(p.name))}${mode === "sbc"
       ? `<span class="pchem" title="Chem ${p.chem}">${[0, 1, 2].map(k => `<i class="${k < p.chem ? "on" : ""}"></i>`).join("")}</span>`
       : `<span class="pst">${p.eff.map((v, k) => `<i class="${L[k] ? "on " + "acd"[k] : ""}">${v}</i>`).join("")}</span>`}</div>`; }).join("")}</div>
     <div class="plegend">${[...seen].map(([n, t]) => `<em style="--t:${t}">${esc(n)}</em>`).join("")}</div>`;
@@ -1333,7 +1334,7 @@ function drawBeatResults() {
   }).join("") : `<p class="small muted">None yet for this series. Builds you start appear here when they finish (refresh the site).</p>`);
   document.querySelectorAll("[data-usebeat]").forEach(b => b.onclick = () => {
     const d = CUSTOM[+b.dataset.usebeat];
-    state.A = d.team.players.map(p => BYID.get(p.id)).filter(Boolean);
+    state.A = d.team.players.map(p => BYID.get(p.id)).filter(Boolean); slotsFrom("A", d.team.players);
     state.B = (d.request.opponents[0] || []).map(id => BYID.get(id)).filter(Boolean);
     $("mcSeries").value = d.series.key; drawMC(); $("solveOut").innerHTML = "";
     document.querySelector('#tabs button[data-t="mc"]').click();
@@ -1456,7 +1457,7 @@ function hintWire() {
     if (key && !SEEN[key]) { $("hmsg").textContent = "Loading this series' strong teams…"; await seenIn(key); }
     const r = hintSolve();
     if (r.miss != null) { $("hmsg").innerHTML = `<span class="bad">No card up to ${mcSeries().cap || 99} fits the ${esc(state.hintSlots[r.miss])} hint.</span>`; return; }
-    state.B = r.team; state.hintMode = false; state.hintSolved = true; state.hintAt = null; $("solveOut").innerHTML = ""; drawMC();
+    state.B = r.team; r.team.forEach((c, i) => SLOTS.B.set(c.id, state.hintSlots[i])); state.hintMode = false; state.hintSolved = true; state.hintAt = null; $("solveOut").innerHTML = ""; drawMC();
   };
 }
 // their card in spot i isn't the one listed: the most likely card for a hint (nation, club, league, position or name)
@@ -1510,15 +1511,15 @@ function drawMC() {
   if (state.hintMode) hintWire();
   document.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => {
     const [sd, i] = b.dataset.alt.split(":"), c = state[sd][+i], L = versions(c, sd).filter(x => x.id === c.id || !state[sd].some(y => y.id === x.id));
-    state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; $("solveOut").innerHTML = ""; drawMC();
+    state[sd][+i] = L[(L.findIndex(x => x.id === c.id) + 1) % L.length]; keepSlot(sd, c, state[sd][+i]); $("solveOut").innerHTML = ""; drawMC();
   });
   document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const [sd, i] = b.dataset.del.split(":"); state[sd].splice(+i, 1); if (sd === "B") state.hintSolved = false; drawMC(); });
-  document.querySelectorAll("[data-alt2]").forEach(b => b.onclick = () => { const [i, id] = b.dataset.alt2.split("|"); state.B[+i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); });
+  document.querySelectorAll("[data-alt2]").forEach(b => b.onclick = () => { const [i, id] = b.dataset.alt2.split("|"); keepSlot("B", state.B[+i], BYID.get(id)); state.B[+i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); });
   document.querySelectorAll("[data-hint]").forEach(b => b.onclick = () => { const i = +b.dataset.hint; state.hintAt = state.hintAt === i ? null : i; drawMC(); });
   if ($("hq")) {
     const i = state.hintAt, key = mcSeries().key;
     if (key && !SEEN[key]) seenIn(key).then(() => $("hq") && $("hq").value.trim().length >= 2 && $("hq").oninput());
-    const pick = id => { state.B[i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); };
+    const pick = id => { keepSlot("B", state.B[i], BYID.get(id)); state.B[i] = BYID.get(id); state.hintAt = null; $("solveOut").innerHTML = ""; drawMC(); };
     $("hq").oninput = () => {
       const L = likelyFor(i, $("hq").value);
       $("hr").innerHTML = L == null ? `<p class="small muted" style="margin:6px 0">Type 2+ letters. The most likely card for their team comes first.</p>`
@@ -1569,7 +1570,7 @@ async function loadTeam(side, k) {
   if (side === "B") { state.hintMode = k === "hints"; state.hintSolved = false; }
   if (k === "hints") { state.B = []; state.hintAt = null; hintStart(); $("solveOut").innerHTML = ""; drawMC(); return; }
   if (k === "mine") ids = MYTEAMS[s.key].ids;
-  else if (k === "built") { try { ids = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players.map(p => p.id); } catch (e) { alert("Couldn't load the built team."); return; } }
+  else if (k === "built") { try { const ps = (await getJSON(`${side === "T" ? "results/" : MCW.base}myclub_${s.key}.json`)).team.players; ids = ps.map(p => p.id); slotsFrom(side, ps); } catch (e) { alert("Couldn't load the built team."); return; } }
   else if (k.startsWith("ref")) ids = s.opponents[+k.slice(3)];
   else if (k.startsWith("saved")) ids = (savedTeams().find(t => t.id === k.slice(5)) || {}).ids;
   else if (k.startsWith("custom")) ids = CUSTOM[+k.slice(6)].team.players.map(p => p.id);
@@ -1686,7 +1687,7 @@ let AISTYLE = lsStr("aiStyle") || "human";
 document.querySelectorAll(".mseg [data-mm]").forEach(b => b.onclick = () => {
   document.querySelectorAll(".mseg [data-mm]").forEach(x => x.classList.toggle("on", x === b));
   document.querySelectorAll("[data-mmp]").forEach(p => p.hidden = p.dataset.mmp !== b.dataset.mm);
-  $("matchBox").hidden = true;
+  $("matchBox").hidden = true; drawMatchPitch();
 });
 document.querySelectorAll(".aistyle [data-ai]").forEach(b => { b.classList.toggle("on", b.dataset.ai === AISTYLE); b.onclick = () => {
   AISTYLE = b.dataset.ai; try { localStorage.setItem("aiStyle", AISTYLE); } catch (e) {}
@@ -1716,13 +1717,40 @@ $("playMe").onclick = () => startMatch(0, true); $("playThem").onclick = () => s
 async function startMatch(first, play) {
   if (state.A.length !== 11 || state.B.length !== 11) { alert("Set up both teams in Head to head first."); return; }
   const s = mcSeries();
-  M = { first, A: effective(state.A, s), B: effective(state.B, s), TB: state.B.slice(), swapped: new Set(), cap: s.cap || 99, ser: s,
+  M = { first, A: effective(state.A, s), B: effective(state.B, s), TB: state.B.slice(), swapped: new Set(), cap: s.cap || 99, ser: s, ids: mpIds(),
     ma: 2047, mb: 2047, d: 0, n: 0, me: 0, them: 0, log: [], hist: [], rr: [], play: !!play };
   $("matchBox").hidden = false; $("matchBox").innerHTML = `<p class="muted">Working out the match… a few seconds</p>`; $("matchBox").scrollIntoView({ behavior: "smooth", block: "start" });
   await ask({ type: "start", A: M.A, B: M.B, first });
   matchStep();
 }
 const myTurn = () => (M.n % 2 === 0) === (M.first === 0);
+// ---- the two teams on a pitch (My Team / Their Team); in a match, played cards fade and stats are as in the match ----
+// spots: from the built team or their Enter Hints formation when known, else each card's own position
+const SLOTS = { A: new Map(), B: new Map(), T: new Map() };
+function slotsFrom(side, players) { players.forEach(p => p.slot && SLOTS[side].set(p.id, p.slot)); }
+function keepSlot(side, old, neu) { if (old && neu && SLOTS[side].has(old.id)) SLOTS[side].set(neu.id, SLOTS[side].get(old.id)); }
+const mpIds = () => state.A.map(c => c.id).join() + "|" + state.B.map(c => c.id).join();
+let MPSIDE = lsStr("mpSide") || "A";
+function mpXY(slots) {         // a line with more than 5 cards (e.g. 6 CBs): rows of 3/3/4/1 instead, so cards don't overlap
+  const bands = {}; slots.forEach(s => bands[PBAND(s)] = (bands[PBAND(s)] || 0) + 1);
+  if (!Object.values(bands).some(n => n > 5)) return null;
+  const order = ["g", "d", "dm", "m", "am", "f"], idx = slots.map((s, i) => i).sort((a, b) => order.indexOf(PBAND(slots[b])) - order.indexOf(PBAND(slots[a])) || PSIDE(slots[a]) - PSIDE(slots[b]));
+  const rows = [3, 3, 4, 1], ys = [8, 35, 62, 88], xy = []; let k = 0;
+  rows.forEach((n, r) => { for (let m = 0; m < n && k < idx.length; m++, k++) xy[idx[k]] = [n === 1 ? 50 : n === 4 ? 13 + 74 * m / 3 : 20 + 30 * m, ys[r]]; });
+  return xy;
+}
+function drawMatchPitch() {
+  const box = $("matchPitch"); if (!box) return;
+  const live = !!(M && M.ids === mpIds() && !$("matchBox").hidden), side = MPSIDE, s = mcSeries();
+  const cards = side === "A" ? state.A : live ? M.TB : state.B;
+  box.querySelectorAll("[data-mp]").forEach(b => b.classList.toggle("on", b.dataset.mp === side));
+  if (cards.length !== 11) { $("mpBody").innerHTML = `<p class="small muted" style="margin:0">Add ${side === "A" ? "your" : "their"} team in Head to Head to see it here.</p>`; return; }
+  const E = live ? (side === "A" ? M.A : M.B) : effective(cards, s), mask = live ? (side === "A" ? M.ma : M.mb) : 2047;
+  const ps = cards.map((c, i) => Object.assign({}, c, { slot: SLOTS[side].get(c.id) || c.position, eff: [E[i].a, E[i].c, E[i].d], _off: !(mask >> i & 1) }));
+  $("mpBody").innerHTML = pitchHTML(ps, "myclub", s.cap, mpXY(ps.map(p => p.slot)))
+    + (live && mask !== 2047 ? `<p class="small muted" style="margin:4px 0 0;text-align:center">Faded: already played</p>` : "");
+}
+document.querySelectorAll("#matchPitch [data-mp]").forEach(b => b.onclick = () => { MPSIDE = b.dataset.mp; try { localStorage.setItem("mpSide", MPSIDE); } catch (e) {} drawMatchPitch(); });
 // ---- objective mode: prefer objective cards (e.g. Lombardia FC) when they keep the same result ----
 let MOBJ = "";
 const mObjFn = () => { const o = MOBJ && objList().find(x => x.id === MOBJ); return o ? objIn(o) : null; };
@@ -1741,6 +1769,7 @@ function beatShare(i, s) {           // share of their unplayed cards this lead 
 }
 const vName = v => ["Losing", "Losing by 1", "Drawing", "Winning", "Winning"][v];
 async function matchStep() {
+  drawMatchPitch();
   if (M.play) return playStep();
   const box = $("matchBox");
   if (M.n === 10) {
@@ -1848,7 +1877,7 @@ window.swapFind = j => {
 };
 window.swapDo = async (j, id) => {
   const card = BYID.get(id); if (!card) return;
-  snap(); const old = M.TB[j]; M.TB[j] = card; M.B[j] = swapEff(j, card); M.swapped.add(j);
+  snap(); const old = M.TB[j]; keepSlot("B", old, card); M.TB[j] = card; M.B[j] = swapEff(j, card); M.swapped.add(j);
   M.log.push(`Swapped their ${esc(old.name)} for ${esc(card.name)} ${card.rating}`);
   $("matchBox").innerHTML = `<p class="muted">Re-working the match with ${esc(card.name)}…</p>`;
   await ask({ type: "start", A: M.A, B: M.B, first: M.first, ma: M.ma, mb: M.mb, d: M.d });
@@ -1941,7 +1970,7 @@ window.otherCard = ctx => {
     // a rating typed with it ("Ortiz 80") narrows to that rating: tells Evo versions apart
     const rt = q.split(/\s+/).filter(w => /^\d{2}$/.test(w)).map(Number), qt = q.split(/\s+/).filter(w => !/^\d{2}$/.test(w)).join(" ");
     const match = qt ? hintMatcher(qt) : () => true, seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0, byName = c => qt && c._n.includes(qt) ? 1 : 0;
-    const pool = EVOALL ? CARDS.concat(EVOALL.cards.filter(c => c._evx)) : CARDS;
+    const pool = searchPool();
     const rank = list => list.filter(c => c.rating <= M.cap && !used.has(c.id) && !playedNames.has(c.name) && (!rt.length || rt.includes(c.rating)) && match(c)).map(c => {
       const j = otherSlot(c); if (j < 0) return null;
       const team = M.TB.slice(); team[j] = c; const e = effective(team, M.ser)[j], E = [e.a, e.c, e.d];
@@ -1967,7 +1996,7 @@ window.otherDo = async (ctx, id) => {
   // what they still have left, and the match is re-worked from here
   const j = otherSlot(card);
   if (j < 0) return;
-  snap(); const old = M.TB[j]; M.TB[j] = card; M.B[j] = (() => { const t = M.TB.slice(); return effective(t, M.ser)[j]; })(); M.swapped.add(j);
+  snap(); const old = M.TB[j]; keepSlot("B", old, card); M.TB[j] = card; M.B[j] = (() => { const t = M.TB.slice(); return effective(t, M.ser)[j]; })(); M.swapped.add(j);
   M.log.push(`They played ${esc(card.name)} ${card.rating} (not in their listed team; counted in place of ${esc(old.name)})`);
   M.hist[M.hist.length - 1].merge = true;           // one undo takes back the card and the move it was played in
   $("matchBox").innerHTML = `<p class="muted">Re-working the match with ${esc(card.name)}…</p>`;
@@ -2920,7 +2949,7 @@ async function objFill(id) {
   el.querySelectorAll("[data-objplay]").forEach(b => b.onclick = () => {
     const d = ok.find(x => x.series.key === b.dataset.objplay); if (!d) return;
     if ($("mcWeek") && $("mcWeek").value) { $("mcWeek").value = ""; $("mcWeek").onchange(); }
-    state.A = d.team.players.map(p => BYID.get(p.id)).filter(Boolean); state.B = [];
+    state.A = d.team.players.map(p => BYID.get(p.id)).filter(Boolean); slotsFrom("A", d.team.players); state.B = [];
     $("mcSeries").value = d.series.key; drawMC();
     $("solveOut").innerHTML = `<p class="small gold">Objective team loaded (${esc(d.series.key)} Series). Add the AI's team, then open Match Helper.</p>`;
     if (o.kind === "duels") MOBJ = o.id;

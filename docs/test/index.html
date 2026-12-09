@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MadFut Tools (Test)</title>
-<meta name="app-version" content="20261209e">
+<meta name="app-version" content="20261209f">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#0f0b0d">
@@ -393,6 +393,7 @@ body.simmode .pitch svg g{stroke:rgba(150,200,255,.14)}
 body.simmode .pc{background:rgba(10,14,22,.93)}
 .pc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:10px 10px 0 0;background:var(--tint)}
 .pc .r{font:800 20px/1 var(--display)}
+.pc.off{opacity:.28;filter:grayscale(1)}
 .pc .ps{font:700 9px/1.3 var(--body);color:var(--muted);letter-spacing:.5px}
 .pc .pn{font:700 13px/1.15 var(--display);letter-spacing:.2px;max-width:100%;white-space:nowrap;overflow:hidden;margin:1px 0 3px}
 .pc .pst{display:flex;gap:2px}
@@ -993,6 +994,10 @@ html.mfd .move,html.mfd .big{font-family:var(--head);font-style:normal;font-stre
       <div hidden><select id="mObj"><option value="">None</option></select><p id="mObjNote"></p></div>
     </div>
     <div class="card" id="matchBox" hidden></div>
+    <div class="card" id="matchPitch">
+      <div class="seg mseg"><button data-mp="A" class="on">My Team</button><button data-mp="B">Their Team</button></div>
+      <div id="mpBody"></div>
+    </div>
   </section>
 
   <section id="sim">
@@ -1098,10 +1103,10 @@ html.mfd .move,html.mfd .big{font-family:var(--head);font-style:normal;font-stre
   <small class="credit">Flag images on Windows: Twemoji, CC-BY 4.0</small>
 </div></div>
 
-<script src="test/engine.js?v=20261209e"></script>
-<script src="test/sbc-solver.js?v=20261209e"></script>
-<script src="test/puzzle-core.js?v=20261209e"></script>
-<script src="test/app.js?v=20261209e"></script>
+<script src="test/engine.js?v=20261209f"></script>
+<script src="test/sbc-solver.js?v=20261209f"></script>
+<script src="test/puzzle-core.js?v=20261209f"></script>
+<script src="test/app.js?v=20261209f"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "116c56738b8f45f5ba27853fc4d14947"}'></script>
 </body>
 </html>
