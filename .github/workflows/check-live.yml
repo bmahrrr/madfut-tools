@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check the site
-        id: check
+        shell: bash          # with pipefail, so a failed check fails the step even through tee
         run: python3 scripts/check_live.py | tee out.txt
       - name: Open an issue
         if: failure()
