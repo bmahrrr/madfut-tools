@@ -22,1120 +22,55 @@
  },
  "teams": [
   {
-   "formation": "3-4-1-2",
-   "chem": 33,
+   "formation": "5-2-1-2",
+   "chem": 32,
    "players": [
     {
-     "id": "id67371523",
-     "name": "Atubolu",
-     "rating": 81,
-     "color": "totw_gold",
+     "id": "id215316",
+     "name": "Rulli",
+     "rating": 80,
+     "color": "rare_gold",
      "position": "GK",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      33,
-      24,
-      83
-     ],
-     "chem": 3,
-     "eff": [
-      35,
-      26,
-      85
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id264453",
-     "name": "van de Ven",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 13,
-     "clubId": 18,
-     "card": [
-      69,
-      68,
-      81
-     ],
-     "chem": 3,
-     "eff": [
-      71,
-      70,
-      83
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id236532",
-     "name": "Koch",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      59,
-      63,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      61,
-      65,
-      81
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id241464",
-     "name": "Pau Torres",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 13,
-     "clubId": 2,
-     "card": [
-      62,
-      71,
-      81
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      73,
-      84
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id50603848",
-     "name": "Cecilia Marcos",
-     "rating": 80,
-     "color": "totw_gold",
-     "position": "LB",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 457,
-     "card": [
-      82,
-      81,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      83,
-      79
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id50522413",
-     "name": "Groß",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      79,
-      83,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      85,
-      77
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id246287",
-     "name": "Ángela Sosa",
-     "rating": 80,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 116334,
-     "card": [
-      79,
-      82,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      84,
-      65
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evo_Lucas Vázquez_80",
-     "name": "Lucas Vázquez",
-     "rating": 80,
-     "color": "evo",
-     "position": "RB",
-     "nationId": 45,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      82,
-      83,
-      78
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      85,
-      80
-     ],
-     "evos": [
-      "Silver Maestro"
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id247394",
-     "name": "Kulusevski",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 46,
-     "leagueId": 13,
-     "clubId": 18,
-     "card": [
-      80,
-      82,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      82,
-      84,
-      65
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id259334",
-     "name": "Nerea Eizagirre",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 457,
-     "card": [
-      82,
-      80,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      82,
-      65
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id67368061",
-     "name": "Jackson",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "ST",
-     "nationId": 136,
-     "leagueId": 13,
-     "clubId": 2,
-     "card": [
-      82,
-      75,
-      48
-     ],
-     "chem": 3,
-     "eff": [
-      86,
-      77,
-      51
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.6584,
-    "control": 84.2,
-    "attack": 84.28,
-    "defence": 83.25,
-    "net": 0.4398,
-    "vs_reddit": null,
-    "control_cards": [
-     85,
-     85,
-     84,
-     84,
-     83
-    ],
-    "attack_cards": [
-     86,
-     84,
-     84,
-     84,
-     82,
-     81
-    ],
-    "defence_cards": [
-     85,
-     84,
-     83,
-     81
-    ],
-    "p_att": 0.8642,
-    "p_def": 0.5019,
-    "chem": 33,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 239.8,
-    "att_total": 229.57,
-    "def_total": 200.0,
-    "round_robin": {
-     "points": 2.2463,
-     "teams": 64
-    },
-    "field": [
-     [
-      "3-1-4-2",
-      [
-       "id251752",
-       "id220814",
-       "id255654",
-       "id241546",
-       "id247246",
-       "evo_Molebe_79",
-       "id264963",
-       "id264862",
-       "id246630",
-       "id67368061",
-       "id50608975"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id67371523",
-       "id264884",
-       "id239340",
-       "id275192",
-       "ltm_espart81",
-       "id50603848",
-       "id50538238",
-       "id50522413",
-       "evo_Lucas Vázquez_80",
-       "id67368061",
-       "id259334"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id67371523",
-       "id264884",
-       "id239340",
-       "id241464",
-       "id208333",
-       "id226162",
-       "id50522413",
-       "id67381476",
-       "evo_Lucas Vázquez_80",
-       "id67368061",
-       "id50551679"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id261848",
-       "id266096",
-       "id257179",
-       "id252144",
-       "evo_Bruno Costa_81",
-       "id226162",
-       "id210411",
-       "id270857",
-       "id261050",
-       "id235947",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id67371523",
-       "id220814",
-       "id264884",
-       "id239340",
-       "id208333",
-       "id246630",
-       "id275029",
-       "id233852",
-       "evo_Lucas Vázquez_80",
-       "evo_Molebe_79",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id251752",
-       "id227357",
-       "id226851",
-       "id241546",
-       "evo_Molebe_79",
-       "id50597616",
-       "id264963",
-       "id246630",
-       "id50409012",
-       "id67368061",
-       "id50608975"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id67371523",
-       "id275192",
-       "id239340",
-       "id241464",
-       "id50603848",
-       "id246287",
-       "id50522413",
-       "evo_Lucas Vázquez_80",
-       "id226162",
-       "id259334",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id67371523",
-       "id264884",
-       "id239340",
-       "id241464",
-       "id226162",
-       "id247394",
-       "id50522413",
-       "evo_Lucas Vázquez_80",
-       "id50589048",
-       "id50404662",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id258498",
-       "id192366",
-       "id275192",
-       "id228708",
-       "evo_Acuña_81",
-       "id50605894",
-       "id50522413",
-       "id247394",
-       "id226162",
-       "id214997",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id67371523",
-       "id220814",
-       "id239340",
-       "id264884",
-       "evo_Molebe_79",
-       "id264862",
-       "id50604542",
-       "id265900",
-       "id50409012",
-       "id264968",
-       "id50564059"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id251752",
-       "id241546",
-       "id227357",
-       "id220814",
-       "id264963",
-       "id248243",
-       "evo_Molebe_79",
-       "id265900",
-       "id246630",
-       "id67368061",
-       "id50608975"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id67371523",
-       "id275192",
-       "id241464",
-       "id239340",
-       "id50522413",
-       "ltm_espart81",
-       "id226162",
-       "id50556849",
-       "evo_Lucas Vázquez_80",
-       "id192629",
-       "id67368061"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id67371523",
-       "id264884",
-       "id239340",
-       "id241464",
-       "id208333",
-       "ltm_espart81",
-       "id50556849",
-       "id67381476",
-       "evo_Lucas Vázquez_80",
-       "id67368061",
-       "id192629"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id224953",
-       "id269411",
-       "id275192",
-       "id257179",
-       "id50522413",
-       "evo_Bruno Costa_81",
-       "id238616",
-       "id270857",
-       "id247394",
-       "id261050",
-       "id224411"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id67371523",
-       "id241464",
-       "id264884",
-       "id239340",
-       "id208333",
-       "ltm_espart81",
-       "id50556849",
-       "id67381476",
-       "evo_Lucas Vázquez_80",
-       "id67368061",
-       "id192629"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id50547170",
-       "id50591364",
-       "ltm_comuzzo81",
-       "id189060",
-       "id241464",
-       "evo_Lucas Vázquez_80",
-       "id239701",
-       "id204923",
-       "evo_Sarkaria_80",
-       "id50608975",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id67371523",
-       "id50591364",
-       "id241464",
-       "id264884",
-       "id239340",
-       "evo_Lucas Vázquez_80",
-       "id247394",
-       "id50522413",
-       "id226162",
-       "id67368061",
-       "evo_Molebe_79"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id67371523",
-       "id220814",
-       "id239340",
-       "id264884",
-       "id241464",
-       "evo_Wedemeyer_80",
-       "id50522413",
-       "id206511",
-       "id50567621",
-       "id67368061",
-       "id70415"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id212197",
-       "id241811",
-       "id273906",
-       "id236804",
-       "id257179",
-       "evo_Lucas Vázquez_80",
-       "id210411",
-       "evo_Bruno Costa_81",
-       "id216547",
-       "id261050",
-       "id224411"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id67371523",
-       "id220814",
-       "id208333",
-       "id256261",
-       "id239340",
-       "evo_Wedemeyer_80",
-       "id264862",
-       "id50522413",
-       "id50519998",
-       "id50596345",
-       "id254117"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id67371523",
-       "id50591364",
-       "id241464",
-       "id239340",
-       "id264884",
-       "evo_Lucas Vázquez_80",
-       "id247394",
-       "id246350",
-       "id50522413",
-       "evo_Molebe_79",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id67371523",
-       "evo_Acuña_81",
-       "id239340",
-       "id241464",
-       "id192366",
-       "evo_Lucas Vázquez_80",
-       "id50522413",
-       "id225309",
-       "id67381476",
-       "id50572311",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id67371523",
-       "id220814",
-       "id239340",
-       "id241464",
-       "id264884",
-       "evo_Wedemeyer_80",
-       "id206511",
-       "id50522413",
-       "id233852",
-       "id265900",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id227127",
-       "id50603848",
-       "id210679",
-       "id256302",
-       "id269411",
-       "evo_Lucas Vázquez_80",
-       "id212729",
-       "id210411",
-       "evo_Bruno Costa_81",
-       "id259334",
-       "id50404662"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id67371523",
-       "id200458",
-       "id264884",
-       "id220814",
-       "id258781",
-       "id255654",
-       "id70004",
-       "id264862",
-       "id227344",
-       "id265900",
-       "evo_Molebe_79"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id271918",
-       "id248243",
-       "id220814",
-       "id241546",
-       "id264884",
-       "id226166",
-       "evo_Molebe_79",
-       "id264862",
-       "id246350",
-       "id246630",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id67371523",
-       "id50591364",
-       "id275192",
-       "id241464",
-       "id264884",
-       "evo_Chandler_77",
-       "id226162",
-       "id50522413",
-       "id247394",
-       "evo_Lucas Vázquez_80",
-       "id67368061"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id67371523",
-       "id220814",
-       "id264884",
-       "id239340",
-       "id241464",
-       "evo_Wedemeyer_80",
-       "id246630",
-       "id206511",
-       "id233852",
-       "id67381476",
-       "evo_Molebe_79"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id277685",
-       "id50603848",
-       "id221660",
-       "id241464",
-       "id212242",
-       "evo_Lucas Vázquez_80",
-       "id226162",
-       "id50522413",
-       "id247394",
-       "id246287",
-       "id275587"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id251752",
-       "id220814",
-       "id257530",
-       "id239340",
-       "id264884",
-       "evo_Wedemeyer_80",
-       "id246630",
-       "id264862",
-       "id233852",
-       "id265900",
-       "id50404662"
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 31,
-   "players": [
-    {
-     "id": "id67371523",
-     "name": "Atubolu",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "GK",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      33,
-      24,
-      83
-     ],
-     "chem": 2,
-     "eff": [
-      34,
-      25,
-      84
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id275192",
-     "name": "Vušković",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 10,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      62,
-      63,
-      82
-     ],
-     "chem": 3,
-     "eff": [
-      64,
-      65,
-      84
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id239340",
-     "name": "Chabot",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 36,
-     "card": [
-      49,
-      53,
-      82
-     ],
-     "chem": 2,
-     "eff": [
-      50,
-      54,
-      83
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id241464",
-     "name": "Pau Torres",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 13,
-     "clubId": 2,
-     "card": [
-      62,
-      71,
-      81
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      73,
-      84
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id50603848",
-     "name": "Cecilia Marcos",
-     "rating": 80,
-     "color": "totw_gold",
-     "position": "LB",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 457,
-     "card": [
-      82,
-      81,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      83,
-      79
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id246287",
-     "name": "Ángela Sosa",
-     "rating": 80,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 116334,
-     "card": [
-      79,
-      82,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      84,
-      65
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id50522413",
-     "name": "Groß",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      79,
-      83,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      85,
-      77
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evo_Lucas Vázquez_80",
-     "name": "Lucas Vázquez",
-     "rating": 80,
-     "color": "evo",
-     "position": "RB",
-     "nationId": 45,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      82,
-      83,
-      78
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      85,
-      80
-     ],
-     "evos": [
-      "Silver Maestro"
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id226162",
-     "name": "Buendía",
-     "rating": 80,
-     "color": "rare_gold",
-     "position": "LM",
      "nationId": 52,
      "leagueId": 13,
-     "clubId": 2,
+     "clubId": 10,
      "card": [
-      80,
-      81,
-      64
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      83,
-      67
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id259334",
-     "name": "Nerea Eizagirre",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 2222,
-     "clubId": 457,
-     "card": [
-      82,
-      80,
-      63
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      82,
-      65
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id67368061",
-     "name": "Jackson",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "ST",
-     "nationId": 136,
-     "leagueId": 13,
-     "clubId": 2,
-     "card": [
-      82,
-      75,
-      48
-     ],
-     "chem": 3,
-     "eff": [
-      86,
-      77,
-      51
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.6323,
-    "control": 84.0,
-    "attack": 84.52,
-    "defence": 83.75,
-    "net": 0.4502,
-    "vs_reddit": null,
-    "control_cards": [
-     85,
-     85,
-     84,
-     83,
-     83
-    ],
-    "attack_cards": [
-     86,
-     84,
-     84,
-     84,
-     84,
-     81
-    ],
-    "defence_cards": [
-     84,
-     84,
-     84,
-     83
-    ],
-    "p_att": 0.9243,
-    "p_def": 0.5488,
-    "chem": 31,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 240.4,
-    "att_total": 229.92,
-    "def_total": 191.5
-   }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 31,
-   "players": [
-    {
-     "id": "id67371523",
-     "name": "Atubolu",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "GK",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 1824,
-     "card": [
-      33,
-      24,
-      83
-     ],
-     "chem": 2,
-     "eff": [
+      38,
       34,
-      25,
-      84
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id241464",
-     "name": "Pau Torres",
-     "rating": 81,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 13,
-     "clubId": 2,
-     "card": [
-      62,
-      71,
       81
      ],
      "chem": 3,
      "eff": [
-      66,
-      73,
-      84
+      40,
+      36,
+      83
      ],
-     "slot": "CB"
+     "slot": "GK"
+    },
+    {
+     "id": "evo_Acuña_81",
+     "name": "Acuña",
+     "rating": 81,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      83
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LB"
     },
     {
      "id": "id236804",
@@ -1160,24 +95,1106 @@
      "slot": "CB"
     },
     {
-     "id": "id247802",
-     "name": "González",
-     "rating": 72,
-     "color": "rare_silver",
-     "position": "RB",
-     "nationId": 60,
+     "id": "id192366",
+     "name": "Otamendi",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
      "leagueId": 353,
      "clubId": 1876,
      "card": [
-      59,
-      62,
-      71
+      60,
+      63,
+      79
      ],
      "chem": 3,
      "eff": [
-      61,
+      62,
+      65,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      72,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Lucas Vázquez_80",
+     "name": "Lucas Vázquez",
+     "rating": 80,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      82,
+      83,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      85,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50589048",
+     "name": "Ayari",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      81,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      83,
+      77
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67368061",
+     "name": "Jackson",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 136,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      82,
+      75,
+      48
+     ],
+     "chem": 2,
+     "eff": [
+      85,
+      76,
+      50
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "evo_Jorge Ortíz_80",
+     "name": "Jorge Ortíz",
+     "rating": 80,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 2149,
+     "clubId": 113300,
+     "card": [
+      83,
+      79,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      81,
+      59
+     ],
+     "evos": [
+      "Indian League Bronze"
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6965,
+    "control": 84.4,
+    "attack": 84.1,
+    "defence": 80.83,
+    "net": 0.3574,
+    "vs_reddit": null,
+    "control_cards": [
+     85,
+     85,
+     85,
+     84,
+     83
+    ],
+    "attack_cards": [
+     85,
+     85,
+     84,
+     83,
+     82,
+     82,
+     81
+    ],
+    "defence_cards": [
+     83,
+     83,
+     81,
+     81,
+     80,
+     77
+    ],
+    "p_att": 0.8237,
+    "p_def": 0.1888,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 243.2,
+    "att_total": 225.35,
+    "def_total": 218.17,
+    "round_robin": {
+     "points": 2.2342,
+     "teams": 64
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id258498",
+       "id220814",
+       "id50580140",
+       "id264884",
+       "id50515359",
+       "id246630",
+       "id50522413",
+       "id233852",
+       "evo_Jorge Ortíz_80",
+       "id67368061",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id67371523",
+       "id275192",
+       "id241464",
+       "id239340",
+       "ltm_espart81",
+       "id226162",
+       "id50538238",
+       "id50522413",
+       "evo_Lucas Vázquez_80",
+       "evo_Jorge Ortíz_80",
+       "id67368061"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id67371523",
+       "id239340",
+       "id264884",
+       "id241464",
+       "id208333",
+       "id226162",
+       "id67381476",
+       "id50522413",
+       "evo_Lucas Vázquez_80",
+       "id50551679",
+       "id67368061"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id215316",
+       "id50574483",
+       "id237221",
+       "id50604371",
+       "id207439",
+       "evo_Acuña_81",
+       "id226162",
+       "id50522413",
+       "id67354218",
+       "id67368061",
+       "id235790"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id67371523",
+       "id239340",
+       "id220814",
+       "id264884",
+       "id208333",
+       "evo_Jorge Ortíz_80",
+       "id233852",
+       "id50607864",
+       "id246630",
+       "id67368061",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id256938",
+       "id241464",
+       "id189060",
+       "id264884",
+       "id246630",
+       "id264862",
+       "id233852",
+       "evo_Jorge Ortíz_80",
+       "evo_Sarkaria_80",
+       "evo_Molebe_79",
+       "id67368061"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id67371523",
+       "id275192",
+       "id239340",
+       "id241464",
+       "id50603848",
+       "id246287",
+       "id50522413",
+       "evo_Lucas Vázquez_80",
+       "id226162",
+       "id67368061",
+       "id50603590"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id67371523",
+       "id239340",
+       "id241464",
+       "id264884",
+       "id226162",
+       "id247394",
+       "id50522413",
+       "evo_Lucas Vázquez_80",
+       "id50589048",
+       "id67368061",
+       "id50404662"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id224953",
+       "id272082",
+       "id257179",
+       "id269411",
+       "id50603848",
+       "id210411",
+       "evo_Bruno Costa_81",
+       "id246287",
+       "id216547",
+       "id261050",
+       "id224411"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id67371523",
+       "id239340",
+       "id241464",
+       "id264884",
+       "id50603848",
+       "id246287",
+       "id50538238",
+       "evo_Lucas Vázquez_80",
+       "id192629",
+       "evo_Jorge Ortíz_80",
+       "id259334"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id205759",
+       "id264884",
+       "id189060",
+       "id241546",
+       "id264963",
+       "id233852",
+       "evo_Jorge Ortíz_80",
+       "evo_Sarkaria_80",
+       "id246630",
+       "id67368061",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id67371523",
+       "id275192",
+       "id264884",
+       "id239340",
+       "ltm_espart81",
+       "id50522413",
+       "id50556849",
+       "id192629",
+       "evo_Lucas Vázquez_80",
+       "id67368061",
+       "evo_Jorge Ortíz_80"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id67371523",
+       "id241464",
+       "id264884",
+       "id239340",
+       "id208333",
+       "ltm_espart81",
+       "id50556849",
+       "id67381476",
+       "evo_Lucas Vázquez_80",
+       "id67368061",
+       "id192629"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id212197",
+       "id236804",
+       "id252144",
+       "id257179",
+       "id210411",
+       "evo_Bruno Costa_81",
+       "id50588597",
+       "id50588606",
+       "evo_Lucas Vázquez_80",
+       "id72997",
+       "id261050"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id67371523",
+       "id264884",
+       "id275192",
+       "id241464",
+       "id226166",
+       "id208333",
+       "id254117",
+       "id226162",
+       "evo_Jorge Ortíz_80",
+       "evo_Molebe_79",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67371523",
+       "id50591364",
+       "id275192",
+       "id239340",
+       "id241464",
+       "evo_Lucas Vázquez_80",
+       "id247394",
+       "id50522413",
+       "evo_Jorge Ortíz_80",
+       "evo_Sarkaria_80",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67371523",
+       "id50591364",
+       "id275192",
+       "id264884",
+       "id239340",
+       "evo_Lucas Vázquez_80",
+       "id50522413",
+       "id247394",
+       "id226162",
+       "id67368061",
+       "evo_Jorge Ortíz_80"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67371523",
+       "id220814",
+       "id239340",
+       "id241464",
+       "id264884",
+       "evo_Wedemeyer_80",
+       "id206511",
+       "id50522413",
+       "id50567621",
+       "id67368061",
+       "id70415"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id261848",
+       "id50603848",
+       "id257179",
+       "id272082",
+       "id252144",
+       "id67379423",
+       "id246287",
+       "evo_Bruno Costa_81",
+       "id210411",
+       "id261050",
+       "id224411"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id204883",
+       "id220814",
+       "id239340",
+       "evo_Wedemeyer_80",
+       "id264884",
+       "id255654",
+       "id50604542",
+       "id264862",
+       "id50409012",
+       "evo_Molebe_79",
+       "id70415"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67371523",
+       "id50591364",
+       "id275192",
+       "id239340",
+       "id264884",
+       "evo_Lucas Vázquez_80",
+       "id226162",
+       "id247394",
+       "id50522413",
+       "evo_Jorge Ortíz_80",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67371523",
+       "id50591364",
+       "id275192",
+       "id264884",
+       "id241464",
+       "evo_Lucas Vázquez_80",
+       "id247394",
+       "id67381476",
+       "id50522413",
+       "evo_Jorge Ortíz_80",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67371523",
+       "id220814",
+       "id239340",
+       "id241464",
+       "id264884",
+       "evo_Wedemeyer_80",
+       "id233852",
+       "id206511",
+       "id50522413",
+       "id67368061",
+       "id265900"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67371523",
+       "id50603848",
+       "id265021",
+       "id239340",
+       "evo_Wedemeyer_80",
+       "evo_Lucas Vázquez_80",
+       "id50519998",
+       "id67381476",
+       "id50522413",
+       "id50412102",
+       "id259334"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67371523",
+       "id220814",
+       "id239340",
+       "id241464",
+       "id264884",
+       "evo_Wedemeyer_80",
+       "id264862",
+       "id206511",
+       "id50522413",
+       "id50596345",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67371523",
+       "id261865",
+       "id264884",
+       "id220814",
+       "id275192",
+       "evo_Lucas Vázquez_80",
+       "evo_Jorge Ortíz_80",
+       "id50522413",
+       "id233852",
+       "id246630",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67371523",
+       "id50591364",
+       "id264884",
+       "id241464",
+       "id275192",
+       "evo_Chandler_77",
+       "id226162",
+       "id247394",
+       "id50522413",
+       "evo_Lucas Vázquez_80",
+       "id67368061"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67371523",
+       "id220814",
+       "id264884",
+       "id239340",
+       "id275192",
+       "evo_Wedemeyer_80",
+       "evo_Jorge Ortíz_80",
+       "id50522413",
+       "id206511",
+       "id50567621",
+       "id70415"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258498",
+       "id50603848",
+       "id244749",
+       "id241464",
+       "id77636",
+       "evo_Lucas Vázquez_80",
+       "id50401665",
+       "id50522413",
+       "id246287",
+       "id50603785",
+       "id50404662"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67371523",
+       "id220814",
+       "id239340",
+       "id264884",
+       "id275192",
+       "evo_Wedemeyer_80",
+       "evo_Jorge Ortíz_80",
+       "id206511",
+       "id264862",
+       "id67381476",
+       "id50596345"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id215316",
+     "name": "Rulli",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      38,
+      34,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      36,
+      83
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id236804",
+     "name": "Medina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
       64,
-      73
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      72,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192366",
+     "name": "Otamendi",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      60,
+      63,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evo_Acuña_81",
+     "name": "Acuña",
+     "rating": 81,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      83
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50589048",
+     "name": "Ayari",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      81,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      83,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Lucas Vázquez_80",
+     "name": "Lucas Vázquez",
+     "rating": 80,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      82,
+      83,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      85,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id67368061",
+     "name": "Jackson",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 136,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      82,
+      75,
+      48
+     ],
+     "chem": 2,
+     "eff": [
+      85,
+      76,
+      50
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "evo_Jorge Ortíz_80",
+     "name": "Jorge Ortíz",
+     "rating": 80,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 2149,
+     "clubId": 113300,
+     "card": [
+      83,
+      79,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      81,
+      59
+     ],
+     "evos": [
+      "Indian League Bronze"
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6965,
+    "control": 84.4,
+    "attack": 84.27,
+    "defence": 79.8,
+    "net": 0.3654,
+    "vs_reddit": null,
+    "control_cards": [
+     85,
+     85,
+     85,
+     84,
+     83
+    ],
+    "attack_cards": [
+     85,
+     85,
+     84,
+     83,
+     82,
+     82
+    ],
+    "defence_cards": [
+     83,
+     81,
+     81,
+     77,
+     77
+    ],
+    "p_att": 0.8644,
+    "p_def": 0.1146,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 243.2,
+    "att_total": 227.98,
+    "def_total": 210.6,
+    "swaps_checked": 48530
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id215316",
+     "name": "Rulli",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      38,
+      34,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      36,
+      83
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id236804",
+     "name": "Medina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      64,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      72,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192366",
+     "name": "Otamendi",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      60,
+      63,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      81
      ],
      "slot": "CB"
     },
@@ -1207,28 +1224,6 @@
      "slot": "LM"
     },
     {
-     "id": "id50522413",
-     "name": "Groß",
-     "rating": 81,
-     "color": "totw_gold",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      79,
-      83,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      85,
-      77
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id247394",
      "name": "Kulusevski",
      "rating": 81,
@@ -1247,6 +1242,28 @@
       82,
       84,
       65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
      ],
      "slot": "CM"
     },
@@ -1311,44 +1328,47 @@
       75,
       48
      ],
-     "chem": 3,
+     "chem": 2,
      "eff": [
-      86,
-      77,
-      51
+      85,
+      76,
+      50
      ],
      "slot": "ST"
     },
     {
-     "id": "id50572311",
-     "name": "Merentiel",
+     "id": "evo_Jorge Ortíz_80",
+     "name": "Jorge Ortíz",
      "rating": 80,
-     "color": "totw_gold",
+     "color": "evo",
      "position": "ST",
-     "nationId": 60,
-     "leagueId": 353,
-     "clubId": 1877,
+     "nationId": 45,
+     "leagueId": 2149,
+     "clubId": 113300,
      "card": [
-      82,
-      73,
-      46
-     ],
-     "chem": 2,
-     "eff": [
       83,
-      74,
-      47
+      79,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      81,
+      59
+     ],
+     "evos": [
+      "Indian League Bronze"
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7123,
+    "ctrl_win": 0.6965,
     "control": 84.4,
-    "attack": 83.89,
+    "attack": 84.2,
     "defence": 80.5,
-    "net": 0.3337,
+    "net": 0.3608,
     "vs_reddit": null,
     "control_cards": [
      85,
@@ -1358,35 +1378,34 @@
      83
     ],
     "attack_cards": [
-     86,
+     85,
+     85,
      84,
-     83,
      83,
      82,
      82
     ],
     "defence_cards": [
-     84,
-     84,
+     83,
      81,
-     73
+     81,
+     77
     ],
-    "p_att": 0.6988,
-    "p_def": 0.3442,
-    "chem": 31,
+    "p_att": 0.8489,
+    "p_def": 0.1373,
+    "chem": 32,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
     "ctrl_total": 243.2,
-    "att_total": 223.15,
-    "def_total": 196.0,
-    "swaps_checked": 47414
+    "att_total": 228.7,
+    "def_total": 202.5
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-09 05:32 UTC",
+ "built": "2026-12-09 11:25 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-07 02:00 UTC"
+ "changed": "2026-12-09 11:25 UTC"
 }
