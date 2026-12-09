@@ -103,7 +103,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261209h";
+const APP_V = "20261209i";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // one reload per version a minute (a cached page can come back old once or twice; never a reload loop)
@@ -1645,7 +1645,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209h"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209i"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1671,7 +1671,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209h"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209i"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -1783,7 +1783,7 @@ function drawMatchPitch() {
   else {
     const E = effective(cards, s), ps = cards.map((c, i) => Object.assign({}, c, { slot: SLOTS[side].get(c.id) || c.position, eff: [E[i].a, E[i].c, E[i].d] }));
     h = pitchHTML(ps, "myclub", s.cap, mpXY(ps.map(p => p.slot)));
-    if (side === "B" && !play) h += `<p class="small" style="margin:6px 0 0;text-align:center"><a href="#" id="mpHints">Enter their hints instead</a></p>`;
+    if (side === "B" && !play) h += `<div class="row" style="margin-top:8px;justify-content:center"><button class="ghost" id="mpHints" style="width:100%">✎ Enter their hints instead</button></div>`;
   }
   h += `<div class="mstart"><p class="small muted" style="margin:0 0 6px">Who leads first?</p><div class="row mgo"><button class="btn" data-go="0">I lead first</button><button class="ghost" data-go="1">${play ? "AI leads first" : "They lead first"}</button></div>
     ${play ? "" : `<details class="howres" style="margin-top:10px"><summary class="small">How results work</summary>${RESULTS_HOW}</details>`}</div>`;
@@ -2796,7 +2796,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209h");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209i");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
