@@ -1917,7 +1917,9 @@ function otherSlot(card) {
   return j;
 }
 window.otherCard = ctx => {
-  if (M.ser && M.ser.key && !SEEN[M.ser.key]) seenIn(M.ser.key).then(() => { const q = $("ocQ"); if (q && q.value.trim().length >= 2) q.oninput(); });
+  const redraw = () => { const q = $("ocQ"); if (q && q.value.trim().length >= 2) q.oninput(); };
+  if (M.ser && M.ser.key && !SEEN[M.ser.key]) seenIn(M.ser.key).then(redraw);
+  if (!EVOALL) evoAll().then(redraw).catch(() => {});                  // every possible Evo card: they may have any of them
   const known = ctx.startsWith("ans:") ? COUNTER[+ctx.split(":")[2]] : -1;     // answering your card: their stat is the counter one
   let stat = known;
   $("matchBox").innerHTML = `<h3>Which card did they play?</h3>
@@ -1926,7 +1928,7 @@ window.otherCard = ctx => {
       ${known >= 0 ? `<span class="small muted">They used ${STAT[known]}</span>` : `<span class="small muted">They used</span>${[0, 1, 2].map(k => `<button class="ghost ocS" data-s="${k}">${STAT[k]}</button>`).join("")}`}
     </div>
     <div id="ocRes" style="margin-top:8px"></div>
-    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Only cards up to ${M.cap} that fit what you typed. Each one is worked out in their team as it is now (its chem with the cards they've played and listed, plus this series' boosts). Then the strongest in the stat they used, then cards seen in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then the higher total.</p></details>
+    <details class="howres"><summary>How Most Likely Works</summary><p class="small">Only cards up to ${M.cap} that fit what you typed. Each one is worked out in their team as it is now (its chem with the cards they've played and listed, plus this series' boosts). Then the strongest in the stat they used, then cards seen in this series' strong teams (the S${seasonOf(WEEK && WEEK.week)} team, its counter teams and the Reddit team), then the higher total. Every other Evo card is listed under Evo cards; add its rating to find one.</p></details>
     ${backBtn()}`;
   // every card can be found except their listed cards already used, and other versions of players they've played
   const used = new Set(M.TB.filter((_, k) => M.mb >> k & 1).map(c => c.id));
@@ -1935,18 +1937,25 @@ window.otherCard = ctx => {
   const draw = () => {
     const q = norm($("ocQ").value.trim());
     document.querySelectorAll(".ocS").forEach(b => b.classList.toggle("on", +b.dataset.s === stat));
-    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type what you saw, e.g. "Norway RM" or "Bayern CB". Tap the stat they used. The most likely card is first.</p>`; return; }
-    const match = hintMatcher(q), seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0, byName = c => c._n.includes(q) ? 1 : 0;
-    const L = CARDS.filter(c => c.rating <= M.cap && !used.has(c.id) && !playedNames.has(c.name) && match(c)).map(c => {
+    if (q.length < 2) { $("ocRes").innerHTML = `<p class="small muted">Type what you saw, e.g. "Norway RM" or "Bayern CB". Tap the stat they used. The most likely card is first. For an Evo, add its rating, e.g. "Ortiz 80".</p>`; return; }
+    // a rating typed with it ("Ortiz 80") narrows to that rating: tells Evo versions apart
+    const rt = q.split(/\s+/).filter(w => /^\d{2}$/.test(w)).map(Number), qt = q.split(/\s+/).filter(w => !/^\d{2}$/.test(w)).join(" ");
+    const match = qt ? hintMatcher(qt) : () => true, seen = (M.ser && SEEN[M.ser.key]) || new Map(), use = c => seen.get(c.id) || 0, byName = c => qt && c._n.includes(qt) ? 1 : 0;
+    const pool = EVOALL ? CARDS.concat(EVOALL.cards.filter(c => c._evx)) : CARDS;
+    const rank = list => list.filter(c => c.rating <= M.cap && !used.has(c.id) && !playedNames.has(c.name) && (!rt.length || rt.includes(c.rating)) && match(c)).map(c => {
       const j = otherSlot(c); if (j < 0) return null;
       const team = M.TB.slice(); team[j] = c; const e = effective(team, M.ser)[j], E = [e.a, e.c, e.d];
       const k = stat >= 0 ? stat : KEYSTAT[c.position] ?? 1;
       return { c, e, val: E[k] };
     }).filter(Boolean)
-      .sort((x, y) => byName(y.c) - byName(x.c) || y.val - x.val || use(y.c) - use(x.c) || y.e.t - x.e.t).slice(0, 25);
-    $("ocRes").innerHTML = L.length ? L.map(({ c, e }, n) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
-        <b>${esc(c.name)} ${c.rating}${n === 0 ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span></button>`).join("")
-      : `<p class="small muted">No card up to ${M.cap} matches.</p>`;
+      .sort((x, y) => byName(y.c) - byName(x.c) || y.val - x.val || use(y.c) - use(x.c) || y.e.t - x.e.t);
+    // normal cards first; every other Evo card under its own heading (else Evos would top nearly every list)
+    const L = rank(pool.filter(c => !c._evx)).slice(0, 25), X = rank(pool.filter(c => c._evx)).slice(0, 15);
+    const row = ({ c, e }, top) => `<button class="chipbtn" style="display:block;width:100%;margin:4px 0" onclick="otherDo('${ctx}','${esc(c.id)}')">
+        <b>${esc(c.name)} ${c.rating}${top ? ` <span class="tag">Most likely</span>` : ""}</b> <span>${esc(c.position)} · ${esc(TYPE(c.color))} · ${esc(nName(c.nationId))} · ${esc(cName(c.clubId))} · in their team ${e.a}/${e.c}/${e.d} (chem ${e.chem})</span>${c.evos && c.evos.length ? `<small class="evon" style="display:block">Evo: ${esc(c.evos.join(" → "))}</small>` : ""}</button>`;
+    $("ocRes").innerHTML = (L.length ? L.map((x, n) => row(x, n === 0)).join("") : "")
+      + (X.length ? `<h3 style="margin-top:10px">Evo cards</h3>` + X.map((x, n) => row(x, !L.length && n === 0)).join("") : "")
+      + (!L.length && !X.length ? `<p class="small muted">No card up to ${M.cap} matches${EVOALL ? "" : " (Evo cards still loading)"}.</p>` : "");
   };
   M.ocStat = -1;
   document.querySelectorAll(".ocS").forEach(b => b.onclick = () => { stat = stat === +b.dataset.s ? -1 : +b.dataset.s; M.ocStat = known >= 0 ? -1 : stat; draw(); });
