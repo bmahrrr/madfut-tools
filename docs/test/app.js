@@ -106,18 +106,15 @@ async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "
 const APP_V = "20261209f";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
+  // one reload per version a minute (a cached page can come back old once or twice; never a reload loop)
+  const may = (key, v) => { let t = ""; try { t = sessionStorage.getItem(key) || ""; } catch (e) {} const [tv, at] = t.split("@");
+    if (tv === v && Date.now() - +at < 60000) return false; try { sessionStorage.setItem(key, v + "@" + Date.now()); } catch (e) {} return true; };
   // the page itself (index.html) can be an old cached copy even when this script is new: reload it fresh
   const htmlV = (document.querySelector('meta[name="app-version"]') || {}).content;
-  if (htmlV !== APP_V) {
-    let tried = null; try { tried = sessionStorage.getItem("triedHtml"); } catch (e) {}
-    if (tried !== APP_V) { try { sessionStorage.setItem("triedHtml", APP_V); } catch (e) {} location.replace(keepQ(APP_V)); return true; }
-  }
+  if (htmlV !== APP_V && may("triedHtml", APP_V)) { location.replace(keepQ(APP_V)); return true; }
   try {
     const r = await fetch(APPDIR + "version.json?t=" + Date.now(), { cache: "no-store" }); const v = (await r.json()).v;
-    if (v && v !== APP_V) {
-      let tried = null; try { tried = sessionStorage.getItem("triedV"); } catch (e) {}
-      if (tried !== v) { try { sessionStorage.setItem("triedV", v); } catch (e) {} location.replace(keepQ(v)); return true; }
-    }
+    if (v && v !== APP_V && may("triedV", v)) { location.replace(keepQ(v)); return true; }
   } catch (e) {}
   return false;
 }
