@@ -22,7 +22,7 @@
  },
  "teams": [
   {
-   "formation": "3-4-1-2",
+   "formation": "5-2-1-2",
    "chem": 33,
    "players": [
     {
@@ -48,24 +48,46 @@
      "slot": "GK"
     },
     {
-     "id": "id140601",
-     "name": "Vidić",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
      "card": [
-      61,
-      62,
-      89
+      87,
+      88,
+      78
      ],
      "chem": 3,
      "eff": [
-      63,
+      89,
+      92,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
       64,
-      91
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
      ],
      "slot": "CB"
     },
@@ -92,95 +114,26 @@
      "slot": "CB"
     },
     {
-     "id": "id138956",
-     "name": "Chiellini",
-     "rating": 88,
-     "color": "icon",
+     "id": "id205452",
+     "name": "Rüdiger",
+     "rating": 83,
+     "color": "rare_gold",
      "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 243,
      "card": [
-      64,
-      62,
-      90
+      65,
+      69,
+      83
      ],
      "chem": 3,
      "eff": [
-      66,
-      64,
-      92
+      67,
+      71,
+      85
      ],
      "slot": "CB"
-    },
-    {
-     "id": "evo_Rader_87",
-     "name": "Rader",
-     "rating": 87,
-     "color": "evo",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 2221,
-     "clubId": 698,
-     "card": [
-      87,
-      89,
-      40
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      91,
-      42
-     ],
-     "evos": [
-      "Future Stars Upgrade"
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id50588501",
-     "name": "Tillman",
-     "rating": 88,
-     "color": "thunderstruck",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      88,
-      88,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      90,
-      79
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id50595413",
-     "name": "Bischof",
-     "rating": 86,
-     "color": "future_stars",
-     "position": "CM",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 21,
-     "card": [
-      87,
-      88,
-      78
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      92,
-      81
-     ],
-     "slot": "CM"
     },
     {
      "id": "evo_Clauss_88",
@@ -206,7 +159,51 @@
       "Defender Control Upgrade",
       "Les Bleus Defender"
      ],
-     "slot": "RM"
+     "slot": "RB"
+    },
+    {
+     "id": "id83894553",
+     "name": "Rosický",
+     "rating": 88,
+     "color": "barclaysmen_hero",
+     "position": "CAM",
+     "nationId": 12,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      87,
+      88,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id054",
+     "name": "Güler",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      88,
+      90,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      67
+     ],
+     "slot": "CM"
     },
     {
      "id": "evo_Veerman_88",
@@ -280,62 +277,65 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5964,
-    "control": 91.4,
-    "attack": 90.38,
-    "defence": 91.0,
-    "net": 0.1278,
+    "ctrl_win": 0.6379,
+    "control": 91.8,
+    "attack": 90.63,
+    "defence": 88.0,
+    "net": 0.154,
     "vs_reddit": null,
     "control_cards": [
      92,
      92,
      92,
-     91,
-     90
+     92,
+     91
     ],
     "attack_cards": [
      91,
      91,
      90,
      90,
-     89,
+     90,
      89
     ],
     "defence_cards": [
      92,
      92,
-     91,
-     89
+     89,
+     89,
+     85,
+     81
     ],
-    "p_att": 0.4019,
-    "p_def": 0.6332,
+    "p_att": 0.4716,
+    "p_def": 0.3782,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 254.0,
-    "att_total": 236.92,
-    "def_total": 214.0,
+    "ctrl_total": 257.0,
+    "att_total": 236.67,
+    "def_total": 232.17,
+    "swaps_checked": 46797,
     "round_robin": {
-     "points": 1.7808,
-     "teams": 65
+     "points": 1.8898,
+     "teams": 59
     },
     "field": [
      [
       "3-1-4-2",
       [
        "id83930977",
-       "id67228016",
+       "id140601",
        "id138956",
-       "ltm_comuzzo88",
+       "id83936832",
        "id50580365",
        "id120274",
-       "evo_Veerman_88",
        "id50595413",
+       "evo_Veerman_88",
        "id83901803",
-       "id83891499",
-       "id84148192"
+       "id82092",
+       "id262112"
       ]
      ],
      [
@@ -343,29 +343,29 @@
       [
        "id83930977",
        "id138956",
+       "id83936832",
        "id140601",
-       "id67228016",
        "id50580365",
-       "evo_Oxlade-Chamberlain_87",
+       "id83886107",
        "id50595413",
        "evo_Veerman_88",
-       "id83886107",
-       "id84148192",
-       "id83891499"
+       "id83894553",
+       "id82092",
+       "id262112"
       ]
      ],
      [
       "3-1-4-2",
       [
        "id83930977",
-       "id138956",
        "id67228016",
+       "id138956",
        "id140601",
        "id50580365",
-       "evo_Oxlade-Chamberlain_87",
+       "id83886107",
        "evo_Veerman_88",
        "id50595413",
-       "id83886107",
+       "id83894553",
        "id82092",
        "id84148192"
       ]
@@ -374,15 +374,15 @@
       "3-1-4-2",
       [
        "id83902334",
-       "id140601",
+       "id84154969",
+       "id201535",
        "id138956",
-       "id83936832",
-       "id212622",
-       "evo_Rader_87",
        "id50595413",
+       "evo_Rader_87",
+       "id054",
        "evo_Veerman_88",
        "evo_Clauss_88",
-       "id71587",
+       "id242510",
        "id262112"
       ]
      ],
@@ -390,978 +390,192 @@
       "3-1-4-2",
       [
        "id83930977",
+       "id67228016",
+       "id83891547",
        "id138956",
-       "ltm_comuzzo88",
-       "id140601",
        "id50580365",
        "id120274",
        "evo_Veerman_88",
        "id50595413",
        "id83901803",
-       "id84148192",
+       "id82092",
        "id83891499"
       ]
      ],
      [
       "3-4-1-2",
       [
-       "id48940",
-       "id138956",
-       "id140601",
-       "id67228016",
-       "id120274",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id82092",
-       "id262112",
-       "id83891499"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id48940",
-       "ltm_comuzzo88",
-       "id140601",
-       "id138956",
-       "id50588501",
-       "id50595413",
-       "id50565310",
-       "evo_Clauss_88",
-       "evo_Veerman_88",
-       "id82092",
-       "id262112"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
        "id83930977",
-       "ltm_comuzzo88",
-       "id138956",
-       "id140601",
-       "id50588501",
-       "id212622",
-       "id50595413",
-       "evo_Clauss_88",
-       "evo_Veerman_88",
-       "id82092",
-       "id71587"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id48940",
-       "id140601",
-       "id138956",
-       "id243029",
-       "evo_Rader_87",
-       "evo_Veerman_88",
-       "id50595413",
-       "evo_Clauss_88",
-       "id23174",
-       "id83891499",
-       "id262112"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83930977",
-       "id138956",
-       "ltm_comuzzo88",
-       "id83891547",
-       "id120274",
-       "evo_Veerman_88",
-       "id274750",
-       "id83901803",
-       "id82092",
-       "id83891499",
-       "id84148192"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id83891547",
-       "id138956",
-       "id140601",
-       "id50590888",
-       "id50568420",
-       "id120274",
-       "id82092",
-       "id83901803",
-       "id84148192",
-       "id83886410"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id138956",
-       "id243715",
-       "id140601",
-       "id50568420",
-       "id50590888",
-       "id83886107",
-       "evo_Veerman_88",
-       "evo_Clauss_88",
-       "id83891499",
-       "id262112"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id67228016",
-       "id138956",
-       "id140601",
-       "id012",
-       "id50580365",
-       "id83886107",
-       "id50595413",
-       "evo_Clauss_88",
-       "id82092",
-       "id71587"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id48940",
-       "id138956",
-       "id140601",
-       "id243029",
-       "evo_Veerman_88",
-       "id50595413",
-       "evo_Rader_87",
-       "id23174",
-       "evo_Clauss_88",
-       "id84148192",
-       "id83891499"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id138956",
-       "id67228016",
-       "id83891547",
-       "id012",
-       "id142754",
-       "id120274",
-       "id82092",
-       "id83901803",
-       "id67159406",
-       "id262112"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id48940",
-       "id034",
-       "id140601",
-       "id138956",
-       "id243029",
-       "evo_Clauss_88",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id82092",
-       "id83891499"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83930977",
-       "id034",
-       "id138956",
-       "id67228016",
-       "id140601",
-       "evo_Clauss_88",
-       "id50595413",
-       "id212622",
-       "evo_Veerman_88",
-       "id262112",
-       "id83891499"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
        "id83936832",
+       "id140601",
        "id138956",
-       "id83891547",
-       "id212622",
-       "id50595413",
+       "id120274",
+       "id83894553",
        "evo_Veerman_88",
-       "id262112",
-       "id67159406"
+       "id83901803",
+       "id82092",
+       "id83891499",
+       "id262112"
       ]
      ],
      [
-      "5-2-1-2",
+      "3-4-1-2",
       [
-       "id48940",
-       "id50595413",
+       "id83930977",
        "id140601",
        "id83936832",
        "id138956",
-       "evo_Clauss_88",
-       "id50583218",
+       "id50588501",
+       "id50595413",
+       "id212622",
+       "id83894553",
        "evo_Veerman_88",
-       "id23174",
-       "id84148192",
+       "id82092",
        "id83891499"
       ]
      ],
      [
-      "5-2-1-2",
+      "3-4-1-2",
       [
        "id83930977",
-       "id034",
-       "id67228016",
-       "id140601",
        "id138956",
-       "id83891547",
-       "evo_Veerman_88",
+       "id140601",
+       "id67228016",
+       "id50588501",
+       "id50595413",
        "ltm_karetsas88",
-       "id83901803",
-       "id262112",
-       "id83886410"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id138956",
-       "id140601",
-       "evo_Clauss_88",
-       "id212622",
+       "id83894553",
        "evo_Veerman_88",
-       "id50595413",
-       "id82092",
-       "id262112"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id140601",
-       "ltm_comuzzo88",
-       "id138956",
-       "evo_Clauss_88",
-       "id212622",
-       "id50595413",
-       "evo_Veerman_88",
-       "id84148192",
-       "id83891499"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id140601",
-       "id138956",
-       "id83891547",
-       "id50595413",
-       "id212622",
-       "evo_Veerman_88",
-       "id83891499",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id50595413",
-       "id140601",
-       "id67228016",
-       "id138956",
-       "evo_Clauss_88",
-       "id50583218",
-       "evo_Veerman_88",
-       "id212622",
        "id262112",
        "id82092"
       ]
      ],
      [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id138956",
-       "id83936832",
-       "id67228016",
-       "id83891547",
-       "id50595413",
-       "evo_Veerman_88",
-       "id212622",
-       "id84148192",
-       "id83886410"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id50499143",
-       "id034",
-       "id140601",
-       "id243029",
-       "id138956",
-       "evo_Clauss_88",
-       "id120274",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id48940",
-       "id034",
-       "id140601",
-       "id243029",
-       "id138956",
-       "evo_Clauss_88",
-       "id50588501",
-       "id50595413",
-       "evo_Veerman_88",
-       "id83886107",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id83930977",
-       "id034",
-       "id138956",
-       "id67228016",
-       "id140601",
-       "id83891547",
-       "id83886107",
-       "evo_Veerman_88",
-       "id166124",
-       "evo_Clauss_88",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id48940",
-       "id50595413",
-       "id138956",
-       "id140601",
-       "id243029",
-       "evo_Clauss_88",
-       "evo_Rader_87",
-       "evo_Veerman_88",
-       "id50588501",
-       "evo_Mollet_85",
-       "id82092"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id138956",
-       "id83936832",
-       "id83891547",
-       "id120274",
-       "id50595413",
-       "id212622",
-       "id83901803",
-       "id83891499"
-      ]
-     ]
-    ]
-   },
-   "source": "Previous Best"
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 33,
-   "players": [
-    {
-     "id": "id83930977",
-     "name": "Dudek",
-     "rating": 87,
-     "color": "barclaysmen_hero",
-     "position": "GK",
-     "nationId": 37,
-     "leagueId": 13,
-     "clubId": 114605,
-     "card": [
-      41,
-      31,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      44,
-      34,
-      92
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id238443",
-     "name": "Blanc",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      77,
-      76,
-      87
-     ],
-     "chem": 3,
-     "eff": [
-      79,
-      78,
-      89
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id138956",
-     "name": "Chiellini",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      64,
-      62,
-      90
-     ],
-     "chem": 3,
-     "eff": [
-      66,
-      64,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id140601",
-     "name": "Vidić",
-     "rating": 88,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      61,
-      62,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      63,
-      64,
-      91
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "evo_Rader_87",
-     "name": "Rader",
-     "rating": 87,
-     "color": "evo",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 2221,
-     "clubId": 698,
-     "card": [
-      87,
-      89,
-      40
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      91,
-      42
-     ],
-     "evos": [
-      "Future Stars Upgrade"
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id50595413",
-     "name": "Bischof",
-     "rating": 86,
-     "color": "future_stars",
-     "position": "CM",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 21,
-     "card": [
-      87,
-      88,
-      78
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      92,
-      81
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evo_Veerman_88",
-     "name": "Veerman",
-     "rating": 88,
-     "color": "evo",
-     "position": "CM",
-     "nationId": 34,
-     "leagueId": 19,
-     "clubId": 22,
-     "card": [
-      88,
-      90,
-      73
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      92,
-      75
-     ],
-     "evos": [
-      "Destined for Glory Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evo_Clauss_88",
-     "name": "Clauss",
-     "rating": 88,
-     "color": "evo",
-     "position": "RB",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 72,
-     "card": [
-      87,
-      90,
-      87
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      92,
-      89
-     ],
-     "evos": [
-      "Defender Control Upgrade",
-      "Les Bleus Defender"
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id50588501",
-     "name": "Tillman",
-     "rating": 88,
-     "color": "thunderstruck",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      88,
-      88,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      90,
-      79
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id84148192",
-     "name": "van Persie",
-     "rating": 88,
-     "color": "barclaysmen_icon",
-     "position": "ST",
-     "nationId": 34,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      89,
-      85,
-      49
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      87,
-      51
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id82092",
-     "name": "Kempes",
-     "rating": 88,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 52,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      89,
-      80,
-      53
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      82,
-      55
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.5938,
-    "control": 91.4,
-    "attack": 90.37,
-    "defence": 91.0,
-    "net": 0.127,
-    "vs_reddit": null,
-    "control_cards": [
-     92,
-     92,
-     92,
-     91,
-     90
-    ],
-    "attack_cards": [
-     91,
-     91,
-     90,
-     90,
-     89,
-     89,
-     89
-    ],
-    "defence_cards": [
-     92,
-     92,
-     91,
-     89
-    ],
-    "p_att": 0.4047,
-    "p_def": 0.6263,
-    "chem": 33,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 254.0,
-    "att_total": 237.17,
-    "def_total": 214.0,
-    "round_robin": {
-     "points": 1.9226,
-     "teams": 60
-    },
-    "field": [
-     [
-      "3-1-4-2",
-      [
-       "id83930977",
-       "id67228016",
-       "id138956",
-       "ltm_comuzzo88",
-       "id50580365",
-       "id120274",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id83891499",
-       "id84148192"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83930977",
-       "id138956",
-       "id140601",
-       "id67228016",
-       "id50580365",
-       "evo_Oxlade-Chamberlain_87",
-       "id50595413",
-       "evo_Veerman_88",
-       "id83886107",
-       "id84148192",
-       "id83891499"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83930977",
-       "id138956",
-       "id67228016",
-       "id140601",
-       "id50580365",
-       "evo_Oxlade-Chamberlain_87",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83886107",
-       "id82092",
-       "id84148192"
-      ]
-     ],
-     [
-      "3-1-4-2",
+      "3-4-1-2",
       [
        "id83902334",
-       "id140601",
        "id138956",
-       "id83936832",
-       "id212622",
+       "id201535",
+       "id84154969",
        "evo_Rader_87",
        "id50595413",
        "evo_Veerman_88",
        "evo_Clauss_88",
-       "id71587",
+       "id054",
+       "id242510",
        "id262112"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83930977",
-       "id138956",
-       "ltm_comuzzo88",
-       "id140601",
-       "id50580365",
-       "id120274",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id84148192",
-       "id83891499"
       ]
      ],
      [
       "3-4-1-2",
       [
-       "id48940",
+       "id83930977",
+       "id67228016",
+       "id140601",
        "id138956",
+       "id120274",
+       "evo_Veerman_88",
+       "id83894553",
+       "id83901803",
+       "id82092",
+       "id67159406",
+       "id83891499"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83930977",
+       "id83891547",
+       "id140601",
+       "id138956",
+       "id50568420",
+       "id50590888",
+       "id120274",
+       "id82092",
+       "id83901803",
+       "id262112",
+       "id67159406"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83930977",
+       "id138956",
+       "id67228016",
+       "id140601",
+       "id50590888",
+       "id50568420",
+       "id83886107",
+       "evo_Veerman_88",
+       "id83894553",
+       "id262112",
+       "id82092"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83930977",
        "id140601",
        "id67228016",
+       "id138956",
+       "id50580365",
+       "id012",
+       "id83886107",
+       "id50595413",
+       "id83894553",
        "id120274",
-       "evo_Veerman_88",
-       "id50595413",
-       "id83901803",
-       "id82092",
-       "id262112",
-       "id83891499"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id48940",
-       "ltm_comuzzo88",
-       "id140601",
-       "id138956",
-       "id50588501",
-       "id50595413",
-       "id50565310",
-       "evo_Clauss_88",
-       "evo_Veerman_88",
-       "id82092",
-       "id262112"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83930977",
-       "ltm_comuzzo88",
-       "id138956",
-       "id140601",
-       "id50588501",
-       "id212622",
-       "id50595413",
-       "evo_Clauss_88",
-       "evo_Veerman_88",
-       "id82092",
-       "id71587"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id48940",
-       "id140601",
-       "id138956",
-       "id243029",
-       "evo_Rader_87",
-       "evo_Veerman_88",
-       "id50595413",
-       "evo_Clauss_88",
-       "id23174",
-       "id83891499",
-       "id262112"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83930977",
-       "id138956",
-       "ltm_comuzzo88",
-       "id83891547",
-       "id120274",
-       "evo_Veerman_88",
-       "id274750",
-       "id83901803",
-       "id82092",
-       "id83891499",
        "id84148192"
       ]
      ],
      [
       "3-5-2",
       [
-       "id83930977",
-       "id83891547",
+       "id83902334",
+       "id84154969",
        "id138956",
-       "id140601",
-       "id50590888",
-       "id50568420",
-       "id120274",
-       "id82092",
-       "id83901803",
-       "id84148192",
-       "id83886410"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id138956",
-       "id243715",
-       "id140601",
-       "id50568420",
-       "id50590888",
-       "id83886107",
-       "evo_Veerman_88",
-       "evo_Clauss_88",
-       "id83891499",
-       "id262112"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83930977",
-       "id67228016",
-       "id138956",
-       "id140601",
-       "id012",
-       "id50580365",
-       "id83886107",
-       "id50595413",
-       "evo_Clauss_88",
-       "id82092",
-       "id71587"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id48940",
-       "id138956",
-       "id140601",
-       "id243029",
+       "id201535",
        "evo_Veerman_88",
        "id50595413",
        "evo_Rader_87",
-       "id23174",
+       "id054",
        "evo_Clauss_88",
        "id84148192",
-       "id83891499"
+       "id242510"
       ]
      ],
      [
       "3-5-2",
       [
        "id83930977",
-       "id138956",
-       "id67228016",
        "id83891547",
+       "id140601",
+       "id138956",
        "id012",
        "id142754",
        "id120274",
        "id82092",
        "id83901803",
        "id67159406",
-       "id262112"
+       "id83891499"
       ]
      ],
      [
       "5-2-1-2",
       [
-       "id48940",
+       "id83930977",
        "id034",
        "id140601",
        "id138956",
-       "id243029",
+       "id67228016",
        "evo_Clauss_88",
        "evo_Veerman_88",
-       "id50595413",
+       "id83894553",
        "id83901803",
-       "id82092",
-       "id83891499"
+       "id83891499",
+       "id82092"
       ]
      ],
      [
@@ -1369,47 +583,15 @@
       [
        "id83930977",
        "id034",
-       "id138956",
-       "id67228016",
        "id140601",
-       "evo_Clauss_88",
-       "id50595413",
-       "id212622",
-       "evo_Veerman_88",
-       "id262112",
-       "id83891499"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id83936832",
-       "id138956",
        "id83891547",
+       "id138956",
+       "evo_Clauss_88",
        "id212622",
        "id50595413",
        "evo_Veerman_88",
        "id262112",
-       "id67159406"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id48940",
-       "id50595413",
-       "id140601",
-       "id83936832",
-       "id138956",
-       "evo_Clauss_88",
-       "id50583218",
-       "evo_Veerman_88",
-       "id23174",
-       "id84148192",
-       "id83891499"
+       "id82092"
       ]
      ],
      [
@@ -1417,79 +599,111 @@
       [
        "id83930977",
        "id034",
+       "id138956",
        "id67228016",
        "id140601",
-       "id138956",
-       "id83891547",
-       "evo_Veerman_88",
-       "ltm_karetsas88",
-       "id83901803",
-       "id262112",
-       "id83886410"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id138956",
-       "id140601",
-       "evo_Clauss_88",
-       "id212622",
-       "evo_Veerman_88",
-       "id50595413",
-       "id82092",
-       "id262112"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id140601",
-       "ltm_comuzzo88",
-       "id138956",
-       "evo_Clauss_88",
-       "id212622",
-       "id50595413",
-       "evo_Veerman_88",
-       "id84148192",
-       "id83891499"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83930977",
-       "id034",
-       "id67228016",
-       "id140601",
-       "id138956",
        "id83891547",
        "id50595413",
        "id212622",
        "evo_Veerman_88",
        "id83891499",
+       "id262112"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id48940",
+       "id50595413",
+       "id140601",
+       "id138956",
+       "id243029",
+       "evo_Clauss_88",
+       "evo_Veerman_88",
+       "id054",
+       "id23174",
+       "id83891499",
        "id84148192"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83930977",
+       "id034",
+       "id138956",
+       "id140601",
+       "id83936832",
+       "id83891547",
+       "id83894553",
+       "evo_Veerman_88",
+       "id83901803",
+       "id83891499",
+       "id82092"
       ]
      ],
      [
       "5-3-2",
       [
        "id83930977",
-       "id50595413",
+       "id034",
+       "id83936832",
        "id140601",
-       "id67228016",
        "id138956",
        "evo_Clauss_88",
-       "id50583218",
+       "evo_Veerman_88",
+       "id212622",
+       "id50595413",
+       "id83891499",
+       "id262112"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83930977",
+       "id034",
+       "id140601",
+       "id138956",
+       "id83936832",
+       "evo_Clauss_88",
+       "id50595413",
        "evo_Veerman_88",
        "id212622",
        "id262112",
-       "id82092"
+       "id83891499"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83930977",
+       "id034",
+       "id67228016",
+       "id83936832",
+       "id138956",
+       "id83891547",
+       "evo_Veerman_88",
+       "id50595413",
+       "id212622",
+       "id83891499",
+       "id262112"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id50595413",
+       "id84154969",
+       "id138956",
+       "id140601",
+       "evo_Clauss_88",
+       "id054",
+       "evo_Veerman_88",
+       "id83894553",
+       "id50510157",
+       "id262112"
       ]
      ],
      [
@@ -1498,30 +712,30 @@
        "id83930977",
        "id034",
        "id138956",
+       "id140601",
        "id83936832",
-       "id67228016",
        "id83891547",
+       "id212622",
        "id50595413",
        "evo_Veerman_88",
-       "id212622",
-       "id84148192",
-       "id83886410"
+       "id83886410",
+       "id262112"
       ]
      ],
      [
       "5-4-1",
       [
-       "id50499143",
+       "id48940",
        "id034",
+       "id83891547",
        "id140601",
-       "id243029",
        "id138956",
        "evo_Clauss_88",
        "id120274",
        "evo_Veerman_88",
-       "id50595413",
+       "id83894553",
        "id83901803",
-       "id84148192"
+       "id83891499"
       ]
      ],
      [
@@ -1529,15 +743,15 @@
       [
        "id48940",
        "id034",
-       "id140601",
-       "id243029",
        "id138956",
+       "id161840",
+       "id140601",
        "evo_Clauss_88",
        "id50588501",
        "id50595413",
        "evo_Veerman_88",
-       "id83886107",
-       "id84148192"
+       "id83894553",
+       "id83891499"
       ]
      ],
      [
@@ -1546,13 +760,13 @@
        "id83930977",
        "id034",
        "id138956",
-       "id67228016",
        "id140601",
+       "id67228016",
        "id83891547",
        "id83886107",
+       "ltm_karetsas88",
        "evo_Veerman_88",
-       "id166124",
-       "evo_Clauss_88",
+       "id83894553",
        "id84148192"
       ]
      ],
@@ -1561,15 +775,15 @@
       [
        "id48940",
        "id50595413",
+       "id229558",
+       "id84154969",
        "id138956",
-       "id140601",
-       "id243029",
        "evo_Clauss_88",
-       "evo_Rader_87",
+       "id222000",
        "evo_Veerman_88",
-       "id50588501",
-       "evo_Mollet_85",
-       "id82092"
+       "id054",
+       "id83894553",
+       "id84148192"
       ]
      ],
      [
@@ -1577,13 +791,13 @@
       [
        "id83930977",
        "id034",
-       "id67228016",
        "id138956",
        "id83936832",
+       "id140601",
        "id83891547",
        "id120274",
-       "id50595413",
-       "id212622",
+       "ltm_karetsas88",
+       "evo_Veerman_88",
        "id83901803",
        "id83891499"
       ]
@@ -1592,72 +806,72 @@
    }
   },
   {
-   "formation": "3-4-1-2",
+   "formation": "5-3-2",
    "chem": 33,
    "players": [
     {
-     "id": "id48940",
-     "name": "Čech",
-     "rating": 88,
-     "color": "icon",
+     "id": "id83930977",
+     "name": "Dudek",
+     "rating": 87,
+     "color": "barclaysmen_hero",
      "position": "GK",
-     "nationId": 12,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "nationId": 37,
+     "leagueId": 13,
+     "clubId": 114605,
      "card": [
-      40,
-      35,
+      41,
+      31,
       89
      ],
      "chem": 3,
      "eff": [
-      42,
-      37,
-      91
+      44,
+      34,
+      92
      ],
      "slot": "GK"
     },
     {
-     "id": "ltm_comuzzo88",
-     "name": "Comuzzo",
-     "rating": 88,
-     "color": "ltm",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 54,
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
      "card": [
-      66,
-      75,
-      89
+      87,
+      88,
+      78
      ],
      "chem": 3,
      "eff": [
-      68,
-      77,
-      91
+      89,
+      92,
+      81
      ],
-     "slot": "CB"
+     "slot": "LB"
     },
     {
-     "id": "id140601",
-     "name": "Vidić",
+     "id": "id238443",
+     "name": "Blanc",
      "rating": 88,
      "color": "icon",
      "position": "CB",
-     "nationId": 51,
+     "nationId": 18,
      "leagueId": 2118,
      "clubId": 112658,
      "card": [
-      61,
-      62,
-      89
+      77,
+      76,
+      87
      ],
      "chem": 3,
      "eff": [
-      63,
-      64,
-      91
+      79,
+      78,
+      89
      ],
      "slot": "CB"
     },
@@ -1684,70 +898,26 @@
      "slot": "CB"
     },
     {
-     "id": "id50588501",
-     "name": "Tillman",
-     "rating": 88,
-     "color": "thunderstruck",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      88,
-      88,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      90,
-      90,
-      79
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id50595413",
-     "name": "Bischof",
-     "rating": 86,
-     "color": "future_stars",
-     "position": "CM",
+     "id": "id205452",
+     "name": "Rüdiger",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "CB",
      "nationId": 21,
-     "leagueId": 19,
-     "clubId": 21,
+     "leagueId": 53,
+     "clubId": 243,
      "card": [
-      87,
-      88,
-      78
+      65,
+      69,
+      83
      ],
      "chem": 3,
      "eff": [
-      89,
-      92,
-      81
+      67,
+      71,
+      85
      ],
-     "slot": "CM"
-    },
-    {
-     "id": "id50565310",
-     "name": "Karchaoui",
-     "rating": 88,
-     "color": "uwcl_rttk",
-     "position": "RM",
-     "nationId": 18,
-     "leagueId": 2218,
-     "clubId": 73,
-     "card": [
-      86,
-      88,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      88,
-      90,
-      81
-     ],
-     "slot": "CM"
+     "slot": "CB"
     },
     {
      "id": "evo_Clauss_88",
@@ -1773,7 +943,348 @@
       "Defender Control Upgrade",
       "Les Bleus Defender"
      ],
-     "slot": "RM"
+     "slot": "RB"
+    },
+    {
+     "id": "evo_Veerman_88",
+     "name": "Veerman",
+     "rating": 88,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      88,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      75
+     ],
+     "evos": [
+      "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id83894553",
+     "name": "Rosický",
+     "rating": 88,
+     "color": "barclaysmen_hero",
+     "position": "CAM",
+     "nationId": 12,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      87,
+      88,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id054",
+     "name": "Güler",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      88,
+      90,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      67
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id82092",
+     "name": "Kempes",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      80,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      82,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id84148192",
+     "name": "van Persie",
+     "rating": 88,
+     "color": "barclaysmen_icon",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      85,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      87,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6379,
+    "control": 91.8,
+    "attack": 90.62,
+    "defence": 88.0,
+    "net": 0.1517,
+    "vs_reddit": null,
+    "control_cards": [
+     92,
+     92,
+     92,
+     92,
+     91
+    ],
+    "attack_cards": [
+     91,
+     91,
+     90,
+     90,
+     90,
+     89
+    ],
+    "defence_cards": [
+     92,
+     92,
+     89,
+     89,
+     85,
+     81
+    ],
+    "p_att": 0.4684,
+    "p_def": 0.3782,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 257.0,
+    "att_total": 236.15,
+    "def_total": 232.17
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id247789",
+     "name": "Frohms",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 2222,
+     "clubId": 243,
+     "card": [
+      32,
+      25,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      27,
+      85
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      92,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id83936832",
+     "name": "King",
+     "rating": 87,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      70,
+      73,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      76,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id238443",
+     "name": "Blanc",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      77,
+      76,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      78,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      64,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      92,
+      89
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id054",
+     "name": "Güler",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      88,
+      90,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      92,
+      67
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id83894553",
+     "name": "Rosický",
+     "rating": 88,
+     "color": "barclaysmen_hero",
+     "position": "CAM",
+     "nationId": 12,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      87,
+      88,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      91,
+      66
+     ],
+     "slot": "CM"
     },
     {
      "id": "evo_Veerman_88",
@@ -1801,6 +1312,28 @@
      "slot": "CAM"
     },
     {
+     "id": "id84148192",
+     "name": "van Persie",
+     "rating": 88,
+     "color": "barclaysmen_icon",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      85,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      87,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
      "id": "id82092",
      "name": "Kempes",
      "rating": 88,
@@ -1821,74 +1354,54 @@
       55
      ],
      "slot": "ST"
-    },
-    {
-     "id": "id262112",
-     "name": "van Persie",
-     "rating": 88,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 34,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      89,
-      84,
-      49
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      86,
-      51
-     ],
-     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5731,
-    "control": 91.2,
-    "attack": 90.43,
-    "defence": 91.25,
-    "net": 0.1101,
+    "ctrl_win": 0.6379,
+    "control": 91.8,
+    "attack": 90.63,
+    "defence": 87.83,
+    "net": 0.1377,
     "vs_reddit": null,
     "control_cards": [
      92,
      92,
      92,
-     90,
-     90
+     92,
+     91
     ],
     "attack_cards": [
      91,
      91,
      90,
      90,
-     89,
-     88
+     90,
+     89
     ],
     "defence_cards": [
      92,
      91,
-     91,
-     91
+     89,
+     89,
+     85,
+     81
     ],
-    "p_att": 0.4202,
-    "p_def": 0.6071,
+    "p_att": 0.4716,
+    "p_def": 0.3221,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 261.4,
-    "att_total": 240.93,
-    "def_total": 211.5
+    "ctrl_total": 257.0,
+    "att_total": 236.67,
+    "def_total": 231.0
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-09 11:25 UTC",
+ "built": "2026-12-10 09:19 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-07 02:00 UTC"
+ "changed": "2026-12-10 09:19 UTC"
 }
