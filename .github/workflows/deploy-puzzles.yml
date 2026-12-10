@@ -12,6 +12,7 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - name: Secrets set?
@@ -46,7 +47,7 @@ jobs:
           ID=$(id) || fail "d1 list"
           if [ -z "$ID" ]; then wrangler d1 create madfut-puzzles >log.txt 2>&1 || fail "d1 create"; ID=$(id) || fail "d1 list"; fi
           [ -n "$ID" ] || fail "no database id"
-          printf 'name = "madfut-puzzles"\nmain = "dist/worker.js"\ncompatibility_date = "2024-11-01"\nworkers_dev = true\n\n[[d1_databases]]\nbinding = "DB"\ndatabase_name = "madfut-puzzles"\ndatabase_id = "%s"\n' "$ID" > wrangler.toml
+          printf 'name = "madfut-puzzles"\nmain = "dist/worker.js"\ncompatibility_date = "2024-11-01"\nworkers_dev = true\n\n[triggers]\ncrons = ["17 18 * * *"]\n\n[[d1_databases]]\nbinding = "DB"\ndatabase_name = "madfut-puzzles"\ndatabase_id = "%s"\n' "$ID" > wrangler.toml
           wrangler d1 execute madfut-puzzles --remote --file=schema.sql >log.txt 2>&1 || fail "schema"
           wrangler d1 execute madfut-puzzles --remote --file=fix.sql >log.txt 2>&1 || fail "data fixes"
           echo "::notice title=database::ready $ID"
@@ -58,6 +59,13 @@ jobs:
           URL=$(grep -o 'https://[^ ]*workers.dev' log.txt | head -1)
           echo "Server: $URL" >> $GITHUB_STEP_SUMMARY
           echo "::notice title=server::$URL"
+          # the nightly's start (04:17 Brisbane, see startNightly in worker/src/main.js): a GitHub token that may only run this
+          # repo's Actions, kept as the repo secret GH_DISPATCH_TOKEN, goes to the worker. Without it the nightly waits for GitHub
+          GHD=$(printf %s "$GH_DISPATCH_TOKEN" | tr -d '\r\n ')
+          [ -n "$GHD" ] && echo "::add-mask::$GHD"
+          if [ -n "$GHD" ]; then printf %s "$GHD" | wrangler secret put GH_DISPATCH >log.txt 2>&1 || { echo "::error title=nightly token::$(tail -c 600 log.txt | tr '\n' ' ')"; exit 1; }
+            echo "::notice title=nightly::starts on Cloudflare's clock at 04:17 Brisbane"
+          else echo "::warning title=nightly::GH_DISPATCH_TOKEN repo secret not set: the nightly still waits for GitHub's late schedule"; fi
       - name: Check it answers
         if: steps.have.outputs.ok == '1'
         run: |

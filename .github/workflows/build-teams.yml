@@ -31,7 +31,7 @@ concurrency:                 # never cancel a running build (a later save or the
 jobs:
   plan:
     # after a card data update, only the scheduled (nightly) one starts a build, not a hand-started or config-change one
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule' }}
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule' || github.event.workflow_run.display_title == 'Update card data (nightly)' }}
     runs-on: ubuntu-26.04   # pinned (ubuntu-latest moves without notice)
     outputs:
       sim: ${{ steps.list.outputs.sim }}

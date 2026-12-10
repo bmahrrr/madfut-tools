@@ -1,14 +1,21 @@
 name: Update card data
+# the worker's 04:17 start (nightly=yes) is named so build-teams treats it like the schedule: the nightly build follows
+run-name: ${{ inputs.nightly == 'yes' && 'Update card data (nightly)' || 'Update card data' }}
 
 on:
   schedule:
     # every day at 04:17 Brisbane, after the game's 4am reset; the nightly build starts as soon as this finishes.
-    # GitHub runs schedules late (12 hours on 8 Dec), so two backups: the first to finish starts the nightly build,
+    # The Cloudflare worker starts it on time at 04:17 (nightly=yes); these are backups, as GitHub runs schedules late
+    # (up to 14 hours): the first to finish starts the nightly build,
     # the build skips when today's already ran (see build-teams plan)
     - cron: "17 18 * * *"
     - cron: "17 19 * * *"
     - cron: "17 20 * * *"
   workflow_dispatch:
+    inputs:
+      nightly:
+        description: "yes = the nightly start (the team build follows)"
+        default: ""
   push:
     branches: [main]
     paths:

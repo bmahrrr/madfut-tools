@@ -117,7 +117,23 @@ async function rankIn(env, pid, set, puzzle) {
   return { rank: above.n + 1, pts: mine.t };
 }
 
+// ---- the nightly build's start: Cloudflare's clock (on time, unlike GitHub's schedules, which run up to 14 hours late)
+// asks GitHub to run the card update at 04:17 Brisbane; the build follows it. Needs the worker secret GH_DISPATCH
+// (a GitHub token that may only run this repo's Actions), set by the deploy from the repo secret GH_DISPATCH_TOKEN.
+async function startNightly(env) {
+  if (!env.GH_DISPATCH) return;
+  for (let k = 0; k < 3; k++) {
+    try {
+      const r = await fetch("https://api.github.com/repos/bmahrrr/madfut-tools/actions/workflows/update-data.yml/dispatches", {
+        method: "POST", body: JSON.stringify({ ref: "main", inputs: { nightly: "yes" } }),
+        headers: { Authorization: "Bearer " + env.GH_DISPATCH, Accept: "application/vnd.github+json", "User-Agent": "madfut-tools-nightly", "Content-Type": "application/json" } });
+      if (r.status === 204) return;
+    } catch (e) {}
+    await new Promise(r => setTimeout(r, 20000));
+  }
+}
 export default {
+  async scheduled(event, env, ctx) { ctx.waitUntil(startNightly(env)); },
   async fetch(req, env) {
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     const url = new URL(req.url), P = url.pathname;
