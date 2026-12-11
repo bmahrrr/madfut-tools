@@ -3,35 +3,35 @@
  "obj_ids": [
   "id50573384"
  ],
- "strength": 100.8,
+ "strength": 100.2,
  "group_cards": 1,
  "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2 (2)",
+  "formation": "4-2-3-1",
   "chem": 33,
   "players": [
    {
     "slot": "GK",
-    "id": "id50574527",
-    "name": "Vandevoordt",
-    "rating": 85,
-    "color": "star_performer",
+    "id": "id193698",
+    "name": "Baumann",
+    "rating": 84,
+    "color": "rare_gold",
     "position": "GK",
-    "nationId": 7,
+    "nationId": 21,
     "leagueId": 19,
-    "clubId": 112172,
+    "clubId": 10029,
     "card": [
-     40,
-     43,
-     86
+     33,
+     30,
+     85
     ],
     "chem": 3,
     "eff": [
-     43,
-     46,
+     36,
+     35,
      89
     ],
-    "tiebreak": 175
+    "tiebreak": 154
    },
    {
     "slot": "LB",
@@ -58,29 +58,6 @@
    },
    {
     "slot": "CB",
-    "id": "id50593786",
-    "name": "Lukeba",
-    "rating": 85,
-    "color": "halloween",
-    "position": "LB",
-    "nationId": 18,
-    "leagueId": 19,
-    "clubId": 112172,
-    "card": [
-     71,
-     80,
-     85
-    ],
-    "chem": 3,
-    "eff": [
-     74,
-     83,
-     88
-    ],
-    "tiebreak": 242
-   },
-   {
-    "slot": "CB",
     "id": "id50573384",
     "name": "Bisseck",
     "rating": 85,
@@ -101,6 +78,29 @@
      87
     ],
     "tiebreak": 235
+   },
+   {
+    "slot": "CB",
+    "id": "id50610428",
+    "name": "Jeltsch",
+    "rating": 85,
+    "color": "future_stars",
+    "position": "CB",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 36,
+    "card": [
+     68,
+     72,
+     85
+    ],
+    "chem": 3,
+    "eff": [
+     71,
+     77,
+     89
+    ],
+    "tiebreak": 231
    },
    {
     "slot": "RB",
@@ -127,29 +127,29 @@
    },
    {
     "slot": "CDM",
-    "id": "id84076845",
-    "name": "Groß",
-    "rating": 84,
-    "color": "epl_potm",
+    "id": "evo_Can_85",
+    "name": "Can",
+    "rating": 85,
+    "color": "evo",
     "position": "CDM",
     "nationId": 21,
     "leagueId": 13,
-    "clubId": 1808,
+    "clubId": 9,
     "card": [
-     81,
-     85,
-     78
+     76,
+     86,
+     85
     ],
     "chem": 3,
     "eff": [
-     83,
-     89,
-     81
+     78,
+     90,
+     88
     ],
-    "tiebreak": 250
+    "tiebreak": 253
    },
    {
-    "slot": "CM",
+    "slot": "CDM",
     "id": "id246863",
     "name": "Nmecha",
     "rating": 85,
@@ -172,27 +172,50 @@
     "tiebreak": 250
    },
    {
-    "slot": "CM",
-    "id": "evo_Can_85",
-    "name": "Can",
+    "slot": "CAM",
+    "id": "id50606677",
+    "name": "Maza",
     "rating": 85,
-    "color": "evo",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 9,
+    "color": "destined_for_glory",
+    "position": "CAM",
+    "nationId": 97,
+    "leagueId": 19,
+    "clubId": 32,
     "card": [
-     76,
+     83,
      86,
-     85
+     67
     ],
     "chem": 3,
     "eff": [
-     78,
-     90,
-     88
+     86,
+     89,
+     70
     ],
-    "tiebreak": 253
+    "tiebreak": 242
+   },
+   {
+    "slot": "CAM",
+    "id": "id50560461",
+    "name": "Aleix García",
+    "rating": 85,
+    "color": "europa_rttk",
+    "position": "CM",
+    "nationId": 45,
+    "leagueId": 19,
+    "clubId": 32,
+    "card": [
+     83,
+     86,
+     79
+    ],
+    "chem": 3,
+    "eff": [
+     86,
+     89,
+     82
+    ],
+    "tiebreak": 254
    },
    {
     "slot": "CAM",
@@ -239,29 +262,6 @@
      67
     ],
     "tiebreak": 236
-   },
-   {
-    "slot": "ST",
-    "id": "id67362886",
-    "name": "Woltemade",
-    "rating": 85,
-    "color": "halloween",
-    "position": "CAM",
-    "nationId": 21,
-    "leagueId": 31,
-    "clubId": 45,
-    "card": [
-     84,
-     85,
-     52
-    ],
-    "chem": 3,
-    "eff": [
-     86,
-     89,
-     55
-    ],
-    "tiebreak": 227
    }
   ]
  },
@@ -298,17 +298,17 @@
  "base_ids": [
   "id193698",
   "id50555345",
-  "evo_Can_85",
   "id50610428",
-  "id67359754",
-  "id50402434",
-  "id50608342",
+  "evo_Can_85",
+  "id50602173",
+  "id50584757",
+  "id246863",
   "id84076845",
-  "id50594290",
+  "id50560461",
   "id67314295",
-  "id50540478"
+  "id67343100"
  ],
- "built": "2026-12-09 09:25 UTC",
+ "built": "2026-12-11 13:22 UTC",
  "week": "2026-12-07",
- "changed": "2026-12-09 09:25 UTC"
+ "changed": "2026-12-11 13:22 UTC"
 }
