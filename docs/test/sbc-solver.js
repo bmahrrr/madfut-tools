@@ -46,7 +46,7 @@ function ruleMatch(c, r) {
     case "club": return c.clubId === r.id;
     case "color": {                // a Debut Icon counts as an ICON (so "ICON: Max 1" never allows an Icon plus a Debut Icon)
       const id = String(r.id).replace("rare_", "");
-      if (id === "iconhero") return SBC_ICON.has(c.color) || SBC_HERO.has(c.color);   // "Icons and Heroes: Max 1"
+      if (id === "iconhero") return autoChem(c);   // "Icons and Heroes: Max 1": every Icon and Hero type, and the HERO club's cards
       return id === "icon" ? SBC_ICON.has(c.color) : sbcType(c) === id;
     }
     case "rarity": return rarity(c) === r.id;
