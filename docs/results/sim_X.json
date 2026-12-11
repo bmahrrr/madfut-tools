@@ -48,6 +48,28 @@
      "slot": "GK"
     },
     {
+     "id": "ltm_comuzzo96",
+     "name": "Comuzzo",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      74,
+      86,
+      97
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id031",
      "name": "Konsa",
      "rating": 94,
@@ -92,28 +114,6 @@
      "slot": "CB"
     },
     {
-     "id": "ltm_comuzzo96",
-     "name": "Comuzzo",
-     "rating": 96,
-     "color": "ltm",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 54,
-     "card": [
-      74,
-      86,
-      97
-     ],
-     "chem": 3,
-     "eff": [
-      76,
-      88,
-      99
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "new_Ngumoha_96",
      "name": "Ngumoha",
      "rating": 96,
@@ -136,28 +136,6 @@
      "slot": "LM"
     },
     {
-     "id": "id056",
-     "name": "Wirtz",
-     "rating": 94,
-     "color": "world_potm",
-     "position": "CAM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 9,
-     "card": [
-      93,
-      95,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      95,
-      97,
-      74
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id1397",
      "name": "Zidane",
      "rating": 94,
@@ -176,6 +154,28 @@
       94,
       96,
       77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id056",
+     "name": "Wirtz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      93,
+      95,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      97,
+      74
      ],
      "slot": "CM"
     },
@@ -270,11 +270,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.601,
+    "ctrl_win": 0.5933,
     "control": 97.2,
     "attack": 96.87,
     "defence": 95.75,
-    "net": 0.2222,
+    "net": 0.2183,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -298,8 +298,8 @@
      97,
      89
     ],
-    "p_att": 0.5729,
-    "p_def": 0.5293,
+    "p_att": 0.5745,
+    "p_def": 0.5309,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -309,7 +309,7 @@
     "att_total": 259.66,
     "def_total": 237.5,
     "round_robin": {
-     "points": 2.1158,
+     "points": 2.1307,
      "teams": 58
     },
     "field": [
@@ -686,15 +686,15 @@
       [
        "id5479",
        "id035",
+       "id84025036",
        "ltm_comuzzo96",
-       "id238439",
        "new_Can_92",
        "new_Xavi Espart_96",
-       "id027",
        "id056",
        "new_Karetsas_96",
-       "id84117827",
-       "id190042"
+       "id027",
+       "id190042",
+       "id84117827"
       ]
      ],
      [
@@ -702,15 +702,15 @@
       [
        "id032",
        "draft_Seys_93",
-       "ltm_comuzzo96",
        "draft_Scirea_95",
+       "ltm_comuzzo96",
        "id031",
        "new_Xavi Espart_96",
        "id50583502",
+       "id056",
        "id027",
-       "id1397",
-       "id022",
-       "id190042"
+       "id190042",
+       "id022"
       ]
      ],
      [
@@ -1045,11 +1045,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.601,
+    "ctrl_win": 0.5933,
     "control": 97.2,
     "attack": 96.87,
     "defence": 96.75,
-    "net": 0.2148,
+    "net": 0.2106,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -1073,8 +1073,8 @@
      96,
      94
     ],
-    "p_att": 0.5729,
-    "p_def": 0.5073,
+    "p_att": 0.5745,
+    "p_def": 0.5082,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1288,28 +1288,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id190042",
-     "name": "Maradona",
-     "rating": 95,
-     "color": "icon",
-     "position": "CAM",
-     "nationId": 52,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      93,
-      92,
-      47
-     ],
-     "chem": 3,
-     "eff": [
-      97,
-      96,
-      51
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id022",
      "name": "Kane",
      "rating": 97,
@@ -1330,15 +1308,37 @@
       73
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id190042",
+     "name": "Maradona",
+     "rating": 95,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      93,
+      92,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      51
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6096,
+    "ctrl_win": 0.6028,
     "control": 97.2,
     "attack": 96.62,
     "defence": 94.75,
-    "net": 0.178,
+    "net": 0.1738,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -1361,8 +1361,8 @@
      94,
      88
     ],
-    "p_att": 0.5457,
-    "p_def": 0.4514,
+    "p_att": 0.5478,
+    "p_def": 0.452,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1375,7 +1375,7 @@
   }
  ],
  "not_owned": [],
- "built": "2026-12-10 09:19 UTC",
+ "built": "2026-12-11 11:00 UTC",
  "week": "2026-12-07",
  "changed": "2026-12-10 09:19 UTC"
 }
