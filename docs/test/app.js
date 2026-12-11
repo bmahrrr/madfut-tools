@@ -103,7 +103,7 @@ const APPDIR = window.APPDIR || "";
 const PREVIEW = !!APPDIR;      // features still being tried out show on the preview only      // "beta/" on the private preview: its own scripts and version, the main site's data
 const EVOS = true;          // the Evo team versions, Evo names and My Evos: live
 async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "t=" + Date.now()); if (!r.ok) throw new Error(p); return r.json(); }
-const APP_V = "20261209i";
+const APP_V = "20261211a";
 const keepQ = v => { const q = new URLSearchParams(location.search); q.set("v", v); q.set("t", Date.now()); return location.pathname + "?" + q; };   // reload, keeping ?embed and its options
 async function selfUpdate() {         // a saved old copy of the site reloads itself when a newer version is live
   // one reload per version a minute (a cached page can come back old once or twice; never a reload loop)
@@ -1649,7 +1649,7 @@ async function showPV(A, B, TA, TB, first) {
 // ---- key cards: which single cards decide the result ----
 let pool = [];
 function poolAsk(k, msg) {
-  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261209i"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
+  if (!pool.length) for (let n = 0; n < Math.min(4, navigator.hardwareConcurrency || 2); n++) { const w = new Worker(APPDIR + "worker.js?v=20261211a"), P = new Map(); w.onmessage = e => { const p = P.get(e.data.id); if (p) { P.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; pool.push({ w, P }); }
   const W = pool[k % pool.length]; return new Promise((res, rej) => { const id = ++reqId; W.P.set(id, { res, rej }); W.w.postMessage(Object.assign({ id }, msg)); });
 }
 async function keyCards(A, B, TA, TB, lv) {
@@ -1675,7 +1675,7 @@ async function keyCards(A, B, TA, TB, lv) {
 }
 let worker = null, reqId = 0; const pending = new Map();
 function ask(msg) {
-  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261209i"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
+  if (!worker) { worker = new Worker(APPDIR + "worker.js?v=20261211a"); worker.onmessage = e => { const p = pending.get(e.data.id); if (p) { pending.delete(e.data.id); e.data.ok ? p.res(e.data.result) : p.rej(e.data.error); } }; }
   return new Promise((res, rej) => { const id = ++reqId; pending.set(id, { res, rej }); worker.postMessage(Object.assign({ id }, msg)); });
 }
 
@@ -2752,7 +2752,7 @@ function setupDotd() {
     $("dotdOut").innerHTML = `<p class="small muted">Checking every line-up…</p>`;
     setTimeout(() => {
       let r = dotdSearch(cards, slots, req, 6000, false);
-      if (!r.best) { const r2 = dotdSearch(cards, slots, req, 6000, true); r2.oopTried = true; r2.leaves += r.leaves; r2.close.chem = Math.max(r2.close.chem, r.close.chem); r2.close.rating = Math.max(r2.close.rating, r.close.rating); r2.inDone = r.done; if (r.close.sq && (!r2.close.sq || r.close.n <= r2.close.n)) Object.assign(r2.close, { n: r.close.n, miss: r.close.miss, sq: r.close.sq, ch: r.close.ch, rt: r.close.rt, sl: r.close.sl }); r = r2; } else r.inDone = r.done;
+      if (!r.best) { const r2 = dotdSearch(cards, slots, req, 6000, true); r2.oopTried = true; r2.leaves += r.leaves; r2.close.chem = Math.max(r2.close.chem, r.close.chem); r2.close.rating = Math.max(r2.close.rating, r.close.rating); r2.inDone = r.done; if (r.close.sq) Object.assign(r2.close, { n: r.close.n, miss: r.close.miss, sq: r.close.sq, ch: r.close.ch, rt: r.close.rt, sl: r.close.sl }); r = r2; } else r.inDone = r.done;
       req._slots = slots; drawDotd({ r, req });
     }, 30);
   };
@@ -2800,7 +2800,7 @@ function loadSBC() {
 }
 let sbcWorker = null, sbcReq = 0;
 function sbcSolve(req, timeLimit, onProgress, onPartial) {
-  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261209i");
+  if (!sbcWorker) sbcWorker = new Worker(APPDIR + "sbcworker.js?v=20261211a");
   const id = ++sbcReq;
   return new Promise((res, rej) => {
     sbcWorker.onmessage = e => {
