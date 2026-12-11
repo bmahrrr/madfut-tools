@@ -71,9 +71,17 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_run" ] && [ -n "$ONLY" ]; then
             DAY=$(TZ=Australia/Brisbane date -d '4 hours ago' +%F)
             SINCE=$(date -u -d "$DAY 04:00 +1000" +%FT%TZ)
-            N=$(GH_TOKEN="${{ github.token }}" gh api "repos/${{ github.repository }}/actions/workflows/build-teams.yml/runs?event=workflow_run&per_page=20&created=>=$SINCE" \
-                --jq '[.workflow_runs[] | select(.id < ${{ github.run_id }} and .conclusion != "cancelled")] | length' || echo 0)
-            if [ "${N:-0}" -gt 0 ]; then ONLY=""; echo "today's nightly build already ran"; fi
+            # only a run that is still going or actually built something counts (one that built nothing, e.g. after a
+            # hand-started card update, doesn't)
+            N=0
+            for R in $(GH_TOKEN="${{ github.token }}" gh api "repos/${{ github.repository }}/actions/workflows/build-teams.yml/runs?event=workflow_run&per_page=20&created=>=$SINCE" \
+                --jq '.workflow_runs[] | select(.id < ${{ github.run_id }} and .conclusion != "cancelled" and .conclusion != "skipped") | "\(.id):\(.status)"' || true); do
+              if [ "${R#*:}" != "completed" ]; then N=$((N+1)); continue; fi
+              B=$(GH_TOKEN="${{ github.token }}" gh api "repos/${{ github.repository }}/actions/runs/${R%%:*}/jobs?per_page=100" \
+                  --jq '[.jobs[] | select(.name != "plan" and .conclusion != "skipped")] | length' || echo 0)
+              [ "${B:-0}" -gt 0 ] && N=$((N+1))
+            done
+            if [ "$N" -gt 0 ]; then ONLY=""; echo "today's nightly build already ran"; fi
           fi
           # a save in Season Setup: a new season builds everything; later edits (e.g. a Reddit team added) only rebuild
           # the series that changed. A change to the cards (extras.json) rebuilds everything.
