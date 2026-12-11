@@ -785,6 +785,10 @@ const mcFunnel = () => funnel("How My Club teams are built", MC_STEPS);
 const serOpen = id => OPEN.has(id) ? " open" : "";
 // Latest Update card on the landing page: newest entry first, only the newest is shown
 const UPDATES = [
+  { day: "2026-12-11", items: [
+    "<b>SBC:</b> SBC Premium cards from the HERO club (e.g. Johnstone, Wadoo) get hero chem: always full chem, +1 to their nation and league.",
+    "<b>DOTD Checker:</b> the closest line-up keeps everyone in position, so it shows how close your real line-up gets."
+  ] },
   { day: "2026-12-09", items: [
     "<b>SBC:</b> position requirements, like <i>LW Cards: Min 1</i>: paste them or add them with + Add. <i>Rare</i> lines are understood too (every card is rare).",
     "<b>Match Helper:</b> no needless throwaway leads. Of the leads that keep the best result, it picks one that can't lose the round, with your weakest card that does it.",
