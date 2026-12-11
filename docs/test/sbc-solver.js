@@ -70,16 +70,19 @@ const SC2 = (c, k) => String(c.specialChem || "").split(",").includes(k + "2");
 const natW = c => (SC2(c, "nation") ? 2 : 1);
 const lgW = c => (SC2(c, "league") ? 2 : 1);
 const clW = c => (SC2(c, "club") ? 2 : 1);
+// hero chem: every Icon and Hero type, and cards marked "auto" in the data (the SBC Premium cards from the HERO club,
+// e.g. Johnstone, Wadoo): always full chem, +1 to their nation and league, no club link
+const autoChem = x => SBC_AUTO.has(x.color) || x.specialChem === "auto";
 function sbcChem(team) {
   const nat = new Map(), lg = new Map(), club = new Map(); let icons = 0;
   const inc = (m, k, v) => m.set(k, (m.get(k) || 0) + v);
   for (const x of team) {
     inc(nat, x.nationId, natW(x));
-    if (!SBC_AUTO.has(x.color)) inc(club, x.clubId, clW(x));
+    if (!autoChem(x)) inc(club, x.clubId, clW(x));
     if (SBC_ICON.has(x.color)) icons++; else inc(lg, x.leagueId, lgW(x));
   }
   const lvl = (v, T) => (v >= T[2] ? 3 : v >= T[1] ? 2 : v >= T[0] ? 1 : 0);
-  return team.map(x => SBC_AUTO.has(x.color) ? 3 :
+  return team.map(x => autoChem(x) ? 3 :
     Math.min(3, lvl(nat.get(x.nationId) || 0, THRESH.n) + lvl((lg.get(x.leagueId) || 0) + icons, THRESH.l) + lvl(club.get(x.clubId) || 0, THRESH.k)));
 }
 
