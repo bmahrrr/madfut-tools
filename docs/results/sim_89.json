@@ -65,28 +65,6 @@
      "slot": "GK"
     },
     {
-     "id": "id238384",
-     "name": "Carles Puyol",
-     "rating": 89,
-     "color": "icon",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      60,
-      63,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      63,
-      66,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id84026681",
      "name": "Vidić",
      "rating": 89,
@@ -105,6 +83,28 @@
       67,
       71,
       93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id238384",
+     "name": "Carles Puyol",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      60,
+      63,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      66,
+      92
      ],
      "slot": "CB"
     },
@@ -153,6 +153,28 @@
      "slot": "LM"
     },
     {
+     "id": "ltm_karetsas89",
+     "name": "Karetsas",
+     "rating": 89,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      85,
+      89,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      92,
+      63
+     ],
+     "slot": "CM"
+    },
+    {
      "id": "evo_Veerman_88",
      "name": "Veerman",
      "rating": 88,
@@ -174,28 +196,6 @@
      ],
      "evos": [
       "Destined for Glory Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "ltm_karetsas89",
-     "name": "Karetsas",
-     "rating": 89,
-     "color": "ltm",
-     "position": "CAM",
-     "nationId": 22,
-     "leagueId": 19,
-     "clubId": 22,
-     "card": [
-      85,
-      89,
-      60
-     ],
-     "chem": 3,
-     "eff": [
-      88,
-      92,
-      63
      ],
      "slot": "CM"
     },
@@ -304,7 +304,7 @@
     "control": 93.2,
     "attack": 93.41,
     "defence": 91.75,
-    "net": 0.4052,
+    "net": 0.4048,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -327,8 +327,8 @@
      92,
      90
     ],
-    "p_att": 0.7784,
-    "p_def": 0.2272,
+    "p_att": 0.7761,
+    "p_def": 0.2283,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -338,8 +338,8 @@
     "att_total": 247.77,
     "def_total": 213.75,
     "round_robin": {
-     "points": 2.4998,
-     "teams": 65
+     "points": 2.5203,
+     "teams": 66
     },
     "field": [
      [
@@ -362,13 +362,29 @@
       "3-1-4-2",
       [
        "id83937619",
-       "id1183",
        "id84026681",
+       "id138956",
+       "id1183",
+       "evo_Can_89",
+       "id055",
+       "id024",
+       "evo_Çalhanoğlu_89",
+       "id054",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id1183",
        "id138956",
        "evo_Can_89",
        "id055",
-       "evo_Veerman_88",
        "evo_Çalhanoğlu_89",
+       "evo_Veerman_88",
        "id054",
        "evo_Giroud_89",
        "id051"
@@ -378,13 +394,13 @@
       "3-1-4-2",
       [
        "id83937619",
-       "id84026681",
        "id138956",
        "id1183",
+       "id84026681",
        "evo_Can_89",
        "id055",
-       "evo_Veerman_88",
        "evo_Çalhanoğlu_89",
+       "evo_Veerman_88",
        "id054",
        "id051",
        "evo_Giroud_89"
@@ -398,26 +414,26 @@
        "id84026681",
        "id1183",
        "evo_Can_89",
+       "id120274",
        "id055",
-       "evo_Veerman_88",
        "evo_Çalhanoğlu_89",
-       "id054",
+       "id50511823",
        "evo_Giroud_89",
        "id051"
       ]
      ],
      [
-      "3-1-4-2",
+      "3-4-1-2",
       [
        "id83937619",
        "id1183",
-       "id138956",
        "id84026681",
-       "evo_Can_89",
+       "id138956",
        "id120274",
+       "evo_Can_89",
        "id055",
-       "evo_Çalhanoğlu_89",
        "id50511823",
+       "evo_Çalhanoğlu_89",
        "id051",
        "evo_Giroud_89"
       ]
@@ -429,13 +445,13 @@
        "id138956",
        "id84026681",
        "id1183",
-       "id120274",
-       "evo_Can_89",
        "id055",
-       "id50511823",
+       "evo_Can_89",
+       "evo_Veerman_88",
+       "id054",
        "evo_Çalhanoğlu_89",
-       "id051",
-       "evo_Giroud_89"
+       "evo_Giroud_89",
+       "id051"
       ]
      ],
      [
@@ -443,8 +459,24 @@
       [
        "id83937619",
        "id138956",
+       "id84026681",
+       "id1183",
+       "id055",
+       "evo_Can_89",
+       "evo_Veerman_88",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
        "id1183",
        "id84026681",
+       "id138956",
        "id055",
        "evo_Can_89",
        "id024",
@@ -458,44 +490,12 @@
       "3-4-1-2",
       [
        "id83937619",
-       "id84026681",
-       "id1183",
-       "id138956",
-       "id055",
-       "evo_Can_89",
-       "id024",
-       "id054",
-       "evo_Çalhanoğlu_89",
-       "evo_Giroud_89",
-       "id051"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83937619",
-       "id84026681",
-       "id1183",
-       "id138956",
-       "id055",
-       "evo_Veerman_88",
-       "evo_Can_89",
-       "id054",
-       "evo_Çalhanoğlu_89",
-       "id051",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83937619",
-       "id138956",
        "id1183",
        "id84026681",
+       "id138956",
        "id120274",
-       "evo_Can_89",
        "id055",
+       "evo_Can_89",
        "id50511823",
        "evo_Çalhanoğlu_89",
        "id051",
@@ -509,8 +509,8 @@
        "id84026681",
        "id138956",
        "id1183",
-       "evo_Can_89",
        "id024",
+       "evo_Can_89",
        "id120274",
        "evo_Çalhanoğlu_89",
        "id50511823",
@@ -522,27 +522,27 @@
       "3-5-2",
       [
        "id83937619",
-       "id1183",
-       "id138956",
        "id84026681",
+       "id138956",
+       "id1183",
        "id024",
        "evo_Can_89",
        "id055",
        "evo_Çalhanoğlu_89",
        "id054",
-       "evo_Giroud_89",
-       "id051"
+       "id051",
+       "evo_Giroud_89"
       ]
      ],
      [
       "3-5-2",
       [
        "id83937619",
-       "id1183",
        "id84026681",
        "id138956",
-       "evo_Can_89",
+       "id1183",
        "ltm_espart89",
+       "evo_Can_89",
        "id055",
        "evo_Çalhanoğlu_89",
        "id054",
@@ -554,11 +554,11 @@
       "3-5-2",
       [
        "id83937619",
-       "id84026681",
-       "id1183",
        "id138956",
-       "id024",
+       "id1183",
+       "id84026681",
        "evo_Can_89",
+       "id024",
        "id055",
        "evo_Çalhanoğlu_89",
        "id054",
@@ -570,14 +570,30 @@
       "3-5-2",
       [
        "id83937619",
-       "id1183",
+       "id138956",
        "id84026681",
-       "id261593",
+       "ltm_comuzzo89",
        "evo_Can_89",
        "id50511592",
        "id120274",
        "evo_Çalhanoğlu_89",
        "id50511823",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evo_Clauss_88",
+       "id055",
+       "id054",
+       "evo_Çalhanoğlu_89",
        "id051",
        "evo_Giroud_89"
       ]
@@ -587,31 +603,15 @@
       [
        "id83937619",
        "id059",
-       "id1183",
        "id84026681",
        "id138956",
+       "id1183",
        "evo_Clauss_88",
        "id054",
        "id055",
        "evo_Çalhanoğlu_89",
-       "evo_Giroud_89",
-       "id051"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83937619",
-       "id059",
-       "id138956",
-       "id1183",
-       "id84026681",
-       "evo_Clauss_88",
-       "id054",
-       "id055",
-       "evo_Çalhanoğlu_89",
-       "evo_Giroud_89",
-       "id051"
+       "id051",
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -634,16 +634,16 @@
       "5-2-1-2",
       [
        "id83937619",
-       "id50595413",
-       "id138956",
+       "id50565310",
        "id84026681",
        "id1183",
+       "id138956",
        "evo_Clauss_88",
-       "id054",
+       "evo_Can_89",
        "id055",
        "evo_Çalhanoğlu_89",
-       "evo_Giroud_89",
-       "id051"
+       "id051",
+       "ltm_esposito89"
       ]
      ],
      [
@@ -651,13 +651,45 @@
       [
        "id83937619",
        "id059",
-       "ltm_comuzzo89",
+       "id261593",
+       "id1183",
        "id84026681",
-       "id138956",
        "id1615",
        "id055",
-       "evo_Can_89",
+       "id054",
        "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id1183",
+       "id84026681",
+       "id138956",
+       "evo_Clauss_88",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "id055",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evo_Clauss_88",
+       "evo_Çalhanoğlu_89",
+       "id054",
+       "id055",
        "evo_Giroud_89",
        "id051"
       ]
@@ -670,44 +702,12 @@
        "id1183",
        "id138956",
        "id84026681",
-       "evo_Clauss_88",
-       "id054",
-       "id055",
-       "evo_Çalhanoğlu_89",
-       "id051",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83937619",
-       "id059",
-       "id84026681",
-       "id138956",
-       "id1183",
-       "evo_Clauss_88",
-       "evo_Çalhanoğlu_89",
-       "id054",
-       "id055",
-       "id051",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83937619",
-       "id059",
-       "id1183",
-       "ltm_comuzzo89",
-       "id84026681",
        "id1615",
+       "id055",
        "evo_Can_89",
        "evo_Çalhanoğlu_89",
-       "id055",
-       "evo_Giroud_89",
-       "id051"
+       "id051",
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -716,12 +716,12 @@
        "id83937619",
        "id50565310",
        "id77676",
-       "id84026681",
+       "id1183",
        "id138956",
        "evo_Clauss_88",
-       "evo_Çalhanoğlu_89",
        "id054",
        "id055",
+       "evo_Çalhanoğlu_89",
        "evo_Giroud_89",
        "id051"
       ]
@@ -731,15 +731,15 @@
       [
        "id83937619",
        "id059",
-       "id138956",
-       "id84026681",
+       "id1183",
        "ltm_comuzzo89",
+       "id138956",
        "id1615",
-       "evo_Çalhanoğlu_89",
-       "evo_Can_89",
        "id055",
-       "evo_Giroud_89",
-       "id051"
+       "evo_Çalhanoğlu_89",
+       "id054",
+       "id051",
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -747,13 +747,13 @@
       [
        "id83937619",
        "id059",
-       "id84026681",
-       "id138956",
        "id1615",
+       "id138956",
+       "id84026681",
        "evo_Clauss_88",
        "id120274",
-       "id055",
        "evo_Çalhanoğlu_89",
+       "id055",
        "id50511823",
        "id051"
       ]
@@ -763,15 +763,15 @@
       [
        "id83937619",
        "id059",
-       "id1615",
-       "id138956",
        "id1183",
+       "id84026681",
+       "id138956",
        "evo_Clauss_88",
        "id055",
        "evo_Çalhanoğlu_89",
        "evo_Can_89",
        "id054",
-       "id051"
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -779,9 +779,9 @@
       [
        "id83937619",
        "id059",
-       "id261593",
-       "id138956",
+       "ltm_comuzzo89",
        "id1183",
+       "id84026681",
        "id1615",
        "id055",
        "evo_Can_89",
@@ -811,9 +811,9 @@
       [
        "id83937619",
        "id059",
-       "id1183",
-       "id261593",
        "id84026681",
+       "id1183",
+       "ltm_comuzzo89",
        "id1615",
        "id120274",
        "id055",
@@ -896,28 +896,6 @@
      "slot": "CB"
     },
     {
-     "id": "id84026681",
-     "name": "Vidić",
-     "rating": 89,
-     "color": "barclaysmen_icon",
-     "position": "CB",
-     "nationId": 51,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      64,
-      68,
-      90
-     ],
-     "chem": 3,
-     "eff": [
-      67,
-      71,
-      93
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id120533",
      "name": "Pepe",
      "rating": 89,
@@ -936,6 +914,28 @@
       65,
       65,
       92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
      ],
      "slot": "CB"
     },
@@ -1081,11 +1081,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7144,
+    "ctrl_win": 0.7146,
     "control": 92.8,
     "attack": 92.93,
     "defence": 90.33,
-    "net": 0.3786,
+    "net": 0.3775,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -1110,8 +1110,8 @@
      90,
      85
     ],
-    "p_att": 0.8244,
-    "p_def": 0.203,
+    "p_att": 0.8229,
+    "p_def": 0.204,
     "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1151,28 +1151,6 @@
      "slot": "GK"
     },
     {
-     "id": "id50509061",
-     "name": "Witsel",
-     "rating": 84,
-     "color": "heritage",
-     "position": "CDM",
-     "nationId": 7,
-     "leagueId": 16,
-     "clubId": 72,
-     "card": [
-      77,
-      82,
-      82
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      85,
-      85
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id84026681",
      "name": "Vidić",
      "rating": 89,
@@ -1191,6 +1169,28 @@
       67,
       71,
       93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50509061",
+     "name": "Witsel",
+     "rating": 84,
+     "color": "heritage",
+     "position": "CDM",
+     "nationId": 7,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      77,
+      82,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      85,
+      85
      ],
      "slot": "CB"
     },
@@ -1334,28 +1334,6 @@
      "slot": "RM"
     },
     {
-     "id": "id051",
-     "name": "Malen",
-     "rating": 89,
-     "color": "world_potm_nominee",
-     "position": "ST",
-     "nationId": 34,
-     "leagueId": 31,
-     "clubId": 52,
-     "card": [
-      91,
-      85,
-      50
-     ],
-     "chem": 3,
-     "eff": [
-      96,
-      89,
-      53
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id120274",
      "name": "Di Natale",
      "rating": 88,
@@ -1376,15 +1354,37 @@
       51
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id051",
+     "name": "Malen",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      91,
+      85,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      89,
+      53
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7235,
+    "ctrl_win": 0.7233,
     "control": 93.2,
     "attack": 93.53,
     "defence": 91.0,
-    "net": 0.3903,
+    "net": 0.3906,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -1408,8 +1408,8 @@
      92,
      85
     ],
-    "p_att": 0.749,
-    "p_def": 0.2582,
+    "p_att": 0.7465,
+    "p_def": 0.2626,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1422,7 +1422,7 @@
   }
  ],
  "not_owned": [],
- "built": "2026-12-17 21:32 UTC",
+ "built": "2026-12-18 21:33 UTC",
  "week": "2026-12-14",
  "changed": "2026-12-16 21:33 UTC"
 }
