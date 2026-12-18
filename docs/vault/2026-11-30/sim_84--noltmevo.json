@@ -1,0 +1,947 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "84",
+  "cap": 84,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 18,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
+    "on": "club",
+    "id": 11,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id265106",
+     "name": "Borbe",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      33,
+      24,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      35,
+      26,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id227678",
+     "name": "Konsa",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      67,
+      73,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      75,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227119",
+     "name": "Catley",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 195,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      75,
+      79,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id267371",
+     "name": "Nielsen",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      60,
+      61,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      63,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id84076845",
+     "name": "Groß",
+     "rating": 84,
+     "color": "epl_potm",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      85,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      87,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      86,
+      56
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      87,
+      57
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50407982",
+     "name": "Tordin",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "ST",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 111140,
+     "card": [
+      84,
+      83,
+      54
+     ],
+     "chem": 2,
+     "eff": [
+      85,
+      84,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67365539",
+     "name": "Marmoush",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 111,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      84,
+      80,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      83,
+      45
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.564,
+    "control": 87.2,
+    "attack": 86.12,
+    "defence": 83.25,
+    "net": 0.2459,
+    "vs_reddit": null,
+    "control_cards": [
+     88,
+     88,
+     87,
+     87,
+     86
+    ],
+    "attack_cards": [
+     88,
+     86,
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "defence_cards": [
+     86,
+     85,
+     81,
+     81
+    ],
+    "p_att": 0.8359,
+    "p_def": 0.1787,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 234.4,
+    "att_total": 222.1,
+    "def_total": 205.25,
+    "round_robin": {
+     "wins": 17.0,
+     "margin": 2.6479
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id266816",
+     "name": "Kingsbury",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 116304,
+     "card": [
+      38,
+      41,
+      84
+     ],
+     "chem": 2,
+     "eff": [
+      39,
+      42,
+      85
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id227119",
+     "name": "Catley",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 195,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      75,
+      79,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227678",
+     "name": "Konsa",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      67,
+      73,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      75,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id267371",
+     "name": "Nielsen",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      60,
+      61,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      63,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id84076845",
+     "name": "Groß",
+     "rating": 84,
+     "color": "epl_potm",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      85,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      87,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      86,
+      56
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      87,
+      57
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67365539",
+     "name": "Marmoush",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 111,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      84,
+      80,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      83,
+      45
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id265025",
+     "name": "Cerci",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      77,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      79,
+      61
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.564,
+    "control": 87.2,
+    "attack": 86.12,
+    "defence": 84.25,
+    "net": 0.2337,
+    "vs_reddit": null,
+    "control_cards": [
+     88,
+     88,
+     87,
+     87,
+     86
+    ],
+    "attack_cards": [
+     88,
+     86,
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "defence_cards": [
+     86,
+     85,
+     85,
+     81
+    ],
+    "p_att": 0.8138,
+    "p_def": 0.1844,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 234.4,
+    "att_total": 222.41,
+    "def_total": 211.25
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id238212",
+     "name": "Campbell",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      38,
+      39,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      84
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id227119",
+     "name": "Catley",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 195,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      75,
+      79,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id232074",
+     "name": "Sonnett",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 116310,
+     "card": [
+      69,
+      73,
+      82
+     ],
+     "chem": 2,
+     "eff": [
+      70,
+      74,
+      83
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227678",
+     "name": "Konsa",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      67,
+      73,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      75,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50414682",
+     "name": "Rader",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 698,
+     "card": [
+      84,
+      86,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      88,
+      38
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id84076845",
+     "name": "Groß",
+     "rating": 84,
+     "color": "epl_potm",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      81,
+      85,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      87,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id237692",
+     "name": "Foden",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      84,
+      84,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      86,
+      56
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      87,
+      57
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67365539",
+     "name": "Marmoush",
+     "rating": 84,
+     "color": "totw_gold",
+     "position": "ST",
+     "nationId": 111,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      84,
+      80,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      83,
+      45
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id265025",
+     "name": "Cerci",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      77,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      79,
+      61
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.564,
+    "control": 87.2,
+    "attack": 86.12,
+    "defence": 84.5,
+    "net": 0.2342,
+    "vs_reddit": null,
+    "control_cards": [
+     88,
+     88,
+     87,
+     87,
+     86
+    ],
+    "attack_cards": [
+     88,
+     86,
+     86,
+     85,
+     85,
+     85,
+     83
+    ],
+    "defence_cards": [
+     86,
+     85,
+     84,
+     83
+    ],
+    "p_att": 0.8138,
+    "p_def": 0.1858,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 234.4,
+    "att_total": 222.41,
+    "def_total": 216.25
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Gerso Evo",
+  "Jerdea Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "Moi Gómez Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Tiffoney Evo",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)"
+ ],
+ "week": "2026-11-30",
+ "changed": "2026-11-28 20:38 UTC",
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "same_as_full": true,
+ "built": "2026-11-28 20:38 UTC"
+}

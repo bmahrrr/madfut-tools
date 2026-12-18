@@ -1,0 +1,50 @@
+{
+ "myclub": {
+  "*": [
+   {
+    "id": "allevo",
+    "label": "All Evos",
+    "include": "evos_all"
+   },
+   {
+    "id": "noltmevo",
+    "label": "No LTMs, Evos or Draft League",
+    "exclude": [
+     {
+      "color": "ltm"
+     },
+     {
+      "color": "evo"
+     },
+     {
+      "color_has": "draft"
+     }
+    ]
+   }
+  ]
+ },
+ "sim": {
+  "*": [
+   {
+    "id": "allevo",
+    "label": "All Evos",
+    "include": "evos_all"
+   },
+   {
+    "id": "noltmevo",
+    "label": "No LTMs, Evos or Draft League",
+    "exclude": [
+     {
+      "color": "ltm"
+     },
+     {
+      "color": "evo"
+     },
+     {
+      "color_has": "draft"
+     }
+    ]
+   }
+  ]
+ }
+}

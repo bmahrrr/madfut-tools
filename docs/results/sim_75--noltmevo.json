@@ -1,0 +1,1442 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "75",
+  "cap": 75,
+  "boosts": [],
+  "bonuses": [
+   {
+    "kind": "nations",
+    "min": 11,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   },
+   {
+    "kind": "clubs",
+    "min": 11,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 27,
+   "players": [
+    {
+     "id": "id189117",
+     "name": "Bürki",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 39,
+     "clubId": 113018,
+     "card": [
+      34,
+      30,
+      76
+     ],
+     "chem": 1,
+     "eff": [
+      37,
+      33,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255533",
+     "name": "Ndayishimiye",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 102,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      62,
+      69,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      74,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id245410",
+     "name": "Talbi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 145,
+     "leagueId": 16,
+     "clubId": 217,
+     "card": [
+      46,
+      51,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      56,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id269181",
+     "name": "Coppola",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 16,
+     "clubId": 111817,
+     "card": [
+      52,
+      59,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      57,
+      64,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id256782",
+     "name": "Nanasi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 16,
+     "clubId": 76,
+     "card": [
+      72,
+      75,
+      37
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      42
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id238463",
+     "name": "Haidara",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 126,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      72,
+      75,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      74
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id230767",
+     "name": "Renato Sanches",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 16,
+     "clubId": 73,
+     "card": [
+      74,
+      76,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      75
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id242577",
+     "name": "Faivre",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      76,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id240507",
+     "name": "Gomes",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 16,
+     "clubId": 219,
+     "card": [
+      74,
+      75,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      74
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id242816",
+     "name": "Riqui Puig",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      75,
+      76,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      78,
+      79,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id184941",
+     "name": "Sánchez",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 55,
+     "leagueId": 39,
+     "clubId": 111139,
+     "card": [
+      77,
+      76,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      80,
+      79,
+      52
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.902,
+    "control": 80.4,
+    "attack": 78.73,
+    "defence": 79.75,
+    "net": 0.7978,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     80,
+     79,
+     79,
+     79,
+     78,
+     77,
+     77
+    ],
+    "defence_cards": [
+     80,
+     80,
+     80,
+     79
+    ],
+    "p_att": 0.8841,
+    "p_def": 0.965,
+    "chem": 27,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 224.8,
+    "att_total": 214.03,
+    "def_total": 189.5,
+    "swaps_checked": 42741,
+    "round_robin": {
+     "points": 2.6765,
+     "teams": 67
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id204092",
+       "id265301",
+       "id266551",
+       "id75087",
+       "id243354",
+       "id80376",
+       "id266918",
+       "id204497",
+       "id208618",
+       "id258715",
+       "id184941"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id235312",
+       "id265301",
+       "id266551",
+       "id239756",
+       "id199564",
+       "id219953",
+       "id267976",
+       "id242816",
+       "id208618",
+       "id264173",
+       "id260463"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id199803",
+       "id265301",
+       "id266551",
+       "id239756",
+       "id243354",
+       "id204497",
+       "id242816",
+       "id199564",
+       "id208618",
+       "id258715",
+       "id184941"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id257497",
+       "id266160",
+       "id264728",
+       "id243354",
+       "id199564",
+       "id204497",
+       "id190815",
+       "id242816",
+       "id208618",
+       "id199386",
+       "id264173"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id177475",
+       "id247038",
+       "id264736",
+       "id252961",
+       "id260523",
+       "id204497",
+       "id50410197",
+       "id80674",
+       "id232360",
+       "id220883",
+       "id256548"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id247796",
+       "id50584441",
+       "id266551",
+       "id265301",
+       "id80376",
+       "id233874",
+       "id212207",
+       "id198635",
+       "id229804",
+       "id184941",
+       "id230601"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id232645",
+       "id243354",
+       "id79457",
+       "id266551",
+       "id242342",
+       "id199564",
+       "id204497",
+       "id208618",
+       "id242816",
+       "id244205",
+       "id184941"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id235312",
+       "id265301",
+       "id266551",
+       "id239756",
+       "id252079",
+       "id199564",
+       "id267976",
+       "id208618",
+       "id242816",
+       "id264173",
+       "id260463"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id278032",
+       "id239770",
+       "id219670",
+       "id226221",
+       "id208224",
+       "id242342",
+       "id247450",
+       "id212404",
+       "id226797",
+       "id278660",
+       "id269867"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id199803",
+       "id265301",
+       "id258782",
+       "id264930",
+       "id261204",
+       "id264194",
+       "id244895",
+       "id232080",
+       "id260523",
+       "id239138",
+       "id241487"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50559018",
+       "id248003",
+       "id257253",
+       "id251434",
+       "id248384",
+       "id239529",
+       "id80376",
+       "id229804",
+       "id198635",
+       "id184941",
+       "id230601"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id199803",
+       "id266551",
+       "id265301",
+       "id239756",
+       "id243354",
+       "id199564",
+       "id204497",
+       "id242816",
+       "id208618",
+       "id184941",
+       "id258715"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id199803",
+       "id265301",
+       "id264930",
+       "id266551",
+       "id246885",
+       "id243354",
+       "id204497",
+       "id242816",
+       "id208618",
+       "id184941",
+       "id241162"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id204092",
+       "id246885",
+       "id263836",
+       "id199669",
+       "id247450",
+       "id199564",
+       "id242342",
+       "id226797",
+       "id208618",
+       "id242816",
+       "id184941"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id247796",
+       "id266551",
+       "id264930",
+       "id265301",
+       "id246885",
+       "id243354",
+       "id223790",
+       "id258715",
+       "id208618",
+       "id272073",
+       "id184941"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id278032",
+       "id201389",
+       "id266551",
+       "id258782",
+       "id251434",
+       "id235374",
+       "id237670",
+       "id212207",
+       "id229804",
+       "id230601",
+       "id184941"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id224241",
+       "id190815",
+       "id266949",
+       "id243354",
+       "id265726",
+       "id208618",
+       "id199564",
+       "id71532",
+       "id242816",
+       "id252021",
+       "id256102"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id247796",
+       "id266551",
+       "id255874",
+       "id265301",
+       "id50584905",
+       "id239756",
+       "id199564",
+       "id266918",
+       "id242816",
+       "id203362",
+       "id184941"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id204092",
+       "id190815",
+       "id264728",
+       "id243354",
+       "id220385",
+       "id208618",
+       "id246960",
+       "id71532",
+       "id204060",
+       "id231240",
+       "id199386"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id199482",
+       "id50573233",
+       "id219581",
+       "id239756",
+       "id50587656",
+       "id262568",
+       "id50593178",
+       "id237937",
+       "id262642",
+       "id50609337",
+       "id219216"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id235312",
+       "id261224",
+       "id265301",
+       "id266551",
+       "id266949",
+       "id208618",
+       "id199564",
+       "id242816",
+       "id267976",
+       "id272073",
+       "id184941"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id246139",
+       "id261224",
+       "id266949",
+       "id265301",
+       "id266551",
+       "id208618",
+       "id199564",
+       "id267976",
+       "id242816",
+       "id184941",
+       "id260463"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id247796",
+       "id266551",
+       "id245426",
+       "id258782",
+       "id265301",
+       "id239756",
+       "id199564",
+       "id242816",
+       "id270892",
+       "id203362",
+       "id184941"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id199803",
+       "id215449",
+       "id212212",
+       "id243354",
+       "id74871",
+       "id208618",
+       "id204497",
+       "id242816",
+       "id199564",
+       "id184941",
+       "id258715"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id247796",
+       "id266551",
+       "id50584905",
+       "id245426",
+       "id239756",
+       "id265301",
+       "id242816",
+       "id266918",
+       "id199564",
+       "id184941",
+       "id264173"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id224241",
+       "id190815",
+       "id233097",
+       "id231633",
+       "id266551",
+       "id251942",
+       "id80376",
+       "id234741",
+       "id71532",
+       "id267680",
+       "id184941"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id201095",
+       "id201389",
+       "id268573",
+       "id220534",
+       "id266551",
+       "id235374",
+       "id245461",
+       "id226797",
+       "id242342",
+       "id212404",
+       "id244205"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id277823",
+       "id266551",
+       "id245426",
+       "id220534",
+       "id258782",
+       "id265301",
+       "id80376",
+       "id266918",
+       "id50537217",
+       "id235374",
+       "id50567490"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id224241",
+       "id190815",
+       "id246885",
+       "id202429",
+       "id50597038",
+       "id208618",
+       "id215449",
+       "id204497",
+       "id71532",
+       "id50603455",
+       "id252021"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50559018",
+       "id266551",
+       "id258782",
+       "id239756",
+       "id245426",
+       "id265301",
+       "id80376",
+       "id70786",
+       "id251690",
+       "id232104",
+       "id184941"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id223150",
+     "name": "Mpasi",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 110,
+     "leagueId": 16,
+     "clubId": 1738,
+     "card": [
+      36,
+      32,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      41,
+      37,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255533",
+     "name": "Ndayishimiye",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 102,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      62,
+      69,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      74,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id245410",
+     "name": "Talbi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 145,
+     "leagueId": 16,
+     "clubId": 217,
+     "card": [
+      46,
+      51,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      56,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id269181",
+     "name": "Coppola",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 16,
+     "clubId": 111817,
+     "card": [
+      52,
+      59,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      57,
+      64,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id203486",
+     "name": "Hazard",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      75,
+      75,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      59
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id256782",
+     "name": "Nanasi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 16,
+     "clubId": 76,
+     "card": [
+      72,
+      75,
+      37
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      42
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id230767",
+     "name": "Renato Sanches",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 16,
+     "clubId": 73,
+     "card": [
+      74,
+      76,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      75
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id242577",
+     "name": "Faivre",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      76,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id240507",
+     "name": "Gomes",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 16,
+     "clubId": 219,
+     "card": [
+      74,
+      75,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      74
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id237960",
+     "name": "Mama Baldé",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "LW",
+     "nationId": 119,
+     "leagueId": 16,
+     "clubId": 378,
+     "card": [
+      74,
+      67,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      72,
+      59
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id246548",
+     "name": "Sahraoui",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 129,
+     "leagueId": 16,
+     "clubId": 65,
+     "card": [
+      73,
+      73,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      78,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8966,
+    "control": 80.4,
+    "attack": 78.74,
+    "defence": 79.75,
+    "net": 0.8156,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     80,
+     79,
+     79,
+     79,
+     78,
+     77
+    ],
+    "defence_cards": [
+     80,
+     80,
+     80,
+     79
+    ],
+    "p_att": 0.9039,
+    "p_def": 0.965,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.4,
+    "att_total": 214.0,
+    "def_total": 191.5
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 27,
+   "players": [
+    {
+     "id": "id189117",
+     "name": "Bürki",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 39,
+     "clubId": 113018,
+     "card": [
+      34,
+      30,
+      76
+     ],
+     "chem": 1,
+     "eff": [
+      37,
+      33,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255533",
+     "name": "Ndayishimiye",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 102,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      62,
+      69,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      74,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id269181",
+     "name": "Coppola",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 16,
+     "clubId": 111817,
+     "card": [
+      52,
+      59,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      57,
+      64,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id245410",
+     "name": "Talbi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 145,
+     "leagueId": 16,
+     "clubId": 217,
+     "card": [
+      46,
+      51,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      56,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id230767",
+     "name": "Renato Sanches",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 16,
+     "clubId": 73,
+     "card": [
+      74,
+      76,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      75
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id203486",
+     "name": "Hazard",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      75,
+      75,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      59
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id256782",
+     "name": "Nanasi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 16,
+     "clubId": 76,
+     "card": [
+      72,
+      75,
+      37
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      42
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id240507",
+     "name": "Gomes",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 16,
+     "clubId": 219,
+     "card": [
+      74,
+      75,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      74
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id242577",
+     "name": "Faivre",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 57,
+     "card": [
+      74,
+      76,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id242816",
+     "name": "Riqui Puig",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      75,
+      76,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      78,
+      79,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id184941",
+     "name": "Sánchez",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 55,
+     "leagueId": 39,
+     "clubId": 111139,
+     "card": [
+      77,
+      76,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      80,
+      79,
+      52
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8966,
+    "control": 80.4,
+    "attack": 79.03,
+    "defence": 78.8,
+    "net": 0.8136,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     80,
+     80,
+     79,
+     79,
+     78,
+     77
+    ],
+    "defence_cards": [
+     80,
+     80,
+     80,
+     79,
+     75
+    ],
+    "p_att": 0.9164,
+    "p_def": 0.8223,
+    "chem": 27,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.4,
+    "att_total": 213.73,
+    "def_total": 198.6
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Jerdea Evo",
+  "Jorge Ortíz Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-12 23:41 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-12 23:41 UTC"
+}

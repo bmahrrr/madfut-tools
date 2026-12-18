@@ -1,0 +1,1465 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "89",
+  "cap": 89,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 31,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "nations",
+    "min": 10,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ],
+  "beat": [
+   [
+    "id83937619",
+    "id266690",
+    "id50509061",
+    "id84026681",
+    "id055",
+    "evo_Can_89",
+    "id168542",
+    "evo_Clauss_88",
+    "evx_id67316992_25",
+    "id50542758",
+    "id120274"
+   ]
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-1-4-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238428",
+     "name": "Schmeichel",
+     "rating": 89,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      45,
+      38,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      41,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id058",
+     "name": "Hermoso",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      75,
+      82,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      86,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241436",
+     "name": "Bassey",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 133,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      62,
+      64,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Can_89",
+     "name": "Can",
+     "rating": 89,
+     "color": "evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      80,
+      89,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      93,
+      93
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Çalhanoğlu_89",
+     "name": "Çalhanoğlu",
+     "rating": 89,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      90,
+      90,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      94,
+      87
+     ],
+     "evos": [
+      "Ultimate Scream Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id50402434_20",
+     "name": "King",
+     "rating": 88,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      89,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      76
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id233084_8_12",
+     "name": "Molina",
+     "rating": 88,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      86,
+      89,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      91
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id051",
+     "name": "Malen",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      91,
+      85,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      89,
+      53
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id120274",
+     "name": "Di Natale",
+     "rating": 88,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 114605,
+     "card": [
+      89,
+      85,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      89,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8471,
+    "control": 93.4,
+    "attack": 93.85,
+    "defence": 90.0,
+    "net": 0.5395,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     94,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     96,
+     95,
+     94,
+     92,
+     91,
+     91
+    ],
+    "defence_cards": [
+     93,
+     93,
+     92,
+     92,
+     80
+    ],
+    "p_att": 0.7822,
+    "p_def": 0.2269,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 266.6,
+    "att_total": 245.88,
+    "def_total": 230.6,
+    "round_robin": {
+     "points": 2.4802,
+     "teams": 66
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84026681",
+       "evx_id269087_8_15",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "id055",
+       "evx_id67388037_27_12",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id1183",
+       "evx_id227357_8_15",
+       "id84026681",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "evx_id50596510_21",
+       "evx_id67388037_27_12",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "id1183",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "id168542",
+       "evo_Çalhanoğlu_89",
+       "id054",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id138956",
+       "id1183",
+       "id84026681",
+       "evo_Can_89",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "evx_id50596510_21",
+       "evx_id67388037_27_12",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "ltm_comuzzo89",
+       "evx_id227357_8_15",
+       "evx_id50564136_12",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "id168542",
+       "id50511823",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id1183",
+       "id84026681",
+       "evx_id227357_8_15",
+       "evx_id50407181_20",
+       "evo_Can_89",
+       "evx_id50596510_21",
+       "evx_id67388037_27_12",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evx_id50407181_20",
+       "evo_Can_89",
+       "id055",
+       "evx_id67388037_27_12",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id1183",
+       "evx_id227357_8_15",
+       "evx_id50564136_12",
+       "evx_id50407181_20",
+       "id168542",
+       "evo_Can_89",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id138956",
+       "id1183",
+       "id055",
+       "evo_Can_89",
+       "evx_id50596510_21",
+       "evx_id67388037_27_12",
+       "evo_Çalhanoğlu_89",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "evx_id50564136_12",
+       "id1183",
+       "evx_id227357_8_15",
+       "evx_id50407181_20",
+       "id168542",
+       "id190046",
+       "id50511823",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evo_Can_89",
+       "id024",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "evx_id67388037_27_12",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "id024",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "evx_id67388037_27_12",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "evx_id50564136_12",
+       "id84026681",
+       "evx_id227357_8_15",
+       "evx_id50582506_25",
+       "evo_Can_89",
+       "evx_id50407181_20",
+       "id1238",
+       "id054",
+       "evx_id50574680_19",
+       "id051"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id138956",
+       "id1183",
+       "evo_Can_89",
+       "id024",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "evx_id67388037_27_12",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id138956",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "evo_Can_89",
+       "evx_id50582506_25",
+       "id120274",
+       "evx_id50407181_20",
+       "evx_id50579813_21",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id1183",
+       "id84026681",
+       "evx_id234730_8_15",
+       "id054",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evx_id234730_8_15",
+       "id054",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id034",
+       "id84026681",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "evx_id50575305_25",
+       "evo_Can_89",
+       "id055",
+       "evx_id50407181_20",
+       "id051",
+       "evx_id50517794_23"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id50565310",
+       "id138956",
+       "id84026681",
+       "id1183",
+       "evx_id233084_8_12",
+       "evo_Can_89",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id034",
+       "id1183",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "id1615",
+       "evx_id50596510_21",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id1183",
+       "id84026681",
+       "evx_id234730_8_15",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "id055",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id1183",
+       "id138956",
+       "id84026681",
+       "evx_id234730_8_15",
+       "id055",
+       "id054",
+       "evo_Çalhanoğlu_89",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id034",
+       "evx_id227357_8_15",
+       "evx_id50564136_12",
+       "id1183",
+       "evx_id50575305_25",
+       "evx_id50402434_20",
+       "evo_Can_89",
+       "id055",
+       "id051",
+       "id120274"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id50565310",
+       "id84026681",
+       "id138956",
+       "id1183",
+       "evx_id233084_8_12",
+       "evo_Can_89",
+       "evo_Çalhanoğlu_89",
+       "id055",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "evx_id50564136_12",
+       "id84026681",
+       "evx_id227357_8_15",
+       "evx_id50575305_25",
+       "id168542",
+       "id83886326",
+       "id055",
+       "evo_Giroud_89",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id84026681",
+       "id1615",
+       "evx_id234730_8_15",
+       "evx_id50407181_20",
+       "evo_Çalhanoğlu_89",
+       "id055",
+       "evx_id67388037_27_12",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id1615",
+       "id138956",
+       "id1183",
+       "evx_id234730_8_15",
+       "evx_id50407181_20",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "evx_id67388037_27_12",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id034",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "evx_id50559326_21",
+       "evx_id50575305_25",
+       "evx_id50407181_20",
+       "id055",
+       "evo_Can_89",
+       "id84165253",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id50565310",
+       "id1183",
+       "id138956",
+       "id84026681",
+       "evo_Clauss_88",
+       "id055",
+       "evo_Çalhanoğlu_89",
+       "evo_Can_89",
+       "evx_id67388037_27_12",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id034",
+       "id138956",
+       "evx_id50564136_12",
+       "evx_id227357_8_15",
+       "evx_id50575305_25",
+       "evx_id50407181_20",
+       "evo_Can_89",
+       "id83886326",
+       "evx_id50567453_23",
+       "id051"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-5-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238428",
+     "name": "Schmeichel",
+     "rating": 89,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      45,
+      38,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      41,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id241436",
+     "name": "Bassey",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 133,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      62,
+      64,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id058",
+     "name": "Hermoso",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      75,
+      82,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      86,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Can_89",
+     "name": "Can",
+     "rating": 89,
+     "color": "evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      80,
+      89,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      93,
+      93
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evx_id50402434_20",
+     "name": "King",
+     "rating": 88,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      89,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      76
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Çalhanoğlu_89",
+     "name": "Çalhanoğlu",
+     "rating": 89,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      90,
+      90,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      94,
+      87
+     ],
+     "evos": [
+      "Ultimate Scream Upgrade"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id233084_8_12",
+     "name": "Molina",
+     "rating": 88,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      86,
+      89,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      91
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id051",
+     "name": "Malen",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      91,
+      85,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      89,
+      53
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id120274",
+     "name": "Di Natale",
+     "rating": 88,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 114605,
+     "card": [
+      89,
+      85,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      89,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8471,
+    "control": 93.4,
+    "attack": 93.97,
+    "defence": 87.67,
+    "net": 0.5493,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     94,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     96,
+     95,
+     94,
+     92,
+     91,
+     91
+    ],
+    "defence_cards": [
+     93,
+     93,
+     92,
+     92,
+     80,
+     76
+    ],
+    "p_att": 0.8008,
+    "p_def": 0.1894,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 266.6,
+    "att_total": 247.68,
+    "def_total": 235.67
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id238428",
+     "name": "Schmeichel",
+     "rating": 89,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 13,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      45,
+      38,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      48,
+      41,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id058",
+     "name": "Hermoso",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      75,
+      82,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      86,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241436",
+     "name": "Bassey",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 133,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      62,
+      64,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id50402434_20",
+     "name": "King",
+     "rating": 88,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      89,
+      90,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      76
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Can_89",
+     "name": "Can",
+     "rating": 89,
+     "color": "evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      80,
+      89,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      93,
+      93
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id233084_8_12",
+     "name": "Molina",
+     "rating": 88,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      86,
+      89,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      91
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Çalhanoğlu_89",
+     "name": "Çalhanoğlu",
+     "rating": 89,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      90,
+      90,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      94,
+      87
+     ],
+     "evos": [
+      "Ultimate Scream Upgrade"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id120274",
+     "name": "Di Natale",
+     "rating": 88,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 114605,
+     "card": [
+      89,
+      85,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      89,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id051",
+     "name": "Malen",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      91,
+      85,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      89,
+      53
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8471,
+    "control": 93.4,
+    "attack": 93.97,
+    "defence": 89.25,
+    "net": 0.5459,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     94,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     96,
+     95,
+     94,
+     92,
+     91,
+     91
+    ],
+    "defence_cards": [
+     93,
+     92,
+     92,
+     80
+    ],
+    "p_att": 0.8008,
+    "p_def": 0.1674,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 266.6,
+    "att_total": 247.68,
+    "def_total": 220.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Bronze Pro-Dribbler",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "Indian League Bronze",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver",
+  "TOTW Upgrade",
+  "Ultimate Scream Upgrade"
+ ],
+ "built": "2026-12-15 06:55 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-15 06:55 UTC"
+}

@@ -1,0 +1,959 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "89",
+  "cap": 89,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 14,
+    "att": 1,
+    "ctl": 2,
+    "def": 0
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "types",
+    "min": 7,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id200110",
+     "name": "Bizot",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      35,
+      30,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      38,
+      33,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "ltm_comuzzo89",
+     "name": "Comuzzo",
+     "rating": 89,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      67,
+      76,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      79,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id1183",
+     "name": "Cannavaro",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      62,
+      64,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      74,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Oxlade-Chamberlain_87",
+     "name": "Oxlade-Chamberlain",
+     "rating": 87,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 50,
+     "clubId": 78,
+     "card": [
+      88,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      84
+     ],
+     "evos": [
+      "Scottish Premiership Silver"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      84
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      90
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evx_id50557810_12",
+     "name": "Buendía",
+     "rating": 89,
+     "color": "ucl_rttk",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      90,
+      90,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      93,
+      79
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id167134",
+     "name": "Papin",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      75,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      78,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id227263",
+     "name": "Smith",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      89,
+      54
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.672,
+    "control": 93.0,
+    "attack": 92.4,
+    "defence": 88.5,
+    "net": 0.2839,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     93,
+     93,
+     92,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     93,
+     93,
+     87,
+     81
+    ],
+    "p_att": 0.6761,
+    "p_def": 0.3688,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 269.0,
+    "att_total": 244.64,
+    "def_total": 213.5,
+    "round_robin": {
+     "wins": 26.5,
+     "margin": 4.5757
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id200110",
+     "name": "Bizot",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      35,
+      30,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      38,
+      33,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      74,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id1183",
+     "name": "Cannavaro",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      62,
+      64,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo89",
+     "name": "Comuzzo",
+     "rating": 89,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      67,
+      76,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      79,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50557810_12",
+     "name": "Buendía",
+     "rating": 89,
+     "color": "ucl_rttk",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      90,
+      90,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      93,
+      79
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      84
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      90
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Oxlade-Chamberlain_87",
+     "name": "Oxlade-Chamberlain",
+     "rating": 87,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 50,
+     "clubId": 78,
+     "card": [
+      88,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      84
+     ],
+     "evos": [
+      "Scottish Premiership Silver"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id167134",
+     "name": "Papin",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      75,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      78,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id227263",
+     "name": "Smith",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      89,
+      54
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.672,
+    "control": 93.0,
+    "attack": 92.4,
+    "defence": 88.5,
+    "net": 0.2839,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     93,
+     93,
+     92,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     93,
+     93,
+     87,
+     81
+    ],
+    "p_att": 0.6761,
+    "p_def": 0.3688,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 269.0,
+    "att_total": 244.64,
+    "def_total": 213.5
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id200110",
+     "name": "Bizot",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      35,
+      30,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      38,
+      33,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      74,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id1183",
+     "name": "Cannavaro",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      62,
+      64,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo89",
+     "name": "Comuzzo",
+     "rating": 89,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      67,
+      76,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      79,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "evx_id50557810_12",
+     "name": "Buendía",
+     "rating": 89,
+     "color": "ucl_rttk",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 2,
+     "card": [
+      90,
+      90,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      93,
+      79
+     ],
+     "evos": [
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      84
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Oxlade-Chamberlain_87",
+     "name": "Oxlade-Chamberlain",
+     "rating": 87,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 50,
+     "clubId": 78,
+     "card": [
+      88,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      84
+     ],
+     "evos": [
+      "Scottish Premiership Silver"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      87,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      90
+     ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id167134",
+     "name": "Papin",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      75,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      78,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id227263",
+     "name": "Smith",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      84,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      89,
+      54
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.672,
+    "control": 93.0,
+    "attack": 92.33,
+    "defence": 88.8,
+    "net": 0.2628,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     93,
+     93,
+     92,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     93,
+     93,
+     90,
+     87,
+     81
+    ],
+    "p_att": 0.6696,
+    "p_def": 0.3136,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 269.0,
+    "att_total": 243.33,
+    "def_total": 225.2
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "German Defender",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro"
+ ],
+ "built": "2026-11-20 22:37 UTC",
+ "week": "2026-11-16",
+ "changed": "2026-11-16 02:58 UTC"
+}

@@ -1,0 +1,967 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "90",
+  "cap": 90,
+  "boosts": [
+   {
+    "on": "color",
+    "id": "icons",
+    "att": 1,
+    "ctl": 1,
+    "def": 0
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "leagues",
+    "min": 8,
+    "att": 0,
+    "ctl": 0,
+    "def": 2
+   }
+  ],
+  "rebuilt": "2026-11-22: Icon chem, Icons boost and full-chem Evo fixes"
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      50,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id243599_7_8_15",
+     "name": "Ouaneh",
+     "rating": 90,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 330,
+     "clubId": 110750,
+     "card": [
+      71,
+      77,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      79,
+      96
+     ],
+     "evos": [
+      "Romanian Superliga Silver",
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id030",
+     "name": "Konsa",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      72,
+      81,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      83,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50402614_20",
+     "name": "Jacobo Ramón",
+     "rating": 90,
+     "color": "future_stars",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      69,
+      70,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      72,
+      96
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id029",
+     "name": "Grimaldo",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 240,
+     "card": [
+      88,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      88
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id7763",
+     "name": "Pirlo",
+     "rating": 90,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      90,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id207439_6_12",
+     "name": "Paredes",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      86,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      88
+     ],
+     "evos": [
+      "Midfielder Attack Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id025",
+     "name": "Thauvin",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      89,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id191190",
+     "name": "Rivellino",
+     "rating": 90,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id202126",
+     "name": "Kane",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      90,
+      81,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      83,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67330026",
+     "name": "Batistuta",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      80,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.552,
+    "control": 93.0,
+    "attack": 91.82,
+    "defence": 95.5,
+    "net": 0.0704,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     92,
+     92,
+     91,
+     90,
+     88,
+     88
+    ],
+    "defence_cards": [
+     96,
+     96,
+     95,
+     95
+    ],
+    "p_att": 0.1214,
+    "p_def": 1.0,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": true,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 256.2,
+    "att_total": 237.95,
+    "def_total": 233.75,
+    "swaps_checked": 60157,
+    "round_robin": {
+     "wins": 0.5,
+     "margin": 0.3139
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      50,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id243599_7_8_15",
+     "name": "Ouaneh",
+     "rating": 90,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 330,
+     "clubId": 110750,
+     "card": [
+      71,
+      77,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      79,
+      96
+     ],
+     "evos": [
+      "Romanian Superliga Silver",
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id030",
+     "name": "Konsa",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      72,
+      81,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      83,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo90",
+     "name": "Comuzzo",
+     "rating": 90,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      68,
+      78,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      80,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id029",
+     "name": "Grimaldo",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 240,
+     "card": [
+      88,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      88
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id7763",
+     "name": "Pirlo",
+     "rating": 90,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      90,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id207439_6_12",
+     "name": "Paredes",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      86,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      88
+     ],
+     "evos": [
+      "Midfielder Attack Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id025",
+     "name": "Thauvin",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      89,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id191190",
+     "name": "Rivellino",
+     "rating": 90,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id202126",
+     "name": "Kane",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      90,
+      81,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      83,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67330026",
+     "name": "Batistuta",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      80,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.552,
+    "control": 93.0,
+    "attack": 91.82,
+    "defence": 95.25,
+    "net": 0.0704,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     92,
+     92,
+     91,
+     90,
+     88,
+     88
+    ],
+    "defence_cards": [
+     96,
+     95,
+     95,
+     95
+    ],
+    "p_att": 0.1214,
+    "p_def": 1.0,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": true,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 256.2,
+    "att_total": 237.95,
+    "def_total": 235.25
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      50,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id030",
+     "name": "Konsa",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      72,
+      81,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      83,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50402614_20",
+     "name": "Jacobo Ramón",
+     "rating": 90,
+     "color": "future_stars",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      69,
+      70,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      72,
+      96
+     ],
+     "evos": [
+      "Future Stars Upgrade"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id243599_7_8_15",
+     "name": "Ouaneh",
+     "rating": 90,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 330,
+     "clubId": 110750,
+     "card": [
+      71,
+      77,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      79,
+      96
+     ],
+     "evos": [
+      "Romanian Superliga Silver",
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id029",
+     "name": "Grimaldo",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 240,
+     "card": [
+      88,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      93,
+      88
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evx_id207439_6_12",
+     "name": "Paredes",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1877,
+     "card": [
+      86,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      88
+     ],
+     "evos": [
+      "Midfielder Attack Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id7763",
+     "name": "Pirlo",
+     "rating": 90,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      90,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      93,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id025",
+     "name": "Thauvin",
+     "rating": 90,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      89,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      66
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id191190",
+     "name": "Rivellino",
+     "rating": 90,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      93,
+      54
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id202126",
+     "name": "Kane",
+     "rating": 90,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      90,
+      81,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      83,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67330026",
+     "name": "Batistuta",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      80,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.552,
+    "control": 93.0,
+    "attack": 91.82,
+    "defence": 95.5,
+    "net": 0.0704,
+    "vs_reddit": null,
+    "control_cards": [
+     93,
+     93,
+     93,
+     93,
+     93
+    ],
+    "attack_cards": [
+     93,
+     92,
+     92,
+     91,
+     90,
+     88,
+     88
+    ],
+    "defence_cards": [
+     96,
+     96,
+     95,
+     95
+    ],
+    "p_att": 0.1214,
+    "p_def": 1.0,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": true,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 256.2,
+    "att_total": 237.95,
+    "def_total": 233.75
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Silver"
+ ],
+ "built": "2026-11-25 22:53 UTC",
+ "week": "2026-11-23",
+ "changed": "2026-11-25 22:53 UTC"
+}

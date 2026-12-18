@@ -1,0 +1,1383 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "75",
+  "cap": 75,
+  "boosts": [],
+  "bonuses": [
+   {
+    "kind": "clubs",
+    "min": 11,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   },
+   {
+    "kind": "nations",
+    "min": 11,
+    "att": 2,
+    "ctl": 0,
+    "def": 0
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id220433",
+     "name": "Óscar Whalley",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 341,
+     "clubId": 1880,
+     "card": [
+      34,
+      30,
+      71
+     ],
+     "chem": 2,
+     "eff": [
+      36,
+      32,
+      73
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id255874",
+     "name": "Pereira",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 341,
+     "clubId": 1882,
+     "card": [
+      56,
+      58,
+      76
+     ],
+     "chem": 1,
+     "eff": [
+      57,
+      59,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231838",
+     "name": "Wöber",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 34,
+     "card": [
+      60,
+      64,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      67,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      73,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id242342",
+     "name": "Lódico",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 101085,
+     "card": [
+      74,
+      77,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id226797",
+     "name": "Malcorra",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      74,
+      77,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id204497",
+     "name": "Stöger",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      73,
+      77,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      80,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id208618",
+     "name": "Lucas Vázquez",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      76,
+      77,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      75
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id247450",
+     "name": "Palavecino",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      74,
+      77,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      68
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id258715",
+     "name": "Hollerbach",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 169,
+     "card": [
+      76,
+      71,
+      35
+     ],
+     "chem": 2,
+     "eff": [
+      78,
+      73,
+      37
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id244205",
+     "name": "Salas",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111020,
+     "card": [
+      76,
+      71,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      74,
+      59
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8807,
+    "control": 80.0,
+    "attack": 78.12,
+    "defence": 76.0,
+    "net": 0.7182,
+    "vs_reddit": null,
+    "control_cards": [
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     79,
+     79,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     78,
+     77,
+     76,
+     73
+    ],
+    "p_att": 0.8596,
+    "p_def": 0.3616,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 224.2,
+    "att_total": 209.77,
+    "def_total": 191.5,
+    "swaps_checked": 42788,
+    "round_robin": {
+     "points": 2.5978,
+     "teams": 66
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id203042",
+       "id266551",
+       "id75087",
+       "id248602",
+       "id220659",
+       "ltm_ngumoha75",
+       "id50537217",
+       "id266918",
+       "id267680",
+       "evo_Kanté_74",
+       "evo_Tiffoney_74"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id235312",
+       "id266551",
+       "id202429",
+       "id246885",
+       "id243354",
+       "id242342",
+       "id204497",
+       "id226797",
+       "id208618",
+       "id245461",
+       "id244205"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "evo_Olschowsky_74",
+       "id265301",
+       "id266551",
+       "id239756",
+       "evo_Lim Dug Keun_75",
+       "id204497",
+       "id227659",
+       "id239138",
+       "id264194",
+       "id258715",
+       "id245054"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id203775",
+       "id260233",
+       "id246885",
+       "id243133",
+       "id199564",
+       "id204497",
+       "id242342",
+       "id226797",
+       "id208618",
+       "id270107",
+       "id242816"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id73838",
+       "id50414329",
+       "id238008",
+       "id227855",
+       "id251132",
+       "id261204",
+       "evo_Jerdea_70",
+       "id275343",
+       "id246785",
+       "id186537",
+       "id226604"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id233267",
+       "id214436",
+       "id262027",
+       "id265301",
+       "ltm_ngumoha75",
+       "id242816",
+       "id199564",
+       "id232104",
+       "id184941",
+       "evo_Tiffoney_74",
+       "evo_Kanté_74"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "evo_Olschowsky_74",
+       "id260931",
+       "id265301",
+       "id266551",
+       "id215449",
+       "id204497",
+       "id199564",
+       "id208618",
+       "id242816",
+       "id184941",
+       "evo_Kanté_74"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id219522",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id265301",
+       "id242342",
+       "id279836",
+       "id226797",
+       "id248231",
+       "id247450",
+       "id245461",
+       "id244205"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id261417",
+       "id79457",
+       "id278659",
+       "id243354",
+       "id204497",
+       "id242342",
+       "id247450",
+       "id208618",
+       "id226797",
+       "id244205",
+       "id245461"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id73373",
+       "id264736",
+       "id259173",
+       "id258782",
+       "id261204",
+       "id199564",
+       "evo_Jerdea_70",
+       "id279200",
+       "id260523",
+       "id208919",
+       "id232729"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50559018",
+       "id253296",
+       "id265301",
+       "id225236",
+       "id238072",
+       "id231227",
+       "id80376",
+       "id184941",
+       "id232104",
+       "evo_Kanté_74",
+       "evo_Tiffoney_74"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evo_Olschowsky_74",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id202429",
+       "id243354",
+       "id199564",
+       "id204497",
+       "id242816",
+       "id208618",
+       "evo_Kanté_74",
+       "id184941"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evo_Olschowsky_74",
+       "id266551",
+       "id239756",
+       "id265301",
+       "id243354",
+       "evo_Lim Dug Keun_75",
+       "id204497",
+       "id227659",
+       "id264194",
+       "id245054",
+       "id248712"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id204092",
+       "id243354",
+       "id219670",
+       "evo_Lim Dug Keun_75",
+       "id204497",
+       "id247450",
+       "id242342",
+       "id226797",
+       "id208618",
+       "id258715",
+       "id245461"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evo_Olschowsky_74",
+       "id258782",
+       "id266551",
+       "ltm_comuzzo75",
+       "id243354",
+       "evo_Lim Dug Keun_75",
+       "id264194",
+       "id227659",
+       "id269276",
+       "id245054",
+       "id248712"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id167948",
+       "id201389",
+       "id214436",
+       "ltm_comuzzo75",
+       "id219581",
+       "id235374",
+       "id242816",
+       "id199564",
+       "id184941",
+       "evo_Tiffoney_74",
+       "evo_Kanté_74"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id199803",
+       "id201389",
+       "id258782",
+       "id243354",
+       "ltm_comuzzo75",
+       "id208618",
+       "id199564",
+       "id204497",
+       "id242816",
+       "id258715",
+       "id184941"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id247796",
+       "id266551",
+       "id245426",
+       "evo_Lim Dug Keun_75",
+       "id265301",
+       "id239756",
+       "id199564",
+       "id72791",
+       "id242816",
+       "evo_Kanté_74",
+       "id184941"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id75816",
+       "id190815",
+       "id220385",
+       "id219670",
+       "id270033",
+       "id208618",
+       "id247450",
+       "id242342",
+       "id226797",
+       "id252021",
+       "id215330"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id215086",
+       "id258714",
+       "id252442",
+       "id266636",
+       "id221551",
+       "id265544",
+       "id223105",
+       "id230686",
+       "id213597",
+       "id267242",
+       "id74896"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id253741",
+       "id201389",
+       "id258782",
+       "ltm_comuzzo75",
+       "evo_Lim Dug Keun_75",
+       "id235374",
+       "id242816",
+       "id199564",
+       "id253162",
+       "evo_Kanté_74",
+       "id184941"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id224241",
+       "id190815",
+       "id264728",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id208618",
+       "id71532",
+       "id272781",
+       "id246960",
+       "id260463",
+       "id258715"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id247796",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id265301",
+       "id258782",
+       "id239756",
+       "id242816",
+       "id199564",
+       "id72791",
+       "id184941",
+       "evo_Kanté_74"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "evo_Olschowsky_74",
+       "id215449",
+       "id74871",
+       "id202429",
+       "id212212",
+       "id208618",
+       "id242816",
+       "id204497",
+       "id199564",
+       "id258715",
+       "id184941"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id247796",
+       "id266551",
+       "id239756",
+       "evo_Lim Dug Keun_75",
+       "ltm_comuzzo75",
+       "id265301",
+       "id199564",
+       "id242816",
+       "id266918",
+       "evo_Kanté_74",
+       "id184941"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id203042",
+       "id246685",
+       "id219581",
+       "id231633",
+       "ltm_comuzzo75",
+       "id235374",
+       "ltm_ngumoha75",
+       "id199564",
+       "id242816",
+       "id267680",
+       "id184941"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id232645",
+       "id201389",
+       "id266551",
+       "ltm_comuzzo75",
+       "id258782",
+       "id235374",
+       "id245461",
+       "id226797",
+       "id242342",
+       "id212404",
+       "id244205"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id247796",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id258782",
+       "ltm_comuzzo75",
+       "id265301",
+       "ltm_ngumoha75",
+       "id266918",
+       "id253162",
+       "id212404",
+       "id242755"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id267204",
+       "id71388",
+       "id265862",
+       "id260931",
+       "id259173",
+       "ltm_espart74",
+       "id276843",
+       "id244393",
+       "evo_Jerdea_70",
+       "id258494",
+       "id50608859"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50559018",
+       "id266551",
+       "id255874",
+       "id265301",
+       "evo_Lim Dug Keun_75",
+       "id239756",
+       "ltm_ngumoha75",
+       "id266918",
+       "id72791",
+       "id232104",
+       "evo_Tiffoney_74"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id220433",
+     "name": "Óscar Whalley",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 341,
+     "clubId": 1880,
+     "card": [
+      34,
+      30,
+      71
+     ],
+     "chem": 2,
+     "eff": [
+      36,
+      32,
+      73
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id231838",
+     "name": "Wöber",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 34,
+     "card": [
+      60,
+      64,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      67,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      73,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255874",
+     "name": "Pereira",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 341,
+     "clubId": 1882,
+     "card": [
+      56,
+      58,
+      76
+     ],
+     "chem": 1,
+     "eff": [
+      57,
+      59,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id242342",
+     "name": "Lódico",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 101085,
+     "card": [
+      74,
+      77,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id226797",
+     "name": "Malcorra",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      74,
+      77,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id204497",
+     "name": "Stöger",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      73,
+      77,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      80,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id208618",
+     "name": "Lucas Vázquez",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      76,
+      77,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      75
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id247450",
+     "name": "Palavecino",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      74,
+      77,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      68
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id245461",
+     "name": "Colidio",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      76,
+      74,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      77,
+      53
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id258715",
+     "name": "Hollerbach",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 169,
+     "card": [
+      76,
+      71,
+      35
+     ],
+     "chem": 2,
+     "eff": [
+      78,
+      73,
+      37
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8807,
+    "control": 80.0,
+    "attack": 78.12,
+    "defence": 76.0,
+    "net": 0.7158,
+    "vs_reddit": null,
+    "control_cards": [
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     79,
+     79,
+     78,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     78,
+     77,
+     76,
+     73
+    ],
+    "p_att": 0.857,
+    "p_def": 0.3616,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 224.2,
+    "att_total": 208.84,
+    "def_total": 191.5
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id220433",
+     "name": "Óscar Whalley",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 341,
+     "clubId": 1880,
+     "card": [
+      34,
+      30,
+      71
+     ],
+     "chem": 2,
+     "eff": [
+      36,
+      32,
+      73
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id246885",
+     "name": "Capaldo",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 28,
+     "card": [
+      72,
+      70,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      73,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255874",
+     "name": "Pereira",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 341,
+     "clubId": 1882,
+     "card": [
+      56,
+      58,
+      76
+     ],
+     "chem": 1,
+     "eff": [
+      57,
+      59,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231838",
+     "name": "Wöber",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 34,
+     "card": [
+      60,
+      64,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      67,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id247450",
+     "name": "Palavecino",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 341,
+     "clubId": 1878,
+     "card": [
+      74,
+      77,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      68
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id242342",
+     "name": "Lódico",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 101085,
+     "card": [
+      74,
+      77,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id226797",
+     "name": "Malcorra",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      74,
+      77,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      80,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id204497",
+     "name": "Stöger",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 4,
+     "leagueId": 19,
+     "clubId": 23,
+     "card": [
+      73,
+      77,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      80,
+      64
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id208618",
+     "name": "Lucas Vázquez",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      76,
+      77,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      80,
+      75
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id258715",
+     "name": "Hollerbach",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 169,
+     "card": [
+      76,
+      71,
+      35
+     ],
+     "chem": 2,
+     "eff": [
+      78,
+      73,
+      37
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id244205",
+     "name": "Salas",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111020,
+     "card": [
+      76,
+      71,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      74,
+      59
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8807,
+    "control": 80.0,
+    "attack": 78.16,
+    "defence": 74.4,
+    "net": 0.7135,
+    "vs_reddit": null,
+    "control_cards": [
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "attack_cards": [
+     79,
+     79,
+     78,
+     77,
+     77,
+     77,
+     76
+    ],
+    "defence_cards": [
+     78,
+     77,
+     76,
+     73,
+     68
+    ],
+    "p_att": 0.8619,
+    "p_def": 0.2902,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 224.2,
+    "att_total": 208.76,
+    "def_total": 198.2
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-17 21:32 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-13 05:20 UTC"
+}

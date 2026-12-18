@@ -1,0 +1,52 @@
+{
+ "skip": "too weak",
+ "group_cards": 1,
+ "mode": "objective",
+ "objective": {
+  "player": "Hulk",
+  "kind": "duels",
+  "on": "position",
+  "gid": "RW",
+  "count": 10,
+  "id": "hulk-position-RW-duels"
+ },
+ "series": {
+  "key": "86",
+  "cap": 86,
+  "boosts": [
+   {
+    "on": "color",
+    "id": "totw_gold",
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   }
+  ],
+  "minutes": 30,
+  "bonuses": [
+   {
+    "kind": "leagues",
+    "min": 9,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "base_ids": [
+  "id83902334",
+  "id50595413",
+  "id83891547",
+  "id67310399",
+  "id50602173",
+  "evo_Mollet_85",
+  "id50592632",
+  "id50577707",
+  "id67110261",
+  "id50510157",
+  "id50526413"
+ ],
+ "built": "2026-12-12 23:25 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-12 23:25 UTC"
+}

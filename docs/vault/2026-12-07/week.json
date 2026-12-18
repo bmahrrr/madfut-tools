@@ -1,0 +1,366 @@
+{
+ "_help": "Edit this file each week, then commit. The teams rebuild automatically (Sim in a few minutes, My Club in about 50 minutes). See README for the format. My Club teams are built for the best worst case (mode 'robust'), then a final check compares them with the Reddit and hand-built teams against stress tests built for each; set \"mode\": \"standard\" on a series for the older, faster build.",
+ "week": "2026-12-07",
+ "myclub": [
+  {
+   "key": "70",
+   "cap": 70,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 8,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    },
+    {
+     "on": "nation",
+     "id": 13,
+     "att": 0,
+     "ctl": 1,
+     "def": 2
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "77",
+   "cap": 77,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 7,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "on": "nation",
+     "id": 34,
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "82",
+   "cap": 82,
+   "boosts": [
+    {
+     "on": "color",
+     "id": "totw_gold",
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    },
+    {
+     "on": "nation",
+     "id": 14,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "85",
+   "cap": 85,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 21,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 19,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "87",
+   "cap": 87,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 18,
+     "att": 0,
+     "ctl": 2,
+     "def": 2
+    },
+    {
+     "on": "club",
+     "id": 10,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [
+    [
+     "id83930977",
+     "id67310399",
+     "id228174",
+     "id227315",
+     "id67322429",
+     "evo_Mollet_85",
+     "evo_Oxlade-Chamberlain_87",
+     "id83901803",
+     "id226362",
+     "id50569340",
+     "id67336134"
+    ]
+   ],
+   "minutes": 30
+  },
+  {
+   "key": "89",
+   "cap": 89,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 53,
+     "att": 1,
+     "ctl": 2,
+     "def": 0
+    }
+   ],
+   "opponents": [],
+   "minutes": 30,
+   "bonuses": [
+    {
+     "kind": "nations",
+     "min": 10,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "X",
+   "cap": 99,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 31,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ],
+   "opponents": [
+    [
+     "id022",
+     "elite_Leão_92",
+     "id027",
+     "id029",
+     "new_Karetsas_96",
+     "draft_McTominay_94",
+     "id259633",
+     "draft_Scirea_95",
+     "ltm_comuzzo96",
+     "id50597687",
+     "id1179"
+    ]
+   ],
+   "minutes": 30,
+   "bonuses": [
+    {
+     "kind": "types",
+     "min": 8,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  }
+ ],
+ "sim": [
+  {
+   "key": "68",
+   "cap": 68,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 189,
+     "att": 2,
+     "ctl": 0,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 2149,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "beat": [
+    [
+     "id279001",
+     "id78620",
+     "id75023",
+     "id74348",
+     "id271452",
+     "id255010",
+     "id275411",
+     "id275400",
+     "id275418",
+     "id245694",
+     "id277376"
+    ]
+   ]
+  },
+  {
+   "key": "76",
+   "cap": 76,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 38,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "bonuses": [
+    {
+     "kind": "leagues",
+     "min": 8,
+     "att": 0,
+     "ctl": 2,
+     "def": 0
+    }
+   ],
+   "beat": [
+    [
+     "id269921",
+     "id190815",
+     "id79457",
+     "id263556",
+     "id264953",
+     "id208618",
+     "id230658",
+     "id195864",
+     "id200260",
+     "id264422",
+     "id193301"
+    ]
+   ]
+  },
+  {
+   "key": "81",
+   "cap": 81,
+   "boosts": [
+    {
+     "on": "club",
+     "id": 2,
+     "att": 2,
+     "ctl": 0,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 73,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "85",
+   "cap": 85,
+   "boosts": [
+    {
+     "on": "club",
+     "id": 243,
+     "att": 2,
+     "ctl": 2,
+     "def": 0
+    },
+    {
+     "on": "club",
+     "id": 10,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ]
+  },
+  {
+   "key": "88",
+   "cap": 88,
+   "boosts": [
+    {
+     "on": "color",
+     "id": "barclaysmen_hero",
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 21,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "90",
+   "cap": 90,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 45,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "nation",
+     "id": 54,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "X",
+   "cap": 99,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 18,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "on": "nation",
+     "id": 52,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1447 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "86",
+  "cap": 86,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 21,
+    "att": 3,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "club",
+    "id": 22,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "5-3-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id50499143",
+     "name": "Neuer",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      41,
+      46,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      46,
+      48,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      90,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id50752",
+     "name": "King",
+     "rating": 86,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      67,
+      70,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      72,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50559326",
+     "name": "Konsa",
+     "rating": 86,
+     "color": "destined_for_glory",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      71,
+      76,
+      86
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      78,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50561539",
+     "name": "Ryerson",
+     "rating": 86,
+     "color": "halloween",
+     "position": "RM",
+     "nationId": 36,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      84,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      83
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id50552345",
+     "name": "Maddison",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      86,
+      88,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      62
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50584757",
+     "name": "Veerman",
+     "rating": 85,
+     "color": "destined_for_glory",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      86,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50487969",
+     "name": "Akinfenwa",
+     "rating": 86,
+     "color": "hall_of_fut_upgraded",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 132794,
+     "card": [
+      88,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      77,
+      50
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id67314295",
+     "name": "Füllkrug",
+     "rating": 85,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      87,
+      80,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6034,
+    "control": 89.6,
+    "attack": 89.1,
+    "defence": 86.83,
+    "net": 0.2853,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     90,
+     90,
+     88
+    ],
+    "attack_cards": [
+     92,
+     90,
+     89,
+     88,
+     88,
+     88,
+     87
+    ],
+    "defence_cards": [
+     90,
+     90,
+     89,
+     88,
+     83,
+     81
+    ],
+    "p_att": 0.7106,
+    "p_def": 0.4023,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 234.7,
+    "def_total": 233.5,
+    "round_robin": {
+     "points": 2.1132,
+     "teams": 59
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id83902334",
+       "id83891547",
+       "id50559326",
+       "id50752",
+       "id67344599",
+       "id50592632",
+       "id50552345",
+       "id50568691",
+       "id50552358",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50499143",
+       "id83891547",
+       "id50539510",
+       "id50752",
+       "id67355727",
+       "id50592632",
+       "id50584757",
+       "id50595413",
+       "id50568691",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50499143",
+       "id50752",
+       "id83891547",
+       "id229476",
+       "id67355727",
+       "id50561539",
+       "id50584757",
+       "id50595413",
+       "id50523966",
+       "id50487969",
+       "id049"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83902334",
+       "id67229397",
+       "id83891547",
+       "id67310399",
+       "id50592947",
+       "id50592632",
+       "id50595413",
+       "id50552345",
+       "id50523966",
+       "id156353",
+       "id67335223"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83902334",
+       "id229476",
+       "id83891547",
+       "id50752",
+       "id67355727",
+       "id50592632",
+       "id50568691",
+       "id50584757",
+       "id15723",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50499143",
+       "id229476",
+       "id83891547",
+       "id50752",
+       "id50592632",
+       "id50584757",
+       "id50568691",
+       "id15723",
+       "id50595413",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83902334",
+       "id83891547",
+       "id50752",
+       "id229476",
+       "id50561539",
+       "id50584757",
+       "id50552345",
+       "id67380671",
+       "id50595413",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50499143",
+       "id229476",
+       "id50752",
+       "id83891547",
+       "id50561539",
+       "id50584757",
+       "id50552345",
+       "id67380671",
+       "id50595413",
+       "id049",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50499143",
+       "id67310399",
+       "id83891547",
+       "id67229397",
+       "id50592632",
+       "id50552345",
+       "id50592947",
+       "id50523966",
+       "id50595413",
+       "id156353",
+       "id67335223"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50499143",
+       "id83891547",
+       "id229476",
+       "id50752",
+       "id50592632",
+       "id50568691",
+       "id50584757",
+       "id15723",
+       "id50595413",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50499143",
+       "id67229397",
+       "id50589432",
+       "id67310399",
+       "id67344599",
+       "id67335759",
+       "id50592632",
+       "id50595413",
+       "id50552358",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83902334",
+       "id83891547",
+       "id50752",
+       "id229476",
+       "id67355727",
+       "id50592947",
+       "id50561539",
+       "id50595413",
+       "id67380671",
+       "id049",
+       "id50487969"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50499143",
+       "id50608873",
+       "id83891547",
+       "id50752",
+       "id50582506",
+       "id67355727",
+       "id84150468",
+       "id50595413",
+       "id67335194",
+       "id134476925",
+       "id67335223"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50499143",
+       "id67229397",
+       "id83891547",
+       "id67310399",
+       "id50595413",
+       "id50592947",
+       "id50592632",
+       "id50552345",
+       "id50523966",
+       "id67335223",
+       "id156353"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50499143",
+       "id50608873",
+       "id50752",
+       "id83891547",
+       "id67355727",
+       "id50582506",
+       "id84150468",
+       "id50595413",
+       "id67376139",
+       "id134476925",
+       "id67335223"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id275092",
+       "id50752",
+       "id50539510",
+       "id83891547",
+       "id50575305",
+       "id50592947",
+       "id50552345",
+       "id50595413",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id275092",
+       "id83891547",
+       "id229476",
+       "id50752",
+       "id50575305",
+       "id50552345",
+       "id50592947",
+       "id50595413",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id50557023",
+       "id50539510",
+       "id229476",
+       "id50752",
+       "id83891547",
+       "id50552345",
+       "id50592947",
+       "id50595413",
+       "id50487969",
+       "id049"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id50595413",
+       "id50752",
+       "id229476",
+       "id83891547",
+       "id50561539",
+       "id50584757",
+       "id50592947",
+       "id50552345",
+       "id049",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id50557023",
+       "id50559326",
+       "id229476",
+       "id50752",
+       "id83891547",
+       "id50592947",
+       "id50584757",
+       "id50595413",
+       "id049",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id275092",
+       "id83891547",
+       "id50752",
+       "id229476",
+       "id50575305",
+       "id50552345",
+       "id50592947",
+       "id50595413",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id275092",
+       "id83891547",
+       "id50539510",
+       "id50752",
+       "id50575305",
+       "id50595413",
+       "id50592947",
+       "id50552345",
+       "id50510157",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id83891547",
+       "id50559326",
+       "id229476",
+       "id50752",
+       "id50557023",
+       "id50595413",
+       "id50592947",
+       "id50584757",
+       "id50487969",
+       "id049"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id50595413",
+       "id50752",
+       "id229476",
+       "id83891547",
+       "id50561539",
+       "id50584757",
+       "id50592947",
+       "id50552345",
+       "id50487969",
+       "id50510157"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id83891547",
+       "id50539510",
+       "id229476",
+       "id50752",
+       "id50557023",
+       "id50592947",
+       "id50595413",
+       "id50552345",
+       "id049",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83902334",
+       "id50597775",
+       "id83891547",
+       "id50752",
+       "id50559326",
+       "id50575305",
+       "id50592632",
+       "id50552345",
+       "id50568691",
+       "id50552358",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50586451",
+       "id50597775",
+       "id83891547",
+       "id50559326",
+       "id50752",
+       "id50575305",
+       "id50592632",
+       "id50592947",
+       "id50568691",
+       "id50552358",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50499143",
+       "id50557023",
+       "id119152",
+       "id50539510",
+       "id50752",
+       "id83891547",
+       "id50561539",
+       "id50595413",
+       "id50584757",
+       "id50523966",
+       "id50487969"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83902334",
+       "id50595413",
+       "id50589432",
+       "id67229397",
+       "id67310399",
+       "id50561539",
+       "id50592632",
+       "id50552345",
+       "id50584757",
+       "id50523966",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50499143",
+       "id50557023",
+       "id50539510",
+       "id50752",
+       "id229476",
+       "id83891547",
+       "id50592632",
+       "id50584757",
+       "id50568691",
+       "id15723",
+       "id50487969"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id50499143",
+     "name": "Neuer",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      41,
+      46,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      46,
+      48,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      90,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id50752",
+     "name": "King",
+     "rating": 86,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      67,
+      70,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      72,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50559326",
+     "name": "Konsa",
+     "rating": 86,
+     "color": "destined_for_glory",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      71,
+      76,
+      86
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      78,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50561539",
+     "name": "Ryerson",
+     "rating": 86,
+     "color": "halloween",
+     "position": "RM",
+     "nationId": 36,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      84,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      83
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id50584757",
+     "name": "Veerman",
+     "rating": 85,
+     "color": "destined_for_glory",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      86,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50552345",
+     "name": "Maddison",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      86,
+      88,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      62
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67314295",
+     "name": "Füllkrug",
+     "rating": 85,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      87,
+      80,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      65
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50487969",
+     "name": "Akinfenwa",
+     "rating": 86,
+     "color": "hall_of_fut_upgraded",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 132794,
+     "card": [
+      88,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      77,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6034,
+    "control": 89.6,
+    "attack": 89.1,
+    "defence": 86.83,
+    "net": 0.2853,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     90,
+     90,
+     88
+    ],
+    "attack_cards": [
+     92,
+     90,
+     89,
+     88,
+     88,
+     88,
+     87
+    ],
+    "defence_cards": [
+     90,
+     90,
+     89,
+     88,
+     83,
+     81
+    ],
+    "p_att": 0.7106,
+    "p_def": 0.4023,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 234.7,
+    "def_total": 233.5
+   }
+  },
+  {
+   "formation": "5-3-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id50499143",
+     "name": "Neuer",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      41,
+      46,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      46,
+      48,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      90,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id50752",
+     "name": "King",
+     "rating": 86,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      67,
+      70,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      72,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50539510",
+     "name": "Ginter",
+     "rating": 86,
+     "color": "ecl_rttk",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 25,
+     "card": [
+      71,
+      74,
+      86
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      76,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50561539",
+     "name": "Ryerson",
+     "rating": 86,
+     "color": "halloween",
+     "position": "RM",
+     "nationId": 36,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      84,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      83
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50584757",
+     "name": "Veerman",
+     "rating": 85,
+     "color": "destined_for_glory",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      84,
+      86,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50552345",
+     "name": "Maddison",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      86,
+      88,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      90,
+      62
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id67314295",
+     "name": "Füllkrug",
+     "rating": 85,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      87,
+      80,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      82,
+      65
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50487969",
+     "name": "Akinfenwa",
+     "rating": 86,
+     "color": "hall_of_fut_upgraded",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 132794,
+     "card": [
+      88,
+      75,
+      48
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      77,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6034,
+    "control": 89.6,
+    "attack": 89.1,
+    "defence": 86.83,
+    "net": 0.2853,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     90,
+     90,
+     88
+    ],
+    "attack_cards": [
+     92,
+     90,
+     89,
+     88,
+     88,
+     88,
+     87
+    ],
+    "defence_cards": [
+     90,
+     90,
+     89,
+     88,
+     83,
+     81
+    ],
+    "p_att": 0.7106,
+    "p_def": 0.4023,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 254.6,
+    "att_total": 234.7,
+    "def_total": 233.17
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Jerdea Evo",
+  "Jorge Ortíz Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-12 21:51 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-12 21:51 UTC"
+}

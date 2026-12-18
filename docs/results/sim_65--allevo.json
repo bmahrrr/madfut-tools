@@ -1,0 +1,1431 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "65",
+  "cap": 65,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 341,
+    "att": 0,
+    "ctl": 2,
+    "def": 1
+   },
+   {
+    "on": "league",
+    "id": 1003,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "5-2-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id259067",
+     "name": "André Paulo",
+     "rating": 63,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      27,
+      28,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      29,
+      30,
+      66
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id259850",
+     "name": "Cumaná",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      66,
+      65,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      68,
+      66
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id260087",
+     "name": "Pabón",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      51,
+      50,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      53,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id196688",
+     "name": "Corzo",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      55,
+      59,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      62,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id80598",
+     "name": "Martinez",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 81,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      48,
+      51,
+      65
+     ],
+     "chem": 2,
+     "eff": [
+      49,
+      52,
+      66
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id71981",
+     "name": "Diogo Spencer",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      63,
+      67,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      69,
+      64
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id262667",
+     "name": "Herrmann",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      65,
+      68,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id81379_24",
+     "name": "Zothanpuia",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 113300,
+     "card": [
+      67,
+      67,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      69,
+      55
+     ],
+     "evos": [
+      "Indian League Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id246013",
+     "name": "Calcaterra",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      65,
+      66,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      69,
+      58
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id243360",
+     "name": "Fröling",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      68,
+      61,
+      45
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      62,
+      46
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50606647",
+     "name": "Okpala",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      66,
+      56,
+      33
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      58,
+      35
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7084,
+    "control": 69.0,
+    "attack": 68.3,
+    "defence": 66.0,
+    "net": 0.3978,
+    "vs_reddit": null,
+    "control_cards": [
+     70,
+     69,
+     69,
+     69,
+     68
+    ],
+    "attack_cards": [
+     69,
+     69,
+     69,
+     68,
+     68,
+     67,
+     65
+    ],
+    "defence_cards": [
+     67,
+     67,
+     66,
+     66,
+     66,
+     64
+    ],
+    "p_att": 0.9006,
+    "p_def": 0.1592,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.4,
+    "att_total": 177.52,
+    "def_total": 175.67,
+    "round_robin": {
+     "points": 2.243,
+     "teams": 64
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id234383",
+       "id273484",
+       "id77007",
+       "id266438",
+       "evx_id271989_9",
+       "evx_id73061_24",
+       "id234836",
+       "id262667",
+       "id252125",
+       "id243360",
+       "id270487"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id258948",
+       "id80217",
+       "id279075",
+       "id237644",
+       "id229361",
+       "id259850",
+       "id252943",
+       "evx_id81379_24",
+       "id238578",
+       "id247748",
+       "id228303"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "evx_id87287_9",
+       "id77007",
+       "id273484",
+       "id266438",
+       "id274101",
+       "id223354",
+       "id234836",
+       "id262667",
+       "id252125",
+       "id243360",
+       "id223151"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id259067",
+       "id74472",
+       "id272896",
+       "id277899",
+       "id262667",
+       "id259806",
+       "id74326",
+       "id256170",
+       "id71981",
+       "id50590558",
+       "id243360"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "evx_id87287_9",
+       "id266438",
+       "id273484",
+       "id77007",
+       "id274101",
+       "evx_id73061_24",
+       "id262667",
+       "id234836",
+       "id252125",
+       "id243360",
+       "id270487"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "evx_id87287_9",
+       "id273484",
+       "id77007",
+       "id74472",
+       "evx_id73061_24",
+       "id259806",
+       "id256170",
+       "evx_id274065_2",
+       "id74326",
+       "id50590558",
+       "id270487"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id237695",
+       "id279075",
+       "id255798",
+       "id273588",
+       "id259850",
+       "id246013",
+       "evx_id81379_24",
+       "id231301",
+       "id208504",
+       "evx_id229921_2",
+       "id231442"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "evx_id87287_9",
+       "id273484",
+       "id274101",
+       "id77007",
+       "id72549",
+       "evx_id81379_24",
+       "id262667",
+       "id252125",
+       "id234836",
+       "id270487",
+       "id243360"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id259067",
+       "id272896",
+       "id277899",
+       "id74472",
+       "id259806",
+       "id262667",
+       "id256170",
+       "id71981",
+       "id74326",
+       "id243360",
+       "id50590558"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id245865",
+       "id260347",
+       "id84423",
+       "id71777",
+       "evx_id74001_24",
+       "id245543",
+       "evx_id76763_9",
+       "id251440",
+       "evx_id248376_2",
+       "id50412464",
+       "id257172"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evx_id84241_16",
+       "id238354",
+       "id273484",
+       "id272126",
+       "evx_id271989_9",
+       "id229361",
+       "evx_id73061_24",
+       "id247748",
+       "evx_id274065_2",
+       "id247471",
+       "id231442"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id237695",
+       "id273484",
+       "id77007",
+       "id273588",
+       "id264775",
+       "id229361",
+       "id259850",
+       "id247748",
+       "id238578",
+       "id223336",
+       "id247471"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evx_id87287_9",
+       "id77007",
+       "id270397",
+       "id266438",
+       "id274101",
+       "id273484",
+       "id229701",
+       "id77985",
+       "id252125",
+       "id73009",
+       "id83031"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id273973",
+       "id238963",
+       "id83709",
+       "id278796",
+       "evx_id81379_24",
+       "id234836",
+       "id259806",
+       "id74326",
+       "id71981",
+       "id248834",
+       "id50410309"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id254277",
+       "id77007",
+       "id266438",
+       "id85703",
+       "id260347",
+       "id274101",
+       "evx_id73061_24",
+       "id266420",
+       "id231231",
+       "id270487",
+       "id255789"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id237695",
+       "id259850",
+       "id77007",
+       "id273484",
+       "id74472",
+       "id267956",
+       "id259806",
+       "id256170",
+       "id74326",
+       "id50590558",
+       "id270487"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id237695",
+       "id259850",
+       "id77007",
+       "id266438",
+       "id236976",
+       "id267956",
+       "id259643",
+       "id262667",
+       "id234836",
+       "id243360",
+       "evx_id50591840_2"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "evx_id87287_9",
+       "id274101",
+       "id266438",
+       "id273484",
+       "id77007",
+       "id202316",
+       "id76519",
+       "id262667",
+       "id234836",
+       "id243360",
+       "id277373"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id262939",
+       "id229701",
+       "id272896",
+       "id78783",
+       "id76123",
+       "evx_id278196_24",
+       "id262667",
+       "id234836",
+       "evx_id87677_9",
+       "id256711",
+       "id243360"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id254277",
+       "id273484",
+       "id79305",
+       "id273588",
+       "id278427",
+       "id202316",
+       "evx_id84637_24",
+       "id83032",
+       "id77985",
+       "id83031",
+       "id86824"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id237695",
+       "id259850",
+       "id266438",
+       "id279075",
+       "id236976",
+       "id267956",
+       "evx_id81379_24",
+       "id246013",
+       "id262667",
+       "evx_id271988_2",
+       "id243360"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id237695",
+       "id259850",
+       "id50607700",
+       "id77007",
+       "id279075",
+       "id267956",
+       "evx_id81379_24",
+       "id246013",
+       "id262667",
+       "id243360",
+       "id270487"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "evx_id87287_9",
+       "id274101",
+       "id273484",
+       "id77007",
+       "id266438",
+       "id202316",
+       "id234836",
+       "id262667",
+       "id76519",
+       "id277373",
+       "id243360"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id223727",
+       "id236675",
+       "id279075",
+       "id78783",
+       "id238963",
+       "evx_id278196_24",
+       "id208504",
+       "id234836",
+       "id262667",
+       "id50606647",
+       "id81843"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id85859",
+       "id274101",
+       "id279075",
+       "id273588",
+       "id86134",
+       "id255798",
+       "id264536",
+       "evx_id77384_24",
+       "evx_id248376_2",
+       "id242253",
+       "id255789"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id237695",
+       "id259850",
+       "id77007",
+       "id266438",
+       "id274101",
+       "id267956",
+       "evx_id73061_24",
+       "id262667",
+       "id234836",
+       "id252125",
+       "id243360"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id237695",
+       "id229701",
+       "id273484",
+       "id266438",
+       "id77007",
+       "id267956",
+       "id259850",
+       "id234836",
+       "id262667",
+       "id252125",
+       "id243360"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "evx_id87287_9",
+       "id274101",
+       "id273484",
+       "id266438",
+       "id77007",
+       "id202316",
+       "id76519",
+       "id71925",
+       "id262667",
+       "id252125",
+       "id243360"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id70304",
+       "id265316",
+       "id80598",
+       "id76123",
+       "id86134",
+       "id71981",
+       "id259806",
+       "id256170",
+       "id74326",
+       "id251107",
+       "id279224"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id254277",
+       "id273484",
+       "id274101",
+       "id273588",
+       "id270397",
+       "id255798",
+       "id264536",
+       "id83426",
+       "id83032",
+       "id83009",
+       "id274806"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id79686",
+     "name": "Diogo Ferreira",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 234,
+     "card": [
+      26,
+      21,
+      65
+     ],
+     "chem": 2,
+     "eff": [
+      27,
+      22,
+      66
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id259850",
+     "name": "Cumaná",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      66,
+      65,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      68,
+      66
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id260087",
+     "name": "Pabón",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      51,
+      50,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      53,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id196688",
+     "name": "Corzo",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      55,
+      59,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      62,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id80598",
+     "name": "Martinez",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 81,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      48,
+      51,
+      65
+     ],
+     "chem": 2,
+     "eff": [
+      49,
+      52,
+      66
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id71981",
+     "name": "Diogo Spencer",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      63,
+      67,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      69,
+      64
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id262667",
+     "name": "Herrmann",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      65,
+      68,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id81379_24",
+     "name": "Zothanpuia",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 113300,
+     "card": [
+      67,
+      67,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      69,
+      55
+     ],
+     "evos": [
+      "Indian League Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id246013",
+     "name": "Calcaterra",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      65,
+      66,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      69,
+      58
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id243360",
+     "name": "Fröling",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      68,
+      61,
+      45
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      62,
+      46
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50606647",
+     "name": "Okpala",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      66,
+      56,
+      33
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      58,
+      35
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7084,
+    "control": 69.0,
+    "attack": 68.3,
+    "defence": 66.0,
+    "net": 0.3978,
+    "vs_reddit": null,
+    "control_cards": [
+     70,
+     69,
+     69,
+     69,
+     68
+    ],
+    "attack_cards": [
+     69,
+     69,
+     69,
+     68,
+     68,
+     67,
+     65
+    ],
+    "defence_cards": [
+     67,
+     67,
+     66,
+     66,
+     66,
+     64
+    ],
+    "p_att": 0.9006,
+    "p_def": 0.1592,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.4,
+    "att_total": 177.52,
+    "def_total": 174.0
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id79312",
+     "name": "David Grilo",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 718,
+     "card": [
+      24,
+      20,
+      65
+     ],
+     "chem": 2,
+     "eff": [
+      25,
+      21,
+      66
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id259850",
+     "name": "Cumaná",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      66,
+      65,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      68,
+      66
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id196688",
+     "name": "Corzo",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      55,
+      59,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      62,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id80598",
+     "name": "Martinez",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 81,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      48,
+      51,
+      65
+     ],
+     "chem": 2,
+     "eff": [
+      49,
+      52,
+      66
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id260087",
+     "name": "Pabón",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 61,
+     "leagueId": 1003,
+     "clubId": 115693,
+     "card": [
+      51,
+      50,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      53,
+      67
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id71981",
+     "name": "Diogo Spencer",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 38,
+     "leagueId": 308,
+     "clubId": 717,
+     "card": [
+      63,
+      67,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      69,
+      64
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "evx_id81379_24",
+     "name": "Zothanpuia",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 159,
+     "leagueId": 2149,
+     "clubId": 113300,
+     "card": [
+      67,
+      67,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      69,
+      55
+     ],
+     "evos": [
+      "Indian League Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id262667",
+     "name": "Herrmann",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      65,
+      68,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id246013",
+     "name": "Calcaterra",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 59,
+     "leagueId": 1003,
+     "clubId": 111014,
+     "card": [
+      65,
+      66,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      69,
+      58
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id243360",
+     "name": "Fröling",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 46,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      68,
+      61,
+      45
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      62,
+      46
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50606647",
+     "name": "Okpala",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 503,
+     "card": [
+      66,
+      56,
+      33
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      58,
+      35
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7084,
+    "control": 69.0,
+    "attack": 68.3,
+    "defence": 66.0,
+    "net": 0.3978,
+    "vs_reddit": null,
+    "control_cards": [
+     70,
+     69,
+     69,
+     69,
+     68
+    ],
+    "attack_cards": [
+     69,
+     69,
+     69,
+     68,
+     68,
+     67,
+     65
+    ],
+    "defence_cards": [
+     67,
+     67,
+     66,
+     66,
+     66,
+     64
+    ],
+    "p_att": 0.9006,
+    "p_def": 0.1592,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 196.4,
+    "att_total": 177.52,
+    "def_total": 173.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "Indian League Bronze",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver",
+  "Ultimate Scream Upgrade"
+ ],
+ "built": "2026-12-12 22:17 UTC",
+ "week": "2026-12-14",
+ "changed": "2026-12-12 22:17 UTC"
+}

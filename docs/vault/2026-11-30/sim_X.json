@@ -1,0 +1,902 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "X",
+  "cap": 99,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 45,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   },
+   {
+    "on": "color",
+    "id": "world_potm",
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-1-4-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      52,
+      51,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "draft_Scirea_95",
+     "name": "Scirea",
+     "rating": 95,
+     "color": "draft_league",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      73,
+      88,
+      96
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      90,
+      98
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      87,
+      98
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Xavi Espart_96",
+     "name": "Xavi Espart",
+     "rating": 96,
+     "color": "ltm",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      87,
+      94,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      98,
+      99
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id020",
+     "name": "Lamine Yamal",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RW",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      91,
+      92,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      96,
+      53
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id83923656",
+     "name": "Ronaldo",
+     "rating": 95,
+     "color": "thunderstruck_icon",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      94,
+      85,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      87,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": null,
+    "control": 97.2,
+    "attack": 96.88,
+    "defence": 96.8,
+    "net": null,
+    "vs_reddit": null,
+    "control_cards": [
+     98,
+     98,
+     98,
+     96,
+     96
+    ],
+    "attack_cards": [
+     99,
+     97,
+     97,
+     96,
+     95,
+     93
+    ],
+    "defence_cards": [
+     99,
+     98,
+     98,
+     95,
+     94
+    ],
+    "p_att": null,
+    "p_def": null,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 265.6,
+    "att_total": 253.45,
+    "def_total": 256.8
+   },
+   "source": "Previous Best"
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      52,
+      51,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "draft_Scirea_95",
+     "name": "Scirea",
+     "rating": 95,
+     "color": "draft_league",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      73,
+      88,
+      96
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      90,
+      98
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      87,
+      98
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Xavi Espart_96",
+     "name": "Xavi Espart",
+     "rating": 96,
+     "color": "ltm",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      87,
+      94,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      98,
+      99
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id020",
+     "name": "Lamine Yamal",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RW",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      91,
+      92,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      96,
+      53
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id83923656",
+     "name": "Ronaldo",
+     "rating": 95,
+     "color": "thunderstruck_icon",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      94,
+      85,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      87,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.472,
+    "control": 97.2,
+    "attack": 96.88,
+    "defence": 96.8,
+    "net": 0.0705,
+    "vs_reddit": null,
+    "control_cards": [
+     98,
+     98,
+     98,
+     96,
+     96
+    ],
+    "attack_cards": [
+     99,
+     97,
+     97,
+     96,
+     95,
+     93
+    ],
+    "defence_cards": [
+     99,
+     98,
+     98,
+     95,
+     94
+    ],
+    "p_att": 0.554,
+    "p_def": 0.4452,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 265.6,
+    "att_total": 253.45,
+    "def_total": 256.8,
+    "round_robin": {
+     "wins": 5.0,
+     "margin": 0.5755
+    }
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id5479",
+     "name": "Casillas",
+     "rating": 90,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      52,
+      51,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      87,
+      98
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id238439",
+     "name": "Maldini",
+     "rating": 93,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      69,
+      74,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      76,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Xavi Espart_96",
+     "name": "Xavi Espart",
+     "rating": 96,
+     "color": "ltm",
+     "position": "RB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      87,
+      94,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      98,
+      99
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id020",
+     "name": "Lamine Yamal",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RW",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      91,
+      92,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      96,
+      53
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id052",
+     "name": "Malen",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      95,
+      91,
+      57
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      94,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.472,
+    "control": 97.2,
+    "attack": 97.53,
+    "defence": 96.0,
+    "net": 0.0572,
+    "vs_reddit": null,
+    "control_cards": [
+     98,
+     98,
+     98,
+     96,
+     96
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     95,
+     93
+    ],
+    "defence_cards": [
+     99,
+     98,
+     95,
+     94,
+     94
+    ],
+    "p_att": 0.6133,
+    "p_def": 0.3379,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 265.6,
+    "att_total": 259.3,
+    "def_total": 252.4,
+    "swaps_checked": 52103
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-05 01:31 UTC",
+ "week": "2026-11-30",
+ "changed": "2026-12-01 09:15 UTC"
+}

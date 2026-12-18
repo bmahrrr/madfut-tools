@@ -1,0 +1,339 @@
+{
+ "_help": "Edit this file each week, then commit. The teams rebuild automatically (Sim in a few minutes, My Club in about 50 minutes). See README for the format. My Club teams are built for the best worst case (mode 'robust'), then a final check compares them with the Reddit and hand-built teams against stress tests built for each; set \"mode\": \"standard\" on a series for the older, faster build.",
+ "week": "2026-12-14",
+ "myclub": [
+  {
+   "key": "73",
+   "cap": 73,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 13,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    },
+    {
+     "on": "league",
+     "id": 308,
+     "att": 2,
+     "ctl": 0,
+     "def": 2
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "79",
+   "cap": 79,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 45,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 11,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "83",
+   "cap": 83,
+   "boosts": [
+    {
+     "on": "color",
+     "id": "gold",
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    },
+    {
+     "on": "nation",
+     "id": 21,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "86",
+   "cap": 86,
+   "boosts": [
+    {
+     "on": "color",
+     "id": "totw_gold",
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    }
+   ],
+   "opponents": [],
+   "minutes": 30,
+   "bonuses": [
+    {
+     "kind": "leagues",
+     "min": 9,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "89",
+   "cap": 89,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 38,
+     "att": 1,
+     "ctl": 0,
+     "def": 3
+    },
+    {
+     "on": "club",
+     "id": 241,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  },
+  {
+   "key": "91",
+   "cap": 91,
+   "boosts": [
+    {
+     "on": "color",
+     "id": "icon",
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    }
+   ],
+   "opponents": [],
+   "minutes": 30,
+   "bonuses": [
+    {
+     "kind": "nations",
+     "min": 10,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "X",
+   "cap": 99,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 54,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 19,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ],
+   "opponents": [],
+   "minutes": 30
+  }
+ ],
+ "sim": [
+  {
+   "key": "65",
+   "cap": 65,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 341,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "league",
+     "id": 1003,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "75",
+   "cap": 75,
+   "boosts": [],
+   "bonuses": [
+    {
+     "kind": "clubs",
+     "min": 11,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    },
+    {
+     "kind": "nations",
+     "min": 11,
+     "att": 2,
+     "ctl": 0,
+     "def": 0
+    }
+   ]
+  },
+  {
+   "key": "82",
+   "cap": 82,
+   "boosts": [
+    {
+     "on": "club",
+     "id": 7,
+     "att": 0,
+     "ctl": 2,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 5,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "86",
+   "cap": 86,
+   "boosts": [
+    {
+     "on": "club",
+     "id": 21,
+     "att": 3,
+     "ctl": 0,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 22,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ],
+   "beat": [
+    [
+     "id50499143",
+     "id83891547",
+     "id67310399",
+     "id269233",
+     "id50561539",
+     "id50584757",
+     "id50592947",
+     "evo_Mollet_85",
+     "id50595413",
+     "id50540478",
+     "id50487969"
+    ]
+   ]
+  },
+  {
+   "key": "89",
+   "cap": 89,
+   "boosts": [
+    {
+     "on": "league",
+     "id": 31,
+     "att": 2,
+     "ctl": 1,
+     "def": 0
+    }
+   ],
+   "bonuses": [
+    {
+     "kind": "nations",
+     "min": 10,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ],
+   "beat": [
+    [
+     "id83937619",
+     "id266690",
+     "id50509061",
+     "id84026681",
+     "id055",
+     "evo_Can_89",
+     "id168542",
+     "evo_Clauss_88",
+     "evx_id67316992_25",
+     "id50542758",
+     "id120274"
+    ]
+   ]
+  },
+  {
+   "key": "91",
+   "cap": 91,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 52,
+     "att": 2,
+     "ctl": 0,
+     "def": 1
+    },
+    {
+     "on": "club",
+     "id": 73,
+     "att": 1,
+     "ctl": 1,
+     "def": 1
+    }
+   ]
+  },
+  {
+   "key": "X",
+   "cap": 99,
+   "boosts": [
+    {
+     "on": "nation",
+     "id": 21,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    },
+    {
+     "on": "nation",
+     "id": 14,
+     "att": 2,
+     "ctl": 2,
+     "def": 2
+    }
+   ]
+  }
+ ]
+}

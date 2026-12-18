@@ -1,0 +1,935 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "66",
+  "cap": 66,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 1003,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
+    "on": "league",
+    "id": 1014,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 28,
+   "players": [
+    {
+     "id": "id279033",
+     "name": "Sergio Aragoneses",
+     "rating": 60,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      24,
+      24,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      26,
+      26,
+      63
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id263141",
+     "name": "Ceza",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      39,
+      34,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      37,
+      69
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id261821",
+     "name": "González",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 1014,
+     "clubId": 112868,
+     "card": [
+      38,
+      31,
+      69
+     ],
+     "chem": 1,
+     "eff": [
+      39,
+      32,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50407394",
+     "name": "Álvaro Cortés",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      51,
+      54,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      56,
+      68
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192634",
+     "name": "Marc Mateu",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      68,
+      69,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      67
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id278499",
+     "name": "Granados",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 4,
+     "clubId": 231,
+     "card": [
+      65,
+      68,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      51
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id214308",
+     "name": "Martínez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      67,
+      68,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      55
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id75922_9",
+     "name": "Cîmpean",
+     "rating": 66,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 113378,
+     "card": [
+      67,
+      68,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      70,
+      64
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id195065",
+     "name": "Hairemans",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      66,
+      69,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      71,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id79146",
+     "name": "Iratxe Pérez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 2222,
+     "clubId": 116332,
+     "card": [
+      68,
+      58,
+      22
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      59,
+      23
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id270864",
+     "name": "Nsingi",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 7,
+     "leagueId": 17,
+     "clubId": 111659,
+     "card": [
+      69,
+      61,
+      31
+     ],
+     "chem": 1,
+     "eff": [
+      69,
+      61,
+      31
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5773,
+    "control": 70.6,
+    "attack": 68.98,
+    "defence": 67.5,
+    "net": 0.1266,
+    "vs_reddit": null,
+    "control_cards": [
+     71,
+     71,
+     71,
+     70,
+     70
+    ],
+    "attack_cards": [
+     70,
+     70,
+     69,
+     69,
+     69,
+     68,
+     67
+    ],
+    "defence_cards": [
+     70,
+     69,
+     68,
+     63
+    ],
+    "p_att": 0.6068,
+    "p_def": 0.2108,
+    "chem": 28,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 197.4,
+    "att_total": 172.95,
+    "def_total": 145.25,
+    "swaps_checked": 22916,
+    "round_robin": {
+     "wins": 19.0,
+     "margin": 2.0896
+    }
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id277674",
+     "name": "Coke Carrillo",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 110716,
+     "card": [
+      26,
+      25,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      28,
+      27,
+      69
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id84372",
+     "name": "Schelfhout",
+     "rating": 59,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      45,
+      43,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      47,
+      45,
+      61
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id261821",
+     "name": "González",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 1014,
+     "clubId": 112868,
+     "card": [
+      38,
+      31,
+      69
+     ],
+     "chem": 1,
+     "eff": [
+      39,
+      32,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id263141",
+     "name": "Ceza",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      39,
+      34,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      37,
+      69
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192634",
+     "name": "Marc Mateu",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      68,
+      69,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      67
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id214308",
+     "name": "Martínez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      67,
+      68,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      55
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id278499",
+     "name": "Granados",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 4,
+     "clubId": 231,
+     "card": [
+      65,
+      68,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      51
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id75922_9",
+     "name": "Cîmpean",
+     "rating": 66,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 113378,
+     "card": [
+      67,
+      68,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      70,
+      64
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id195065",
+     "name": "Hairemans",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      66,
+      69,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      71,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id83386",
+     "name": "Baba",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "LW",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      66,
+      60,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      62,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id79146",
+     "name": "Iratxe Pérez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 2222,
+     "clubId": 116332,
+     "card": [
+      68,
+      58,
+      22
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      59,
+      23
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5773,
+    "control": 70.6,
+    "attack": 68.67,
+    "defence": 67.25,
+    "net": 0.0925,
+    "vs_reddit": null,
+    "control_cards": [
+     71,
+     71,
+     71,
+     70,
+     70
+    ],
+    "attack_cards": [
+     70,
+     70,
+     69,
+     69,
+     68,
+     68,
+     67
+    ],
+    "defence_cards": [
+     70,
+     69,
+     69,
+     61
+    ],
+    "p_att": 0.5446,
+    "p_def": 0.2304,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 197.4,
+    "att_total": 178.5,
+    "def_total": 141.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id277674",
+     "name": "Coke Carrillo",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 110716,
+     "card": [
+      26,
+      25,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      28,
+      27,
+      69
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id261821",
+     "name": "González",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 60,
+     "leagueId": 1014,
+     "clubId": 112868,
+     "card": [
+      38,
+      31,
+      69
+     ],
+     "chem": 1,
+     "eff": [
+      39,
+      32,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id74450",
+     "name": "Verstraeten",
+     "rating": 59,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      55,
+      58,
+      58
+     ],
+     "chem": 3,
+     "eff": [
+      57,
+      60,
+      60
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id263141",
+     "name": "Ceza",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "CB",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      39,
+      34,
+      66
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      37,
+      69
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id192634",
+     "name": "Marc Mateu",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      68,
+      69,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      67
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id278499",
+     "name": "Granados",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 4,
+     "clubId": 231,
+     "card": [
+      65,
+      68,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      51
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id214308",
+     "name": "Martínez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 55,
+     "leagueId": 1014,
+     "clubId": 111328,
+     "card": [
+      67,
+      68,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      71,
+      55
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id75922_9",
+     "name": "Cîmpean",
+     "rating": 66,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 113378,
+     "card": [
+      67,
+      68,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      70,
+      64
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id195065",
+     "name": "Hairemans",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 230,
+     "card": [
+      66,
+      69,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      71,
+      53
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id83386",
+     "name": "Baba",
+     "rating": 65,
+     "color": "rare_silver",
+     "position": "LW",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 260,
+     "card": [
+      66,
+      60,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      62,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id79146",
+     "name": "Iratxe Pérez",
+     "rating": 66,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 45,
+     "leagueId": 2222,
+     "clubId": 116332,
+     "card": [
+      68,
+      58,
+      22
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      59,
+      23
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5773,
+    "control": 70.6,
+    "attack": 68.67,
+    "defence": 67.0,
+    "net": 0.0925,
+    "vs_reddit": null,
+    "control_cards": [
+     71,
+     71,
+     71,
+     70,
+     70
+    ],
+    "attack_cards": [
+     70,
+     70,
+     69,
+     69,
+     68,
+     68,
+     67
+    ],
+    "defence_cards": [
+     70,
+     69,
+     69,
+     60
+    ],
+    "p_att": 0.5446,
+    "p_def": 0.2304,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 197.4,
+    "att_total": 178.5,
+    "def_total": 147.5
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Defender Control Upgrade",
+  "German Defender",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro"
+ ],
+ "built": "2026-11-17 02:41 UTC",
+ "week": "2026-11-16",
+ "changed": "2026-11-15 04:57 UTC"
+}
