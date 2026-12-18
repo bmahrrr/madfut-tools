@@ -16,7 +16,7 @@ for name, text in (('index.html', html), ('app.js', app)):
     n = len(re.findall('(?i)embed', text))
     if n:
         bad.append(f"docs/{name} has embed code ({n} mention{('s' if n > 1 else '')})")
-if '/test/' in read('sbcworker.js').split('\n')[1]:
+if '\\/test\\/' in read('sbcworker.js'):
     bad.append('docs/sbcworker.js points at /test/ (should be /beta/)')
 
 def versions(prefix):
@@ -24,7 +24,7 @@ def versions(prefix):
     v = {'version.json': json.loads(read(prefix + 'version.json'))['v']}
     m = re.search('name="app-version" content="([^"]+)"', h)
     v['app-version'] = m and m.group(1)
-    m = re.search('const APP_V = "([^"]+)"', a)
+    m = re.search('const APP_V\\s*=\\s*"([^"]+)"', a)
     v['APP_V'] = m and m.group(1)
     for s in set(re.findall('\\?v=([0-9a-z]+)"', h)):
         v.setdefault('?v=', set()).add(s)
