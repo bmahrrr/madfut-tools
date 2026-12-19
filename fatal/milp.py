@@ -1,6 +1,6 @@
 import collections
 import pulp
-from .core import AUTO, ICON, card_type, pid, solo, full_chem, w2
+from .core import AUTO, ICON, card_type, pid, solo, full_chem, icon_chem, w2
 THRESH = {'n': (2, 5, 8), 'l': (3, 5, 8), 'k': (2, 4, 7)}
 
 def build(cards, slots, value, chem_weight=None, force_full=None, minimize=False, min_nations=0, min_types=0, distinct_clubs=False, group_rules=(), min_total_chem=None, min_player_chem=None, min_rating_sum=None, time_limit=120, exclude_pids=(), distinct=None, max_same=None, cats=None, gap=0, extra=None):
@@ -35,11 +35,11 @@ def build(cards, slots, value, chem_weight=None, force_full=None, minimize=False
         else:
             prob += pulp.lpSum((Y[i] for i in ids)) <= 1
     cnt = {'n': collections.defaultdict(list), 'l': collections.defaultdict(list), 'k': collections.defaultdict(list)}
-    icons = [i for i in used if byi[i]['color'] in ICON]
+    icons = [i for i in used if icon_chem(byi[i])]
     for i in used:
         x = byi[i]
         cnt['n'][x['nationId']].append((i, w2(x, 'nation')))
-        if x['color'] not in ICON:
+        if not icon_chem(x):
             cnt['l'][x['leagueId']].append((i, w2(x, 'league')))
         if not full_chem(x) or solo(x):
             cnt['k'][x['clubId']].append((i, w2(x, 'club')))
@@ -66,7 +66,7 @@ def build(cards, slots, value, chem_weight=None, force_full=None, minimize=False
                 prob += h <= 3 * Y[i]
             else:
                 pts = pulp.lpSum((Z['n', x['nationId'], t] for t in THRESH['n']))
-                pts += pulp.lpSum((Z['l', x['leagueId'], t] for t in THRESH['l'])) if x['color'] not in ICON else 0
+                pts += pulp.lpSum((Z['l', x['leagueId'], t] for t in THRESH['l'])) if not icon_chem(x) else 0
                 pts += pulp.lpSum((Z['k', x['clubId'], t] for t in THRESH['k']))
                 prob += h <= pts
                 prob += h <= 3 * Y[i]

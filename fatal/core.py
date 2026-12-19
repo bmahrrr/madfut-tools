@@ -97,9 +97,16 @@ def is_special(c):
 
 def solo(x):
     return x.get('specialChem') == 'solo'
+ICON_CLUB = 112658
+
+def club_icon(x):
+    return x['color'] in ICON and x.get('clubId') not in (None, ICON_CLUB)
+
+def icon_chem(x):
+    return x['color'] in ICON and (not club_icon(x))
 
 def full_chem(x):
-    return x['color'] in AUTO or solo(x) or x.get('specialChem') == 'auto'
+    return x['color'] in AUTO and (not club_icon(x)) or solo(x) or x.get('specialChem') == 'auto'
 
 def w2(x, k):
     return 2 if k + '2' in str(x.get('specialChem') or '').split(',') else 1
@@ -110,9 +117,9 @@ def chem(team):
         nat[x['nationId']] += w2(x, 'nation')
         if not full_chem(x) or solo(x):
             club[x['clubId']] += w2(x, 'club')
-    icons = sum((1 for x in team if x['color'] in ICON))
+    icons = sum((1 for x in team if icon_chem(x)))
     for x in team:
-        if x['color'] in ICON:
+        if icon_chem(x):
             continue
         lg[x['leagueId']] += w2(x, 'league')
     out = []
