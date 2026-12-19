@@ -1,0 +1,1385 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "76",
+  "cap": 76,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 12,
+    "att": 0,
+    "ctl": 2,
+    "def": 0
+   },
+   {
+    "on": "nation",
+    "id": 8,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id216065",
+     "name": "Sportiello",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      38,
+      39,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      80,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id215410",
+     "name": "Chardonnet",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 378,
+     "card": [
+      53,
+      56,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      57,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      69,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id201389",
+     "name": "Biraghi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      73,
+      75,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      76
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id195864",
+     "name": "Pogba",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      75,
+      79,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      63
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id264422",
+     "name": "Abline",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      78,
+      71,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      73,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id205175",
+     "name": "Milik",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 37,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      77,
+      70,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      72,
+      46
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6901,
+    "control": 80.2,
+    "attack": 78.27,
+    "defence": 77.75,
+    "net": 0.3276,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     81,
+     81,
+     77
+    ],
+    "attack_cards": [
+     80,
+     79,
+     77,
+     77,
+     76,
+     76,
+     75
+    ],
+    "defence_cards": [
+     79,
+     78,
+     77,
+     77
+    ],
+    "p_att": 0.6742,
+    "p_def": 0.3766,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.6,
+    "att_total": 203.48,
+    "def_total": 197.25,
+    "swaps_checked": 43863,
+    "round_robin": {
+     "points": 2.2392,
+     "teams": 64
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id266282",
+       "ltm_comuzzo76",
+       "id220523",
+       "id231207",
+       "id230658",
+       "id216388",
+       "id260823",
+       "id195864",
+       "id234239",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50562318",
+       "ltm_comuzzo76",
+       "id220523",
+       "id215410",
+       "id230658",
+       "id244892",
+       "id260823",
+       "id195864",
+       "id234239",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id265970",
+       "evo_Lim Dug Keun_75",
+       "id246836",
+       "id241847",
+       "id201455",
+       "id244892",
+       "id195864",
+       "id224030",
+       "id234239",
+       "id193301",
+       "id264422"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id229541",
+       "id272723",
+       "id228708",
+       "id241854",
+       "id178562",
+       "id224334",
+       "id190815",
+       "id242342",
+       "id200260",
+       "id215334",
+       "id244205"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id269921",
+       "id246836",
+       "evo_Lim Dug Keun_75",
+       "id241847",
+       "id256942",
+       "id264422",
+       "id195864",
+       "id276602",
+       "id234239",
+       "id193301",
+       "id212188"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id269921",
+       "id262042",
+       "id241847",
+       "id246836",
+       "id216388",
+       "id195864",
+       "id224030",
+       "id234239",
+       "id276602",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id242818",
+       "id216199",
+       "id246836",
+       "id241847",
+       "id244892",
+       "id224030",
+       "id195864",
+       "id234239",
+       "id276602",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id242818",
+       "id246836",
+       "id241847",
+       "evo_Lim Dug Keun_75",
+       "id244892",
+       "id195864",
+       "id224030",
+       "id234239",
+       "id276602",
+       "id264422",
+       "id212188"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id222418",
+       "id267860",
+       "id244206",
+       "id241854",
+       "id224334",
+       "id190815",
+       "id242342",
+       "id200260",
+       "id247450",
+       "id245461",
+       "id221125"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id227349",
+       "id246836",
+       "evo_Lim Dug Keun_75",
+       "id241847",
+       "id264422",
+       "id210324",
+       "id195864",
+       "id234239",
+       "id276602",
+       "id212188",
+       "id193301"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id266282",
+       "id215410",
+       "id246836",
+       "id259074",
+       "id243354",
+       "id263041",
+       "id216388",
+       "id276602",
+       "id234239",
+       "id193301",
+       "id264422"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id235633",
+       "id216199",
+       "id241847",
+       "id246836",
+       "id243354",
+       "id177413",
+       "id244892",
+       "id276602",
+       "id234239",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id263880",
+       "evo_Lim Dug Keun_75",
+       "id241847",
+       "id246836",
+       "id219985",
+       "id256942",
+       "id258937",
+       "id276602",
+       "id50563260",
+       "id212188",
+       "id265800"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id205812",
+       "ltm_comuzzo76",
+       "id220534",
+       "id211320",
+       "id260823",
+       "id230658",
+       "id201389",
+       "id195864",
+       "id212404",
+       "id264422",
+       "id192387"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id223686",
+       "id246836",
+       "id241847",
+       "evo_Lim Dug Keun_75",
+       "id264959",
+       "id256942",
+       "id266099",
+       "id276602",
+       "id234239",
+       "id193301",
+       "id264422"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id199833",
+       "id190815",
+       "id215410",
+       "id246836",
+       "id241847",
+       "id262666",
+       "id195864",
+       "id200260",
+       "id276602",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id199833",
+       "id190815",
+       "id241847",
+       "id246836",
+       "id251829",
+       "id264901",
+       "id195864",
+       "id200260",
+       "id276602",
+       "id264422",
+       "id234239"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id263339",
+       "id266551",
+       "id241847",
+       "evo_Lim Dug Keun_75",
+       "id246836",
+       "id232938",
+       "id212118",
+       "id237329",
+       "id243282",
+       "id264422",
+       "id73070"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id199833",
+       "id190815",
+       "ltm_comuzzo76",
+       "id70966",
+       "id246836",
+       "id208618",
+       "id230658",
+       "id260823",
+       "id200260",
+       "id205175",
+       "id247679"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id176919",
+       "id267860",
+       "id265079",
+       "id246568",
+       "id265301",
+       "id264959",
+       "id276548",
+       "id252324",
+       "evo_Jerdea_70",
+       "id73505",
+       "id264944"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id257288",
+       "id190815",
+       "id241854",
+       "ltm_comuzzo76",
+       "id231207",
+       "id228349",
+       "id260823",
+       "id230658",
+       "id200260",
+       "id264422",
+       "id193301"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id199833",
+       "id190815",
+       "ltm_comuzzo76",
+       "id266551",
+       "id246836",
+       "id228349",
+       "id200260",
+       "id230658",
+       "id260823",
+       "id231743",
+       "id205175"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id255981",
+       "id266551",
+       "evo_Lim Dug Keun_75",
+       "id241847",
+       "id246836",
+       "id232938",
+       "id212118",
+       "id237329",
+       "id266918",
+       "id73070",
+       "id196978"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id199833",
+       "id190815",
+       "id246836",
+       "id277244",
+       "ltm_comuzzo76",
+       "id208618",
+       "id260823",
+       "id200260",
+       "id230658",
+       "id247679",
+       "id205175"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id223686",
+       "id246568",
+       "id266551",
+       "id232938",
+       "id216199",
+       "id241847",
+       "id265840",
+       "id265915",
+       "id275525",
+       "id230084",
+       "id264944"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id199833",
+       "id190815",
+       "id241847",
+       "id252512",
+       "id246836",
+       "id212138",
+       "id264422",
+       "id195864",
+       "id200260",
+       "id234239",
+       "id193301"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id199833",
+       "id190815",
+       "id241847",
+       "evo_Lim Dug Keun_75",
+       "id246836",
+       "id212138",
+       "id244892",
+       "id195864",
+       "id200260",
+       "id231102",
+       "id234239"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id263339",
+       "id266551",
+       "id241847",
+       "id246836",
+       "evo_Lim Dug Keun_75",
+       "id232938",
+       "ltm_ngumoha76",
+       "id270892",
+       "id266918",
+       "id243282",
+       "id193301"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id199833",
+       "id190815",
+       "id256942",
+       "id259074",
+       "id246836",
+       "id208618",
+       "id204497",
+       "id200260",
+       "id276602",
+       "ltm_karetsas76",
+       "id205431"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id73714",
+       "id190815",
+       "id241854",
+       "id241847",
+       "id265079",
+       "id265060",
+       "id271741",
+       "id220739",
+       "id200260",
+       "id227137",
+       "id168565"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id50562318",
+     "name": "Lucas Perri",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      32,
+      31,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      33,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id242578",
+     "name": "Badiashile",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 31,
+     "clubId": 48,
+     "card": [
+      56,
+      62,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      64,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id260930",
+     "name": "Sildillia",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 10,
+     "clubId": 247,
+     "card": [
+      55,
+      63,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      57,
+      65,
+      74
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      80,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id201389",
+     "name": "Biraghi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      73,
+      75,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      76
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id195864",
+     "name": "Pogba",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      75,
+      79,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      63
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id264422",
+     "name": "Abline",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      78,
+      71,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      73,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id193301",
+     "name": "Lacazette",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 350,
+     "clubId": 131798,
+     "card": [
+      78,
+      73,
+      48
+     ],
+     "chem": 2,
+     "eff": [
+      79,
+      74,
+      49
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6901,
+    "control": 80.2,
+    "attack": 78.27,
+    "defence": 76.75,
+    "net": 0.3097,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     81,
+     81,
+     77
+    ],
+    "attack_cards": [
+     80,
+     79,
+     77,
+     77,
+     76,
+     76,
+     75
+    ],
+    "defence_cards": [
+     79,
+     77,
+     77,
+     74
+    ],
+    "p_att": 0.6811,
+    "p_def": 0.2906,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.6,
+    "att_total": 205.02,
+    "def_total": 192.5
+   }
+  },
+  {
+   "formation": "3-5-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id216065",
+     "name": "Sportiello",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      38,
+      39,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      40,
+      41,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id215410",
+     "name": "Chardonnet",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 378,
+     "card": [
+      53,
+      56,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      57,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      69,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      80,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id260823",
+     "name": "Fagioli",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 110374,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id230658",
+     "name": "Arthur",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      74,
+      79,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      81,
+      73
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id201389",
+     "name": "Biraghi",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      73,
+      75,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      77,
+      76
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id195864",
+     "name": "Pogba",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      75,
+      79,
+      61
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      63
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      81,
+      46
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id264422",
+     "name": "Abline",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 69,
+     "card": [
+      78,
+      71,
+      36
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      73,
+      38
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id205175",
+     "name": "Milik",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 37,
+     "leagueId": 31,
+     "clubId": 45,
+     "card": [
+      77,
+      70,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      72,
+      46
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6901,
+    "control": 80.2,
+    "attack": 78.28,
+    "defence": 76.17,
+    "net": 0.2987,
+    "vs_reddit": null,
+    "control_cards": [
+     81,
+     81,
+     81,
+     81,
+     77
+    ],
+    "attack_cards": [
+     80,
+     79,
+     77,
+     77,
+     76,
+     76,
+     75
+    ],
+    "defence_cards": [
+     79,
+     78,
+     77,
+     77,
+     73,
+     73
+    ],
+    "p_att": 0.6742,
+    "p_def": 0.2686,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.6,
+    "att_total": 203.48,
+    "def_total": 208.17
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-19 19:50 UTC",
+ "week": "2026-12-21",
+ "changed": "2026-12-19 19:50 UTC"
+}
