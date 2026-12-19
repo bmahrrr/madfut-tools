@@ -1,16 +1,15 @@
 {
- "g": 3,
+ "g": 2,
  "obj_ids": [
-  "id3622",
-  "id83906855",
-  "elite_Leão_88"
+  "id50571466",
+  "id3622"
  ],
- "strength": 99.7,
- "group_cards": 4,
+ "strength": 100.3,
+ "group_cards": 3,
  "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 33,
+  "formation": "4-1-4-1",
+  "chem": 30,
   "players": [
    {
     "slot": "GK",
@@ -60,29 +59,6 @@
    },
    {
     "slot": "CB",
-    "id": "id84154969",
-    "name": "Álvaro Carreras",
-    "rating": 88,
-    "color": "thunderstruck",
-    "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 243,
-    "card": [
-     84,
-     84,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     89,
-     87,
-     92
-    ],
-    "tiebreak": 261
-   },
-   {
-    "slot": "CB",
     "id": "id3622",
     "name": "Ricardo Carvalho",
     "rating": 88,
@@ -105,27 +81,50 @@
     "tiebreak": 233
    },
    {
-    "slot": "RB",
-    "id": "id135455",
-    "name": "Maicon",
+    "slot": "CB",
+    "id": "id50571466",
+    "name": "Rúben Dias",
     "rating": 88,
-    "color": "icon",
-    "position": "RB",
-    "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "winter_wildcard",
+    "position": "CB",
+    "nationId": 38,
+    "leagueId": 13,
+    "clubId": 10,
     "card": [
-     83,
-     81,
-     87
+     68,
+     74,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     70,
+     76,
+     90
+    ],
+    "tiebreak": 236
+   },
+   {
+    "slot": "RB",
+    "id": "id50585084",
+    "name": "Ona Batlle",
+    "rating": 88,
+    "color": "winter_wildcard",
+    "position": "LB",
+    "nationId": 45,
+    "leagueId": 2216,
+    "clubId": 1,
+    "card": [
+     80,
+     86,
+     86
     ],
     "chem": 3,
     "eff": [
      85,
-     83,
-     89
+     90,
+     92
     ],
-    "tiebreak": 257
+    "tiebreak": 258
    },
    {
     "slot": "CDM",
@@ -144,7 +143,7 @@
     ],
     "chem": 3,
     "eff": [
-     77,
+     76,
      74,
      92
     ],
@@ -152,26 +151,75 @@
    },
    {
     "slot": "LM",
-    "id": "id83906855",
-    "name": "Quaresma",
-    "rating": 87,
-    "color": "halloween_hero",
+    "id": "elite_Leão_88",
+    "name": "Rafael Leão",
+    "rating": 88,
+    "color": "evo",
     "position": "LW",
     "nationId": 38,
-    "leagueId": 308,
-    "clubId": 114605,
+    "leagueId": 68,
+    "clubId": 325,
     "card": [
-     87,
+     88,
+     88,
+     64
+    ],
+    "chem": 2,
+    "eff": [
+     89,
+     89,
+     65
+    ],
+    "tiebreak": 243
+   },
+   {
+    "slot": "CM",
+    "id": "evo_Veerman_88",
+    "name": "Veerman",
+    "rating": 88,
+    "color": "evo",
+    "position": "CM",
+    "nationId": 34,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
+     88,
+     90,
+     73
+    ],
+    "chem": 2,
+    "eff": [
+     89,
+     91,
+     74
+    ],
+    "tiebreak": 254,
+    "evos": [
+     "Destined for Glory Upgrade"
+    ]
+   },
+   {
+    "slot": "CM",
+    "id": "id117663177",
+    "name": "Ødegaard",
+    "rating": 88,
+    "color": "totw_gold",
+    "position": "CAM",
+    "nationId": 36,
+    "leagueId": 13,
+    "clubId": 1,
+    "card": [
      86,
-     38
+     89,
+     67
     ],
     "chem": 3,
     "eff": [
-     89,
-     88,
-     40
+     90,
+     93,
+     71
     ],
-    "tiebreak": 217
+    "tiebreak": 248
    },
    {
     "slot": "RM",
@@ -188,86 +236,40 @@
      90,
      87
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     89,
-     92,
-     89
+     88,
+     91,
+     88
     ],
-    "tiebreak": 270,
+    "tiebreak": 267,
     "evos": [
      "Defender Control Upgrade",
      "Les Bleus Defender"
     ]
    },
    {
-    "slot": "CAM",
-    "id": "id23174",
-    "name": "Riquelme",
+    "slot": "ST",
+    "id": "id84148192",
+    "name": "van Persie",
     "rating": 88,
-    "color": "icon",
-    "position": "CAM",
-    "nationId": 52,
+    "color": "barclaysmen_icon",
+    "position": "ST",
+    "nationId": 34,
     "leagueId": 2118,
     "clubId": 112658,
     "card": [
-     86,
      89,
-     39
-    ],
-    "chem": 3,
-    "eff": [
-     88,
-     91,
-     41
-    ],
-    "tiebreak": 220
-   },
-   {
-    "slot": "ST",
-    "id": "elite_Leão_88",
-    "name": "Rafael Leão",
-    "rating": 88,
-    "color": "evo",
-    "position": "LW",
-    "nationId": 38,
-    "leagueId": 68,
-    "clubId": 325,
-    "card": [
-     88,
-     88,
-     64
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     90,
-     66
-    ],
-    "tiebreak": 246
-   },
-   {
-    "slot": "ST",
-    "id": "id71557",
-    "name": "Bale",
-    "rating": 88,
-    "color": "icon",
-    "position": "RW",
-    "nationId": 50,
-    "leagueId": 2118,
-    "clubId": 112658,
-    "card": [
-     88,
      85,
-     66
+     49
     ],
     "chem": 3,
     "eff": [
-     90,
+     91,
      87,
-     68
+     51
     ],
-    "tiebreak": 245
+    "tiebreak": 229
    }
   ]
  },
@@ -287,16 +289,16 @@
    {
     "on": "nation",
     "id": 45,
-    "att": 2,
+    "att": 1,
     "ctl": 0,
     "def": 2
    },
    {
     "on": "club",
-    "id": 243,
-    "att": 1,
-    "ctl": 1,
-    "def": 1
+    "id": 1,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
    }
   ],
   "minutes": 30
@@ -304,17 +306,17 @@
  "base_ids": [
   "id220901",
   "id034",
-  "id84154969",
+  "id058",
   "id161840",
+  "id50585084",
+  "evo_Veerman_88",
+  "id82092",
   "evo_Clauss_88",
-  "id237289",
-  "new_Xavi Espart_88",
-  "id45197",
-  "id84105763",
-  "id71557",
-  "id50603811"
+  "id117663177",
+  "id84148192",
+  "id83891499"
  ],
- "built": "2026-11-29 01:04 UTC",
- "week": "2026-11-30",
- "changed": "2026-11-29 01:04 UTC"
+ "built": "2026-12-19 23:04 UTC",
+ "week": "2026-12-21",
+ "changed": "2026-12-19 23:04 UTC"
 }

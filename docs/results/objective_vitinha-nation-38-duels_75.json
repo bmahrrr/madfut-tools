@@ -1,155 +1,140 @@
 {
- "g": 1,
+ "g": 9,
  "obj_ids": [
-  "id259139"
+  "id212442",
+  "id227890",
+  "id230767",
+  "id261831",
+  "id258607",
+  "id263828",
+  "id50544462",
+  "id231391",
+  "id50579377"
  ],
- "strength": 100.9,
- "group_cards": 8,
+ "strength": 99.7,
+ "group_cards": 14,
  "reddit": [],
  "team": {
-  "formation": "4-3-2-1",
-  "chem": 31,
+  "formation": "4-1-4-1",
+  "chem": 33,
   "players": [
    {
     "slot": "GK",
-    "id": "id167948",
-    "name": "Lloris",
+    "id": "id212442",
+    "name": "José Sá",
     "rating": 75,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 18,
-    "leagueId": 39,
-    "clubId": 112996,
+    "nationId": 38,
+    "leagueId": 14,
+    "clubId": 110,
     "card": [
      37,
-     37,
+     34,
      76
     ],
     "chem": 3,
     "eff": [
-     40,
      39,
-     80
+     36,
+     78
     ],
-    "tiebreak": 156
+    "tiebreak": 153
    },
    {
     "slot": "LB",
-    "id": "id215449",
-    "name": "Skov",
-    "rating": 72,
-    "color": "rare_silver",
-    "position": "LB",
-    "nationId": 13,
-    "leagueId": 19,
-    "clubId": 1831,
-    "card": [
-     75,
-     74,
-     71
-    ],
-    "chem": 3,
-    "eff": [
-     79,
-     78,
-     75
-    ],
-    "tiebreak": 226
-   },
-   {
-    "slot": "CB",
-    "id": "id243354",
-    "name": "Sander",
+    "id": "id227890",
+    "name": "Nuno Santos",
     "rating": 75,
     "color": "rare_gold",
-    "position": "CB",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 23,
+    "position": "LM",
+    "nationId": 38,
+    "leagueId": 308,
+    "clubId": 237,
     "card": [
-     72,
+     75,
      73,
-     75
+     68
     ],
     "chem": 3,
     "eff": [
-     74,
+     77,
      75,
-     77
-    ],
-    "tiebreak": 226
-   },
-   {
-    "slot": "CB",
-    "id": "id231227",
-    "name": "Dorsch",
-    "rating": 74,
-    "color": "rare_silver",
-    "position": "CM",
-    "nationId": 21,
-    "leagueId": 39,
-    "clubId": 111651,
-    "card": [
-     74,
-     73,
      70
-    ],
-    "chem": 3,
-    "eff": [
-     79,
-     77,
-     76
-    ],
-    "tiebreak": 223
-   },
-   {
-    "slot": "RB",
-    "id": "id208618",
-    "name": "Lucas Vázquez",
-    "rating": 74,
-    "color": "rare_silver",
-    "position": "RB",
-    "nationId": 45,
-    "leagueId": 19,
-    "clubId": 32,
-    "card": [
-     76,
-     77,
-     72
-    ],
-    "chem": 3,
-    "eff": [
-     80,
-     81,
-     76
-    ],
-    "tiebreak": 231
-   },
-   {
-    "slot": "CM",
-    "id": "id274952",
-    "name": "Højlund",
-    "rating": 74,
-    "color": "rare_silver",
-    "position": "CM",
-    "nationId": 13,
-    "leagueId": 19,
-    "clubId": 1824,
-    "card": [
-     72,
-     71,
-     73
-    ],
-    "chem": 3,
-    "eff": [
-     76,
-     75,
-     77
     ],
     "tiebreak": 222
    },
    {
-    "slot": "CM",
+    "slot": "CB",
+    "id": "id258607",
+    "name": "Toti",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 38,
+    "leagueId": 14,
+    "clubId": 110,
+    "card": [
+     62,
+     65,
+     75
+    ],
+    "chem": 3,
+    "eff": [
+     64,
+     67,
+     77
+    ],
+    "tiebreak": 208
+   },
+   {
+    "slot": "CB",
+    "id": "id253136",
+    "name": "Michailidis",
+    "rating": 74,
+    "color": "rare_silver",
+    "position": "CB",
+    "nationId": 22,
+    "leagueId": 63,
+    "clubId": 393,
+    "card": [
+     60,
+     64,
+     73
+    ],
+    "chem": 3,
+    "eff": [
+     64,
+     68,
+     77
+    ],
+    "tiebreak": 203
+   },
+   {
+    "slot": "RB",
+    "id": "id261831",
+    "name": "Ana Borges",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 38,
+    "leagueId": 2228,
+    "clubId": 234,
+    "card": [
+     65,
+     65,
+     75
+    ],
+    "chem": 3,
+    "eff": [
+     67,
+     67,
+     77
+    ],
+    "tiebreak": 211
+   },
+   {
+    "slot": "CDM",
     "id": "id230767",
     "name": "Renato Sanches",
     "rating": 75,
@@ -163,105 +148,128 @@
      76,
      70
     ],
-    "chem": 1,
+    "chem": 3,
     "eff": [
-     74,
      76,
-     70
+     78,
+     72
     ],
-    "tiebreak": 220
+    "tiebreak": 226
    },
    {
-    "slot": "CM",
-    "id": "id208592",
-    "name": "Delgado",
+    "slot": "LM",
+    "id": "id50544462",
+    "name": "João Mário",
     "rating": 74,
     "color": "rare_silver",
-    "position": "CDM",
-    "nationId": 95,
-    "leagueId": 39,
-    "clubId": 112996,
+    "position": "LM",
+    "nationId": 38,
+    "leagueId": 63,
+    "clubId": 278,
     "card": [
-     66,
-     70,
-     72
+     73,
+     75,
+     59
     ],
     "chem": 3,
     "eff": [
-     71,
-     74,
-     78
+     75,
+     77,
+     61
     ],
-    "tiebreak": 214
+    "tiebreak": 213
    },
    {
-    "slot": "CAM",
-    "id": "id259139",
-    "name": "David da Costa",
-    "rating": 73,
-    "color": "rare_silver",
+    "slot": "CM",
+    "id": "id231391",
+    "name": "João Carvalho",
+    "rating": 75,
+    "color": "rare_gold",
     "position": "CAM",
     "nationId": 38,
-    "leagueId": 39,
-    "clubId": 111140,
+    "leagueId": 308,
+    "clubId": 10020,
     "card": [
-     73,
-     73,
+     74,
+     75,
      36
     ],
     "chem": 3,
     "eff": [
-     78,
+     76,
      77,
-     42
+     38
     ],
-    "tiebreak": 188
+    "tiebreak": 191
    },
    {
-    "slot": "CAM",
-    "id": "id204497",
-    "name": "Stöger",
-    "rating": 74,
-    "color": "rare_silver",
-    "position": "CAM",
-    "nationId": 4,
-    "leagueId": 19,
-    "clubId": 23,
+    "slot": "CM",
+    "id": "id264330",
+    "name": "Zafeiris",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 22,
+    "leagueId": 63,
+    "clubId": 393,
     "card": [
-     73,
-     77,
-     61
+     75,
+     74,
+     68
     ],
     "chem": 3,
     "eff": [
-     77,
-     81,
-     65
+     79,
+     78,
+     72
     ],
-    "tiebreak": 217
+    "tiebreak": 223
+   },
+   {
+    "slot": "RM",
+    "id": "id263828",
+    "name": "Roger Fernandes",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "LM",
+    "nationId": 38,
+    "leagueId": 350,
+    "clubId": 607,
+    "card": [
+     76,
+     70,
+     55
+    ],
+    "chem": 3,
+    "eff": [
+     78,
+     72,
+     57
+    ],
+    "tiebreak": 207
    },
    {
     "slot": "ST",
-    "id": "id242816",
-    "name": "Riqui Puig",
+    "id": "id50579377",
+    "name": "André Almeida",
     "rating": 74,
     "color": "rare_silver",
-    "position": "CM",
-    "nationId": 45,
-    "leagueId": 39,
-    "clubId": 697,
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 53,
+    "clubId": 456,
     "card": [
+     73,
      75,
-     76,
-     49
+     65
     ],
     "chem": 3,
     "eff": [
-     80,
-     80,
-     55
+     75,
+     77,
+     67
     ],
-    "tiebreak": 206
+    "tiebreak": 219
    }
   ]
  },
@@ -279,36 +287,36 @@
   "cap": 75,
   "boosts": [
    {
-    "on": "color",
-    "id": "silver",
+    "on": "nation",
+    "id": 22,
     "att": 2,
     "ctl": 2,
     "def": 2
    },
    {
-    "on": "league",
-    "id": 39,
+    "on": "nation",
+    "id": 42,
     "att": 1,
     "ctl": 0,
-    "def": 2
+    "def": 3
    }
   ],
   "minutes": 30
  },
  "base_ids": [
-  "id247506",
-  "id214436",
-  "id243354",
-  "id220337",
-  "id204497",
-  "id260651",
-  "id215449",
-  "id184941",
-  "id208618",
-  "id242816",
-  "id229286"
+  "id239272",
+  "id236572",
+  "id266551",
+  "id253136",
+  "id265252",
+  "id190815",
+  "id70729",
+  "id264330",
+  "id208250",
+  "id208224",
+  "id268996"
  ],
- "built": "2026-11-14 22:12 UTC",
- "week": "2026-11-16",
- "changed": "2026-11-14 22:12 UTC"
+ "built": "2026-12-19 23:04 UTC",
+ "week": "2026-12-21",
+ "changed": "2026-12-19 23:04 UTC"
 }
