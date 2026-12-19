@@ -25,12 +25,12 @@ permissions:
   actions: read
 
 concurrency:
-  group: build-teams
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'success' && format('build-teams-skip-{0}', github.run_id) || 'build-teams' }}
   cancel-in-progress: false
 
 jobs:
   plan:
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule' || github.event.workflow_run.display_title == 'Update card data (nightly)' }}
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.display_title == 'Update card data (nightly)')) }}
     runs-on: ubuntu-26.04
     outputs:
       sim: ${{ steps.list.outputs.sim }}
