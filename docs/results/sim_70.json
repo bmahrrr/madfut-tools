@@ -1,0 +1,1534 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "70",
+  "cap": 70,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 351,
+    "att": 2,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "league",
+    "id": 60,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "players": [
+    {
+     "id": "id219637",
+     "name": "Cantero",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 10846,
+     "card": [
+      37,
+      31,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      39,
+      33,
+      73
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id273767",
+     "name": "Meriano",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 110404,
+     "card": [
+      48,
+      50,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      50,
+      52,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id220140",
+     "name": "Kent",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1951,
+     "card": [
+      49,
+      55,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      51,
+      57,
+      71
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id246352",
+     "name": "Hugo Guillamón",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 54,
+     "clubId": 459,
+     "card": [
+      65,
+      66,
+      73
+     ],
+     "chem": 2,
+     "eff": [
+      66,
+      67,
+      74
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id184144",
+     "name": "Gaitán",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111707,
+     "card": [
+      69,
+      72,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      74,
+      51
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Jerdea_70",
+     "name": "Jerdea",
+     "rating": 70,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 110078,
+     "card": [
+      70,
+      73,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      75,
+      48
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id202464",
+     "name": "Clark",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      68,
+      70,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      73,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id74835",
+     "name": "Lencina",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 54,
+     "clubId": 10846,
+     "card": [
+      71,
+      71,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      73,
+      57
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id227995",
+     "name": "Walsh",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      69,
+      71,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      74,
+      63
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id253908",
+     "name": "Luna Diale",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      73,
+      68,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      70,
+      65
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id82264",
+     "name": "Freitas",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      73,
+      67,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      69,
+      42
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": null,
+    "control": 73.8,
+    "attack": 73.85,
+    "defence": 72.75,
+    "net": null,
+    "vs_reddit": null,
+    "control_cards": [
+     75,
+     74,
+     74,
+     73,
+     73
+    ],
+    "attack_cards": [
+     75,
+     75,
+     73,
+     72,
+     72,
+     71
+    ],
+    "defence_cards": [
+     74,
+     73,
+     73,
+     71
+    ],
+    "p_att": null,
+    "p_def": null,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 202.6,
+    "att_total": 199.53,
+    "def_total": 176.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id262718",
+     "name": "Ravizzoli",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 52,
+     "leagueId": 60,
+     "clubId": 95,
+     "card": [
+      25,
+      24,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      28,
+      27,
+      68
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id74140",
+     "name": "Janse",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      53,
+      61,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      62,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id273767",
+     "name": "Meriano",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 110404,
+     "card": [
+      48,
+      50,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      50,
+      52,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id85618",
+     "name": "Baouf",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 647,
+     "card": [
+      49,
+      50,
+      68
+     ],
+     "chem": 2,
+     "eff": [
+      50,
+      51,
+      69
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id184144",
+     "name": "Gaitán",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111707,
+     "card": [
+      69,
+      72,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      74,
+      51
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Jerdea_70",
+     "name": "Jerdea",
+     "rating": 70,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 110078,
+     "card": [
+      70,
+      73,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      75,
+      48
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id202464",
+     "name": "Clark",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      68,
+      70,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      73,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id76944",
+     "name": "Bounida",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "RW",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      68,
+      72,
+      35
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      74,
+      37
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id227995",
+     "name": "Walsh",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      69,
+      71,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      74,
+      63
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id253908",
+     "name": "Luna Diale",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      73,
+      68,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      70,
+      65
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id82264",
+     "name": "Freitas",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      73,
+      67,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      69,
+      42
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7037,
+    "control": 74.0,
+    "attack": 73.5,
+    "defence": 70.0,
+    "net": 0.4069,
+    "vs_reddit": null,
+    "control_cards": [
+     75,
+     74,
+     74,
+     74,
+     73
+    ],
+    "attack_cards": [
+     75,
+     75,
+     72,
+     72,
+     71,
+     70
+    ],
+    "defence_cards": [
+     73,
+     70,
+     69,
+     68
+    ],
+    "p_att": 0.8263,
+    "p_def": 0.2241,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 198.2,
+    "att_total": 196.97,
+    "def_total": 163.5,
+    "swaps_checked": 34205,
+    "round_robin": {
+     "points": 2.1936,
+     "teams": 70
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id258390",
+       "id238880",
+       "id204760",
+       "id238375",
+       "id189615",
+       "id253574",
+       "id266774",
+       "evo_Jerdea_70",
+       "id262748",
+       "id82264",
+       "id253908"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id220624",
+       "id204760",
+       "id246352",
+       "id267338",
+       "id189615",
+       "id266774",
+       "evo_Jerdea_70",
+       "id184144",
+       "id261004",
+       "id50602553",
+       "id253908"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50587624",
+       "id204760",
+       "id267338",
+       "id246352",
+       "id189615",
+       "id266774",
+       "id227995",
+       "id202464",
+       "id261004",
+       "id255579",
+       "id50602553"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id266215",
+       "id242532",
+       "id277447",
+       "id214038",
+       "id70887",
+       "id214378",
+       "evo_Jerdea_70",
+       "id73217",
+       "id79821",
+       "id70703",
+       "id82264"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id266215",
+       "id242532",
+       "id277447",
+       "id214038",
+       "id70887",
+       "id214378",
+       "evo_Jerdea_70",
+       "id73217",
+       "id79821",
+       "id70703",
+       "id82264"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id276198",
+       "id238375",
+       "id266554",
+       "id246352",
+       "id253574",
+       "id214968",
+       "id275343",
+       "id256885",
+       "id82264",
+       "id253908",
+       "id255579"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id225395",
+       "id189615",
+       "id273767",
+       "id246352",
+       "id269224",
+       "id272904",
+       "id184144",
+       "id74835",
+       "evo_Jerdea_70",
+       "id82264",
+       "id253908"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id239772",
+       "id189615",
+       "id246352",
+       "id267338",
+       "id275343",
+       "id184144",
+       "evo_Jerdea_70",
+       "id74835",
+       "id231733",
+       "id253908",
+       "id82264"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id87241",
+       "id76116",
+       "id236670",
+       "id76288",
+       "id184144",
+       "id188554",
+       "evo_Jerdea_70",
+       "id76944",
+       "id50569543",
+       "id244213",
+       "id274858"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id201847",
+       "id220230",
+       "id220172",
+       "id237181",
+       "id71106",
+       "evo_Jerdea_70",
+       "id276668",
+       "id239740",
+       "id256944",
+       "id260577",
+       "id260914"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id243917",
+       "id233105",
+       "id225557",
+       "id228210",
+       "id204760",
+       "id189615",
+       "id209888",
+       "id211513",
+       "id262748",
+       "id266245",
+       "id82264"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id269096",
+       "id233588",
+       "id267338",
+       "id246352",
+       "id189615",
+       "id213693",
+       "id269224",
+       "evo_Jerdea_70",
+       "id261004",
+       "id240156",
+       "id50602553"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id239772",
+       "id246352",
+       "id267338",
+       "id273767",
+       "id204760",
+       "id189615",
+       "id266774",
+       "evo_Jerdea_70",
+       "id261004",
+       "id50602553",
+       "id253908"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id220624",
+       "id244160",
+       "id257649",
+       "id261040",
+       "id204078",
+       "id188554",
+       "id184144",
+       "id220912",
+       "id276053",
+       "id259105",
+       "id82264"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id239772",
+       "id189615",
+       "id267338",
+       "id87775",
+       "id246352",
+       "id204760",
+       "id266158",
+       "id269224",
+       "id256885",
+       "id272430",
+       "id50602553"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id273621",
+       "id189615",
+       "id204760",
+       "id246352",
+       "id225557",
+       "id229971",
+       "evo_Jerdea_70",
+       "id70477",
+       "id262748",
+       "id255579",
+       "id211513"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id238060",
+       "id189615",
+       "id204760",
+       "id267338",
+       "id246352",
+       "id229971",
+       "evo_Jerdea_70",
+       "id70477",
+       "id261004",
+       "id255579",
+       "id50602553"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id239772",
+       "id189615",
+       "id204760",
+       "id267338",
+       "id246352",
+       "id267353",
+       "evo_Jerdea_70",
+       "id267362",
+       "id261004",
+       "id225668",
+       "id50602553"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id229227",
+       "id242351",
+       "id81705",
+       "id257649",
+       "id50605730",
+       "id231600",
+       "evo_Jerdea_70",
+       "id188554",
+       "id77883",
+       "id230559",
+       "id277448"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id84342",
+       "id250947",
+       "id262940",
+       "id278750",
+       "id235303",
+       "id268536",
+       "id200473",
+       "id254480",
+       "evo_Jerdea_70",
+       "id50592599",
+       "id73730"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id273621",
+       "id189615",
+       "id246352",
+       "id243449",
+       "id204760",
+       "id229971",
+       "evo_Jerdea_70",
+       "id227995",
+       "id202464",
+       "id255579",
+       "id266245"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id239772",
+       "id189615",
+       "id204760",
+       "id258167",
+       "id246352",
+       "id229971",
+       "id227995",
+       "evo_Jerdea_70",
+       "id70477",
+       "id255579",
+       "id50568135"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id239772",
+       "id189615",
+       "id246352",
+       "id267338",
+       "id204760",
+       "id267353",
+       "id227995",
+       "id267362",
+       "evo_Jerdea_70",
+       "id225668",
+       "id258932"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id81718",
+       "id242351",
+       "id78087",
+       "id254826",
+       "id236670",
+       "id231600",
+       "evo_Jerdea_70",
+       "id184144",
+       "id261648",
+       "id274858",
+       "id275782"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id235027",
+       "id50559412",
+       "id240262",
+       "id271728",
+       "id71729",
+       "id235618",
+       "id224956",
+       "id227929",
+       "evo_Jerdea_70",
+       "id272284",
+       "id211384"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258390",
+       "id189615",
+       "id230774",
+       "id204760",
+       "id273767",
+       "id224511",
+       "id262748",
+       "evo_Jerdea_70",
+       "id184144",
+       "id82264",
+       "id253908"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id238060",
+       "id189615",
+       "id238749",
+       "id204760",
+       "id75768",
+       "id229971",
+       "id72136",
+       "id70477",
+       "evo_Jerdea_70",
+       "id261004",
+       "id255579"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id239772",
+       "id189615",
+       "id267338",
+       "id204760",
+       "id246352",
+       "id267353",
+       "id266774",
+       "evo_Jerdea_70",
+       "id267362",
+       "id261004",
+       "id50602553"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id261687",
+       "id224317",
+       "id86330",
+       "id266335",
+       "id266554",
+       "id273473",
+       "id215107",
+       "id83733",
+       "id234927",
+       "id253250",
+       "id76689"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id261687",
+       "id224317",
+       "id86330",
+       "id266335",
+       "id266554",
+       "id273473",
+       "id215107",
+       "id83733",
+       "id234927",
+       "id253250",
+       "id76689"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id220624",
+       "id273767",
+       "id85618",
+       "id74140",
+       "id184144",
+       "evo_Jerdea_70",
+       "id227995",
+       "id76944",
+       "id202464",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id202464",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id202464",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id220624",
+       "id273767",
+       "id85618",
+       "id74140",
+       "id184144",
+       "evo_Jerdea_70",
+       "id227995",
+       "id76944",
+       "id202464",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id202464",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id202464",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id220624",
+       "id273767",
+       "id85618",
+       "id74140",
+       "id184144",
+       "evo_Jerdea_70",
+       "id227995",
+       "id76944",
+       "id202464",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id202464",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id220624",
+       "id74140",
+       "id273767",
+       "id85618",
+       "id202464",
+       "id227995",
+       "id184144",
+       "evo_Jerdea_70",
+       "id76944",
+       "id258932",
+       "id50568135"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id262718",
+     "name": "Ravizzoli",
+     "rating": 64,
+     "color": "rare_bronze",
+     "position": "GK",
+     "nationId": 52,
+     "leagueId": 60,
+     "clubId": 95,
+     "card": [
+      25,
+      24,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      28,
+      27,
+      68
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id74140",
+     "name": "Janse",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      53,
+      61,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      54,
+      62,
+      70
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id273767",
+     "name": "Meriano",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 110404,
+     "card": [
+      48,
+      50,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      50,
+      52,
+      73
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id85618",
+     "name": "Baouf",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 647,
+     "card": [
+      49,
+      50,
+      68
+     ],
+     "chem": 2,
+     "eff": [
+      50,
+      51,
+      69
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227995",
+     "name": "Walsh",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      69,
+      71,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      74,
+      63
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id184144",
+     "name": "Gaitán",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111707,
+     "card": [
+      69,
+      72,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      74,
+      51
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Jerdea_70",
+     "name": "Jerdea",
+     "rating": 70,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 110078,
+     "card": [
+      70,
+      73,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      75,
+      48
+     ],
+     "evos": [
+      "Romanian Superliga Bronze"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id202464",
+     "name": "Clark",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 60,
+     "clubId": 1923,
+     "card": [
+      68,
+      70,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      73,
+      66
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id76944",
+     "name": "Bounida",
+     "rating": 69,
+     "color": "rare_silver",
+     "position": "RW",
+     "nationId": 129,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      68,
+      72,
+      35
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      74,
+      37
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id82264",
+     "name": "Freitas",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      73,
+      67,
+      40
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      69,
+      42
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id253908",
+     "name": "Luna Diale",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 111716,
+     "card": [
+      73,
+      68,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      70,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7037,
+    "control": 74.0,
+    "attack": 73.56,
+    "defence": 68.6,
+    "net": 0.4017,
+    "vs_reddit": null,
+    "control_cards": [
+     75,
+     74,
+     74,
+     74,
+     73
+    ],
+    "attack_cards": [
+     75,
+     75,
+     72,
+     72,
+     71,
+     71,
+     70
+    ],
+    "defence_cards": [
+     73,
+     70,
+     69,
+     68,
+     63
+    ],
+    "p_att": 0.8326,
+    "p_def": 0.1866,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 198.2,
+    "att_total": 195.81,
+    "def_total": 172.6
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-19 19:50 UTC",
+ "week": "2026-12-21",
+ "changed": "2026-12-19 19:50 UTC"
+}
