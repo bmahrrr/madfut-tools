@@ -962,6 +962,8 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                         wt += w
                     score.append((round(tot / wt, 4) if wt else 0, 0))
                 order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
+                win = control_first([r[0] for r in fin], [x[0] for x in score], sides, [sim_key(r[0]) for r in fin])
+                order = [win] + [i for i in order if i != win]
                 if __import__('os').environ.get('SIM_DEBUG'):
                     for i in order:
                         log(f"  final {fin[i][1]} {score[i]} {','.join((c['id'] for c in fin[i][2]))}")
@@ -1078,6 +1080,18 @@ OP_MARGIN = 0.03
 COUNTER_ROUNDS = 3
 SMOKE = bool(__import__('os').environ.get('SMOKE'))
 
+def control_first(evs, score, sides, keys):
+    n = len(evs)
+    if n == 0:
+        return 0
+    if not __import__('os').environ.get('SIM_CONTROL_FIRST'):
+        return max(range(n), key=lambda i: (score[i], keys[i]))
+    c = [round(e['control'], 2) for e in evs]
+    cmax = max(c)
+    top = max((i for i in range(n) if c[i] == cmax), key=lambda i: (score[i], keys[i]))
+    ch = [i for i in range(n) if i != top and c[i] >= cmax - 1 and (score[i] > score[top]) and (points(sides[i], sides[top]) > points(sides[top], sides[i]))]
+    return max(ch, key=lambda i: (score[i], keys[i])) if ch else top
+
 def best_of(series, cards, teams, log=print):
     pool = _pool(series, cards)
     by = {c['id']: c for c in pool}
@@ -1133,6 +1147,6 @@ def best_of(series, cards, teams, log=print):
             tot += w * points(a[2], b)
             wt += w
         score.append(round(tot / wt, 4) if wt else 0)
-    i = max(range(len(fin)), key=lambda k: (score[k], sim_key(fin[k][0])))
+    i = control_first([r[0] for r in fin], score, [r[2] for r in fin], [sim_key(r[0]) for r in fin])
     log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i]:.3f} points per match against {len(fin) - 1} teams + a field of {len(field)})")
     return fin[i][1]

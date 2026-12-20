@@ -1,0 +1,154 @@
+name: Test Sim builds
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "config/stage_sim.json"
+
+permissions:
+  contents: write
+
+env:
+  SIM_CONTROL_FIRST: "1"
+
+concurrency:
+  group: stage-sim
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-26.04
+    outputs:
+      keys: ${{ steps.list.outputs.keys }}
+      variants: ${{ steps.list.outputs.variants }}
+      publish: ${{ steps.list.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json
+          st = json.load(open("config/stage_sim.json"))
+          keys = [s["key"] for s in json.load(open("config/week.json"))["sim"]]
+          if st.get("keys") not in (None, "all"): keys = [k for k in keys if k in st["keys"]]
+          vids = [v["id"] for v in json.load(open("config/variants.json")).get("sim", {}).get("*", [])] if st.get("variants", True) else []
+          pub = bool(st.get("publish"))
+          print("keys=" + json.dumps([] if pub else keys))
+          print("variants=" + json.dumps([] if pub else [f"{k}--{v}" for k in keys for v in vids]))
+          print("publish=" + ("yes" if pub else "no"))
+          PY
+
+  sim:
+    needs: plan
+    if: ${{ needs.plan.outputs.keys != '[]' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        key: ${{ fromJson(needs.plan.outputs.keys) }}
+        search: [a, b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: scripts/retry.sh python scripts/build.py sim "${{ matrix.key }}" ${{ matrix.search }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: simraw_${{ matrix.key }}_${{ matrix.search }}
+          path: docs/results/sim_${{ matrix.key }}.${{ matrix.search }}.raw
+
+  pick:
+    needs: [plan, sim]
+    if: ${{ !cancelled() && needs.plan.outputs.keys != '[]' }}
+    runs-on: ubuntu-26.04
+    strategy:
+      fail-fast: false
+      matrix:
+        key: ${{ fromJson(needs.plan.outputs.keys) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: simraw_${{ matrix.key }}_*
+          path: raw
+          merge-multiple: true
+      - run: cp raw/*.raw docs/results/ && scripts/retry.sh python scripts/build.py simpick "${{ matrix.key }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage_sim_${{ matrix.key }}
+          path: docs/results/sim_${{ matrix.key }}.json
+
+  variants:
+    needs: [plan, pick]
+    if: ${{ !cancelled() && needs.plan.outputs.variants != '[]' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        key: ${{ fromJson(needs.plan.outputs.variants) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Which series
+        run: |
+          K="${{ matrix.key }}"
+          echo "K=$K" >> $GITHUB_ENV
+          echo "B=${K%%--*}" >> $GITHUB_ENV
+      - uses: actions/download-artifact@v4
+        with:
+          name: stage_sim_${{ env.B }}
+          path: main
+      - run: cp main/sim_${B}.json docs/results/ && scripts/retry.sh python scripts/build.py sim "$K"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage_sim_${{ env.K }}
+          path: docs/results/sim_${{ env.K }}.json
+
+  save:
+    needs: [plan, pick, variants]
+    if: ${{ always() && needs.plan.outputs.keys != '[]' }}
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stage_sim_*
+          path: artifacts
+          merge-multiple: true
+      - name: Save the teams for checking
+        run: |
+          rm -rf staging/sim && mkdir -p staging/sim
+          cp artifacts/*.json staging/sim/ 2>/dev/null || true
+          ls staging/sim
+          git config user.name "madfut-tools bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A staging/sim
+          git diff --cached --quiet || (git commit -m "Test Sim teams ready" && git pull --rebase && git push)
+
+  publish:
+    needs: plan
+    if: ${{ needs.plan.outputs.publish == 'yes' }}
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Put the checked teams on the site
+        run: |
+          ls staging/sim/*.json
+          cp staging/sim/*.json docs/results/
+          python3 scripts/build.py index
+          git config user.name "madfut-tools bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs/results
+          git diff --cached --quiet || (git commit -m "Update Sim teams" && git pull --rebase && git push)
