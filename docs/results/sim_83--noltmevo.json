@@ -18,7 +18,8 @@
     "ctl": 2,
     "def": 2
    }
-  ]
+  ],
+  "rebuilt": "2026-12-20 Yassine Evo, again"
  },
  "teams": [
   {
@@ -48,28 +49,6 @@
      "slot": "GK"
     },
     {
-     "id": "id205452",
-     "name": "Rüdiger",
-     "rating": 83,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 243,
-     "card": [
-      65,
-      69,
-      83
-     ],
-     "chem": 3,
-     "eff": [
-      67,
-      71,
-      85
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id239301",
      "name": "Martínez",
      "rating": 82,
@@ -88,6 +67,28 @@
       74,
       79,
       86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id205452",
+     "name": "Rüdiger",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      65,
+      69,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      85
      ],
      "slot": "CB"
     },
@@ -136,28 +137,6 @@
      "slot": "LM"
     },
     {
-     "id": "id220697",
-     "name": "Maddison",
-     "rating": 82,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 14,
-     "leagueId": 13,
-     "clubId": 18,
-     "card": [
-      81,
-      84,
-      55
-     ],
-     "chem": 3,
-     "eff": [
-      83,
-      86,
-      57
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id197781",
      "name": "Isco",
      "rating": 83,
@@ -176,6 +155,28 @@
       82,
       86,
       60
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      57
      ],
      "slot": "CM"
     },
@@ -270,11 +271,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6952,
+    "ctrl_win": 0.6859,
     "control": 86.2,
     "attack": 84.93,
     "defence": 85.0,
-    "net": 0.344,
+    "net": 0.3341,
     "vs_reddit": null,
     "control_cards": [
      87,
@@ -297,8 +298,8 @@
      85,
      82
     ],
-    "p_att": 0.5699,
-    "p_def": 0.5712,
+    "p_att": 0.568,
+    "p_def": 0.5705,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -308,7 +309,7 @@
     "att_total": 217.36,
     "def_total": 214.25,
     "round_robin": {
-     "points": 2.2457,
+     "points": 2.2266,
      "teams": 63
     },
     "field": [
@@ -348,16 +349,16 @@
       "3-1-4-2",
       [
        "id267212",
-       "id233756",
-       "id50596532",
        "id235243",
+       "id50596532",
+       "id233756",
        "id277427",
        "id50565399",
-       "id220697",
        "id236015",
+       "id220697",
        "id50609600",
-       "id240717",
-       "id231677"
+       "id231677",
+       "id240717"
       ]
      ],
      [
@@ -385,8 +386,8 @@
        "id239301",
        "id277427",
        "id231677",
-       "id263964",
        "id267217",
+       "id263964",
        "id240717",
        "id50546645",
        "id50416920"
@@ -557,9 +558,9 @@
       [
        "id267212",
        "id67377753",
-       "id239301",
        "id50596532",
        "id229237",
+       "id239301",
        "id210514",
        "id264309",
        "id197781",
@@ -573,15 +574,15 @@
       [
        "id267212",
        "id67377753",
-       "id50596532",
        "id239301",
        "id237086",
+       "id50596532",
        "id210514",
-       "id264309",
        "id197781",
        "id50575428",
-       "id50546645",
-       "id50583500"
+       "id264309",
+       "id50583500",
+       "id50546645"
       ]
      ],
      [
@@ -589,15 +590,15 @@
       [
        "id267212",
        "id277427",
-       "id50596532",
-       "id233756",
        "id235243",
+       "id233756",
+       "id50596532",
        "id253124",
-       "id236015",
        "id220697",
+       "id236015",
        "id50565399",
-       "id50555337",
-       "id267531"
+       "id267531",
+       "id50555337"
       ]
      ],
      [
@@ -605,13 +606,13 @@
       [
        "id238212",
        "id227096",
-       "id237086",
        "id50596532",
        "id67377753",
+       "id237086",
        "id210514",
-       "id50575428",
        "id197781",
        "id264309",
+       "id50575428",
        "id50583500",
        "id50598644"
       ]
@@ -621,15 +622,15 @@
       [
        "id267212",
        "id277427",
-       "id239301",
-       "id235243",
        "id50596532",
+       "id239301",
+       "id67351699",
        "id253124",
        "id245371",
-       "id226162",
+       "id50563169",
        "id50546645",
-       "id231677",
-       "id84151775"
+       "id267531",
+       "id231677"
       ]
      ],
      [
@@ -637,13 +638,13 @@
       [
        "id267212",
        "id67377753",
-       "id239301",
-       "id237086",
        "id50596532",
+       "id237086",
+       "id239301",
        "id210514",
        "id50575428",
-       "id197781",
        "id264309",
+       "id197781",
        "id50583500",
        "id50546645"
       ]
@@ -653,12 +654,12 @@
       [
        "id267212",
        "id67377753",
-       "id237086",
        "id239301",
+       "id237086",
        "id50596532",
        "id210514",
-       "id197781",
        "id264309",
+       "id197781",
        "id50575428",
        "id50546645",
        "id50583500"
@@ -669,15 +670,15 @@
       [
        "id267212",
        "id277427",
-       "id50596532",
-       "id235243",
        "id233756",
+       "id235243",
+       "id50596532",
        "id253124",
        "id50565399",
        "id236015",
        "id220697",
-       "id267531",
-       "id50555337"
+       "id50555337",
+       "id267531"
       ]
      ],
      [
@@ -685,15 +686,15 @@
       [
        "id238212",
        "id227096",
-       "id67377753",
-       "id50596532",
        "id237086",
+       "id50596532",
+       "id67377753",
        "id210514",
+       "id264309",
        "id197781",
        "id50575428",
-       "id264309",
-       "id50598644",
-       "id50583500"
+       "id50583500",
+       "id50598644"
       ]
      ],
      [
@@ -701,15 +702,15 @@
       [
        "id267212",
        "id277427",
-       "id239301",
        "id50596532",
-       "id279532",
+       "id239301",
+       "id233756",
        "id253124",
-       "id236015",
        "id267217",
        "id220697",
-       "id231677",
-       "id50546645"
+       "id236015",
+       "id50546645",
+       "id231677"
       ]
      ],
      [
@@ -822,6 +823,28 @@
      "slot": "GK"
     },
     {
+     "id": "id235243",
+     "name": "de Ligt",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 13,
+     "clubId": 11,
+     "card": [
+      63,
+      65,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id239301",
      "name": "Martínez",
      "rating": 82,
@@ -862,28 +885,6 @@
       67,
       71,
       85
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id235243",
-     "name": "de Ligt",
-     "rating": 82,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 34,
-     "leagueId": 13,
-     "clubId": 11,
-     "card": [
-      63,
-      65,
-      82
-     ],
-     "chem": 3,
-     "eff": [
-      67,
-      69,
-      86
      ],
      "slot": "CB"
     },
@@ -954,28 +955,6 @@
      "slot": "CM"
     },
     {
-     "id": "id50575428",
-     "name": "Lee Kang In",
-     "rating": 83,
-     "color": "otw",
-     "position": "RW",
-     "nationId": 167,
-     "leagueId": 53,
-     "clubId": 240,
-     "card": [
-      82,
-      84,
-      57
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      86,
-      59
-     ],
-     "slot": "RM"
-    },
-    {
      "id": "id264309",
      "name": "Güler",
      "rating": 83,
@@ -995,29 +974,29 @@
       86,
       55
      ],
-     "slot": "CAM"
+     "slot": "RM"
     },
     {
-     "id": "id50583500",
-     "name": "Adeyemi",
+     "id": "id50575428",
+     "name": "Lee Kang In",
      "rating": 83,
      "color": "otw",
-     "position": "RM",
-     "nationId": 21,
+     "position": "RW",
+     "nationId": 167,
      "leagueId": 53,
-     "clubId": 241,
+     "clubId": 240,
      "card": [
+      82,
       84,
-      78,
-      45
+      57
      ],
      "chem": 3,
      "eff": [
+      84,
       86,
-      80,
-      47
+      59
      ],
-     "slot": "ST"
+     "slot": "CAM"
     },
     {
      "id": "id231677",
@@ -1040,15 +1019,37 @@
       42
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id50583500",
+     "name": "Adeyemi",
+     "rating": 83,
+     "color": "otw",
+     "position": "RM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      84,
+      78,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      80,
+      47
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6952,
+    "ctrl_win": 0.6859,
     "control": 86.2,
     "attack": 84.93,
     "defence": 85.25,
-    "net": 0.3402,
+    "net": 0.3291,
     "vs_reddit": null,
     "control_cards": [
      87,
@@ -1071,8 +1072,8 @@
      85,
      84
     ],
-    "p_att": 0.5699,
-    "p_def": 0.5541,
+    "p_att": 0.568,
+    "p_def": 0.5493,
     "chem": 32,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1110,24 +1111,24 @@
      "slot": "GK"
     },
     {
-     "id": "id203263",
-     "name": "Maguire",
-     "rating": 82,
+     "id": "id205452",
+     "name": "Rüdiger",
+     "rating": 83,
      "color": "rare_gold",
      "position": "CB",
-     "nationId": 14,
-     "leagueId": 13,
-     "clubId": 11,
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 243,
      "card": [
-      61,
-      67,
-      82
+      65,
+      69,
+      83
      ],
      "chem": 3,
      "eff": [
-      65,
+      67,
       71,
-      86
+      85
      ],
      "slot": "CB"
     },
@@ -1154,24 +1155,24 @@
      "slot": "CB"
     },
     {
-     "id": "id205452",
-     "name": "Rüdiger",
-     "rating": 83,
+     "id": "id203263",
+     "name": "Maguire",
+     "rating": 82,
      "color": "rare_gold",
      "position": "CB",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 243,
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 11,
      "card": [
-      65,
-      69,
-      83
+      61,
+      67,
+      82
      ],
      "chem": 3,
      "eff": [
-      67,
+      65,
       71,
-      85
+      86
      ],
      "slot": "CB"
     },
@@ -1198,28 +1199,6 @@
      "slot": "LM"
     },
     {
-     "id": "id197781",
-     "name": "Isco",
-     "rating": 83,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 45,
-     "leagueId": 53,
-     "clubId": 449,
-     "card": [
-      80,
-      84,
-      58
-     ],
-     "chem": 3,
-     "eff": [
-      82,
-      86,
-      60
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id220697",
      "name": "Maddison",
      "rating": 82,
@@ -1238,6 +1217,28 @@
       83,
       86,
       57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id197781",
+     "name": "Isco",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 449,
+     "card": [
+      80,
+      84,
+      58
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      86,
+      60
      ],
      "slot": "CM"
     },
@@ -1286,28 +1287,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id50583500",
-     "name": "Adeyemi",
-     "rating": 83,
-     "color": "otw",
-     "position": "RM",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 241,
-     "card": [
-      84,
-      78,
-      45
-     ],
-     "chem": 3,
-     "eff": [
-      86,
-      80,
-      47
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id231677",
      "name": "Rashford",
      "rating": 82,
@@ -1328,15 +1307,37 @@
       42
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id50583500",
+     "name": "Adeyemi",
+     "rating": 83,
+     "color": "otw",
+     "position": "RM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      84,
+      78,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      86,
+      80,
+      47
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6952,
+    "ctrl_win": 0.6859,
     "control": 86.2,
     "attack": 84.93,
     "defence": 85.25,
-    "net": 0.3402,
+    "net": 0.3291,
     "vs_reddit": null,
     "control_cards": [
      87,
@@ -1359,8 +1360,8 @@
      85,
      84
     ],
-    "p_att": 0.5699,
-    "p_def": 0.5541,
+    "p_att": 0.568,
+    "p_def": 0.5493,
     "chem": 32,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1416,6 +1417,7 @@
   "Veerman Evo",
   "Wedemeyer Evo",
   "Xavi Espart (every level)",
+  "Yassine Evo",
   "Zema Evo",
   "Çalhanoğlu Evo",
   "Šuker Evo"
@@ -1436,7 +1438,7 @@
   ],
   "include": null
  },
- "built": "2026-12-19 20:32 UTC",
+ "built": "2026-12-20 06:41 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-19 20:32 UTC"
 }
