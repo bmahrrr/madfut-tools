@@ -1,38 +1,42 @@
 {
- "g": 2,
+ "g": 1,
  "obj_ids": [
-  "id200260",
   "evo_Zema_78"
  ],
- "strength": 100.0,
+ "strength": 99.9,
  "group_cards": 3,
- "reddit": [],
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
   "formation": "4-1-4-1",
-  "chem": 26,
+  "chem": 27,
   "players": [
    {
     "slot": "GK",
-    "id": "id205186",
-    "name": "Gazzaniga",
-    "rating": 77,
+    "id": "id203841",
+    "name": "Pope",
+    "rating": 78,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 52,
-    "leagueId": 54,
-    "clubId": 110062,
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 13,
     "card": [
-     42,
-     41,
-     78
+     33,
+     32,
+     79
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
-     43,
-     44,
-     80
+     35,
+     34,
+     81
     ],
-    "tiebreak": 164
+    "tiebreak": 150
    },
    {
     "slot": "LB",
@@ -59,49 +63,49 @@
    },
    {
     "slot": "CB",
-    "id": "id190815",
-    "name": "Blind",
-    "rating": 75,
+    "id": "id234205",
+    "name": "Ito",
+    "rating": 78,
     "color": "rare_gold",
     "position": "CB",
-    "nationId": 34,
-    "leagueId": 10,
-    "clubId": 245,
+    "nationId": 163,
+    "leagueId": 19,
+    "clubId": 21,
     "card": [
-     70,
-     78,
-     75
+     68,
+     71,
+     78
     ],
     "chem": 2,
     "eff": [
-     71,
-     79,
-     76
+     69,
+     72,
+     79
     ],
-    "tiebreak": 226
+    "tiebreak": 220
    },
    {
     "slot": "CB",
-    "id": "id246885",
-    "name": "Capaldo",
-    "rating": 75,
+    "id": "id192366",
+    "name": "Otamendi",
+    "rating": 78,
     "color": "rare_gold",
     "position": "CB",
     "nationId": 52,
-    "leagueId": 19,
-    "clubId": 28,
+    "leagueId": 353,
+    "clubId": 1876,
     "card": [
-     72,
-     70,
-     75
+     60,
+     63,
+     79
     ],
     "chem": 3,
     "eff": [
-     74,
-     74,
-     78
+     62,
+     67,
+     82
     ],
-    "tiebreak": 223
+    "tiebreak": 208
    },
    {
     "slot": "RB",
@@ -177,29 +181,52 @@
    },
    {
     "slot": "CM",
-    "id": "id232244",
-    "name": "Ascacíbar",
-    "rating": 77,
+    "id": "id245055",
+    "name": "Moreno",
+    "rating": 78,
     "color": "rare_gold",
     "position": "CDM",
     "nationId": 52,
     "leagueId": 353,
-    "clubId": 1877,
+    "clubId": 1876,
     "card": [
-     76,
-     73,
-     75
+     74,
+     74,
+     76
     ],
     "chem": 3,
     "eff": [
+     76,
      78,
-     77,
-     78
+     79
     ],
     "tiebreak": 230
    },
    {
     "slot": "CM",
+    "id": "id246923",
+    "name": "Ramsey",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 13,
+    "card": [
+     78,
+     77,
+     68
+    ],
+    "chem": 3,
+    "eff": [
+     80,
+     79,
+     70
+    ],
+    "tiebreak": 229
+   },
+   {
+    "slot": "RM",
     "id": "evo_Zema_78",
     "name": "Zema",
     "rating": 78,
@@ -225,50 +252,27 @@
     ]
    },
    {
-    "slot": "RM",
-    "id": "id200260",
-    "name": "Berghuis",
-    "rating": 76,
+    "slot": "ST",
+    "id": "id246321",
+    "name": "Maeda",
+    "rating": 78,
     "color": "rare_gold",
-    "position": "RW",
-    "nationId": 34,
-    "leagueId": 10,
-    "clubId": 245,
+    "position": "LM",
+    "nationId": 163,
+    "leagueId": 13,
+    "clubId": 94,
     "card": [
-     75,
-     79,
-     44
+     80,
+     72,
+     65
     ],
     "chem": 2,
     "eff": [
-     76,
-     80,
-     45
-    ],
-    "tiebreak": 201
-   },
-   {
-    "slot": "ST",
-    "id": "id235467",
-    "name": "Moreno",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 110395,
-    "card": [
-     79,
-     77,
-     54
-    ],
-    "chem": 3,
-    "eff": [
      81,
-     81,
-     57
+     73,
+     66
     ],
-    "tiebreak": 216
+    "tiebreak": 220
    }
   ]
  },
@@ -303,19 +307,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id215223",
+  "id203841",
   "id224334",
-  "id265262",
+  "id234205",
   "id192366",
   "evo_Chandler_77",
   "id270964",
+  "id246321",
   "id245371",
   "id192318",
-  "id235467",
-  "id71178",
-  "id275328"
+  "id275328",
+  "id255434"
  ],
- "built": "2026-12-19 23:04 UTC",
+ "built": "2026-12-20 22:23 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-19 23:04 UTC"
+ "changed": "2026-12-20 22:23 UTC"
 }

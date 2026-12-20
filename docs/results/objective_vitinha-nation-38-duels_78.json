@@ -3,35 +3,40 @@
  "obj_ids": [
   "id50588606"
  ],
- "strength": 100.9,
- "group_cards": 2,
- "reddit": [],
+ "strength": 100.0,
+ "group_cards": 4,
+ "reddit": [
+  {
+   "you_lead_first": "LOSS",
+   "they_lead_first": "LOSS"
+  }
+ ],
  "team": {
-  "formation": "4-2-3-1",
-  "chem": 30,
+  "formation": "4-1-4-1",
+  "chem": 28,
   "players": [
    {
     "slot": "GK",
-    "id": "id242879",
-    "name": "Vandevoordt",
-    "rating": 78,
+    "id": "id212442",
+    "name": "José Sá",
+    "rating": 75,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 7,
-    "leagueId": 19,
-    "clubId": 112172,
+    "nationId": 38,
+    "leagueId": 14,
+    "clubId": 110,
     "card": [
-     39,
-     43,
-     79
+     37,
+     34,
+     76
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
-     41,
-     45,
-     81
+     37,
+     34,
+     76
     ],
-    "tiebreak": 167
+    "tiebreak": 147
    },
    {
     "slot": "LB",
@@ -58,29 +63,6 @@
    },
    {
     "slot": "CB",
-    "id": "id212242",
-    "name": "Andrich",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 32,
-    "card": [
-     70,
-     71,
-     78
-    ],
-    "chem": 3,
-    "eff": [
-     72,
-     73,
-     80
-    ],
-    "tiebreak": 225
-   },
-   {
-    "slot": "CB",
     "id": "id192366",
     "name": "Otamendi",
     "rating": 78,
@@ -101,6 +83,29 @@
      82
     ],
     "tiebreak": 208
+   },
+   {
+    "slot": "CB",
+    "id": "id246885",
+    "name": "Capaldo",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 52,
+    "leagueId": 19,
+    "clubId": 28,
+    "card": [
+     72,
+     70,
+     75
+    ],
+    "chem": 3,
+    "eff": [
+     74,
+     74,
+     78
+    ],
+    "tiebreak": 223
    },
    {
     "slot": "RB",
@@ -130,29 +135,6 @@
    },
    {
     "slot": "CDM",
-    "id": "id245055",
-    "name": "Moreno",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CDM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 1876,
-    "card": [
-     74,
-     74,
-     76
-    ],
-    "chem": 3,
-    "eff": [
-     76,
-     78,
-     79
-    ],
-    "tiebreak": 230
-   },
-   {
-    "slot": "CDM",
     "id": "id270964",
     "name": "Bellingham",
     "rating": 77,
@@ -175,30 +157,30 @@
     "tiebreak": 228
    },
    {
-    "slot": "CAM",
-    "id": "id50588606",
-    "name": "Fábio Vieira",
+    "slot": "LM",
+    "id": "id245371",
+    "name": "Almada",
     "rating": 78,
     "color": "rare_gold",
     "position": "CAM",
-    "nationId": 38,
-    "leagueId": 19,
-    "clubId": 28,
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 1876,
     "card": [
-     77,
      78,
-     55
+     78,
+     53
     ],
     "chem": 3,
     "eff": [
-     79,
      80,
-     57
+     82,
+     56
     ],
-    "tiebreak": 216
+    "tiebreak": 215
    },
    {
-    "slot": "CAM",
+    "slot": "CM",
     "id": "id212729",
     "name": "Tozé",
     "rating": 77,
@@ -221,50 +203,73 @@
     "tiebreak": 212
    },
    {
-    "slot": "CAM",
-    "id": "id276602",
-    "name": "Ouédraogo",
-    "rating": 76,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 112172,
-    "card": [
-     78,
-     78,
-     60
-    ],
-    "chem": 3,
-    "eff": [
-     80,
-     80,
-     62
-    ],
-    "tiebreak": 222
-   },
-   {
-    "slot": "ST",
-    "id": "id275328",
-    "name": "Uzun",
+    "slot": "CM",
+    "id": "id262880",
+    "name": "Onyedika",
     "rating": 78,
     "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 48,
+    "position": "CDM",
+    "nationId": 133,
     "leagueId": 19,
     "clubId": 1824,
     "card": [
-     79,
-     75,
-     41
+     70,
+     73,
+     76
     ],
     "chem": 3,
     "eff": [
-     82,
-     78,
-     44
+     72,
+     75,
+     78
     ],
-    "tiebreak": 201
+    "tiebreak": 225
+   },
+   {
+    "slot": "RM",
+    "id": "id50588606",
+    "name": "Fábio Vieira",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 19,
+    "clubId": 28,
+    "card": [
+     77,
+     78,
+     55
+    ],
+    "chem": 3,
+    "eff": [
+     79,
+     80,
+     57
+    ],
+    "tiebreak": 216
+   },
+   {
+    "slot": "ST",
+    "id": "id235467",
+    "name": "Moreno",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 110395,
+    "card": [
+     79,
+     77,
+     54
+    ],
+    "chem": 3,
+    "eff": [
+     81,
+     81,
+     57
+    ],
+    "tiebreak": 216
    }
   ]
  },
@@ -299,19 +304,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id215223",
+  "id203841",
   "id224334",
-  "id265262",
+  "id234205",
   "id192366",
   "evo_Chandler_77",
   "id270964",
+  "id246321",
   "id245371",
   "id192318",
-  "id235467",
-  "id71178",
-  "id275328"
+  "id275328",
+  "id255434"
  ],
- "built": "2026-12-19 23:04 UTC",
+ "built": "2026-12-20 22:23 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-19 23:04 UTC"
+ "changed": "2026-12-20 22:23 UTC"
 }
