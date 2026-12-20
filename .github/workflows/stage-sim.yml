@@ -86,6 +86,26 @@ jobs:
           name: stage_sim_${{ matrix.key }}
           path: docs/results/sim_${{ matrix.key }}.json
 
+  save_main:
+    needs: [plan, pick]
+    if: ${{ !cancelled() && needs.plan.outputs.keys != '[]' }}
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stage_sim_*
+          path: artifacts
+          merge-multiple: true
+      - name: Save the main teams for checking
+        run: |
+          mkdir -p staging/sim && rm -f staging/sim/*.json
+          cp artifacts/*.json staging/sim/ 2>/dev/null || true
+          git config user.name "madfut-tools bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A staging/sim
+          git diff --cached --quiet || (git commit -m "Test Sim main teams ready" && git pull --rebase && git push)
+
   variants:
     needs: [plan, pick]
     if: ${{ !cancelled() && needs.plan.outputs.variants != '[]' }}
@@ -117,7 +137,7 @@ jobs:
           path: docs/results/sim_${{ env.K }}.json
 
   save:
-    needs: [plan, pick, variants]
+    needs: [plan, pick, variants, save_main]
     if: ${{ always() && needs.plan.outputs.keys != '[]' }}
     runs-on: ubuntu-26.04
     steps:
@@ -129,6 +149,7 @@ jobs:
           merge-multiple: true
       - name: Save the teams for checking
         run: |
+          git pull -q --rebase || true
           rm -rf staging/sim && mkdir -p staging/sim
           cp artifacts/*.json staging/sim/ 2>/dev/null || true
           ls staging/sim
