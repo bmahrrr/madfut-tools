@@ -582,6 +582,7 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
     results = []
     totals = []
     variants = []
+    band = []
     bonus_variants = [{}]
     for b in series.get('bonuses', []):
         k = b['kind']
@@ -782,6 +783,19 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
             if r:
                 totals.append(r)
                 log(f"  high totals {r[1]}: control {r[0]['control']} attack {r[0]['attack']} defence {r[0]['defence']}")
+        BAND_W = (120, 50, 20)
+        jobs4 = [(form, cfg, bv, w) for form in forms2 for cfg in CONFIGS[:2] for bv in bonus_variants for w in BAND_W]
+
+        def run4(i):
+            form, cfg, bv, w = jobs4[i]
+            slots, cards_f, value, chem_w, full = job(form, cfg, OPP)
+            v4 = lambda c, sl: None if value(c, sl) is None else value(c, sl) - ((10000 - w) * c['C'] if sl in CTRL else 0)
+            sq = build(cards_f, slots, v4, chem_weight=chem_w, force_full=full, time_limit=time_limit, **bv)
+            return (evaluate(sq, slots, series), form, sq) if sq else None
+        for r in pmap(run4, len(jobs4)):
+            if r:
+                band.append(r)
+                log(f"  control band {r[1]}: control {r[0]['control']} attack {r[0]['attack']} defence {r[0]['defence']}")
     results.sort(key=lambda r: sim_key(r[0]), reverse=True)
     seen, top = (set(), [])
     for ev, form, sq in results:
@@ -926,6 +940,15 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                 sigs4.add(sg)
                 fin.append((ev, form, sq))
                 if len(fin) >= n0 + 6:
+                    break
+            n1 = len(fin)
+            for ev, form, sq in sorted(band, key=lambda r: (round(r[0]['control'], 2), sim_key(r[0])), reverse=True):
+                sg = (form, frozenset((c['id'] for c in sq)))
+                if sg in sigs4 or ev['ctrl_not_full'] or round(ev['control'], 2) < cmax - 1:
+                    continue
+                sigs4.add(sg)
+                fin.append((ev, form, sq))
+                if len(fin) >= n1 + 8:
                     break
             level = [r for r in results + totals if hard(r[0]) == hard(top)]
             for part in (lambda e: e.get('ctrl_win') or 0, lambda e: e.get('p_def') or 0, lambda e: e.get('p_att') or 0, lambda e: (e.get('attack') or 0) + (e.get('defence') or 0)):
@@ -1079,18 +1102,60 @@ CTRL_WINDOW = 99
 OP_MARGIN = 0.03
 COUNTER_ROUNDS = 3
 SMOKE = bool(__import__('os').environ.get('SMOKE'))
+KEEP_MARGIN = 0.05
 
-def control_first(evs, score, sides, keys):
+def control_first(evs, score, sides, keys, keep=None):
     n = len(evs)
     if n == 0:
         return 0
-    if not __import__('os').environ.get('SIM_CONTROL_FIRST'):
-        return max(range(n), key=lambda i: (score[i], keys[i]))
     c = [round(e['control'], 2) for e in evs]
     cmax = max(c)
     top = max((i for i in range(n) if c[i] == cmax), key=lambda i: (score[i], keys[i]))
     ch = [i for i in range(n) if i != top and c[i] >= cmax - 1 and (score[i] > score[top]) and (points(sides[i], sides[top]) > points(sides[top], sides[i]))]
-    return max(ch, key=lambda i: (score[i], keys[i])) if ch else top
+    win = max(ch, key=lambda i: (score[i], keys[i])) if ch else top
+    if keep is not None and keep != win and (c[keep] >= cmax - 1) and (c[win] <= c[keep]) and (score[win] < score[keep] + KEEP_MARGIN):
+        return keep
+    return win
+
+def free_upgrades(sq, slots, series, pool, log=None, passes=3):
+    mxA = _max_attack(pool, series)
+    mxD = max((x['D'] for x in pool if x['P'] & DEF)) + 2 + sum((b.get('def', 0) for b in series.get('bonuses', [])))
+    W = attack_weights(slots, [x['position'] for x in sq])
+
+    def sig(team):
+        E, _ = effective(team, series)
+        ctrl = [E[i] for i, sl in enumerate(slots) if sl in CTRL]
+        att = [min(E[i][0], mxD + 1) if W[i] else 0 for i in range(len(slots))]
+        dfn = [min(E[i][2], mxA + 1) if slots[i] in DEF else 0 for i in range(len(slots))]
+        tot = sum((sum(E[i][:3]) * (0.1 if slots[i] == 'GK' else 1) for i in range(len(slots))))
+        return (ctrl, att, dfn, tot)
+
+    def ok(new, base):
+        return all((a[0] >= b[0] and a[1] >= b[1] and (a[2] >= b[2]) for a, b in zip(new[0], base[0]))) and all((a >= b for a, b in zip(new[1], base[1]))) and all((a >= b for a, b in zip(new[2], base[2])))
+    cur = list(sq)
+    base = sig(cur)
+    changed = False
+    for _ in range(passes):
+        best = None
+        for i, sl in enumerate(slots):
+            if sl in CTRL:
+                continue
+            others = {pid(x) for j, x in enumerate(cur) if j != i}
+            for c in pool:
+                if sl not in c['P'] or pid(c) in others or c['id'] == cur[i]['id']:
+                    continue
+                t = cur[:i] + [c] + cur[i + 1:]
+                if _evo_clash(t):
+                    continue
+                g = sig(t)
+                if g[3] > base[3] + 0.5 and ok(g, base) and (best is None or g[3] > best[0][3]):
+                    best = (g, t, i, c)
+        if not best:
+            break
+        if log:
+            log(f"  free upgrade: {best[3]['name']} {best[3]['rating']} for {cur[best[2]]['name']} {cur[best[2]]['rating']} ({slots[best[2]]})")
+        base, cur, changed = (best[0], best[1], True)
+    return (cur, changed)
 
 def best_of(series, cards, teams, log=print):
     pool = _pool(series, cards)
@@ -1108,6 +1173,7 @@ def best_of(series, cards, teams, log=print):
         rows.append((ev, t, _side(sq, sl, series)))
     if not rows:
         return teams[0]
+    prev_sig = {(t['formation'], tuple(sorted((p['id'] for p in t['players'])))) for t in teams if t.get('source') == 'Previous Best'}
     seen = {(t['formation'], tuple(sorted((p['id'] for p in t['players'])))) for _, t, _ in rows}
     for ev, t, _ in list(rows):
         cs = [by[p['id']] for p in t['players']]
@@ -1127,7 +1193,7 @@ def best_of(series, cards, teams, log=print):
     unb = [r for r in full if r[0].get('def_unbeatable')] or full
     fin = [r for r in unb if r[0].get('vs_reddit') is None or r[0]['vs_reddit'] >= -0.0005] or unb
     if len(fin) == 1:
-        return fin[0][1]
+        return _upgraded(fin[0][1], series, pool, by, log)
     field, fs = ([], set())
     for t in teams:
         for f, ids in (t.get('metrics') or {}).get('field') or []:
@@ -1147,6 +1213,22 @@ def best_of(series, cards, teams, log=print):
             tot += w * points(a[2], b)
             wt += w
         score.append(round(tot / wt, 4) if wt else 0)
-    i = control_first([r[0] for r in fin], score, [r[2] for r in fin], [sim_key(r[0]) for r in fin])
+    kp = next((k for k, r in enumerate(fin) if (r[1]['formation'], tuple(sorted((p['id'] for p in r[1]['players'])))) in prev_sig), None)
+    i = control_first([r[0] for r in fin], score, [r[2] for r in fin], [sim_key(r[0]) for r in fin], keep=kp)
     log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i]:.3f} points per match against {len(fin) - 1} teams + a field of {len(field)})")
-    return fin[i][1]
+    return _upgraded(fin[i][1], series, pool, by, log)
+
+def _upgraded(t, series, pool, by, log=None):
+    try:
+        sq = [by[p['id']] for p in t['players']]
+        sl = FORMATIONS[t['formation']]
+        sq2, ch = free_upgrades(sq, sl, series, pool, log=log)
+        if not ch:
+            return t
+        m = dict(t.get('metrics') or {})
+        m.update(evaluate(sq2, sl, series))
+        return dict(t, players=[dict(r, slot=x) for r, x in zip(_slot_rows(sq2, series), sl)], metrics=m)
+    except Exception as e:
+        if log:
+            log(f'  free upgrades skipped: {e}')
+        return t
