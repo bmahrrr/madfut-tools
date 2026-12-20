@@ -284,6 +284,10 @@
    }
   ],
   "results": {
+   "reference 1": {
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
+   },
    "mirror": {
     "you_lead_first": "LOSS",
     "they_lead_first": "WIN"
@@ -790,6 +794,271 @@
   },
   "mode": "robust",
   "opponent_teams": {
+   "reference 1": {
+    "formation": "4-2-4",
+    "chem": 31,
+    "players": [
+     {
+      "slot": "GK",
+      "id": "id224041",
+      "name": "Schwäbe",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "GK",
+      "nationId": 21,
+      "leagueId": 19,
+      "clubId": 31,
+      "card": [
+       39,
+       40,
+       79
+      ],
+      "chem": 3,
+      "eff": [
+       41,
+       42,
+       81
+      ],
+      "tiebreak": 164
+     },
+     {
+      "slot": "LB",
+      "id": "id224334",
+      "name": "Acuña",
+      "rating": 76,
+      "color": "rare_gold",
+      "position": "LB",
+      "nationId": 52,
+      "leagueId": 353,
+      "clubId": 1876,
+      "card": [
+       75,
+       77,
+       75
+      ],
+      "chem": 3,
+      "eff": [
+       77,
+       81,
+       78
+      ],
+      "tiebreak": 233
+     },
+     {
+      "slot": "CB",
+      "id": "id269493",
+      "name": "Alexsandro",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "CB",
+      "nationId": 54,
+      "leagueId": 16,
+      "clubId": 65,
+      "card": [
+       51,
+       60,
+       78
+      ],
+      "chem": 1,
+      "eff": [
+       51,
+       60,
+       78
+      ],
+      "tiebreak": 189
+     },
+     {
+      "slot": "CB",
+      "id": "id192366",
+      "name": "Otamendi",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "CB",
+      "nationId": 52,
+      "leagueId": 353,
+      "clubId": 1876,
+      "card": [
+       60,
+       63,
+       79
+      ],
+      "chem": 3,
+      "eff": [
+       62,
+       67,
+       82
+      ],
+      "tiebreak": 208
+     },
+     {
+      "slot": "RB",
+      "id": "evo_Chandler_77",
+      "name": "Chandler",
+      "rating": 77,
+      "color": "evo",
+      "position": "RB",
+      "nationId": 95,
+      "leagueId": 19,
+      "clubId": 1824,
+      "card": [
+       77,
+       79,
+       80
+      ],
+      "chem": 3,
+      "eff": [
+       79,
+       81,
+       82
+      ],
+      "tiebreak": 242,
+      "evos": [
+       "Bronze Master-Shooter"
+      ]
+     },
+     {
+      "slot": "CM",
+      "id": "id192318",
+      "name": "Götze",
+      "rating": 77,
+      "color": "rare_gold",
+      "position": "CM",
+      "nationId": 21,
+      "leagueId": 19,
+      "clubId": 1824,
+      "card": [
+       76,
+       80,
+       54
+      ],
+      "chem": 3,
+      "eff": [
+       78,
+       82,
+       56
+      ],
+      "tiebreak": 216
+     },
+     {
+      "slot": "CM",
+      "id": "evo_Zema_78",
+      "name": "Zema",
+      "rating": 78,
+      "color": "evo",
+      "position": "RW",
+      "nationId": 97,
+      "leagueId": 16,
+      "clubId": 1809,
+      "card": [
+       79,
+       81,
+       51
+      ],
+      "chem": 3,
+      "eff": [
+       81,
+       83,
+       53
+      ],
+      "tiebreak": 217,
+      "evos": [
+       "Bronze Pro-Dribbler"
+      ]
+     },
+     {
+      "slot": "LW",
+      "id": "id245371",
+      "name": "Almada",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "CAM",
+      "nationId": 52,
+      "leagueId": 353,
+      "clubId": 1876,
+      "card": [
+       78,
+       78,
+       53
+      ],
+      "chem": 3,
+      "eff": [
+       80,
+       82,
+       56
+      ],
+      "tiebreak": 215
+     },
+     {
+      "slot": "ST",
+      "id": "id71178",
+      "name": "El Mala",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "LM",
+      "nationId": 21,
+      "leagueId": 19,
+      "clubId": 31,
+      "card": [
+       80,
+       73,
+       45
+      ],
+      "chem": 3,
+      "eff": [
+       82,
+       75,
+       47
+      ],
+      "tiebreak": 204
+     },
+     {
+      "slot": "ST",
+      "id": "id275328",
+      "name": "Uzun",
+      "rating": 78,
+      "color": "rare_gold",
+      "position": "CAM",
+      "nationId": 48,
+      "leagueId": 19,
+      "clubId": 1824,
+      "card": [
+       79,
+       75,
+       41
+      ],
+      "chem": 3,
+      "eff": [
+       82,
+       78,
+       44
+      ],
+      "tiebreak": 201
+     },
+     {
+      "slot": "RW",
+      "id": "id72099",
+      "name": "Messali",
+      "rating": 70,
+      "color": "rare_silver",
+      "position": "RB",
+      "nationId": 97,
+      "leagueId": 16,
+      "clubId": 1809,
+      "card": [
+       60,
+       63,
+       69
+      ],
+      "chem": 3,
+      "eff": [
+       62,
+       65,
+       71
+      ],
+      "tiebreak": 198
+     }
+    ]
+   },
    "mirror": {
     "formation": "4-1-2-1-2",
     "chem": 32,
@@ -33156,11 +33425,6 @@
    "guaranteed": "LOSS",
    "safe": [
     {
-     "slot": "RM",
-     "name": "Götze",
-     "stat": "control"
-    },
-    {
      "slot": "ST",
      "name": "El Mala",
      "stat": "attack"
@@ -33172,7 +33436,36 @@
     }
    ],
    "total_openers": 33,
-   "reddit": null,
+   "reddit": {
+    "guaranteed": "LOSS",
+    "safe": [
+     {
+      "slot": "CB",
+      "name": "Otamendi",
+      "stat": "defence"
+     },
+     {
+      "slot": "RB",
+      "name": "Chandler",
+      "stat": "defence"
+     },
+     {
+      "slot": "CAM",
+      "name": "Moreno",
+      "stat": "attack"
+     },
+     {
+      "slot": "ST",
+      "name": "El Mala",
+      "stat": "attack"
+     },
+     {
+      "slot": "ST",
+      "name": "Uzun",
+      "stat": "attack"
+     }
+    ]
+   },
    "watch": [
     {
      "s": 2,
@@ -33277,7 +33570,7 @@
   }
  },
  "not_owned": [],
- "built": "2026-12-19 22:19 UTC",
+ "built": "2026-12-20 04:30 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-19 22:19 UTC"
 }
