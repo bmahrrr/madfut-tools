@@ -23,31 +23,31 @@
  },
  "opponents": [],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 32,
+  "formation": "4-2-4",
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
-    "id": "id215223",
-    "name": "Benítez",
+    "id": "id224041",
+    "name": "Schwäbe",
     "rating": 78,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 52,
-    "leagueId": 13,
-    "clubId": 1799,
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 31,
     "card": [
-     33,
-     27,
+     39,
+     40,
      79
     ],
     "chem": 3,
     "eff": [
-     35,
-     31,
-     82
+     41,
+     42,
+     81
     ],
-    "tiebreak": 145
+    "tiebreak": 164
    },
    {
     "slot": "LB",
@@ -74,26 +74,26 @@
    },
    {
     "slot": "CB",
-    "id": "id265262",
-    "name": "Bartrip",
+    "id": "id201455",
+    "name": "Kondogbia",
     "rating": 76,
     "color": "rare_gold",
-    "position": "CB",
-    "nationId": 14,
-    "leagueId": 2216,
-    "clubId": 1799,
+    "position": "CDM",
+    "nationId": 105,
+    "leagueId": 16,
+    "clubId": 219,
     "card": [
-     63,
-     67,
+     68,
+     71,
      76
     ],
-    "chem": 2,
+    "chem": 1,
     "eff": [
-     64,
      68,
-     77
+     71,
+     76
     ],
-    "tiebreak": 209
+    "tiebreak": 215
    },
    {
     "slot": "CB",
@@ -145,53 +145,7 @@
     ]
    },
    {
-    "slot": "CDM",
-    "id": "id270964",
-    "name": "Bellingham",
-    "rating": 77,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 14,
-    "leagueId": 19,
-    "clubId": 22,
-    "card": [
-     72,
-     74,
-     79
-    ],
-    "chem": 3,
-    "eff": [
-     74,
-     76,
-     81
-    ],
-    "tiebreak": 231
-   },
-   {
-    "slot": "LM",
-    "id": "id245371",
-    "name": "Almada",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 1876,
-    "card": [
-     78,
-     78,
-     53
-    ],
-    "chem": 3,
-    "eff": [
-     80,
-     82,
-     56
-    ],
-    "tiebreak": 215
-   },
-   {
-    "slot": "RM",
+    "slot": "CM",
     "id": "id192318",
     "name": "Götze",
     "rating": 77,
@@ -214,30 +168,33 @@
     "tiebreak": 216
    },
    {
-    "slot": "CAM",
-    "id": "id235467",
-    "name": "Moreno",
+    "slot": "CM",
+    "id": "evo_Zema_78",
+    "name": "Zema",
     "rating": 78,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 52,
-    "leagueId": 353,
-    "clubId": 110395,
+    "color": "evo",
+    "position": "RW",
+    "nationId": 97,
+    "leagueId": 16,
+    "clubId": 1809,
     "card": [
      79,
-     77,
-     54
+     81,
+     51
     ],
     "chem": 3,
     "eff": [
      81,
-     81,
-     57
+     83,
+     53
     ],
-    "tiebreak": 216
+    "tiebreak": 217,
+    "evos": [
+     "Bronze Pro-Dribbler"
+    ]
    },
    {
-    "slot": "ST",
+    "slot": "LW",
     "id": "id71178",
     "name": "El Mala",
     "rating": 78,
@@ -281,16 +238,62 @@
      44
     ],
     "tiebreak": 201
+   },
+   {
+    "slot": "ST",
+    "id": "id214997",
+    "name": "Correa",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 1876,
+    "card": [
+     79,
+     76,
+     53
+    ],
+    "chem": 3,
+    "eff": [
+     81,
+     80,
+     56
+    ],
+    "tiebreak": 214
+   },
+   {
+    "slot": "RW",
+    "id": "id72099",
+    "name": "Messali",
+    "rating": 70,
+    "color": "rare_silver",
+    "position": "RB",
+    "nationId": 97,
+    "leagueId": 16,
+    "clubId": 1809,
+    "card": [
+     60,
+     63,
+     69
+    ],
+    "chem": 3,
+    "eff": [
+     62,
+     65,
+     71
+    ],
+    "tiebreak": 198
    }
   ],
   "results": {
    "reference 1": {
-    "you_lead_first": "LOSS",
-    "they_lead_first": "DRAW"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "WIN"
    },
    "mirror": {
     "you_lead_first": "LOSS",
-    "they_lead_first": "WIN"
+    "they_lead_first": "LOSS"
    },
    "balanced 1": {
     "you_lead_first": "WIN",
@@ -421,20 +424,20 @@
     "they_lead_first": "WIN"
    },
    "counter 6": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 7": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 8": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 9": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 10": {
     "you_lead_first": "WIN",
@@ -457,7 +460,7 @@
     "they_lead_first": "WIN"
    },
    "counter 14": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 15": {
@@ -465,27 +468,27 @@
     "they_lead_first": "WIN"
    },
    "counter 16": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
-   },
-   "counter 17": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
-   },
-   "counter 18": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
-   },
-   "counter 19": {
     "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
-   "counter 20": {
+   "counter 17": {
+    "you_lead_first": "DRAW",
+    "they_lead_first": "WIN"
+   },
+   "counter 18": {
+    "you_lead_first": "DRAW",
+    "they_lead_first": "WIN"
+   },
+   "counter 19": {
     "you_lead_first": "WIN",
     "they_lead_first": "WIN"
    },
+   "counter 20": {
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
+   },
    "counter 21": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 22": {
@@ -497,12 +500,12 @@
     "they_lead_first": "WIN"
    },
    "counter 23": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
    },
    "counter 24": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
    },
    "counter 2.4": {
     "you_lead_first": "DRAW",
@@ -545,15 +548,15 @@
     "they_lead_first": "WIN"
    },
    "counter 33": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 34": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 35": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 36": {
@@ -565,15 +568,15 @@
     "they_lead_first": "WIN"
    },
    "counter 38": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 39": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 40": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 41": {
@@ -581,20 +584,20 @@
     "they_lead_first": "WIN"
    },
    "counter 42": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
    },
    "counter 4.2": {
-    "you_lead_first": "DRAW",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 43": {
     "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 44": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
    },
    "counter 45": {
     "you_lead_first": "WIN",
@@ -609,24 +612,24 @@
     "they_lead_first": "WIN"
    },
    "counter 48": {
-    "you_lead_first": "DRAW",
+    "you_lead_first": "WIN",
     "they_lead_first": "WIN"
    },
    "counter 49": {
-    "you_lead_first": "DRAW",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 50": {
     "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 51": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 52": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "DRAW",
+    "they_lead_first": "DRAW"
    },
    "counter 5.2": {
     "you_lead_first": "DRAW",
@@ -645,11 +648,11 @@
     "they_lead_first": "WIN"
    },
    "counter 55": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 56": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 57": {
@@ -657,7 +660,7 @@
     "they_lead_first": "WIN"
    },
    "counter 58": {
-    "you_lead_first": "WIN",
+    "you_lead_first": "DRAW",
     "they_lead_first": "WIN"
    },
    "counter 59": {
@@ -673,12 +676,12 @@
     "they_lead_first": "WIN"
    },
    "counter 62": {
-    "you_lead_first": "DRAW",
+    "you_lead_first": "WIN",
     "they_lead_first": "WIN"
    },
    "counter 63": {
-    "you_lead_first": "DRAW",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 64": {
     "you_lead_first": "WIN",
@@ -709,8 +712,8 @@
     "they_lead_first": "WIN"
    },
    "counter 70": {
-    "you_lead_first": "WIN",
-    "they_lead_first": "WIN"
+    "you_lead_first": "LOSS",
+    "they_lead_first": "DRAW"
    },
    "counter 71": {
     "you_lead_first": "WIN",
@@ -788,7 +791,7 @@
   "source": "builder",
   "shape": {
    "unbeatable": 1,
-   "stat": "defence",
+   "stat": "control",
    "tiebreak": null,
    "extra_unbeatable": 0
   },
@@ -33423,39 +33426,23 @@
   },
   "plan": {
    "guaranteed": "LOSS",
-   "safe": [
-    {
-     "slot": "ST",
-     "name": "El Mala",
-     "stat": "attack"
-    },
-    {
-     "slot": "ST",
-     "name": "Uzun",
-     "stat": "attack"
-    }
-   ],
+   "safe": [],
    "total_openers": 33,
    "reddit": {
-    "guaranteed": "LOSS",
+    "guaranteed": "DRAW",
     "safe": [
      {
       "slot": "CB",
-      "name": "Otamendi",
+      "name": "Kondogbia",
+      "stat": "control"
+     },
+     {
+      "slot": "CB",
+      "name": "Kondogbia",
       "stat": "defence"
      },
      {
-      "slot": "RB",
-      "name": "Chandler",
-      "stat": "defence"
-     },
-     {
-      "slot": "CAM",
-      "name": "Moreno",
-      "stat": "attack"
-     },
-     {
-      "slot": "ST",
+      "slot": "LW",
       "name": "El Mala",
       "stat": "attack"
      },
@@ -33463,6 +33450,21 @@
       "slot": "ST",
       "name": "Uzun",
       "stat": "attack"
+     },
+     {
+      "slot": "ST",
+      "name": "Correa",
+      "stat": "attack"
+     },
+     {
+      "slot": "RW",
+      "name": "Messali",
+      "stat": "control"
+     },
+     {
+      "slot": "RW",
+      "name": "Messali",
+      "stat": "defence"
      }
     ]
    },
@@ -33475,6 +33477,15 @@
      "name": "Chandler",
      "rank": 0,
      "text": "Unbeatable defence 82: no card in the series wins that duel."
+    },
+    {
+     "s": 1,
+     "v": 83,
+     "beat": [],
+     "ties": [],
+     "name": "Zema",
+     "rank": 0,
+     "text": "Unbeatable control 83: no card in the series wins that duel."
     },
     {
      "s": 2,
@@ -33560,8 +33571,8 @@
     }
    ],
    "low_tb": {
-    "name": "Benítez",
-    "tb": 145
+    "name": "Schwäbe",
+    "tb": 164
    },
    "high_tb": {
     "name": "Chandler",
@@ -33570,7 +33581,7 @@
   }
  },
  "not_owned": [],
- "built": "2026-12-20 04:30 UTC",
+ "built": "2026-12-20 17:08 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-19 22:19 UTC"
 }
