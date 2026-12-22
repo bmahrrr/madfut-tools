@@ -189,7 +189,7 @@ def squad_bonus(team, bonuses):
             out[1] += b.get('ctl', 0)
             out[2] += b.get('def', 0)
     return out
-TIE_OTHER_TWO = False
+TIE_OTHER_TWO = True
 
 def tie_values(x, b):
     s = (x['attack'] + b, x['control'] + b, x['defense'] + b)
