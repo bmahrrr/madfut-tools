@@ -9,9 +9,6 @@ on:
 permissions:
   contents: write
 
-env:
-  SIM_RULES: "2"
-
 concurrency:
   group: stage-sim
   cancel-in-progress: false

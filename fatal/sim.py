@@ -4,7 +4,7 @@ from .milp import build
 from .par import pmap
 import itertools
 FILL = [{'ST', 'CF'}, {'LW', 'RW'}, {'CAM'}, {'LM', 'RM'}, {'CM'}, {'CDM'}, {'LB', 'RB'}, {'CB'}, {'GK'}]
-RULES2 = __import__('os').environ.get('SIM_RULES') == '2'
+RULES2 = __import__('os').environ.get('SIM_RULES', '2') == '2'
 
 def _weights_without(slots, mainpos, out):
     n = len(slots)
