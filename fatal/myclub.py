@@ -1,5 +1,5 @@
 import collections, random, time
-from .core import AUTO, ICON, full_chem, FORMATIONS, boosted, effective, formation_fit, pid, describe, CTRL, CHEM_BONUS, bonus_build_kwargs
+from .core import AUTO, ICON, full_chem, FORMATIONS, boosted, effective, formation_fit, pid, describe, CTRL, CHEM_BONUS, bonus_build_kwargs, tie_values
 from .game import play
 from .milp import build
 from .par import pmap, cores
@@ -123,7 +123,7 @@ class Unbeat:
             best, tot = (-99, -1)
             for x in field.cards:
                 v = (x['bA'], x['bC'], x['bD'])[cs] + 2 + bon[cs]
-                t = x['attack'] + x['control'] + x['defense'] + 6
+                t = tie_values(x, 2)[cs]
                 if v > best:
                     best, tot = (v, t)
                 elif v == best and t > tot:
@@ -138,12 +138,12 @@ class Unbeat:
     def key(self, E):
         best = (0, 0, 0, -1, 0, -99)
         for q in range(3):
-            U = sorted((i for i, e in enumerate(E) if self.ok(q, e[q], e[3])), key=lambda i: E[i][3])
+            U = sorted((i for i, e in enumerate(E) if self.ok(q, e[q], e[4 + q])), key=lambda i: E[i][3])
             if len(U) >= 5:
                 keep = set(U[:5])
                 tb = max((e[3] for i, e in enumerate(E) if i not in keep))
                 rest = [i for i in range(len(E)) if i not in keep]
-                xu = sum((1 for i in rest if any((self.ok(r, E[i][r], E[i][3]) for r in range(3) if r != q))))
+                xu = sum((1 for i in rest if any((self.ok(r, E[i][r], E[i][4 + r]) for r in range(3) if r != q))))
                 close = max((E[i][r] - self.maxV[r] for i in rest for r in range(3) if r != q))
                 k = (1, min(len(U), 6), tb, q, xu, close) if tb >= self.maxTotal - 5 else (0, len(U), 0, q, 0, -99)
             else:
@@ -590,7 +590,7 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
     bon = ub.bon
     cards = seed_cards(pool, series)
     have = {c['id'] for c in cards}
-    able = [x for x in pool.cards if any((ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + 2 + bon[q], x['attack'] + x['control'] + x['defense'] + 6) for q in range(3)))]
+    able = [x for x in pool.cards if any((ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + 2 + bon[q], tie_values(x, 2)[q]) for q in range(3)))]
     extra_cards = {x['id']: x for x in able}
     for x in able:
         for k in ('nationId', 'leagueId', 'clubId'):
@@ -608,8 +608,8 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
 
     def need_of(x, q):
         if full_chem(x):
-            return 3 if ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + 2 + bon[q], tot0(x) + 6) else None
-        return next((ch for ch in (1, 2, 3) if ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + bon[q] + CHEM_BONUS[ch], tot0(x) + 3 * CHEM_BONUS[ch])), None)
+            return 3 if ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + 2 + bon[q], tie_values(x, 2)[q]) else None
+        return next((ch for ch in (1, 2, 3) if ub.ok(q, (x['bA'], x['bC'], x['bD'])[q] + bon[q] + CHEM_BONUS[ch], tie_values(x, CHEM_BONUS[ch])[q])), None)
 
     def add(sq, label):
         if not sq:
@@ -695,7 +695,7 @@ def unbeat_seeds(pool, series, ub, forms=None, time_limit=20, log=None, seconds=
                 x = byi[i]
                 base = (x['bA'], x['bC'], x['bD'])[q] + bon[q]
                 tot0 = x['attack'] + x['control'] + x['defense']
-                need = next((ch for ch in (1, 2, 3) if ub.ok(q, base + CHEM_BONUS[ch], tot0 + 3 * CHEM_BONUS[ch])), None)
+                need = next((ch for ch in (1, 2, 3) if ub.ok(q, base + CHEM_BONUS[ch], tie_values(x, CHEM_BONUS[ch])[q])), None)
                 if need is not None and (not full_chem(x)):
                     F[i] = pulp.LpVariable(f'f_{i}', cat='Binary')
                     prob += F[i] <= Y[i]

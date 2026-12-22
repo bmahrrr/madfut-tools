@@ -189,6 +189,12 @@ def squad_bonus(team, bonuses):
             out[1] += b.get('ctl', 0)
             out[2] += b.get('def', 0)
     return out
+TIE_OTHER_TWO = False
+
+def tie_values(x, b):
+    s = (x['attack'] + b, x['control'] + b, x['defense'] + b)
+    t = sum(s)
+    return (t - s[0], t - s[1], t - s[2]) if TIE_OTHER_TWO else (t, t, t)
 
 def effective(team, series, force_full_chem=False):
     ch = [3] * len(team) if force_full_chem else chem(team)
@@ -198,7 +204,7 @@ def effective(team, series, force_full_chem=False):
         a, k, d = boosted(x, series.get('boosts', []))
         b = CHEM_BONUS[c]
         tot = x['attack'] + x['control'] + x['defense'] + 3 * b
-        out.append((a + b + sb[0], k + b + sb[1], d + b + sb[2], tot))
+        out.append((a + b + sb[0], k + b + sb[1], d + b + sb[2], tot) + tie_values(x, b))
     return (out, ch)
 
 def formation_fit(team, formations=None):

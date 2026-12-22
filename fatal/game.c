@@ -5,6 +5,7 @@
 static int SA[N][3], SB[N][3], TA[N], TB[N];
 static int first;
 static uint16_t *memo[4]; static uint16_t gen = 0;
+static int RA[N][3], RB[N][3];
 static int THR;
 static inline int pc(int x){ return __builtin_popcount(x); }
 static inline int cmp(int x, int y){ return x > y ? 1 : (x < y ? -1 : 0); }
@@ -14,15 +15,17 @@ static inline int duelA(int ai, int bi, int s, int aLeads){
     if (aLeads){ va = SA[ai][s]; vb = SB[bi][ctr[s]]; }
     else { vb = SB[bi][s]; va = SA[ai][ctr[s]]; }
     int c = cmp(va, vb); if (c) return c;
-    return cmp(TA[ai], TB[bi]);
+    return aLeads ? cmp(RA[ai][s], RB[bi][ctr[s]]) : cmp(RA[ai][ctr[s]], RB[bi][s]);
 }
 static int ordA[3][N], ordB[3][N], byTA[N], byTB[N];
 
 static int domA[N], domB[N];
-static void doms(int S[N][3], int*T, int*dom){
+static void doms(int S[N][3], int*T, int R[N][3], int*dom){
     for (int i=0;i<N;i++){ dom[i]=0; for (int j=0;j<N;j++){ if (j==i) continue;
-        int le = S[j][0]<=S[i][0] && S[j][1]<=S[i][1] && S[j][2]<=S[i][2] && T[j]<=T[i];
-        int eq = S[j][0]==S[i][0] && S[j][1]==S[i][1] && S[j][2]==S[i][2] && T[j]==T[i];
+        int le = S[j][0]<=S[i][0] && S[j][1]<=S[i][1] && S[j][2]<=S[i][2] && T[j]<=T[i]
+            && R[j][0]<=R[i][0] && R[j][1]<=R[i][1] && R[j][2]<=R[i][2];
+        int eq = S[j][0]==S[i][0] && S[j][1]==S[i][1] && S[j][2]==S[i][2] && T[j]==T[i]
+            && R[j][0]==R[i][0] && R[j][1]==R[i][1] && R[j][2]==R[i][2];
         if (le && (!eq || j<i)) dom[i] |= 1<<j; } }
 }
 static int (*CS)[3]; static int *CT; static int cs_s;
@@ -82,13 +85,13 @@ static int win(int ma, int mb, int d, int ti){
     memo[ti][idx] = (uint16_t)((gen<<1) | res); return res;
 }
 
-void setup(int f, const int*a, const int*b, const int*ta, const int*tb){
+void setup(int f, const int*a, const int*b, const int*ta, const int*tb, const int*ra, const int*rb){
     first = f;
     for (int i=0;i<N;i++){
-        for (int s=0;s<3;s++){ SA[i][s]=a[3*i+s]; SB[i][s]=b[3*i+s]; }
+        for (int s=0;s<3;s++){ SA[i][s]=a[3*i+s]; SB[i][s]=b[3*i+s]; RA[i][s]=ra[3*i+s]; RB[i][s]=rb[3*i+s]; }
         TA[i]=ta[i]; TB[i]=tb[i];
     }
-    bump(); orders(SA,TA,ordA,byTA); orders(SB,TB,ordB,byTB); doms(SA,TA,domA); doms(SB,TB,domB);
+    bump(); orders(SA,TA,ordA,byTA); orders(SB,TB,ordB,byTB); doms(SA,TA,RA,domA); doms(SB,TB,RB,domB);
 }
 int level(int ma, int mb, int d){
     int l = 0;
@@ -96,19 +99,19 @@ int level(int ma, int mb, int d){
     return l;
 }
 int duelres(int ai, int bi, int s, int aLeads){ return duelA(ai,bi,s,aLeads); }
-int game(int f, const int*a, const int*b, const int*ta, const int*tb){
-    setup(f,a,b,ta,tb); return level((1<<N)-1, (1<<N)-1, 0);
+int game(int f, const int*a, const int*b, const int*ta, const int*tb, const int*ra, const int*rb){
+    setup(f,a,b,ta,tb,ra,rb); return level((1<<N)-1, (1<<N)-1, 0);
 }
 
-int outcome(int f, const int*a, const int*b, const int*ta, const int*tb){
-    setup(f,a,b,ta,tb);
+int outcome(int f, const int*a, const int*b, const int*ta, const int*tb, const int*ra, const int*rb){
+    setup(f,a,b,ta,tb,ra,rb);
     int full = (1<<N)-1;
     THR = 0; if (!win(full, full, 0, 1)) return -1;
     THR = 1; return win(full, full, 0, 2) ? 1 : 0;
 }
 
-int margin(int f, const int*a, const int*b, const int*ta, const int*tb){
-    setup(f,a,b,ta,tb);
+int margin(int f, const int*a, const int*b, const int*ta, const int*tb, const int*ra, const int*rb){
+    setup(f,a,b,ta,tb,ra,rb);
     int full = (1<<N)-1, lo = -12, hi = 12;
     THR = 1; if (win(full, full, 0, 2)) lo = 1; else hi = 1;
     if (lo == -12){ THR = 0; if (win(full, full, 0, 1)) lo = 0; else hi = 0; }

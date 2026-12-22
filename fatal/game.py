@@ -8,32 +8,37 @@ def _lib():
         subprocess.check_call(['gcc', '-O3', '-march=native', '-shared', '-fPIC', '-o', SO, src])
     L = ctypes.CDLL(SO)
     P = ctypes.POINTER(ctypes.c_int)
-    L.setup.argtypes = [ctypes.c_int, P, P, P, P]
-    L.game.argtypes = [ctypes.c_int, P, P, P, P]
+    L.setup.argtypes = [ctypes.c_int, P, P, P, P, P, P]
+    L.game.argtypes = [ctypes.c_int, P, P, P, P, P, P]
     L.level.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_int]
     L.duelres.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int]
-    L.outcome.argtypes = [ctypes.c_int, P, P, P, P]
-    L.margin.argtypes = [ctypes.c_int, P, P, P, P]
+    L.outcome.argtypes = [ctypes.c_int, P, P, P, P, P, P]
+    L.margin.argtypes = [ctypes.c_int, P, P, P, P, P, P]
     return L
 L = _lib()
 _cache = {}
 OUTCOME = {0: 'LOSS', 1: 'LOSS', 2: 'DRAW', 3: 'WIN', 4: 'WIN'}
+
+def _tie(t):
+    return t[4:7] if len(t) > 4 else [t[3] - v for v in t[:3]]
 
 def _arrs(a, b):
     fa = [v for t in a for v in t[:3]]
     fb = [v for t in b for v in t[:3]]
     ta = [t[3] for t in a]
     tb = [t[3] for t in b]
+    ra = [v for t in a for v in _tie(t)]
+    rb = [v for t in b for v in _tie(t)]
     I33 = ctypes.c_int * 33
     I11 = ctypes.c_int * 11
-    return (fa, fb, ta, tb, I33(*fa), I33(*fb), I11(*ta), I11(*tb))
+    return (fa + ra, fb + rb, ta, tb, I33(*fa), I33(*fb), I11(*ta), I11(*tb), I33(*ra), I33(*rb))
 
 def play(a, b, first):
-    fa, fb, ta, tb, A, B, TA, TB = _arrs(a, b)
+    fa, fb, ta, tb, A, B, TA, TB, RA, RB = _arrs(a, b)
     key = bytes(array.array('h', fa + fb + ta + tb + [first]))
     v = _cache.get(key)
     if v is None:
-        o = L.outcome(first, A, B, TA, TB)
+        o = L.outcome(first, A, B, TA, TB, RA, RB)
         v = (o, o + 2)
         if len(_cache) > 400000:
             _cache.clear()
@@ -42,11 +47,11 @@ def play(a, b, first):
 _mcache = {}
 
 def margin(a, b, first):
-    fa, fb, ta, tb, A, B, TA, TB = _arrs(a, b)
+    fa, fb, ta, tb, A, B, TA, TB, RA, RB = _arrs(a, b)
     key = bytes(array.array('h', fa + fb + ta + tb + [first]))
     v = _mcache.get(key)
     if v is None:
-        v = L.margin(first, A, B, TA, TB)
+        v = L.margin(first, A, B, TA, TB, RA, RB)
         if len(_mcache) > 400000:
             _mcache.clear()
         _mcache[key] = v
@@ -56,8 +61,8 @@ class Match:
 
     def __init__(self, a, b, first):
         self.a, self.b, self.first = (a, b, first)
-        _, _, _, _, A, B, TA, TB = _arrs(a, b)
-        L.setup(first, A, B, TA, TB)
+        _, _, _, _, A, B, TA, TB, RA, RB = _arrs(a, b)
+        L.setup(first, A, B, TA, TB, RA, RB)
         self.ma = self.mb = (1 << 11) - 1
         self.d = 0
         self.n = 0
