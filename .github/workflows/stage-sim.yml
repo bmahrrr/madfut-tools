@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 env:
-  SIM_CONTROL_FIRST: "1"
+  SIM_RULES: "2"
 
 concurrency:
   group: stage-sim

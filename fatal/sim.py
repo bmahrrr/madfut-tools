@@ -4,11 +4,39 @@ from .milp import build
 from .par import pmap
 import itertools
 FILL = [{'ST', 'CF'}, {'LW', 'RW'}, {'CAM'}, {'LM', 'RM'}, {'CM'}, {'CDM'}, {'LB', 'RB'}, {'CB'}, {'GK'}]
+RULES2 = __import__('os').environ.get('SIM_RULES') == '2'
+
+def _weights_without(slots, mainpos, out):
+    n = len(slots)
+    w = [0.0] * n
+    avail = [i for i, s in enumerate(slots) if s in ATT and i != out]
+    if len(avail) >= 3:
+        for i in avail:
+            w[i] = 1 / len(avail)
+        return w
+    for i in avail:
+        w[i] = 1 / 3
+    need = 3 - len(avail)
+    rest = [i for i in range(n) if i != out and i not in avail]
+    for lvl in FILL:
+        if need <= 0:
+            break
+        g = [i for i in rest if mainpos[i] in lvl]
+        if not g:
+            continue
+        share = min(need, len(g)) / len(g)
+        for i in g:
+            w[i] = share / 3
+        need -= min(need, len(g))
+    return w
 
 def attack_weights(slots, mainpos):
     n = len(slots)
     N = [i for i, s in enumerate(slots) if s in ATT]
     C = [i for i, s in enumerate(slots) if s in CTRL]
+    if RULES2:
+        ws = [_weights_without(slots, mainpos, i) for i in C or [None]]
+        return [sum(v) / len(ws) for v in zip(*ws)]
     picks = list(itertools.combinations(C, 3)) if len(C) >= 3 else [tuple(C)]
     w = [0.0] * n
     for P in picks:
@@ -70,7 +98,27 @@ def _aw(x, y):
         return 1.0 if x[0] > y[2] else 0.0
     return ((1 if x[1] > y[1] else 0) + (1 if x[0] + x[1] + x[2] > y[0] + y[1] + y[2] else 0)) / 2
 
+def _match2(A, B):
+    if not A['WX'] or not B['WX']:
+        return (0.5, 0, 0)
+    n = len(A['WX']) * len(B['WX'])
+    wa = {i: 0.0 for i in A['WX']}
+    wb = {i: 0.0 for i in B['WX']}
+    for i in wa:
+        for j in wb:
+            w, o = _cw(A['E'][i], B['E'][j])
+            wa[i] += w
+            wb[j] += 1 - w - o
+
+    def goals(T, O, won):
+        D = [O['E'][k] for k, s in enumerate(O['slots']) if s in DEF]
+        g = [sum((_aw(x, y) for y in D)) / len(D) if u else 0.0 for x, u in zip(T['E'], T['W'])]
+        return sum((v * sum((a * b for a, b in zip(T['WX'][i], g))) for i, v in won.items() if v)) / n
+    return (sum(wa.values()) / n, goals(A, B, wa), goals(B, A, wb))
+
 def _match(A, B):
+    if RULES2:
+        return _match2(A, B)
     C1 = [A['E'][i] for i, s in enumerate(A['slots']) if s in CTRL]
     C2 = [B['E'][i] for i, s in enumerate(B['slots']) if s in CTRL]
     D1 = [A['E'][i] for i, s in enumerate(A['slots']) if s in DEF]
@@ -122,7 +170,11 @@ def points(A, B):
 def _side(sq, slots, series, E=None):
     if E is None:
         E, _ = effective(sq, series)
-    return {'slots': slots, 'E': [tuple(e[:3]) for e in E], 'W': attack_weights(slots, [x['position'] for x in sq])}
+    pos = [x['position'] for x in sq]
+    S = {'slots': slots, 'E': [tuple(e[:3]) for e in E], 'W': attack_weights(slots, pos)}
+    if RULES2:
+        S['WX'] = {i: _weights_without(slots, pos, i) for i, s in enumerate(slots) if s in CTRL}
+    return S
 
 def set_reddit(refs, series):
     global REDDIT
@@ -172,6 +224,13 @@ def _gD(prof, c, off):
     if k not in _GC:
         x = (c['A'] + off, c['C'] + off, c['D'] + off)
         _GC[k] = 100 * sum((w * (1 - _aw(y, x)) for y, w in prof['AF']))
+    return _GC[k]
+
+def _gC(prof, c, off):
+    k = ('C', id(prof), c['_i'], off)
+    if k not in _GC:
+        x = (c['A'] + off, c['C'] + off, c['D'] + off)
+        _GC[k] = 100 * sum((w * _cw(x, y)[0] for y, w in prof['CF']))
     return _GC[k]
 TIE_ATT = 0.85
 
@@ -612,7 +671,7 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
         if k in ('nations', 'clubs', 'leagues', 'specials') or (k == 'types' and mx is None) or (k.startswith('same_') and mx is not None):
             bonus_variants = bonus_variants + [with_bonus(v) for v in bonus_variants]
 
-    def job(form, cfg, duel=None):
+    def job(form, cfg, duel=None, wide=False):
         mg, tk, sm, per = cfg
         slots = FORMATIONS[form]
         cand = set()
@@ -634,6 +693,18 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                     by = {}
                     for x in el:
                         if gk(x) in keep and ok(x):
+                            by.setdefault(gk(x), []).append(x)
+                    for L in by.values():
+                        cand |= {x['_i'] for x in sorted(L, key=lambda x: -key(x))[:per]}
+        if wide:
+            for s in {x for x in slots if x in CTRL}:
+                el = [x for x in pool if s in x['P']]
+                key = (lambda x: x['A']) if s in ATT else lambda x: x['C'] + x['D'] / 3
+                cand |= {x['_i'] for x in sorted(el, key=lambda x: -key(x))[:tk]}
+                for gk, keep in ((lambda x: x['clubId'], src_club), (lambda x: (x['nationId'], x['leagueId']), src_nl)):
+                    by = {}
+                    for x in el:
+                        if gk(x) in keep:
                             by.setdefault(gk(x), []).append(x)
                     for L in by.values():
                         cand |= {x['_i'] for x in sorted(L, key=lambda x: -key(x))[:per]}
@@ -796,6 +867,19 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
             if r:
                 band.append(r)
                 log(f"  control band {r[1]}: control {r[0]['control']} attack {r[0]['attack']} defence {r[0]['defence']}")
+        if RULES2:
+            jobs5 = [(form, job(form, cfg, OPP, wide=True), bv, w) for form in formations for cfg in CONFIGS[:2] for bv in bonus_variants for w in (150, 300)]
+
+            def run5(i):
+                form, (slots, cards_f, value, chem_w, full), bv, w = jobs5[i]
+                nC = sum((1 for x in slots if x in CTRL))
+                v5 = lambda c, sl: value(c, sl) + (w / nC * _gC(OPP, c, 2) - 10000 * c['C'] if sl in CTRL else 0)
+                sq = build(cards_f, slots, v5, chem_weight=chem_w, force_full=full, time_limit=time_limit, **bv)
+                return (evaluate(sq, slots, series), form, sq) if sq else None
+            for r in pmap(run5, len(jobs5)):
+                if r:
+                    band.append(r)
+                    log(f"  battles pass {r[1]}: control {r[0]['control']} battles {r[0]['ctrl_win']} attack {r[0]['attack']} defence {r[0]['defence']}")
     results.sort(key=lambda r: sim_key(r[0]), reverse=True)
     seen, top = (set(), [])
     for ev, form, sq in results:
@@ -942,7 +1026,18 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                 if len(fin) >= n0 + 6:
                     break
             n1 = len(fin)
-            for ev, form, sq in sorted(band, key=lambda r: (round(r[0]['control'], 2), sim_key(r[0])), reverse=True):
+            if RULES2:
+                bs = {}
+                for r in band:
+                    if not r[0]['ctrl_not_full'] and base(r[0])[1:] >= base(top)[1:]:
+                        bs.setdefault((r[1], frozenset((c['id'] for c in r[2]))), r)
+                sides_f = [_side(q, FORMATIONS[f], series) for _, f, q in style_teams]
+                val = {k: sum((points(_side(r[2], FORMATIONS[r[1]], series), y) for y in sides_f)) for k, r in bs.items()}
+                for k in sorted(val, key=lambda k: -val[k])[:10]:
+                    if k not in sigs4:
+                        sigs4.add(k)
+                        fin.append(bs[k])
+            for ev, form, sq in () if RULES2 else sorted(band, key=lambda r: (round(r[0]['control'], 2), sim_key(r[0])), reverse=True):
                 sg = (form, frozenset((c['id'] for c in sq)))
                 if sg in sigs4 or ev['ctrl_not_full'] or round(ev['control'], 2) < cmax - 1:
                     continue
@@ -985,7 +1080,7 @@ def build_sim(series, cards, formations=None, margin=4, topk=20, time_limit=300,
                         wt += w
                     score.append((round(tot / wt, 4) if wt else 0, 0))
                 order = sorted(range(len(fin)), key=lambda i: (score[i], sim_key(fin[i][0])), reverse=True)
-                win = control_first([r[0] for r in fin], [x[0] for x in score], sides, [sim_key(r[0]) for r in fin])
+                win = control_first([r[0] for r in fin], [x[0] for x in score], sides, [sim_key(r[0]) for r in fin], won=battles(sides, opp))
                 order = [win] + [i for i in order if i != win]
                 if __import__('os').environ.get('SIM_DEBUG'):
                     for i in order:
@@ -1103,17 +1198,28 @@ OP_MARGIN = 0.03
 COUNTER_ROUNDS = 3
 SMOKE = bool(__import__('os').environ.get('SMOKE'))
 KEEP_MARGIN = 0.05
+BATTLE_LIMIT = 12
 
-def control_first(evs, score, sides, keys, keep=None):
+def battles(sides, opp):
+    if not RULES2:
+        return None
+    out = []
+    for i, a in enumerate(sides):
+        L = [(b, 1) for j, b in enumerate(sides) if j != i] + list(opp)
+        out.append(round(100 * sum((w * _match(a, b)[0] for b, w in L)) / max(sum((w for _, w in L)), 1e-09), 2))
+    return out
+
+def control_first(evs, score, sides, keys, keep=None, won=None):
     n = len(evs)
     if n == 0:
         return 0
-    c = [round(e['control'], 2) for e in evs]
+    c = won or [round(e['control'], 2) for e in evs]
+    lim = BATTLE_LIMIT if won else 1
     cmax = max(c)
     top = max((i for i in range(n) if c[i] == cmax), key=lambda i: (score[i], keys[i]))
-    ch = [i for i in range(n) if i != top and c[i] >= cmax - 1 and (score[i] > score[top]) and (points(sides[i], sides[top]) > points(sides[top], sides[i]))]
+    ch = [i for i in range(n) if i != top and c[i] >= cmax - lim and (score[i] > score[top]) and (points(sides[i], sides[top]) > points(sides[top], sides[i]))]
     win = max(ch, key=lambda i: (score[i], keys[i])) if ch else top
-    if keep is not None and keep != win and (c[keep] >= cmax - 1) and (c[win] <= c[keep]) and (score[win] < score[keep] + KEEP_MARGIN):
+    if keep is not None and keep != win and (c[keep] >= cmax - lim) and (c[win] <= c[keep]) and (score[win] < score[keep] + KEEP_MARGIN):
         return keep
     return win
 
@@ -1214,7 +1320,7 @@ def best_of(series, cards, teams, log=print):
             wt += w
         score.append(round(tot / wt, 4) if wt else 0)
     kp = next((k for k, r in enumerate(fin) if (r[1]['formation'], tuple(sorted((p['id'] for p in r[1]['players'])))) in prev_sig), None)
-    i = control_first([r[0] for r in fin], score, [r[2] for r in fin], [sim_key(r[0]) for r in fin], keep=kp)
+    i = control_first([r[0] for r in fin], score, [r[2] for r in fin], [sim_key(r[0]) for r in fin], keep=kp, won=battles([r[2] for r in fin], field))
     log(f"  best of {len(teams)} searched teams: {fin[i][1]['formation']} control {fin[i][0]['control']} ({score[i]:.3f} points per match against {len(fin) - 1} teams + a field of {len(field)})")
     return _upgraded(fin[i][1], series, pool, by, log)
 
