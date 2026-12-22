@@ -502,16 +502,16 @@
       "3-5-2",
       [
        "id48940",
-       "id140601",
        "id138956",
-       "id26709",
+       "id142754",
+       "id140601",
+       "id50570701",
        "new_Xavi Espart_88",
-       "id50590888",
        "evo_Oxlade-Chamberlain_87",
        "evo_Veerman_88",
        "id054",
-       "id84148192",
-       "id82092"
+       "id83891499",
+       "id83896784"
       ]
      ],
      [
@@ -727,29 +727,13 @@
       [
        "id48940",
        "id034",
-       "id26709",
-       "id140601",
+       "id142754",
        "id138956",
+       "id140601",
        "evo_Clauss_88",
        "id120274",
-       "id065",
        "id117638293",
-       "id054",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id48940",
-       "id034",
-       "id140601",
-       "id26709",
-       "id138956",
-       "evo_Clauss_88",
-       "evo_Oxlade-Chamberlain_87",
        "id065",
-       "id117638293",
        "id054",
        "id83891499"
       ]
@@ -759,15 +743,31 @@
       [
        "id48940",
        "id034",
+       "id142754",
        "id140601",
-       "ltm_comuzzo88",
        "id138956",
-       "new_Xavi Espart_88",
-       "id67322429",
-       "evo_Moi Gómez_87",
+       "evo_Clauss_88",
+       "evo_Oxlade-Chamberlain_87",
+       "id117638293",
        "id065",
        "id054",
-       "id84148192"
+       "id83891499"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id48940",
+       "id034",
+       "id138956",
+       "id140601",
+       "id142754",
+       "new_Xavi Espart_88",
+       "id67322429",
+       "id065",
+       "evo_Moi Gómez_87",
+       "id054",
+       "id82092"
       ]
      ],
      [
@@ -775,15 +775,15 @@
       [
        "id48940",
        "id50565310",
-       "id142754",
        "id140601",
+       "id26709",
        "id138956",
        "evo_Clauss_88",
        "id67322429",
-       "evo_Moi Gómez_87",
+       "id117638293",
        "id065",
        "id054",
-       "id83891499"
+       "id82092"
       ]
      ],
      [
@@ -791,15 +791,15 @@
       [
        "id48940",
        "id034",
-       "id140601",
+       "id26709",
        "id138956",
-       "id142754",
+       "id140601",
        "new_Xavi Espart_88",
        "id120274",
-       "id065",
        "id67322429",
+       "id065",
        "id054",
-       "id84148192"
+       "id83891499"
       ]
      ]
     ]
@@ -831,28 +831,6 @@
       92
      ],
      "slot": "GK"
-    },
-    {
-     "id": "ltm_comuzzo88",
-     "name": "Comuzzo",
-     "rating": 88,
-     "color": "ltm",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 54,
-     "card": [
-      66,
-      75,
-      89
-     ],
-     "chem": 3,
-     "eff": [
-      69,
-      78,
-      92
-     ],
-     "slot": "CB"
     },
     {
      "id": "id138956",
@@ -899,6 +877,28 @@
      "slot": "CB"
     },
     {
+     "id": "ltm_comuzzo88",
+     "name": "Comuzzo",
+     "rating": 88,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      66,
+      75,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      78,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id67322429",
      "name": "Lemar",
      "rating": 87,
@@ -919,28 +919,6 @@
       82
      ],
      "slot": "LM"
-    },
-    {
-     "id": "id065",
-     "name": "Schuster",
-     "rating": 88,
-     "color": "madfut_icon",
-     "position": "CM",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 240,
-     "card": [
-      86,
-      89,
-      81
-     ],
-     "chem": 3,
-     "eff": [
-      89,
-      94,
-      85
-     ],
-     "slot": "CM"
     },
     {
      "id": "evo_Veerman_88",
@@ -964,6 +942,28 @@
      ],
      "evos": [
       "Destined for Glory Upgrade"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id065",
+     "name": "Schuster",
+     "rating": 88,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 240,
+     "card": [
+      86,
+      89,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      94,
+      85
      ],
      "slot": "CM"
     },
@@ -1062,11 +1062,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6729,
+    "ctrl_win": 0.6735,
     "control": 93.4,
     "attack": 90.92,
     "defence": 92.25,
-    "net": 0.3095,
+    "net": 0.3089,
     "vs_reddit": null,
     "control_cards": [
      95,
@@ -1088,8 +1088,8 @@
      92,
      92
     ],
-    "p_att": 0.5016,
-    "p_def": 0.9026,
+    "p_att": 0.5012,
+    "p_def": 0.9015,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1099,8 +1099,8 @@
     "att_total": 248.87,
     "def_total": 220.5,
     "round_robin": {
-     "points": 2.1943,
-     "teams": 70
+     "points": 2.2187,
+     "teams": 68
     },
     "field": [
      [
@@ -1283,16 +1283,16 @@
       "3-5-2",
       [
        "id48940",
-       "id140601",
        "id138956",
-       "id26709",
+       "id142754",
+       "id140601",
+       "id50570701",
        "new_Xavi Espart_88",
-       "id50590888",
        "evo_Oxlade-Chamberlain_87",
        "evo_Veerman_88",
        "id054",
-       "id84148192",
-       "id82092"
+       "id83891499",
+       "id83896784"
       ]
      ],
      [
@@ -1508,29 +1508,13 @@
       [
        "id48940",
        "id034",
-       "id26709",
-       "id140601",
+       "id142754",
        "id138956",
+       "id140601",
        "evo_Clauss_88",
        "id120274",
-       "id065",
        "id117638293",
-       "id054",
-       "id84148192"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id48940",
-       "id034",
-       "id140601",
-       "id26709",
-       "id138956",
-       "evo_Clauss_88",
-       "evo_Oxlade-Chamberlain_87",
        "id065",
-       "id117638293",
        "id054",
        "id83891499"
       ]
@@ -1540,15 +1524,31 @@
       [
        "id48940",
        "id034",
+       "id142754",
        "id140601",
-       "ltm_comuzzo88",
        "id138956",
-       "new_Xavi Espart_88",
-       "id67322429",
-       "evo_Moi Gómez_87",
+       "evo_Clauss_88",
+       "evo_Oxlade-Chamberlain_87",
+       "id117638293",
        "id065",
        "id054",
-       "id84148192"
+       "id83891499"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id48940",
+       "id034",
+       "id138956",
+       "id140601",
+       "id142754",
+       "new_Xavi Espart_88",
+       "id67322429",
+       "id065",
+       "evo_Moi Gómez_87",
+       "id054",
+       "id82092"
       ]
      ],
      [
@@ -1556,15 +1556,15 @@
       [
        "id48940",
        "id50565310",
-       "id142754",
        "id140601",
+       "id26709",
        "id138956",
        "evo_Clauss_88",
        "id67322429",
-       "evo_Moi Gómez_87",
+       "id117638293",
        "id065",
        "id054",
-       "id83891499"
+       "id82092"
       ]
      ],
      [
@@ -1572,15 +1572,15 @@
       [
        "id48940",
        "id034",
-       "id140601",
+       "id26709",
        "id138956",
-       "id142754",
+       "id140601",
        "new_Xavi Espart_88",
        "id120274",
-       "id065",
        "id67322429",
+       "id065",
        "id054",
-       "id84148192"
+       "id83891499"
       ]
      ]
     ]
@@ -1635,6 +1635,28 @@
      "slot": "LB"
     },
     {
+     "id": "id142754",
+     "name": "Mascherano",
+     "rating": 88,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 53,
+     "clubId": 114605,
+     "card": [
+      70,
+      75,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      80,
+      92
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id058",
      "name": "Hermoso",
      "rating": 88,
@@ -1652,28 +1674,6 @@
      "eff": [
       78,
       85,
-      92
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id26709",
-     "name": "Márquez",
-     "rating": 88,
-     "color": "hero",
-     "position": "CB",
-     "nationId": 83,
-     "leagueId": 53,
-     "clubId": 114605,
-     "card": [
-      71,
-      74,
-      88
-     ],
-     "chem": 3,
-     "eff": [
-      74,
-      79,
       92
      ],
      "slot": "CB"
@@ -1727,31 +1727,6 @@
      "slot": "RB"
     },
     {
-     "id": "evo_Moi Gómez_87",
-     "name": "Moi Gómez",
-     "rating": 87,
-     "color": "evo",
-     "position": "CM",
-     "nationId": 45,
-     "leagueId": 53,
-     "clubId": 479,
-     "card": [
-      85,
-      88,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      88,
-      93,
-      79
-     ],
-     "evos": [
-      "Squad Foundations Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id065",
      "name": "Schuster",
      "rating": 88,
@@ -1796,26 +1771,29 @@
      "slot": "CM"
     },
     {
-     "id": "id82092",
-     "name": "Kempes",
-     "rating": 88,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 52,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "id": "evo_Moi Gómez_87",
+     "name": "Moi Gómez",
+     "rating": 87,
+     "color": "evo",
+     "position": "CM",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 479,
      "card": [
-      89,
-      80,
-      53
+      85,
+      88,
+      75
      ],
      "chem": 3,
      "eff": [
-      92,
-      83,
-      56
+      88,
+      93,
+      79
      ],
-     "slot": "ST"
+     "evos": [
+      "Squad Foundations Upgrade"
+     ],
+     "slot": "CM"
     },
     {
      "id": "id84148192",
@@ -1838,15 +1816,37 @@
       52
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id82092",
+     "name": "Kempes",
+     "rating": 88,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 52,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      80,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      83,
+      56
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6141,
+    "ctrl_win": 0.6147,
     "control": 92.8,
     "attack": 91.5,
     "defence": 91.83,
-    "net": 0.3689,
+    "net": 0.3688,
     "vs_reddit": null,
     "control_cards": [
      95,
@@ -1870,7 +1870,7 @@
      92,
      90
     ],
-    "p_att": 0.6892,
+    "p_att": 0.689,
     "p_def": 0.8152,
     "chem": 33,
     "ctrl_not_full": 0,
@@ -1884,7 +1884,7 @@
   }
  ],
  "not_owned": [],
- "built": "2026-12-22 06:34 UTC",
+ "built": "2026-12-22 20:26 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-20 05:59 UTC"
 }
