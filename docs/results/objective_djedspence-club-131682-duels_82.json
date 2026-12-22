@@ -1,15 +1,14 @@
 {
- "g": 2,
+ "g": 1,
  "obj_ids": [
-  "id203574",
   "id50608975"
  ],
  "strength": 100.9,
  "group_cards": 4,
  "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 31,
+  "formation": "4-1-4-1",
+  "chem": 29,
   "players": [
    {
     "slot": "GK",
@@ -59,6 +58,29 @@
    },
    {
     "slot": "CB",
+    "id": "id203574",
+    "name": "Stones",
+    "rating": 82,
+    "color": "rare_gold",
+    "position": "CB",
+    "nationId": 14,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     67,
+     73,
+     82
+    ],
+    "chem": 2,
+    "eff": [
+     68,
+     74,
+     83
+    ],
+    "tiebreak": 225
+   },
+   {
+    "slot": "CB",
     "id": "ltm_comuzzo82",
     "name": "Comuzzo",
     "rating": 82,
@@ -81,73 +103,50 @@
     "tiebreak": 216
    },
    {
-    "slot": "CB",
-    "id": "id203574",
-    "name": "Stones",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 14,
-    "leagueId": 31,
-    "clubId": 131682,
-    "card": [
-     67,
-     73,
-     82
-    ],
-    "chem": 3,
-    "eff": [
-     69,
-     75,
-     84
-    ],
-    "tiebreak": 228
-   },
-   {
     "slot": "RB",
-    "id": "id217870",
-    "name": "Di Lorenzo",
-    "rating": 82,
-    "color": "rare_gold",
+    "id": "id67379423",
+    "name": "Tiago Santos",
+    "rating": 80,
+    "color": "totw_gold",
     "position": "RB",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 48,
-    "card": [
-     74,
-     72,
-     81
-    ],
-    "chem": 3,
-    "eff": [
-     77,
-     75,
-     84
-    ],
-    "tiebreak": 233
-   },
-   {
-    "slot": "CDM",
-    "id": "ltm_ethanmbappe82",
-    "name": "Ethan Mbappe",
-    "rating": 82,
-    "color": "ltm",
-    "position": "RM",
-    "nationId": 18,
+    "nationId": 38,
     "leagueId": 16,
     "clubId": 65,
     "card": [
-     79,
-     82,
-     67
+     76,
+     78,
+     79
     ],
     "chem": 3,
     "eff": [
-     83,
-     85,
-     69
+     80,
+     81,
+     81
     ],
-    "tiebreak": 234
+    "tiebreak": 239
+   },
+   {
+    "slot": "CDM",
+    "id": "id219683",
+    "name": "Tolisso",
+    "rating": 82,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 66,
+    "card": [
+     78,
+     78,
+     80
+    ],
+    "chem": 3,
+    "eff": [
+     82,
+     81,
+     82
+    ],
+    "tiebreak": 242
    },
    {
     "slot": "LM",
@@ -173,6 +172,52 @@
     "tiebreak": 245
    },
    {
+    "slot": "CM",
+    "id": "ltm_ethanmbappe82",
+    "name": "Ethan Mbappe",
+    "rating": 82,
+    "color": "ltm",
+    "position": "RM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 65,
+    "card": [
+     79,
+     82,
+     67
+    ],
+    "chem": 3,
+    "eff": [
+     83,
+     85,
+     69
+    ],
+    "tiebreak": 234
+   },
+   {
+    "slot": "CM",
+    "id": "id67377666",
+    "name": "Miretti",
+    "rating": 82,
+    "color": "totw_gold",
+    "position": "CM",
+    "nationId": 27,
+    "leagueId": 68,
+    "clubId": 327,
+    "card": [
+     80,
+     84,
+     74
+    ],
+    "chem": 2,
+    "eff": [
+     82,
+     86,
+     76
+    ],
+    "tiebreak": 241
+   },
+   {
     "slot": "RM",
     "id": "id50401665",
     "name": "Yassine",
@@ -194,52 +239,6 @@
      54
     ],
     "tiebreak": 221
-   },
-   {
-    "slot": "CAM",
-    "id": "id219683",
-    "name": "Tolisso",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 66,
-    "card": [
-     78,
-     78,
-     80
-    ],
-    "chem": 3,
-    "eff": [
-     82,
-     81,
-     82
-    ],
-    "tiebreak": 242
-   },
-   {
-    "slot": "ST",
-    "id": "id204970",
-    "name": "Thauvin",
-    "rating": 82,
-    "color": "rare_gold",
-    "position": "RW",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 64,
-    "card": [
-     81,
-     82,
-     49
-    ],
-    "chem": 3,
-    "eff": [
-     85,
-     85,
-     51
-    ],
-    "tiebreak": 218
    },
    {
     "slot": "ST",
@@ -298,18 +297,18 @@
  },
  "base_ids": [
   "id50586951",
-  "id50600829",
-  "ltm_comuzzo82",
   "id50601712",
-  "ltm_ethanmbappe82",
+  "ltm_comuzzo82",
+  "id50600829",
   "id67364014",
-  "id50567621",
   "id67377666",
+  "ltm_ethanmbappe82",
   "id50401665",
-  "id50582818",
-  "id50591464"
+  "id204970",
+  "id50591464",
+  "id50582818"
  ],
- "built": "2026-12-19 23:04 UTC",
+ "built": "2026-12-22 23:19 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-19 23:04 UTC"
+ "changed": "2026-12-22 23:19 UTC"
 }
