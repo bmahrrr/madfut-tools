@@ -1,17 +1,17 @@
 {
  "g": 4,
  "obj_ids": [
-  "id012",
   "id266690",
+  "id50521010",
   "id50512667",
-  "id191190"
+  "id226895"
  ],
- "strength": 99.9,
+ "strength": 101.0,
  "group_cards": 554,
  "reddit": [],
  "team": {
-  "formation": "3-4-2-1",
-  "chem": 33,
+  "formation": "4-1-4-1",
+  "chem": 32,
   "players": [
    {
     "slot": "GK",
@@ -37,27 +37,27 @@
     "tiebreak": 192
    },
    {
-    "slot": "CB",
-    "id": "id84124523",
-    "name": "Blanc",
+    "slot": "LB",
+    "id": "id029",
+    "name": "Grimaldo",
     "rating": 90,
-    "color": "thunderstruck_icon",
-    "position": "CDM",
-    "nationId": 18,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "world_potm_nominee",
+    "position": "LB",
+    "nationId": 45,
+    "leagueId": 53,
+    "clubId": 240,
     "card": [
-     80,
-     83,
-     90
+     88,
+     91,
+     84
     ],
     "chem": 3,
     "eff": [
-     83,
-     86,
-     93
+     93,
+     95,
+     87
     ],
-    "tiebreak": 259
+    "tiebreak": 269
    },
    {
     "slot": "CB",
@@ -84,49 +84,122 @@
    },
    {
     "slot": "CB",
-    "id": "id012",
-    "name": "David Luiz",
-    "rating": 87,
-    "color": "evo",
+    "id": "id50535024",
+    "name": "van Dijk",
+    "rating": 90,
+    "color": "thunderstruck",
     "position": "CB",
-    "nationId": 54,
+    "nationId": 34,
     "leagueId": 13,
-    "clubId": 1,
+    "clubId": 9,
     "card": [
-     74,
-     80,
+     73,
+     78,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     76,
+     81,
+     93
+    ],
+    "tiebreak": 247
+   },
+   {
+    "slot": "RB",
+    "id": "id1041",
+    "name": "Zanetti",
+    "rating": 89,
+    "color": "icon",
+    "position": "RB",
+    "nationId": 52,
+    "leagueId": 2118,
+    "clubId": 112658,
+    "card": [
+     75,
+     82,
      88
     ],
     "chem": 3,
     "eff": [
-     77,
-     83,
+     78,
+     85,
      91
     ],
-    "tiebreak": 248
+    "tiebreak": 251
    },
    {
-    "slot": "LM",
-    "id": "id029",
-    "name": "Grimaldo",
+    "slot": "CDM",
+    "id": "id226895",
+    "name": "Formiga",
     "rating": 90,
-    "color": "world_potm_nominee",
-    "position": "LB",
-    "nationId": 45,
-    "leagueId": 53,
-    "clubId": 240,
+    "color": "icon",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
-     88,
-     91,
-     84
+     83,
+     86,
+     88
     ],
     "chem": 3,
     "eff": [
-     93,
-     95,
-     87
+     86,
+     89,
+     91
     ],
-    "tiebreak": 269
+    "tiebreak": 263
+   },
+   {
+    "slot": "LM",
+    "id": "evo_Acuña_90",
+    "name": "Acuña",
+    "rating": 90,
+    "color": "evo",
+    "position": "LB",
+    "nationId": 52,
+    "leagueId": 353,
+    "clubId": 1876,
+    "card": [
+     89,
+     92,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     92,
+     95,
+     93
+    ],
+    "tiebreak": 277,
+    "evos": [
+     "LPF Gold",
+     "Albiceleste Upgrade"
+    ]
+   },
+   {
+    "slot": "CM",
+    "id": "id50512667",
+    "name": "Éverton Ribeiro",
+    "rating": 87,
+    "color": "winter_wildcard",
+    "position": "CM",
+    "nationId": 54,
+    "leagueId": 2267,
+    "clubId": 1598,
+    "card": [
+     87,
+     89,
+     78
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     92,
+     81
+    ],
+    "tiebreak": 260
    },
    {
     "slot": "CM",
@@ -152,123 +225,50 @@
     "tiebreak": 269
    },
    {
-    "slot": "CM",
-    "id": "id053",
-    "name": "Gabri Veiga",
-    "rating": 87,
-    "color": "world_potm_nominee",
-    "position": "CM",
-    "nationId": 45,
-    "leagueId": 308,
-    "clubId": 236,
-    "card": [
-     87,
-     88,
-     83
-    ],
-    "chem": 3,
-    "eff": [
-     92,
-     92,
-     86
-    ],
-    "tiebreak": 264
-   },
-   {
     "slot": "RM",
-    "id": "evo_Clauss_88",
-    "name": "Clauss",
-    "rating": 88,
-    "color": "evo",
-    "position": "RB",
-    "nationId": 18,
-    "leagueId": 16,
-    "clubId": 72,
-    "card": [
-     87,
-     90,
-     87
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     93,
-     90
-    ],
-    "tiebreak": 270,
-    "evos": [
-     "Defender Control Upgrade",
-     "Les Bleus Defender"
-    ]
-   },
-   {
-    "slot": "CAM",
-    "id": "id191190",
-    "name": "Rivellino",
+    "id": "id50521010",
+    "name": "Hulk",
     "rating": 90,
-    "color": "icon",
-    "position": "CAM",
+    "color": "hall_of_fut_upgraded",
+    "position": "ST",
     "nationId": 54,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "leagueId": 308,
+    "clubId": 132794,
     "card": [
-     89,
-     90,
-     50
+     88,
+     86,
+     55
     ],
     "chem": 3,
     "eff": [
-     92,
-     93,
-     53
+     91,
+     89,
+     58
     ],
     "tiebreak": 235
    },
    {
-    "slot": "CAM",
-    "id": "id50512667",
-    "name": "Éverton Ribeiro",
-    "rating": 87,
-    "color": "winter_wildcard",
-    "position": "CM",
-    "nationId": 54,
-    "leagueId": 2267,
-    "clubId": 1598,
-    "card": [
-     87,
-     89,
-     78
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     92,
-     81
-    ],
-    "tiebreak": 260
-   },
-   {
     "slot": "ST",
-    "id": "id051",
-    "name": "Malen",
-    "rating": 89,
+    "id": "id025",
+    "name": "Thauvin",
+    "rating": 90,
     "color": "world_potm_nominee",
-    "position": "ST",
-    "nationId": 34,
-    "leagueId": 31,
-    "clubId": 52,
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 64,
     "card": [
-     91,
-     85,
-     50
-    ],
-    "chem": 3,
-    "eff": [
-     96,
      89,
-     53
+     91,
+     62
     ],
-    "tiebreak": 232
+    "chem": 2,
+    "eff": [
+     93,
+     94,
+     64
+    ],
+    "tiebreak": 245
    }
   ]
  },
@@ -308,17 +308,17 @@
  "base_ids": [
   "id5479",
   "id030",
-  "id84025036",
   "id84124523",
-  "id024",
-  "id029",
+  "id84025036",
+  "evo_Acuña_90",
+  "evo_Isco_90",
   "evo_Oxlade-Chamberlain_87",
-  "id053",
   "id025",
+  "id50489671",
   "id051",
   "id243075"
  ],
- "built": "2026-12-20 22:23 UTC",
+ "built": "2026-12-23 22:35 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-20 22:23 UTC"
+ "changed": "2026-12-23 22:35 UTC"
 }
