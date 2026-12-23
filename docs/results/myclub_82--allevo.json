@@ -36296,15 +36296,6 @@
    "watch": [
     {
      "s": 2,
-     "v": 87,
-     "beat": [],
-     "ties": [],
-     "name": "Caprile",
-     "rank": 0,
-     "text": "Unbeatable defence 87: no card in the series wins that duel."
-    },
-    {
-     "s": 2,
      "v": 88,
      "beat": [],
      "ties": [],
@@ -36315,32 +36306,51 @@
     {
      "s": 0,
      "v": 87,
-     "beat": [],
-     "ties": [],
-     "name": "Cassano",
-     "rank": 0,
-     "text": "Unbeatable attack 87: no card in the series wins that duel."
-    },
-    {
-     "s": 1,
-     "v": 86,
      "beat": [
       {
-       "name": "Miretti",
+       "name": "Louis",
        "rating": 82,
-       "v": 87,
+       "v": 88,
        "tie": false
       }
      ],
      "ties": [],
-     "name": "Frankowski",
+     "name": "Cassano",
      "rank": 1,
-     "text": "Control 86 only loses to Miretti 82 (control 87)."
+     "text": "Attack 87 only loses to Louis 82 (defence 88)."
+    },
+    {
+     "s": 2,
+     "v": 87,
+     "beat": [
+      {
+       "name": "Cassano",
+       "rating": 82,
+       "v": 87,
+       "tie": true
+      },
+      {
+       "name": "Sène",
+       "rating": 82,
+       "v": 87,
+       "tie": true
+      }
+     ],
+     "ties": [],
+     "name": "Caprile",
+     "rank": 2,
+     "text": "Defence 87 only loses to Cassano 82 (attack 87, wins the tie) and Sène 82 (attack 87, wins the tie)."
     },
     {
      "s": 0,
      "v": 86,
      "beat": [
+      {
+       "name": "Louis",
+       "rating": 82,
+       "v": 88,
+       "tie": false
+      },
       {
        "name": "Caprile",
        "rating": 82,
@@ -36350,8 +36360,8 @@
      ],
      "ties": [],
      "name": "Rossignol",
-     "rank": 1,
-     "text": "Attack 86 only loses to Caprile 82 (defence 87)."
+     "rank": 2,
+     "text": "Attack 86 only loses to Louis 82 (defence 88) and Caprile 82 (defence 87)."
     }
    ],
    "low_tb": {

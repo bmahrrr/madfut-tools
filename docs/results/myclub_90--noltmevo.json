@@ -49175,7 +49175,7 @@
      "ties": [],
      "name": "Thauvin",
      "rank": 1,
-     "text": "Control 95 only loses to Grimaldo 90 (control 95, wins the tie on total)."
+     "text": "Control 95 only loses to Grimaldo 90 (control 95, wins the tie)."
     },
     {
      "s": 2,
@@ -49197,7 +49197,7 @@
      "ties": [],
      "name": "Chiellini",
      "rank": 2,
-     "text": "Defence 95 only loses to Malen 89 (attack 96) and Giroud 89 (attack 95, wins the tie on total)."
+     "text": "Defence 95 only loses to Malen 89 (attack 96) and Giroud 89 (attack 95, wins the tie)."
     },
     {
      "s": 1,
@@ -49219,7 +49219,31 @@
      "ties": [],
      "name": "Wirtz",
      "rank": 2,
-     "text": "Control 95 only loses to Grimaldo 90 (control 95, wins the tie on total) and Thauvin 90 (control 95, wins the tie on total)."
+     "text": "Control 95 only loses to Grimaldo 90 (control 95, wins the tie) and Thauvin 90 (control 95, wins the tie)."
+    },
+    {
+     "s": 0,
+     "v": 94,
+     "beat": [
+      {
+       "name": "Chiellini",
+       "rating": 90,
+       "v": 95,
+       "tie": false
+      },
+      {
+       "name": "David Luiz",
+       "rating": 90,
+       "v": 94,
+       "tie": true
+      }
+     ],
+     "ties": [
+      "Konsa"
+     ],
+     "name": "Thauvin",
+     "rank": 2,
+     "text": "Attack 94 only loses to Chiellini 90 (defence 95) and David Luiz 90 (defence 94, wins the tie)."
     }
    ],
    "low_tb": {
