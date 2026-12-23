@@ -70,28 +70,6 @@
      "slot": "LB"
     },
     {
-     "id": "id50406968",
-     "name": "Ganiou",
-     "rating": 82,
-     "color": "squad_foundations",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 64,
-     "card": [
-      69,
-      68,
-      81
-     ],
-     "chem": 3,
-     "eff": [
-      71,
-      70,
-      83
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id060",
      "name": "Hermoso",
      "rating": 93,
@@ -136,6 +114,28 @@
      "slot": "CB"
     },
     {
+     "id": "id50406968",
+     "name": "Ganiou",
+     "rating": 82,
+     "color": "squad_foundations",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 64,
+     "card": [
+      69,
+      68,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      70,
+      83
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "new_Xavi Espart_96",
      "name": "Xavi Espart",
      "rating": 96,
@@ -158,28 +158,6 @@
      "slot": "RB"
     },
     {
-     "id": "ltm_ethanmbappe97",
-     "name": "Ethan Mbappe",
-     "rating": 97,
-     "color": "ltm",
-     "position": "RM",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 65,
-     "card": [
-      92,
-      97,
-      82
-     ],
-     "chem": 3,
-     "eff": [
-      94,
-      99,
-      84
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id068",
      "name": "Schuster",
      "rating": 95,
@@ -198,6 +176,28 @@
       93,
       98,
       89
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "ltm_ethanmbappe97",
+     "name": "Ethan Mbappe",
+     "rating": 97,
+     "color": "ltm",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 65,
+     "card": [
+      92,
+      97,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      99,
+      84
      ],
      "slot": "CM"
     },
@@ -224,28 +224,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id022",
-     "name": "Kane",
-     "rating": 97,
-     "color": "world_potm",
-     "position": "ST",
-     "nationId": 14,
-     "leagueId": 19,
-     "clubId": 21,
-     "card": [
-      96,
-      94,
-      71
-     ],
-     "chem": 3,
-     "eff": [
-      98,
-      96,
-      73
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "ltm_esposito97",
      "name": "Esposito",
      "rating": 97,
@@ -266,15 +244,37 @@
       55
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      96,
+      73
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5654,
+    "ctrl_win": 0.568,
     "control": 97.6,
     "attack": 97.8,
     "defence": 93.67,
-    "net": 0.1588,
+    "net": 0.1597,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -297,8 +297,8 @@
      88,
      83
     ],
-    "p_att": 0.5689,
-    "p_def": 0.479,
+    "p_att": 0.568,
+    "p_def": 0.4755,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -308,7 +308,7 @@
     "att_total": 255.33,
     "def_total": 253.5,
     "round_robin": {
-     "points": 1.8612,
+     "points": 1.8841,
      "teams": 73
     },
     "field": [
@@ -316,14 +316,30 @@
       "3-1-4-2",
       [
        "id5479",
+       "draft_Scirea_95",
        "id060",
+       "ltm_comuzzo96",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "id068",
+       "id83886121",
+       "draft_Bowen_94",
+       "id83923656",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id5479",
        "draft_Scirea_95",
        "ltm_comuzzo96",
+       "id060",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
        "id83886121",
        "id068",
-       "draft_Bowen_94",
+       "id84133633",
        "ltm_esposito97",
        "id022"
       ]
@@ -332,25 +348,9 @@
       "3-1-4-2",
       [
        "id032",
-       "draft_Scirea_95",
        "ltm_comuzzo96",
-       "id060",
-       "new_Xavi Espart_96",
-       "id056",
-       "id83886121",
-       "id068",
-       "id84133633",
-       "id83923656",
-       "ltm_esposito97"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id032",
        "draft_Scirea_95",
        "id060",
-       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
        "id83886121",
@@ -364,9 +364,9 @@
       "3-1-4-2",
       [
        "id5479",
-       "ltm_comuzzo96",
-       "id84124523",
        "new_Can_92",
+       "id84124523",
+       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "id056",
        "new_Karetsas_96",
@@ -380,15 +380,15 @@
       "3-1-4-2",
       [
        "id032",
-       "id060",
-       "draft_Scirea_95",
        "ltm_comuzzo96",
+       "draft_Scirea_95",
+       "id060",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
-       "id056",
-       "id067",
+       "id83886121",
+       "id67277406",
        "draft_Bowen_94",
-       "id83923656",
+       "id022",
        "ltm_esposito97"
       ]
      ],
@@ -396,29 +396,13 @@
       "3-4-1-2",
       [
        "id032",
-       "id060",
        "ltm_comuzzo96",
+       "id060",
        "draft_Scirea_95",
        "new_Ngumoha_96",
        "id068",
        "id056",
        "draft_Bowen_94",
-       "draft_Alex_de_Souza_94",
-       "ltm_esposito97",
-       "id83923656"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id032",
-       "id060",
-       "draft_Scirea_95",
-       "ltm_comuzzo96",
-       "new_Ngumoha_96",
-       "id068",
-       "id056",
-       "id84133633",
        "draft_Alex_de_Souza_94",
        "id022",
        "ltm_esposito97"
@@ -428,16 +412,32 @@
       "3-4-1-2",
       [
        "id032",
-       "draft_Scirea_95",
        "ltm_comuzzo96",
+       "id060",
+       "draft_Scirea_95",
+       "new_Ngumoha_96",
+       "id056",
+       "id068",
+       "id84133633",
+       "draft_Alex_de_Souza_94",
+       "ltm_esposito97",
+       "id022"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "ltm_comuzzo96",
+       "draft_Scirea_95",
        "id060",
        "new_Ngumoha_96",
        "id068",
        "id056",
        "id84133633",
        "draft_Alex_de_Souza_94",
-       "ltm_esposito97",
-       "id83923656"
+       "id83923656",
+       "ltm_esposito97"
       ]
      ],
      [
@@ -445,11 +445,11 @@
       [
        "id5479",
        "id060",
-       "ltm_comuzzo96",
        "draft_Scirea_95",
+       "ltm_comuzzo96",
        "id83886121",
-       "id068",
        "new_Xavi Espart_96",
+       "id068",
        "ltm_ethanmbappe97",
        "draft_Alex_de_Souza_94",
        "ltm_esposito97",
@@ -464,10 +464,26 @@
        "id060",
        "draft_Scirea_95",
        "new_Ngumoha_96",
-       "id056",
        "id068",
+       "id056",
        "draft_Bowen_94",
        "draft_Alex_de_Souza_94",
+       "ltm_esposito97",
+       "id022"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id060",
+       "id84053215",
+       "ltm_comuzzo96",
+       "id068",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "draft_Alex_de_Souza_94",
+       "draft_Bowen_94",
        "id83923656",
        "ltm_esposito97"
       ]
@@ -476,122 +492,106 @@
       "3-5-2",
       [
        "id1179",
-       "id84053215",
-       "id060",
        "ltm_comuzzo96",
-       "id068",
+       "id031",
+       "id060",
+       "draft_McTominay_94",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
        "draft_Alex_de_Souza_94",
-       "draft_Bowen_94",
+       "id020",
        "ltm_esposito97",
-       "id83923656"
+       "id022"
       ]
      ],
      [
       "3-5-2",
       [
-       "id5479",
-       "id060",
-       "draft_Scirea_95",
+       "id032",
        "ltm_comuzzo96",
+       "draft_Scirea_95",
+       "id060",
+       "id014",
        "new_Xavi Espart_96",
-       "draft_McTominay_94",
        "id056",
        "draft_Alex_de_Souza_94",
        "id020",
-       "id83923656",
-       "ltm_esposito97"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id032",
-       "draft_Scirea_95",
-       "id060",
-       "ltm_comuzzo96",
-       "id014",
-       "new_Xavi Espart_96",
-       "id84077270",
-       "draft_Alex_de_Souza_94",
-       "id020",
-       "id83923656",
-       "ltm_esposito97"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
-       "ltm_comuzzo96",
-       "id060",
-       "draft_Scirea_95",
-       "id068",
-       "new_Xavi Espart_96",
-       "id83886121",
-       "draft_Alex_de_Souza_94",
-       "ltm_ethanmbappe97",
-       "evo_Giroud_89",
-       "ltm_esposito97"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id032",
-       "draft_Scirea_95",
-       "id060",
-       "ltm_comuzzo96",
-       "new_Xavi Espart_96",
-       "id014",
-       "id84077270",
-       "draft_Alex_de_Souza_94",
-       "id020",
-       "id83923656",
-       "ltm_esposito97"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "draft_Seys_93",
-       "ltm_comuzzo96",
-       "id060",
-       "draft_Scirea_95",
-       "new_Xavi Espart_96",
-       "id068",
-       "id83886121",
-       "draft_Alex_de_Souza_94",
-       "ltm_esposito97",
-       "id83923656"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "id035",
-       "id060",
-       "ltm_comuzzo96",
-       "draft_Scirea_95",
-       "new_Xavi Espart_96",
-       "id068",
-       "ltm_ethanmbappe97",
-       "draft_Alex_de_Souza_94",
        "id237067",
        "id83923656"
       ]
      ],
      [
+      "3-5-2",
+      [
+       "id5479",
+       "draft_Scirea_95",
+       "ltm_comuzzo96",
+       "id060",
+       "new_Xavi Espart_96",
+       "id068",
+       "id83886121",
+       "draft_Alex_de_Souza_94",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "ltm_comuzzo96",
+       "draft_Scirea_95",
+       "id060",
+       "new_Xavi Espart_96",
+       "id014",
+       "id84077270",
+       "draft_Alex_de_Souza_94",
+       "id020",
+       "id83923656",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "draft_Seys_93",
+       "draft_Scirea_95",
+       "ltm_comuzzo96",
+       "id060",
+       "new_Xavi Espart_96",
+       "id83886121",
+       "id068",
+       "draft_Alex_de_Souza_94",
+       "ltm_esposito97",
+       "id83923656"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "draft_Seys_93",
+       "id060",
+       "ltm_comuzzo96",
+       "draft_Scirea_95",
+       "new_Xavi Espart_96",
+       "id068",
+       "id83886121",
+       "draft_Alex_de_Souza_94",
+       "id83923656",
+       "ltm_esposito97"
+      ]
+     ],
+     [
       "5-2-1-2",
       [
        "id032",
        "draft_Seys_93",
        "id060",
-       "draft_Scirea_95",
        "ltm_comuzzo96",
+       "draft_Scirea_95",
        "new_Xavi Espart_96",
        "id068",
        "id83886121",
@@ -606,14 +606,14 @@
        "id5479",
        "id029",
        "id060",
-       "ltm_comuzzo96",
        "draft_Scirea_95",
+       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "ltm_ethanmbappe97",
        "id068",
        "draft_Alex_de_Souza_94",
-       "ltm_esposito97",
-       "evo_Giroud_89"
+       "evo_Giroud_89",
+       "ltm_esposito97"
       ]
      ],
      [
@@ -625,8 +625,8 @@
        "ltm_comuzzo96",
        "id060",
        "new_Xavi Espart_96",
-       "id068",
-       "id50583502",
+       "id83886121",
+       "evo_Isco_90",
        "draft_Alex_de_Souza_94",
        "id83923656",
        "ltm_esposito97"
@@ -635,14 +635,14 @@
      [
       "5-3-2",
       [
-       "id1179",
+       "id226293",
        "id035",
+       "draft_Scirea_95",
        "ltm_comuzzo96",
        "id060",
-       "draft_Scirea_95",
        "new_Xavi Espart_96",
-       "id83886121",
        "ltm_ethanmbappe97",
+       "id83886121",
        "id068",
        "id83923656",
        "ltm_esposito97"
@@ -651,17 +651,17 @@
      [
       "5-3-2",
       [
-       "id1179",
+       "id5479",
        "id035",
-       "id060",
        "ltm_comuzzo96",
        "draft_Scirea_95",
+       "id060",
        "new_Xavi Espart_96",
-       "id068",
-       "id83886121",
        "ltm_ethanmbappe97",
-       "id83923656",
-       "ltm_esposito97"
+       "id83886121",
+       "id068",
+       "ltm_esposito97",
+       "id83923656"
       ]
      ],
      [
@@ -669,31 +669,31 @@
       [
        "id032",
        "draft_Seys_93",
-       "draft_Scirea_95",
        "ltm_comuzzo96",
        "id060",
+       "draft_Scirea_95",
        "new_Xavi Espart_96",
-       "id068",
+       "evo_Isco_90",
        "id83886121",
-       "id056",
-       "id237067",
+       "id068",
+       "ltm_esposito97",
        "id83923656"
       ]
      ],
      [
       "5-3-2",
       [
-       "id1179",
+       "id226293",
        "id029",
        "new_Can_92",
        "draft_Scirea_95",
        "ltm_comuzzo96",
        "new_Xavi Espart_96",
+       "new_Karetsas_96",
        "id068",
        "ltm_ethanmbappe97",
-       "new_Karetsas_96",
-       "evo_Giroud_89",
-       "id83923656"
+       "id83923656",
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -701,15 +701,15 @@
       [
        "id032",
        "draft_Seys_93",
-       "draft_Scirea_95",
-       "id060",
        "ltm_comuzzo96",
+       "id060",
+       "draft_Scirea_95",
        "new_Xavi Espart_96",
+       "evo_Isco_90",
        "id068",
-       "id1397",
        "id83886121",
-       "id83923656",
-       "ltm_esposito97"
+       "ltm_esposito97",
+       "id83923656"
       ]
      ],
      [
@@ -717,9 +717,9 @@
       [
        "id5479",
        "draft_Seys_93",
-       "ltm_comuzzo96",
-       "id031",
        "id060",
+       "id031",
+       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
        "id83886121",
@@ -733,8 +733,8 @@
       [
        "id5479",
        "id035",
-       "ltm_comuzzo96",
        "id060",
+       "ltm_comuzzo96",
        "draft_Scirea_95",
        "new_Xavi Espart_96",
        "id056",
@@ -766,8 +766,8 @@
        "id1179",
        "id029",
        "ltm_comuzzo96",
+       "id060",
        "new_Can_92",
-       "draft_Scirea_95",
        "new_Xavi Espart_96",
        "id83886121",
        "new_Karetsas_96",
@@ -781,13 +781,13 @@
       [
        "id032",
        "id84124519",
-       "ltm_comuzzo96",
        "draft_Scirea_95",
+       "ltm_comuzzo96",
        "id060",
        "new_Xavi Espart_96",
        "new_Ngumoha_96",
+       "id50583502",
        "id056",
-       "id067",
        "draft_Bowen_94",
        "ltm_esposito97"
       ]
@@ -796,48 +796,48 @@
       "3-1-4-2",
       [
        "id50603566",
+       "ltm_comuzzo96",
        "id060",
        "new_Can_92",
-       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "id83886121",
-       "new_Karetsas_96",
        "id068",
        "ltm_ethanmbappe97",
-       "ltm_esposito97",
-       "id84077775"
+       "new_Karetsas_96",
+       "id84077775",
+       "ltm_esposito97"
       ]
      ],
      [
       "3-1-4-2",
       [
        "id50603566",
+       "ltm_comuzzo96",
        "id060",
        "new_Can_92",
-       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "id83886121",
-       "new_Karetsas_96",
        "id068",
        "ltm_ethanmbappe97",
-       "ltm_esposito97",
-       "id84077775"
+       "new_Karetsas_96",
+       "id84077775",
+       "ltm_esposito97"
       ]
      ],
      [
       "3-1-4-2",
       [
        "id50603566",
+       "ltm_comuzzo96",
        "id060",
        "new_Can_92",
-       "ltm_comuzzo96",
        "new_Xavi Espart_96",
        "id83886121",
-       "new_Karetsas_96",
        "id068",
        "ltm_ethanmbappe97",
-       "ltm_esposito97",
-       "id84077775"
+       "new_Karetsas_96",
+       "id84077775",
+       "ltm_esposito97"
       ]
      ]
     ]
@@ -870,46 +870,24 @@
      "slot": "GK"
     },
     {
-     "id": "id1615",
-     "name": "Thuram",
-     "rating": 89,
-     "color": "icon",
-     "position": "RB",
+     "id": "id84124523",
+     "name": "Blanc",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "CDM",
      "nationId": 18,
      "leagueId": 2118,
      "clubId": 112658,
      "card": [
-      74,
-      75,
-      89
+      80,
+      83,
+      90
      ],
      "chem": 3,
      "eff": [
-      76,
-      77,
-      91
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id060",
-     "name": "Hermoso",
-     "rating": 93,
-     "color": "world_potm",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 31,
-     "clubId": 52,
-     "card": [
-      81,
-      86,
-      94
-     ],
-     "chem": 3,
-     "eff": [
+      82,
       85,
-      90,
-      98
+      92
      ],
      "slot": "CB"
     },
@@ -932,6 +910,28 @@
       76,
       88,
       99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id060",
+     "name": "Hermoso",
+     "rating": 93,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      81,
+      86,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      90,
+      98
      ],
      "slot": "CB"
     },
@@ -1092,11 +1092,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5408,
+    "ctrl_win": 0.5542,
     "control": 97.8,
     "attack": 96.98,
-    "defence": 96.4,
-    "net": 0.1284,
+    "defence": 96.6,
+    "net": 0.1354,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -1116,10 +1116,10 @@
      99,
      98,
      95,
-     91
+     92
     ],
-    "p_att": 0.5056,
-    "p_def": 0.5748,
+    "p_att": 0.5064,
+    "p_def": 0.5706,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1127,7 +1127,7 @@
     "attack_short": 0,
     "ctrl_total": 270.8,
     "att_total": 255.63,
-    "def_total": 253.2
+    "def_total": 256.2
    }
   },
   {
@@ -1155,6 +1155,28 @@
       95
      ],
      "slot": "GK"
+    },
+    {
+     "id": "id84053215",
+     "name": "Carlos Alberto",
+     "rating": 92,
+     "color": "thunderstruck_icon",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      80,
+      83,
+      91
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      87,
+      95
+     ],
+     "slot": "CB"
     },
     {
      "id": "ltm_comuzzo96",
@@ -1201,26 +1223,26 @@
      "slot": "CB"
     },
     {
-     "id": "id84053215",
-     "name": "Carlos Alberto",
-     "rating": 92,
-     "color": "thunderstruck_icon",
+     "id": "new_Xavi Espart_96",
+     "name": "Xavi Espart",
+     "rating": 96,
+     "color": "ltm",
      "position": "RB",
-     "nationId": 54,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
      "card": [
-      80,
-      83,
-      91
+      87,
+      94,
+      95
      ],
      "chem": 3,
      "eff": [
-      84,
-      87,
-      95
+      91,
+      98,
+      99
      ],
-     "slot": "CB"
+     "slot": "CDM"
     },
     {
      "id": "id068",
@@ -1241,28 +1263,6 @@
       93,
       98,
       89
-     ],
-     "slot": "CDM"
-    },
-    {
-     "id": "new_Xavi Espart_96",
-     "name": "Xavi Espart",
-     "rating": 96,
-     "color": "ltm",
-     "position": "RB",
-     "nationId": 45,
-     "leagueId": 53,
-     "clubId": 241,
-     "card": [
-      87,
-      94,
-      95
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      98,
-      99
      ],
      "slot": "CDM"
     },
@@ -1333,28 +1333,6 @@
      "slot": "RM"
     },
     {
-     "id": "id022",
-     "name": "Kane",
-     "rating": 97,
-     "color": "world_potm",
-     "position": "ST",
-     "nationId": 14,
-     "leagueId": 19,
-     "clubId": 21,
-     "card": [
-      96,
-      94,
-      71
-     ],
-     "chem": 3,
-     "eff": [
-      98,
-      96,
-      73
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "ltm_esposito97",
      "name": "Esposito",
      "rating": 97,
@@ -1375,15 +1353,37 @@
       55
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      96,
+      73
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6016,
+    "ctrl_win": 0.612,
     "control": 98.0,
     "attack": 96.79,
     "defence": 94.83,
-    "net": 0.0953,
+    "net": 0.1028,
     "vs_reddit": null,
     "control_cards": [
      99,
@@ -1407,8 +1407,8 @@
      92,
      89
     ],
-    "p_att": 0.4526,
-    "p_def": 0.3906,
+    "p_att": 0.4527,
+    "p_def": 0.391,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1421,7 +1421,7 @@
   }
  ],
  "not_owned": [],
- "built": "2026-12-22 20:26 UTC",
+ "built": "2026-12-23 20:36 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-22 06:34 UTC"
 }
