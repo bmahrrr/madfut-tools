@@ -1,45 +1,45 @@
 {
  "g": 9,
  "obj_ids": [
-  "id212442",
-  "id227890",
-  "id230767",
   "id261831",
-  "id258607",
   "id263828",
+  "id258607",
   "id50544462",
+  "id230767",
   "id231391",
+  "id263829",
+  "id227890",
   "id50579377"
  ],
- "strength": 99.7,
- "group_cards": 14,
+ "strength": 100.1,
+ "group_cards": 12,
  "reddit": [],
  "team": {
-  "formation": "4-1-4-1",
-  "chem": 33,
+  "formation": "4-1-2-1-2",
+  "chem": 31,
   "players": [
    {
     "slot": "GK",
-    "id": "id212442",
-    "name": "José Sá",
+    "id": "id245871",
+    "name": "Gibson",
     "rating": 75,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 38,
-    "leagueId": 14,
-    "clubId": 110,
+    "nationId": 42,
+    "leagueId": 2233,
+    "clubId": 131363,
     "card": [
-     37,
-     34,
+     30,
+     25,
      76
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     39,
-     36,
-     78
+     32,
+     26,
+     80
     ],
-    "tiebreak": 153
+    "tiebreak": 134
    },
    {
     "slot": "LB",
@@ -89,29 +89,6 @@
    },
    {
     "slot": "CB",
-    "id": "id253136",
-    "name": "Michailidis",
-    "rating": 74,
-    "color": "rare_silver",
-    "position": "CB",
-    "nationId": 22,
-    "leagueId": 63,
-    "clubId": 393,
-    "card": [
-     60,
-     64,
-     73
-    ],
-    "chem": 3,
-    "eff": [
-     64,
-     68,
-     77
-    ],
-    "tiebreak": 203
-   },
-   {
-    "slot": "RB",
     "id": "id261831",
     "name": "Ana Borges",
     "rating": 75,
@@ -132,6 +109,29 @@
      77
     ],
     "tiebreak": 211
+   },
+   {
+    "slot": "RB",
+    "id": "id265305",
+    "name": "Evans",
+    "rating": 73,
+    "color": "rare_silver",
+    "position": "RB",
+    "nationId": 42,
+    "leagueId": 2233,
+    "clubId": 131363,
+    "card": [
+     73,
+     74,
+     71
+    ],
+    "chem": 2,
+    "eff": [
+     75,
+     75,
+     75
+    ],
+    "tiebreak": 221
    },
    {
     "slot": "CDM",
@@ -180,52 +180,6 @@
     "tiebreak": 213
    },
    {
-    "slot": "CM",
-    "id": "id231391",
-    "name": "João Carvalho",
-    "rating": 75,
-    "color": "rare_gold",
-    "position": "CAM",
-    "nationId": 38,
-    "leagueId": 308,
-    "clubId": 10020,
-    "card": [
-     74,
-     75,
-     36
-    ],
-    "chem": 3,
-    "eff": [
-     76,
-     77,
-     38
-    ],
-    "tiebreak": 191
-   },
-   {
-    "slot": "CM",
-    "id": "id264330",
-    "name": "Zafeiris",
-    "rating": 75,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 22,
-    "leagueId": 63,
-    "clubId": 393,
-    "card": [
-     75,
-     74,
-     68
-    ],
-    "chem": 3,
-    "eff": [
-     79,
-     78,
-     72
-    ],
-    "tiebreak": 223
-   },
-   {
     "slot": "RM",
     "id": "id263828",
     "name": "Roger Fernandes",
@@ -249,6 +203,29 @@
     "tiebreak": 207
    },
    {
+    "slot": "CAM",
+    "id": "id231391",
+    "name": "João Carvalho",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 308,
+    "clubId": 10020,
+    "card": [
+     74,
+     75,
+     36
+    ],
+    "chem": 3,
+    "eff": [
+     76,
+     77,
+     38
+    ],
+    "tiebreak": 191
+   },
+   {
     "slot": "ST",
     "id": "id50579377",
     "name": "André Almeida",
@@ -270,6 +247,29 @@
      67
     ],
     "tiebreak": 219
+   },
+   {
+    "slot": "ST",
+    "id": "id263829",
+    "name": "Vitinha",
+    "rating": 75,
+    "color": "rare_gold",
+    "position": "ST",
+    "nationId": 38,
+    "leagueId": 31,
+    "clubId": 110556,
+    "card": [
+     75,
+     70,
+     43
+    ],
+    "chem": 3,
+    "eff": [
+     77,
+     72,
+     45
+    ],
+    "tiebreak": 194
    }
   ]
  },
@@ -304,19 +304,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id239272",
-  "id236572",
-  "id266551",
-  "id253136",
-  "id265252",
-  "id190815",
+  "id245871",
+  "id225974",
+  "id222045",
+  "id227945",
+  "id245977",
   "id70729",
   "id264330",
-  "id208250",
+  "id265305",
   "id208224",
-  "id268996"
+  "id208250",
+  "id223596"
  ],
- "built": "2026-12-19 23:04 UTC",
+ "built": "2026-12-24 22:35 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-19 23:04 UTC"
+ "changed": "2026-12-24 22:35 UTC"
 }
