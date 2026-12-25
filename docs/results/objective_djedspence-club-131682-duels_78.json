@@ -1,11 +1,9 @@
 {
- "g": 3,
+ "g": 1,
  "obj_ids": [
-  "id243311",
-  "ltm_esposito78",
-  "id276278"
+  "id243311"
  ],
- "strength": 100.5,
+ "strength": 99.9,
  "group_cards": 3,
  "reddit": [
   {
@@ -14,8 +12,8 @@
   }
  ],
  "team": {
-  "formation": "4-1-4-1",
-  "chem": 31,
+  "formation": "4-3-2-1",
+  "chem": 28,
   "players": [
    {
     "slot": "GK",
@@ -32,13 +30,13 @@
      23,
      77
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     28,
-     25,
-     79
+     27,
+     24,
+     78
     ],
-    "tiebreak": 132
+    "tiebreak": 129
    },
    {
     "slot": "LB",
@@ -101,39 +99,42 @@
      71,
      78
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
-     71,
      72,
-     79
+     73,
+     80
     ],
-    "tiebreak": 222
+    "tiebreak": 225
    },
    {
     "slot": "RB",
-    "id": "id259075",
-    "name": "Yan Couto",
+    "id": "evo_Chandler_77",
+    "name": "Chandler",
     "rating": 77,
-    "color": "rare_gold",
+    "color": "evo",
     "position": "RB",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 1745,
+    "nationId": 95,
+    "leagueId": 19,
+    "clubId": 1824,
     "card": [
-     75,
-     80,
-     75
+     77,
+     79,
+     80
     ],
     "chem": 3,
     "eff": [
-     77,
-     82,
-     77
+     79,
+     81,
+     82
     ],
-    "tiebreak": 236
+    "tiebreak": 242,
+    "evos": [
+     "Bronze Master-Shooter"
+    ]
    },
    {
-    "slot": "CDM",
+    "slot": "CM",
     "id": "id276278",
     "name": "Sučić",
     "rating": 78,
@@ -147,16 +148,85 @@
      78,
      65
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     78,
-     80,
-     67
+     77,
+     79,
+     66
     ],
-    "tiebreak": 225
+    "tiebreak": 222
    },
    {
-    "slot": "LM",
+    "slot": "CM",
+    "id": "id236499",
+    "name": "Douglas Luiz",
+    "rating": 78,
+    "color": "rare_gold",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     76,
+     79,
+     75
+    ],
+    "chem": 1,
+    "eff": [
+     76,
+     79,
+     75
+    ],
+    "tiebreak": 230
+   },
+   {
+    "slot": "CM",
+    "id": "id270964",
+    "name": "Bellingham",
+    "rating": 77,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 14,
+    "leagueId": 19,
+    "clubId": 22,
+    "card": [
+     72,
+     74,
+     79
+    ],
+    "chem": 2,
+    "eff": [
+     73,
+     75,
+     80
+    ],
+    "tiebreak": 228
+   },
+   {
+    "slot": "CAM",
+    "id": "id276602",
+    "name": "Ouédraogo",
+    "rating": 76,
+    "color": "rare_gold",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 112172,
+    "card": [
+     78,
+     78,
+     60
+    ],
+    "chem": 3,
+    "eff": [
+     80,
+     80,
+     62
+    ],
+    "tiebreak": 222
+   },
+   {
+    "slot": "CAM",
     "id": "id245371",
     "name": "Almada",
     "rating": 78,
@@ -179,99 +249,27 @@
     "tiebreak": 215
    },
    {
-    "slot": "CM",
-    "id": "id236499",
-    "name": "Douglas Luiz",
-    "rating": 78,
-    "color": "rare_gold",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 31,
-    "clubId": 45,
-    "card": [
-     76,
-     79,
-     75
-    ],
-    "chem": 3,
-    "eff": [
-     78,
-     81,
-     77
-    ],
-    "tiebreak": 236
-   },
-   {
-    "slot": "CM",
-    "id": "id192318",
-    "name": "Götze",
-    "rating": 77,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 1824,
-    "card": [
-     76,
-     80,
-     54
-    ],
-    "chem": 3,
-    "eff": [
-     78,
-     82,
-     56
-    ],
-    "tiebreak": 216
-   },
-   {
-    "slot": "RM",
-    "id": "evo_Chandler_77",
-    "name": "Chandler",
-    "rating": 77,
-    "color": "evo",
-    "position": "RB",
-    "nationId": 95,
-    "leagueId": 19,
-    "clubId": 1824,
-    "card": [
-     77,
-     79,
-     80
-    ],
-    "chem": 2,
-    "eff": [
-     78,
-     80,
-     81
-    ],
-    "tiebreak": 239,
-    "evos": [
-     "Bronze Master-Shooter"
-    ]
-   },
-   {
     "slot": "ST",
-    "id": "ltm_esposito78",
-    "name": "Esposito",
+    "id": "id275328",
+    "name": "Uzun",
     "rating": 78,
-    "color": "ltm",
-    "position": "ST",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 131682,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 48,
+    "leagueId": 19,
+    "clubId": 1824,
     "card": [
+     79,
+     75,
+     41
+    ],
+    "chem": 3,
+    "eff": [
+     82,
      78,
-     71,
      44
     ],
-    "chem": 3,
-    "eff": [
-     80,
-     73,
-     46
-    ],
-    "tiebreak": 199
+    "tiebreak": 201
    }
   ]
  },
@@ -306,19 +304,19 @@
   "minutes": 30
  },
  "base_ids": [
-  "id203841",
+  "id206561",
   "id224334",
   "id234205",
   "id192366",
   "evo_Chandler_77",
   "id270964",
-  "id246321",
+  "id237819",
   "id245371",
   "id192318",
   "id275328",
-  "id255434"
+  "id246321"
  ],
- "built": "2026-12-20 22:23 UTC",
+ "built": "2026-12-25 22:30 UTC",
  "week": "2026-12-21",
- "changed": "2026-12-20 22:23 UTC"
+ "changed": "2026-12-25 22:30 UTC"
 }
