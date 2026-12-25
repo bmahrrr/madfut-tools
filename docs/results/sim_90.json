@@ -48,23 +48,23 @@
      "slot": "GK"
     },
     {
-     "id": "id84025036",
-     "name": "Chiellini",
-     "rating": 90,
-     "color": "thunderstruck_icon",
+     "id": "id261593",
+     "name": "Kohler",
+     "rating": 89,
+     "color": "hero",
      "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
      "card": [
-      66,
-      64,
-      92
+      62,
+      63,
+      90
      ],
      "chem": 3,
      "eff": [
-      68,
       66,
+      67,
       94
      ],
      "slot": "CB"
@@ -92,23 +92,23 @@
      "slot": "CB"
     },
     {
-     "id": "id261593",
-     "name": "Kohler",
-     "rating": 89,
-     "color": "hero",
+     "id": "id84025036",
+     "name": "Chiellini",
+     "rating": 90,
+     "color": "thunderstruck_icon",
      "position": "CB",
-     "nationId": 21,
-     "leagueId": 19,
-     "clubId": 114605,
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
-      62,
-      63,
-      90
+      66,
+      64,
+      92
      ],
      "chem": 3,
      "eff": [
+      68,
       66,
-      67,
       94
      ],
      "slot": "CB"
@@ -140,6 +140,28 @@
      "slot": "LM"
     },
     {
+     "id": "id7763",
+     "name": "Pirlo",
+     "rating": 90,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      90,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      94,
+      70
+     ],
+     "slot": "CM"
+    },
+    {
      "id": "evo_Isco_90",
      "name": "Isco",
      "rating": 90,
@@ -161,28 +183,6 @@
      ],
      "evos": [
       "Thunderstruck Upgrade"
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id7763",
-     "name": "Pirlo",
-     "rating": 90,
-     "color": "icon",
-     "position": "CM",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      85,
-      90,
-      67
-     ],
-     "chem": 3,
-     "eff": [
-      87,
-      94,
-      70
      ],
      "slot": "CM"
     },
@@ -280,11 +280,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5829,
+    "ctrl_win": 0.5937,
     "control": 93.8,
     "attack": 92.15,
     "defence": 93.5,
-    "net": 0.1129,
+    "net": 0.1211,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -306,8 +306,8 @@
      94,
      92
     ],
-    "p_att": 0.3664,
-    "p_def": 0.6305,
+    "p_att": 0.368,
+    "p_def": 0.6306,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -316,9 +316,9 @@
     "ctrl_total": 253.8,
     "att_total": 248.43,
     "def_total": 223.75,
-    "swaps_checked": 51557,
+    "swaps_checked": 51558,
     "round_robin": {
-     "points": 1.8511,
+     "points": 1.8995,
      "teams": 61
     },
     "field": [
@@ -326,13 +326,13 @@
       "3-1-4-2",
       [
        "id5479",
-       "id1183",
        "id261593",
        "id84025036",
+       "id1183",
        "evo_Can_89",
        "id120274",
-       "id7763",
        "evo_Isco_90",
+       "id7763",
        "id025",
        "id243075",
        "evo_Giroud_89"
@@ -343,9 +343,41 @@
       [
        "id5479",
        "id261593",
+       "id1183",
+       "id84025036",
+       "evo_Can_89",
+       "id191190",
+       "evo_Isco_90",
+       "id7763",
+       "id025",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id5479",
+       "id1183",
+       "id261593",
        "id84025036",
        "id013",
-       "evo_Can_89",
+       "id191190",
+       "evo_Isco_90",
+       "id7763",
+       "id025",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id5479",
+       "id261593",
+       "id84025036",
+       "id013",
+       "id066",
        "id191190",
        "id7763",
        "evo_Isco_90",
@@ -358,48 +390,32 @@
       "3-1-4-2",
       [
        "id5479",
-       "id84025036",
        "id261593",
        "id1183",
-       "id013",
-       "id191190",
-       "evo_Isco_90",
-       "id7763",
-       "id025",
-       "evo_Giroud_89",
-       "id243075"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id5479",
-       "id1183",
-       "id261593",
        "id84025036",
-       "id066",
-       "id191190",
-       "evo_Isco_90",
-       "id7763",
-       "id025",
-       "evo_Giroud_89",
-       "id120274"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id5479",
-       "id261593",
-       "id84025036",
-       "id1183",
        "id013",
        "id120274",
        "id7763",
        "evo_Isco_90",
        "id025",
-       "evo_Giroud_89",
-       "id243075"
+       "id243075",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id5479",
+       "id261593",
+       "id1183",
+       "id84025036",
+       "id120274",
+       "evo_Isco_90",
+       "id50560350",
+       "id025",
+       "id50573494",
+       "id243075",
+       "evo_Giroud_89"
       ]
      ],
      [
@@ -407,15 +423,15 @@
       [
        "id5479",
        "id84025036",
-       "id1183",
+       "id013",
        "id261593",
-       "id120274",
-       "id50560350",
+       "id191190",
+       "id227324",
        "id7763",
        "id025",
-       "id50573494",
-       "id243075",
-       "evo_Giroud_89"
+       "evo_Isco_90",
+       "evo_Giroud_89",
+       "id120274"
       ]
      ],
      [
@@ -430,39 +446,7 @@
        "id7763",
        "id025",
        "evo_Isco_90",
-       "evo_Giroud_89",
-       "id243075"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id5479",
-       "id261593",
-       "id84025036",
-       "id013",
-       "id191190",
-       "id7763",
-       "id168542",
-       "id025",
-       "evo_Isco_90",
-       "evo_Giroud_89",
-       "id243075"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id5479",
-       "id261593",
-       "id84025036",
-       "id142754",
-       "evo_Acuña_90",
-       "evo_Isco_90",
-       "id7763",
-       "id025",
-       "id191190",
-       "id120274",
+       "id243075",
        "evo_Giroud_89"
       ]
      ],
@@ -470,303 +454,287 @@
       "3-4-1-2",
       [
        "id5479",
-       "id261593",
-       "ltm_comuzzo90",
        "id84025036",
-       "id120274",
-       "id7763",
-       "id50560350",
-       "id025",
-       "id50573494",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
-       "id84025036",
-       "id1183",
-       "id261593",
-       "evo_Can_89",
-       "ltm_espart90",
-       "id120274",
-       "id50573494",
-       "id025",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
-       "id84025036",
-       "id261593",
-       "id013",
-       "evo_Can_89",
-       "id226895",
-       "id191190",
-       "evo_Isco_90",
-       "id025",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
-       "ltm_comuzzo90",
-       "id261593",
-       "id84025036",
-       "id013",
-       "evo_Can_89",
-       "id191190",
-       "evo_Isco_90",
-       "id025",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
-       "id261593",
-       "id142754",
-       "id84025036",
-       "evo_Isco_90",
-       "id7763",
-       "evo_Acuña_90",
-       "id191190",
-       "id025",
-       "evo_Giroud_89",
-       "id120274"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id5479",
        "id261593",
        "id1183",
-       "id84025036",
-       "evo_Can_89",
-       "id013",
-       "id120274",
-       "id50573494",
-       "id100896715",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
        "evo_Acuña_90",
-       "id84025036",
-       "id261593",
-       "id142754",
-       "ltm_espart90",
-       "evo_Isco_90",
-       "id7763",
-       "id50573494",
-       "evo_Giroud_89",
-       "id243075"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id261593",
-       "id1183",
-       "id84025036",
-       "evo_Clauss_88",
-       "id7763",
-       "evo_Isco_90",
-       "id191190",
-       "evo_Giroud_89",
-       "id262271"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id1183",
-       "id84025036",
-       "id261593",
-       "id1615",
-       "id7763",
-       "evo_Isco_90",
-       "id191190",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id261593",
-       "id013",
-       "id84025036",
-       "evo_Clauss_88",
-       "id7763",
-       "evo_Isco_90",
-       "id191190",
-       "evo_Giroud_89",
-       "id262271"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id261593",
-       "id84025036",
-       "id1183",
-       "id1615",
-       "id168542",
-       "id7763",
-       "id50573494",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id142754",
-       "id261593",
-       "id84025036",
-       "evo_Clauss_88",
-       "evo_Isco_90",
-       "id7763",
-       "id227324",
-       "evo_Giroud_89",
-       "id243075"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id84025036",
-       "id261593",
-       "id142754",
-       "ltm_espart90",
-       "id227324",
-       "evo_Isco_90",
-       "id7763",
-       "evo_Giroud_89",
-       "id166676"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id261593",
-       "id1183",
-       "id84025036",
-       "id1615",
-       "id227324",
-       "evo_Isco_90",
-       "id7763",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id1183",
-       "id261593",
-       "id84025036",
-       "evo_Clauss_88",
-       "id7763",
-       "evo_Isco_90",
-       "id227324",
-       "evo_Giroud_89",
-       "id262271"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id84025036",
-       "id1183",
-       "id261593",
-       "id1615",
-       "id227324",
-       "evo_Isco_90",
-       "id7763",
-       "id243075",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id84025036",
-       "id1183",
-       "id142754",
-       "evo_Clauss_88",
-       "id120274",
-       "id7763",
-       "evo_Isco_90",
-       "id025",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id261593",
-       "id142754",
-       "id84025036",
-       "ltm_espart90",
-       "id191190",
-       "evo_Isco_90",
-       "id7763",
-       "id025",
-       "evo_Giroud_89"
-      ]
-     ],
-     [
-      "5-4-1",
-      [
-       "id5479",
-       "evo_Acuña_90",
-       "id1183",
-       "id84025036",
-       "id261593",
-       "id1615",
-       "id191190",
        "evo_Isco_90",
        "id7763",
        "id226330",
+       "id191190",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id5479",
+       "id1183",
+       "id261593",
+       "id84025036",
+       "id120274",
+       "id50560350",
+       "id7763",
+       "id025",
+       "id50573494",
+       "id243075",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id84025036",
+       "id261593",
+       "id1183",
+       "evo_Can_89",
+       "ltm_espart90",
+       "id120274",
+       "id50573494",
+       "id025",
+       "id243075",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id84025036",
+       "id1183",
+       "id261593",
+       "evo_Can_89",
+       "id024",
+       "id191190",
+       "evo_Isco_90",
+       "id025",
+       "id051",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id1183",
+       "id84025036",
+       "id261593",
+       "id013",
+       "evo_Can_89",
+       "id191190",
+       "evo_Isco_90",
+       "id025",
+       "evo_Giroud_89",
+       "id166676"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id1183",
+       "id84025036",
+       "id261593",
+       "evo_Isco_90",
+       "id7763",
+       "evo_Acuña_90",
+       "id191190",
+       "id025",
+       "id262271",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id5479",
+       "id261593",
+       "id1183",
+       "id84025036",
+       "id013",
+       "evo_Can_89",
+       "id120274",
+       "id50573494",
+       "id134451147",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id261593",
+       "id84025036",
+       "id142754",
+       "ltm_espart90",
+       "evo_Isco_90",
+       "id7763",
+       "id50573494",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id84025036",
+       "id1183",
+       "id261593",
+       "evo_Clauss_88",
+       "id168542",
+       "id7763",
+       "evo_Isco_90",
+       "evo_Giroud_89",
+       "id262271"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id261593",
+       "id84025036",
+       "id1183",
+       "id1615",
+       "id7763",
+       "evo_Isco_90",
+       "id191190",
+       "id243075",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id261593",
+       "id84025036",
+       "id142754",
+       "evo_Clauss_88",
+       "id7763",
+       "evo_Isco_90",
+       "id191190",
+       "id120274",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id1183",
+       "id261593",
+       "id84025036",
+       "id1615",
+       "id227324",
+       "id7763",
+       "id50573494",
+       "id243075",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id142754",
+       "id261593",
+       "id84025036",
+       "evo_Clauss_88",
+       "id7763",
+       "evo_Isco_90",
+       "id227324",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id1183",
+       "id261593",
+       "id84025036",
+       "evo_Clauss_88",
+       "evo_Isco_90",
+       "id168542",
+       "id7763",
+       "evo_Giroud_89",
+       "id262271"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id84025036",
+       "id1183",
+       "id261593",
+       "id1615",
+       "evo_Isco_90",
+       "id7763",
+       "id227324",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id261593",
+       "id84025036",
+       "id1183",
+       "evo_Clauss_88",
+       "id066",
+       "id7763",
+       "evo_Isco_90",
+       "evo_Giroud_89",
+       "id67330026"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id261593",
+       "id1183",
+       "id84025036",
+       "id1615",
+       "evo_Isco_90",
+       "id168542",
+       "id7763",
+       "evo_Giroud_89",
+       "id243075"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id142754",
+       "id261593",
+       "id84025036",
+       "evo_Clauss_88",
+       "id120274",
+       "id7763",
+       "id227324",
+       "id025",
        "evo_Giroud_89"
       ]
      ],
@@ -775,13 +743,45 @@
       [
        "id5479",
        "evo_Acuña_90",
-       "id261593",
        "id142754",
+       "id261593",
        "id84025036",
        "evo_Clauss_88",
        "id191190",
-       "id7763",
        "evo_Isco_90",
+       "id7763",
+       "id025",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id84025036",
+       "id1183",
+       "id261593",
+       "id1615",
+       "id191190",
+       "id7763",
+       "id168542",
+       "id025",
+       "evo_Giroud_89"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id5479",
+       "evo_Acuña_90",
+       "id84025036",
+       "id142754",
+       "id261593",
+       "evo_Clauss_88",
+       "id191190",
+       "evo_Isco_90",
+       "id7763",
        "id025",
        "evo_Giroud_89"
       ]
@@ -792,12 +792,12 @@
        "id5479",
        "evo_Acuña_90",
        "id1183",
-       "id261593",
        "id84025036",
+       "id261593",
        "id1615",
        "id243075",
-       "id168542",
        "id7763",
+       "id168542",
        "id025",
        "evo_Giroud_89"
       ]
@@ -858,28 +858,6 @@
      "slot": "LB"
     },
     {
-     "id": "id84025036",
-     "name": "Chiellini",
-     "rating": 90,
-     "color": "thunderstruck_icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      66,
-      64,
-      92
-     ],
-     "chem": 3,
-     "eff": [
-      68,
-      66,
-      94
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id142754",
      "name": "Mascherano",
      "rating": 88,
@@ -919,6 +897,28 @@
      "eff": [
       66,
       67,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84025036",
+     "name": "Chiellini",
+     "rating": 90,
+     "color": "thunderstruck_icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      66,
+      64,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      66,
       94
      ],
      "slot": "CB"
@@ -1019,28 +1019,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id243075",
-     "name": "Rummenigge",
-     "rating": 90,
-     "color": "icon",
-     "position": "ST",
-     "nationId": 21,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      91,
-      84,
-      59
-     ],
-     "chem": 3,
-     "eff": [
-      93,
-      88,
-      62
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "evo_Giroud_89",
      "name": "Giroud",
      "rating": 89,
@@ -1064,15 +1042,37 @@
       "Heritage Upgrade"
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id243075",
+     "name": "Rummenigge",
+     "rating": 90,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      84,
+      59
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      88,
+      62
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5682,
+    "ctrl_win": 0.574,
     "control": 93.6,
     "attack": 92.73,
     "defence": 92.5,
-    "net": 0.1303,
+    "net": 0.1389,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -1095,8 +1095,8 @@
      92,
      89
     ],
-    "p_att": 0.5022,
-    "p_def": 0.492,
+    "p_att": 0.5039,
+    "p_def": 0.4943,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1108,7 +1108,7 @@
    }
   },
   {
-   "formation": "3-4-1-2",
+   "formation": "5-2-1-2",
    "chem": 33,
    "players": [
     {
@@ -1132,6 +1132,32 @@
       94
      ],
      "slot": "GK"
+    },
+    {
+     "id": "evo_Acuña_90",
+     "name": "Acuña",
+     "rating": 90,
+     "color": "evo",
+     "position": "LB",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      89,
+      92,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      92
+     ],
+     "evos": [
+      "LPF Gold",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "LB"
     },
     {
      "id": "id261593",
@@ -1200,30 +1226,52 @@
      "slot": "CB"
     },
     {
-     "id": "evo_Acuña_90",
-     "name": "Acuña",
-     "rating": 90,
+     "id": "evo_Clauss_88",
+     "name": "Clauss",
+     "rating": 88,
      "color": "evo",
-     "position": "LB",
-     "nationId": 52,
-     "leagueId": 353,
-     "clubId": 1876,
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 72,
      "card": [
-      89,
-      92,
-      90
+      87,
+      90,
+      87
      ],
      "chem": 3,
      "eff": [
-      91,
-      94,
-      92
+      89,
+      92,
+      89
      ],
      "evos": [
-      "LPF Gold",
-      "Albiceleste Upgrade"
+      "Defender Control Upgrade",
+      "Les Bleus Defender"
      ],
-     "slot": "LM"
+     "slot": "RB"
+    },
+    {
+     "id": "id7763",
+     "name": "Pirlo",
+     "rating": 90,
+     "color": "icon",
+     "position": "CM",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      90,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      94,
+      70
+     ],
+     "slot": "CM"
     },
     {
      "id": "evo_Isco_90",
@@ -1249,50 +1297,6 @@
       "Thunderstruck Upgrade"
      ],
      "slot": "CM"
-    },
-    {
-     "id": "id7763",
-     "name": "Pirlo",
-     "rating": 90,
-     "color": "icon",
-     "position": "CM",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      85,
-      90,
-      67
-     ],
-     "chem": 3,
-     "eff": [
-      87,
-      94,
-      70
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id025",
-     "name": "Thauvin",
-     "rating": 90,
-     "color": "world_potm_nominee",
-     "position": "CAM",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 64,
-     "card": [
-      89,
-      91,
-      62
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      93,
-      64
-     ],
-     "slot": "RM"
     },
     {
      "id": "id191190",
@@ -1366,47 +1370,48 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.5829,
-    "control": 93.8,
-    "attack": 92.15,
-    "defence": 93.5,
-    "net": 0.1129,
+    "ctrl_win": 0.574,
+    "control": 93.6,
+    "attack": 92.73,
+    "defence": 92.5,
+    "net": 0.1389,
     "vs_reddit": null,
     "control_cards": [
      94,
      94,
      94,
      94,
-     93
+     92
     ],
     "attack_cards": [
      94,
      93,
-     91,
-     91,
+     92,
      91
     ],
     "defence_cards": [
      94,
      94,
      94,
-     92
+     92,
+     92,
+     89
     ],
-    "p_att": 0.3664,
-    "p_def": 0.6305,
+    "p_att": 0.5039,
+    "p_def": 0.4943,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 253.8,
-    "att_total": 246.36,
-    "def_total": 223.75
+    "ctrl_total": 258.2,
+    "att_total": 238.47,
+    "def_total": 240.33
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-24 20:17 UTC",
+ "built": "2026-12-25 20:41 UTC",
  "week": "2026-12-21",
  "changed": "2026-12-23 20:36 UTC"
 }
