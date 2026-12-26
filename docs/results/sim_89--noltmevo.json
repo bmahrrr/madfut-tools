@@ -1,0 +1,1446 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "89",
+  "cap": 89,
+  "boosts": [
+   {
+    "on": "league",
+    "id": 19,
+    "att": 2,
+    "ctl": 0,
+    "def": 1
+   }
+  ],
+  "bonuses": [
+   {
+    "kind": "types",
+    "min": 8,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id100668775",
+     "name": "Casillas",
+     "rating": 87,
+     "color": "winter_wildcard_icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      50,
+      47,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      50,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84154969",
+     "name": "Álvaro Carreras",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "LB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      84,
+      84,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      87,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id1183",
+     "name": "Cannavaro",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      62,
+      64,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117666874",
+     "name": "Necib",
+     "rating": 89,
+     "color": "winter_wildcard",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 114605,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      53
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id054",
+     "name": "Güler",
+     "rating": 88,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 48,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      88,
+      90,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      68
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id1238",
+     "name": "Totti",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      89,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      92,
+      48
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id83896784",
+     "name": "Makaay",
+     "rating": 88,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      78,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      81,
+      43
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id166676",
+     "name": "Völler",
+     "rating": 89,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      82,
+      57
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7683,
+    "control": 93.0,
+    "attack": 92.56,
+    "defence": 92.0,
+    "net": 0.4105,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     93,
+     93,
+     93,
+     92
+    ],
+    "attack_cards": [
+     94,
+     94,
+     92,
+     91,
+     91
+    ],
+    "defence_cards": [
+     93,
+     93,
+     92,
+     90
+    ],
+    "p_att": 0.6727,
+    "p_def": 0.4574,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 248.6,
+    "att_total": 235.85,
+    "def_total": 228.75,
+    "round_robin": {
+     "points": 2.3226,
+     "teams": 72
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id261593",
+       "id1183",
+       "id84026681",
+       "id024",
+       "id50588501",
+       "id055",
+       "id168542",
+       "id50496642",
+       "id83896784",
+       "id166676"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id261593",
+       "id138956",
+       "id024",
+       "id50588501",
+       "id055",
+       "id168542",
+       "id117666874",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id1183",
+       "id261593",
+       "id50511592",
+       "id055",
+       "id168542",
+       "id024",
+       "id117666874",
+       "id051",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id84154969",
+       "id77676",
+       "id024",
+       "id117666874",
+       "id117617515",
+       "id055",
+       "id054",
+       "id84067863",
+       "id167134"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84026681",
+       "id261593",
+       "id167680",
+       "id50588501",
+       "id024",
+       "id055",
+       "id50496642",
+       "id83896784",
+       "id051"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id138956",
+       "id1183",
+       "id84026681",
+       "id050",
+       "id055",
+       "id50565310",
+       "id50579283",
+       "id50588501",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id1183",
+       "id261593",
+       "id138956",
+       "id50588501",
+       "id024",
+       "id055",
+       "id117666874",
+       "id1238",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id1183",
+       "id261593",
+       "id84026681",
+       "id50588501",
+       "id055",
+       "id024",
+       "id117666874",
+       "id1238",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id138956",
+       "id84154969",
+       "id77676",
+       "id055",
+       "id117617515",
+       "id024",
+       "id117666874",
+       "id054",
+       "id167134",
+       "id84067863"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83937619",
+       "id1183",
+       "id84026681",
+       "id261593",
+       "id50588501",
+       "id168542",
+       "id055",
+       "id50496642",
+       "id050",
+       "id166676",
+       "id051"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id84026681",
+       "id1183",
+       "id261593",
+       "id024",
+       "id84078270",
+       "id050",
+       "id50588501",
+       "id50496642",
+       "id83896784",
+       "id166676"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id1183",
+       "id261593",
+       "id84026681",
+       "id50568420",
+       "id024",
+       "id055",
+       "id1238",
+       "id117666874",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id261593",
+       "id138956",
+       "id84026681",
+       "id167680",
+       "id50511592",
+       "id055",
+       "id1238",
+       "id117666874",
+       "id051",
+       "id83896784"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id77676",
+       "id1183",
+       "id84154969",
+       "id024",
+       "id117617515",
+       "id055",
+       "id117666874",
+       "id054",
+       "id167134",
+       "id84067863"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83937619",
+       "id138956",
+       "id261593",
+       "id1183",
+       "id167680",
+       "id50511592",
+       "id50588501",
+       "id050",
+       "id50496642",
+       "id051",
+       "id166676"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id261593",
+       "id1183",
+       "id50568420",
+       "id117666874",
+       "id055",
+       "id50588501",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id261593",
+       "id1183",
+       "id50568420",
+       "id117666874",
+       "id055",
+       "id50588501",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id261593",
+       "id1183",
+       "id1615",
+       "id117666874",
+       "id055",
+       "id1238",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id50595413",
+       "id84026681",
+       "id138956",
+       "id261593",
+       "id50568420",
+       "id024",
+       "id055",
+       "id117666874",
+       "id051",
+       "id167134"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id261593",
+       "id1183",
+       "id1615",
+       "id117666874",
+       "id055",
+       "id50588501",
+       "id166676",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id1183",
+       "id84026681",
+       "id138956",
+       "id50568420",
+       "id024",
+       "id117666874",
+       "id055",
+       "id83896784",
+       "id166676"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id84026681",
+       "id261593",
+       "id1183",
+       "id50568420",
+       "id117666874",
+       "id055",
+       "id50555880",
+       "id051",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id138956",
+       "id1183",
+       "id261593",
+       "id1615",
+       "id024",
+       "id055",
+       "id117666874",
+       "id051",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id50595413",
+       "id1183",
+       "id138956",
+       "id84026681",
+       "id50568420",
+       "id117666874",
+       "id055",
+       "id024",
+       "id051",
+       "id166676"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83937619",
+       "id059",
+       "id261593",
+       "id1183",
+       "id138956",
+       "id1615",
+       "id024",
+       "id055",
+       "id117666874",
+       "id83896784",
+       "id166676"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id1183",
+       "id138956",
+       "id261593",
+       "id50568420",
+       "id50588501",
+       "id117666874",
+       "id055",
+       "id50496642",
+       "id166676"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id1183",
+       "id261593",
+       "id138956",
+       "id50568420",
+       "id055",
+       "id024",
+       "id168542",
+       "id117666874",
+       "id051"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id84026681",
+       "id138956",
+       "id261593",
+       "id1615",
+       "id50588501",
+       "id024",
+       "id055",
+       "id117666874",
+       "id83896784"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id50565310",
+       "id138956",
+       "id1183",
+       "id84026681",
+       "id50568420",
+       "id055",
+       "id117617515",
+       "id024",
+       "id117666874",
+       "id84067863"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83937619",
+       "id059",
+       "id84026681",
+       "id138956",
+       "id261593",
+       "id1615",
+       "id50588501",
+       "id055",
+       "id50565310",
+       "id50579283",
+       "id83896784"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id100668775",
+     "name": "Casillas",
+     "rating": 87,
+     "color": "winter_wildcard_icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      50,
+      47,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      50,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id138956",
+     "name": "Chiellini",
+     "rating": 88,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      62,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      65,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id261593",
+     "name": "Kohler",
+     "rating": 89,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      62,
+      63,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      66,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      88,
+      88,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      91,
+      81
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117666874",
+     "name": "Necib",
+     "rating": 89,
+     "color": "winter_wildcard",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 114605,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      53
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id1238",
+     "name": "Totti",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      89,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      92,
+      48
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id166676",
+     "name": "Völler",
+     "rating": 89,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      82,
+      57
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id83896784",
+     "name": "Makaay",
+     "rating": 88,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      78,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      81,
+      43
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6751,
+    "control": 92.6,
+    "attack": 92.92,
+    "defence": 93.0,
+    "net": 0.4477,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     93,
+     93,
+     92,
+     91
+    ],
+    "attack_cards": [
+     94,
+     94,
+     93,
+     92,
+     91
+    ],
+    "defence_cards": [
+     94,
+     93,
+     93,
+     92
+    ],
+    "p_att": 0.7876,
+    "p_def": 0.6692,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 251.2,
+    "att_total": 235.85,
+    "def_total": 219.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id100668775",
+     "name": "Casillas",
+     "rating": 87,
+     "color": "winter_wildcard_icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      50,
+      47,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      53,
+      50,
+      92
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id261593",
+     "name": "Kohler",
+     "rating": 89,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      62,
+      63,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      66,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84026681",
+     "name": "Vidić",
+     "rating": 89,
+     "color": "barclaysmen_icon",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      68,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      71,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id1183",
+     "name": "Cannavaro",
+     "rating": 89,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      62,
+      64,
+      90
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      67,
+      93
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50588501",
+     "name": "Tillman",
+     "rating": 88,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      88,
+      88,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      91,
+      81
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id055",
+     "name": "Wirtz",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      88,
+      91,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      65
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id024",
+     "name": "Reijnders",
+     "rating": 89,
+     "color": "world_potm_nominee",
+     "position": "CM",
+     "nationId": 34,
+     "leagueId": 350,
+     "clubId": 112391,
+     "card": [
+      86,
+      90,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      93,
+      90
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id117666874",
+     "name": "Necib",
+     "rating": 89,
+     "color": "winter_wildcard",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2218,
+     "clubId": 114605,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      93,
+      53
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id1238",
+     "name": "Totti",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      89,
+      89,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      92,
+      48
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id83896784",
+     "name": "Makaay",
+     "rating": 88,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      78,
+      39
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      81,
+      43
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id166676",
+     "name": "Völler",
+     "rating": 89,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 114605,
+     "card": [
+      89,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      82,
+      57
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6751,
+    "control": 92.6,
+    "attack": 92.92,
+    "defence": 93.0,
+    "net": 0.4477,
+    "vs_reddit": null,
+    "control_cards": [
+     94,
+     93,
+     93,
+     92,
+     91
+    ],
+    "attack_cards": [
+     94,
+     94,
+     93,
+     92,
+     91
+    ],
+    "defence_cards": [
+     94,
+     93,
+     93,
+     92
+    ],
+    "p_att": 0.7876,
+    "p_def": 0.6692,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 251.2,
+    "att_total": 235.85,
+    "def_total": 219.5
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Alex de Souza 94",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Esposito (every level)",
+  "Ethan Mbappe (every level)",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Isco Evo",
+  "Jerdea Evo",
+  "Jorge Ortíz Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Nwaiwu 91",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Yassine Evo",
+  "Yılmaz 92",
+  "Zema Evo",
+  "Çalhanoğlu Evo",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-26 19:42 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 19:42 UTC"
+}
