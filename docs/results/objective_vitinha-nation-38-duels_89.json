@@ -1,15 +1,14 @@
 {
- "g": 6,
+ "g": 5,
  "obj_ids": [
-  "id3622",
-  "id272834",
+  "id50566225",
   "id120533",
-  "id67129665",
-  "id50583793",
+  "id50571466",
+  "id212198",
   "elite_Leão_88"
  ],
- "strength": 99.6,
- "group_cards": 10,
+ "strength": 100.0,
+ "group_cards": 8,
  "reddit": [],
  "team": {
   "formation": "4-1-2-1-2 (2)",
@@ -17,49 +16,72 @@
   "players": [
    {
     "slot": "GK",
-    "id": "id83937619",
-    "name": "van der Sar",
-    "rating": 89,
-    "color": "barclaysmen_icon",
+    "id": "id50566225",
+    "name": "Diogo Costa",
+    "rating": 88,
+    "color": "winter_wildcard",
     "position": "GK",
-    "nationId": 34,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "nationId": 38,
+    "leagueId": 308,
+    "clubId": 236,
     "card": [
      39,
-     35,
-     91
+     38,
+     89
     ],
     "chem": 3,
     "eff": [
      41,
-     37,
-     93
+     40,
+     91
     ],
-    "tiebreak": 171
+    "tiebreak": 172
    },
    {
     "slot": "LB",
-    "id": "id50583793",
-    "name": "Nuno Mendes",
+    "id": "id176676",
+    "name": "Marcelo",
     "rating": 89,
-    "color": "destined_for_glory",
+    "color": "icon",
     "position": "LB",
-    "nationId": 38,
-    "leagueId": 16,
-    "clubId": 73,
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
-     84,
-     82,
+     83,
+     87,
      87
     ],
     "chem": 3,
     "eff": [
-     87,
-     84,
-     92
+     86,
+     90,
+     90
     ],
-    "tiebreak": 259
+    "tiebreak": 263
+   },
+   {
+    "slot": "CB",
+    "id": "id50571466",
+    "name": "Rúben Dias",
+    "rating": 88,
+    "color": "winter_wildcard",
+    "position": "CB",
+    "nationId": 38,
+    "leagueId": 13,
+    "clubId": 10,
+    "card": [
+     68,
+     74,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     70,
+     76,
+     90
+    ],
+    "tiebreak": 236
    },
    {
     "slot": "CB",
@@ -78,34 +100,11 @@
     ],
     "chem": 3,
     "eff": [
-     65,
      64,
-     94
+     64,
+     91
     ],
     "tiebreak": 219
-   },
-   {
-    "slot": "CB",
-    "id": "id3622",
-    "name": "Ricardo Carvalho",
-    "rating": 88,
-    "color": "hero",
-    "position": "CB",
-    "nationId": 38,
-    "leagueId": 308,
-    "clubId": 114605,
-    "card": [
-     68,
-     71,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     71,
-     73,
-     93
-    ],
-    "tiebreak": 233
    },
    {
     "slot": "RB",
@@ -136,95 +135,98 @@
    },
    {
     "slot": "CDM",
-    "id": "id50565310",
-    "name": "Karchaoui",
-    "rating": 88,
-    "color": "uwcl_rttk",
-    "position": "RM",
-    "nationId": 18,
-    "leagueId": 2218,
-    "clubId": 73,
+    "id": "evo_Çalhanoğlu_89",
+    "name": "Çalhanoğlu",
+    "rating": 89,
+    "color": "evo",
+    "position": "CAM",
+    "nationId": 48,
+    "leagueId": 31,
+    "clubId": 131682,
     "card": [
-     86,
-     88,
-     79
+     90,
+     90,
+     84
     ],
     "chem": 3,
     "eff": [
-     88,
-     90,
-     81
+     92,
+     92,
+     86
     ],
-    "tiebreak": 259
+    "tiebreak": 270,
+    "evos": [
+     "Ultimate Scream Upgrade"
+    ]
    },
    {
     "slot": "CM",
-    "id": "id83886326",
-    "name": "Scholes",
+    "id": "id212198",
+    "name": "Bruno Fernandes",
     "rating": 89,
-    "color": "barclaysmen_icon",
-    "position": "CM",
-    "nationId": 14,
-    "leagueId": 2118,
-    "clubId": 112658,
+    "color": "rare_gold",
+    "position": "CAM",
+    "nationId": 38,
+    "leagueId": 13,
+    "clubId": 11,
     "card": [
-     88,
+     85,
      88,
      68
     ],
     "chem": 3,
     "eff": [
-     90,
+     87,
      90,
      70
     ],
-    "tiebreak": 250
+    "tiebreak": 247
    },
    {
     "slot": "CM",
-    "id": "id272834",
-    "name": "João Neves",
-    "rating": 88,
-    "color": "rare_gold",
-    "position": "CM",
-    "nationId": 38,
-    "leagueId": 16,
-    "clubId": 73,
+    "id": "id84078270",
+    "name": "Dunga",
+    "rating": 89,
+    "color": "thunderstruck_icon",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
      82,
-     84,
-     86
-    ],
-    "chem": 3,
-    "eff": [
      85,
-     86,
-     91
-    ],
-    "tiebreak": 258
-   },
-   {
-    "slot": "CAM",
-    "id": "id024",
-    "name": "Reijnders",
-    "rating": 89,
-    "color": "world_potm_nominee",
-    "position": "CM",
-    "nationId": 34,
-    "leagueId": 350,
-    "clubId": 112391,
-    "card": [
-     86,
-     90,
      87
     ],
     "chem": 3,
     "eff": [
+     85,
      88,
-     92,
-     89
+     90
     ],
-    "tiebreak": 269
+    "tiebreak": 260
+   },
+   {
+    "slot": "CAM",
+    "id": "id50555880",
+    "name": "Barella",
+    "rating": 89,
+    "color": "winter_wildcard",
+    "position": "CM",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     88,
+     89,
+     80
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     91,
+     82
+    ],
+    "tiebreak": 263
    },
    {
     "slot": "ST",
@@ -243,34 +245,37 @@
     ],
     "chem": 3,
     "eff": [
-     91,
      90,
-     69
+     90,
+     66
     ],
     "tiebreak": 246
    },
    {
     "slot": "ST",
-    "id": "id67129665",
-    "name": "Cristiano Ronaldo",
+    "id": "evo_Giroud_89",
+    "name": "Giroud",
     "rating": 89,
-    "color": "halloween",
-    "position": "LW",
-    "nationId": 38,
-    "leagueId": 350,
-    "clubId": 112139,
+    "color": "evo",
+    "position": "ST",
+    "nationId": 18,
+    "leagueId": 16,
+    "clubId": 65,
     "card": [
-     88,
-     81,
-     44
+     92,
+     84,
+     58
     ],
     "chem": 3,
     "eff": [
-     91,
-     83,
-     49
+     94,
+     86,
+     60
     ],
-    "tiebreak": 219
+    "tiebreak": 240,
+    "evos": [
+     "Heritage Upgrade"
+    ]
    }
   ]
  },
@@ -289,35 +294,35 @@
   "boosts": [
    {
     "on": "nation",
-    "id": 38,
-    "att": 1,
-    "ctl": 0,
-    "def": 3
-   },
-   {
-    "on": "club",
-    "id": 241,
+    "id": 54,
     "att": 1,
     "ctl": 1,
     "def": 1
+   },
+   {
+    "on": "club",
+    "id": 21,
+    "att": 1,
+    "ctl": 2,
+    "def": 0
    }
   ],
   "minutes": 30
  },
  "base_ids": [
   "id83937619",
-  "id034",
-  "id3622",
-  "id77676",
-  "id120533",
-  "evo_Clauss_88",
-  "id054",
+  "id266690",
+  "id84026681",
+  "ltm_comuzzo89",
   "id055",
+  "evo_Can_89",
   "evo_Çalhanoğlu_89",
-  "evo_Giroud_89",
-  "id051"
+  "evo_Clauss_88",
+  "id227263",
+  "id051",
+  "evo_Giroud_89"
  ],
- "built": "2026-12-15 22:49 UTC",
- "week": "2026-12-14",
- "changed": "2026-12-15 22:49 UTC"
+ "built": "2026-12-26 22:01 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 22:01 UTC"
 }

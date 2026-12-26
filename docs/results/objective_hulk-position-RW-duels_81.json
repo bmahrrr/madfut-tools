@@ -1,43 +1,40 @@
 {
- "g": 2,
+ "g": 4,
  "obj_ids": [
+  "id192629",
   "id255475",
-  "id192629"
+  "id50557344",
+  "id243780"
  ],
- "strength": 100.1,
- "group_cards": 8,
- "reddit": [
-  {
-   "you_lead_first": "LOSS",
-   "they_lead_first": "LOSS"
-  }
- ],
+ "strength": 101.1,
+ "group_cards": 11,
+ "reddit": [],
  "team": {
-  "formation": "4-1-2-1-2",
-  "chem": 28,
+  "formation": "4-1-4-1",
+  "chem": 25,
   "players": [
    {
     "slot": "GK",
-    "id": "id221087",
-    "name": "Pau López",
-    "rating": 77,
+    "id": "id210385",
+    "name": "Rui Silva",
+    "rating": 81,
     "color": "rare_gold",
     "position": "GK",
-    "nationId": 45,
-    "leagueId": 54,
-    "clubId": 114554,
+    "nationId": 38,
+    "leagueId": 308,
+    "clubId": 237,
     "card": [
-     42,
-     44,
-     78
+     32,
+     28,
+     82
     ],
-    "chem": 3,
+    "chem": 1,
     "eff": [
-     45,
-     47,
-     81
+     34,
+     29,
+     82
     ],
-    "tiebreak": 170
+    "tiebreak": 142
    },
    {
     "slot": "LB",
@@ -54,13 +51,13 @@
      81,
      77
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     85,
-     84,
-     80
+     83,
+     82,
+     78
     ],
-    "tiebreak": 246
+    "tiebreak": 243
    },
    {
     "slot": "CB",
@@ -79,34 +76,34 @@
     ],
     "chem": 3,
     "eff": [
-     80,
-     80,
-     83
+     79,
+     79,
+     82
     ],
     "tiebreak": 240
    },
    {
     "slot": "CB",
-    "id": "id229668",
-    "name": "Mario Hermoso",
+    "id": "id266039",
+    "name": "Pubill",
     "rating": 81,
     "color": "rare_gold",
     "position": "CB",
     "nationId": 45,
-    "leagueId": 31,
-    "clubId": 52,
+    "leagueId": 53,
+    "clubId": 240,
     "card": [
-     65,
-     70,
-     81
+     69,
+     72,
+     80
     ],
     "chem": 3,
     "eff": [
-     68,
-     73,
-     84
+     71,
+     74,
+     82
     ],
-    "tiebreak": 222
+    "tiebreak": 227
    },
    {
     "slot": "RB",
@@ -123,59 +120,108 @@
      83,
      78
     ],
-    "chem": 3,
+    "chem": 2,
     "eff": [
-     85,
-     86,
-     81
+     83,
+     84,
+     79
     ],
-    "tiebreak": 249
+    "tiebreak": 246,
+    "evos": [
+     "Silver Maestro"
+    ]
    },
    {
     "slot": "CDM",
-    "id": "id241509",
-    "name": "Mauro Júnior",
-    "rating": 81,
+    "id": "id260599",
+    "name": "Varela",
+    "rating": 80,
     "color": "rare_gold",
-    "position": "LB",
-    "nationId": 54,
-    "leagueId": 10,
-    "clubId": 247,
+    "position": "CDM",
+    "nationId": 52,
+    "leagueId": 308,
+    "clubId": 236,
     "card": [
+     72,
      77,
-     78,
-     79
+     78
     ],
-    "chem": 1,
+    "chem": 2,
     "eff": [
-     78,
-     79,
+     76,
+     80,
      80
     ],
-    "tiebreak": 234
+    "tiebreak": 230
    },
    {
     "slot": "LM",
-    "id": "id259694",
-    "name": "Mingueza",
+    "id": "id50557344",
+    "name": "Murilo",
+    "rating": 80,
+    "color": "totw_gold",
+    "position": "RW",
+    "nationId": 54,
+    "leagueId": 308,
+    "clubId": 1888,
+    "card": [
+     81,
+     79,
+     38
+    ],
+    "chem": 2,
+    "eff": [
+     84,
+     81,
+     39
+    ],
+    "tiebreak": 201
+   },
+   {
+    "slot": "CM",
+    "id": "id243780",
+    "name": "Lee Kang In",
     "rating": 80,
     "color": "rare_gold",
-    "position": "RB",
-    "nationId": 45,
-    "leagueId": 13,
-    "clubId": 1799,
+    "position": "RW",
+    "nationId": 167,
+    "leagueId": 53,
+    "clubId": 240,
     "card": [
-     74,
-     77,
-     79
+     79,
+     81,
+     53
     ],
     "chem": 3,
     "eff": [
-     77,
-     80,
-     82
+     81,
+     83,
+     55
     ],
-    "tiebreak": 236
+    "tiebreak": 219
+   },
+   {
+    "slot": "CM",
+    "id": "id67354218",
+    "name": "Paradela",
+    "rating": 80,
+    "color": "totw_gold",
+    "position": "RW",
+    "nationId": 52,
+    "leagueId": 341,
+    "clubId": 1878,
+    "card": [
+     79,
+     81,
+     62
+    ],
+    "chem": 1,
+    "eff": [
+     80,
+     82,
+     63
+    ],
+    "tiebreak": 222
    },
    {
     "slot": "RM",
@@ -192,59 +238,13 @@
      80,
      50
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
      84,
      82,
      52
     ],
-    "tiebreak": 215
-   },
-   {
-    "slot": "CAM",
-    "id": "id243780",
-    "name": "Lee Kang In",
-    "rating": 80,
-    "color": "rare_gold",
-    "position": "RW",
-    "nationId": 167,
-    "leagueId": 53,
-    "clubId": 240,
-    "card": [
-     79,
-     81,
-     53
-    ],
-    "chem": 1,
-    "eff": [
-     80,
-     82,
-     54
-    ],
-    "tiebreak": 213
-   },
-   {
-    "slot": "ST",
-    "id": "id50590753",
-    "name": "Pablo Rodríguez",
-    "rating": 80,
-    "color": "totw_gold",
-    "position": "CAM",
-    "nationId": 45,
-    "leagueId": 66,
-    "clubId": 873,
-    "card": [
-     81,
-     80,
-     55
-    ],
-    "chem": 3,
-    "eff": [
-     84,
-     83,
-     58
-    ],
-    "tiebreak": 222
+    "tiebreak": 218
    },
    {
     "slot": "ST",
@@ -263,9 +263,9 @@
     ],
     "chem": 3,
     "eff": [
-     85,
-     83,
-     44
+     84,
+     82,
+     43
     ],
     "tiebreak": 209
    }
@@ -285,37 +285,36 @@
   "cap": 81,
   "boosts": [
    {
-    "on": "nation",
-    "id": 18,
-    "att": 1,
-    "ctl": 3,
+    "on": "league",
+    "id": 308,
+    "att": 2,
+    "ctl": 1,
     "def": 0
-   }
-  ],
-  "minutes": 30,
-  "bonuses": [
+   },
    {
-    "kind": "leagues",
-    "min": 8,
+    "on": "nation",
+    "id": 52,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
-  ]
+  ],
+  "minutes": 30
  },
  "base_ids": [
-  "id221087",
-  "id50603848",
+  "id210385",
+  "id261865",
   "id269411",
-  "id229668",
-  "id259694",
-  "evo_Bruno Costa_81",
-  "id259334",
+  "id255471",
   "evo_Lucas Vázquez_80",
-  "id50556849",
-  "id192629",
-  "id50590753"
+  "id78670",
+  "id50584577",
+  "evo_Bruno Costa_81",
+  "id50557344",
+  "id67356819",
+  "evo_Jorge Ortíz_80"
  ],
- "built": "2026-11-03 04:20 UTC",
- "week": "2026-11-02"
+ "built": "2026-12-26 22:01 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 22:01 UTC"
 }

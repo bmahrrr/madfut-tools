@@ -1,17 +1,17 @@
 {
  "g": 4,
  "obj_ids": [
-  "id184943",
   "id67375554",
+  "id83933470",
   "id67335759",
-  "id240130"
+  "id184943"
  ],
- "strength": 100.6,
- "group_cards": 506,
+ "strength": 99.8,
+ "group_cards": 512,
  "reddit": [],
  "team": {
-  "formation": "4-1-4-1",
-  "chem": 31,
+  "formation": "4-2-3-1",
+  "chem": 33,
   "players": [
    {
     "slot": "GK",
@@ -30,57 +30,57 @@
     ],
     "chem": 3,
     "eff": [
-     46,
-     38,
-     91
+     45,
+     37,
+     90
     ],
     "tiebreak": 172
    },
    {
     "slot": "LB",
-    "id": "id275092",
-    "name": "Bompastor",
+    "id": "id50595413",
+    "name": "Bischof",
     "rating": 86,
-    "color": "hero",
-    "position": "LB",
-    "nationId": 18,
-    "leagueId": 2218,
+    "color": "future_stars",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 21,
+    "card": [
+     87,
+     88,
+     78
+    ],
+    "chem": 3,
+    "eff": [
+     89,
+     92,
+     80
+    ],
+    "tiebreak": 259
+   },
+   {
+    "slot": "CB",
+    "id": "id83933470",
+    "name": "Gilberto Silva",
+    "rating": 86,
+    "color": "barclaysmen_hero",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 13,
     "clubId": 114605,
     "card": [
-     83,
-     84,
+     76,
+     80,
      84
     ],
     "chem": 3,
     "eff": [
-     86,
-     87,
-     87
-    ],
-    "tiebreak": 257
-   },
-   {
-    "slot": "CB",
-    "id": "id240130",
-    "name": "Éder Militão",
-    "rating": 84,
-    "color": "rare_gold",
-    "position": "CB",
-    "nationId": 54,
-    "leagueId": 53,
-    "clubId": 243,
-    "card": [
-     68,
-     71,
-     84
-    ],
-    "chem": 2,
-    "eff": [
-     70,
-     73,
+     78,
+     82,
      86
     ],
-    "tiebreak": 226
+    "tiebreak": 246
    },
    {
     "slot": "CB",
@@ -99,9 +99,9 @@
     ],
     "chem": 3,
     "eff": [
-     74,
-     74,
-     87
+     73,
+     73,
+     86
     ],
     "tiebreak": 232
    },
@@ -122,8 +122,31 @@
     ],
     "chem": 3,
     "eff": [
+     83,
+     87,
+     85
+    ],
+    "tiebreak": 253
+   },
+   {
+    "slot": "CDM",
+    "id": "id184943",
+    "name": "Ramires",
+    "rating": 86,
+    "color": "hero",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 13,
+    "clubId": 114605,
+    "card": [
+     81,
+     82,
+     84
+    ],
+    "chem": 3,
+    "eff": [
+     83,
      84,
-     86,
      86
     ],
     "tiebreak": 253
@@ -145,123 +168,100 @@
     ],
     "chem": 3,
     "eff": [
-     82,
-     85,
-     86
+     81,
+     84,
+     85
     ],
     "tiebreak": 250
    },
    {
-    "slot": "LM",
-    "id": "id50592632",
-    "name": "Gutiérrez",
-    "rating": 85,
-    "color": "showdown",
-    "position": "CAM",
-    "nationId": 83,
-    "leagueId": 341,
-    "clubId": 1880,
-    "card": [
-     87,
-     87,
-     58
-    ],
-    "chem": 2,
-    "eff": [
-     89,
-     89,
-     60
-    ],
-    "tiebreak": 235
-   },
-   {
-    "slot": "CM",
-    "id": "id184943",
-    "name": "Ramires",
-    "rating": 86,
-    "color": "hero",
-    "position": "CDM",
-    "nationId": 54,
-    "leagueId": 13,
-    "clubId": 114605,
-    "card": [
-     81,
-     82,
-     84
-    ],
-    "chem": 3,
-    "eff": [
-     84,
-     85,
-     87
-    ],
-    "tiebreak": 253
-   },
-   {
-    "slot": "CM",
-    "id": "id50595413",
-    "name": "Bischof",
+    "slot": "CAM",
+    "id": "id50592947",
+    "name": "Scott",
     "rating": 86,
     "color": "future_stars",
     "position": "CM",
-    "nationId": 21,
-    "leagueId": 19,
-    "clubId": 21,
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 1943,
     "card": [
-     87,
+     85,
      88,
-     78
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     91,
      81
     ],
-    "tiebreak": 259
+    "chem": 3,
+    "eff": [
+     87,
+     90,
+     83
+    ],
+    "tiebreak": 260
    },
    {
-    "slot": "RM",
-    "id": "id50577707",
-    "name": "Ovalle",
+    "slot": "CAM",
+    "id": "id50552345",
+    "name": "Maddison",
     "rating": 86,
     "color": "totw_gold",
-    "position": "LM",
-    "nationId": 83,
-    "leagueId": 2221,
-    "clubId": 112606,
+    "position": "CAM",
+    "nationId": 14,
+    "leagueId": 13,
+    "clubId": 18,
     "card": [
      86,
-     85,
-     59
+     88,
+     60
     ],
     "chem": 3,
     "eff": [
-     91,
      89,
-     62
+     91,
+     63
     ],
-    "tiebreak": 236
+    "tiebreak": 240
+   },
+   {
+    "slot": "CAM",
+    "id": "id50523966",
+    "name": "Götze",
+    "rating": 86,
+    "color": "thunderstruck",
+    "position": "CM",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 1824,
+    "card": [
+     85,
+     87,
+     76
+    ],
+    "chem": 3,
+    "eff": [
+     87,
+     91,
+     78
+    ],
+    "tiebreak": 254
    },
    {
     "slot": "ST",
-    "id": "id50526413",
-    "name": "Griezmann",
-    "rating": 85,
-    "color": "totw_gold",
-    "position": "CAM",
-    "nationId": 18,
-    "leagueId": 39,
-    "clubId": 112606,
+    "id": "id84091511",
+    "name": "Füllkrug",
+    "rating": 86,
+    "color": "bundesliga_potm",
+    "position": "ST",
+    "nationId": 21,
+    "leagueId": 19,
+    "clubId": 38,
     "card": [
-     85,
-     86,
-     64
+     88,
+     82,
+     65
     ],
     "chem": 3,
     "eff": [
      90,
-     90,
+     86,
      67
     ],
     "tiebreak": 241
@@ -283,38 +283,36 @@
   "cap": 86,
   "boosts": [
    {
+    "on": "nation",
+    "id": 21,
+    "att": 0,
+    "ctl": 2,
+    "def": 0
+   },
+   {
     "on": "color",
     "id": "totw_gold",
-    "att": 2,
-    "ctl": 1,
-    "def": 0
-   }
-  ],
-  "minutes": 30,
-  "bonuses": [
-   {
-    "kind": "leagues",
-    "min": 9,
     "att": 1,
     "ctl": 1,
     "def": 1
    }
-  ]
+  ],
+  "minutes": 30
  },
  "base_ids": [
   "id83902334",
   "id50595413",
+  "id50593786",
   "id83891547",
-  "id67310399",
-  "id50602173",
-  "evo_Mollet_85",
-  "id50592632",
-  "id50577707",
-  "id67110261",
-  "id50510157",
-  "id50526413"
+  "id117672448",
+  "id50592947",
+  "id50523966",
+  "id50552345",
+  "id134450139",
+  "id84091511",
+  "id50487969"
  ],
- "built": "2026-12-12 23:25 UTC",
- "week": "2026-12-14",
- "changed": "2026-12-12 23:25 UTC"
+ "built": "2026-12-26 22:01 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 22:01 UTC"
 }
