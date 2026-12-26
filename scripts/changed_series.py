@@ -6,7 +6,11 @@ def load(ref):
     except Exception:
         return None
 old, new = (load(sys.argv[1]) if len(sys.argv) > 1 else None, json.load(open('config/week.json')))
-if not old or old.get('week') != new.get('week'):
+try:
+    built = json.load(open('docs/results/week.json')).get('week')
+except Exception:
+    built = None
+if not old or old.get('week') != new.get('week') or built != new.get('week'):
     print('all')
     sys.exit()
 out = []
