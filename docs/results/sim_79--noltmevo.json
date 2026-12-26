@@ -1,0 +1,1450 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "79",
+  "cap": 79,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 10,
+    "att": 1,
+    "ctl": 1,
+    "def": 0
+   },
+   {
+    "on": "league",
+    "id": 39,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id266282",
+     "name": "Kahlina",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 10,
+     "leagueId": 39,
+     "clubId": 114640,
+     "card": [
+      30,
+      23,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      27,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50557877",
+     "name": "Kehrer",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      60,
+      64,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      61,
+      65,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id254840",
+     "name": "Pavlović",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 51,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      59,
+      63,
+      77
+     ],
+     "chem": 2,
+     "eff": [
+      60,
+      64,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241854",
+     "name": "Schuurs",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      64,
+      68,
+      76
+     ],
+     "chem": 2,
+     "eff": [
+      65,
+      69,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id199434",
+     "name": "Tadić",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 51,
+     "leagueId": 10,
+     "clubId": 1910,
+     "card": [
+      77,
+      81,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      83,
+      47
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id188350",
+     "name": "Reus",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      78,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id234505",
+     "name": "Evander",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 39,
+     "clubId": 113149,
+     "card": [
+      78,
+      79,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      67
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id225951",
+     "name": "Bouanga",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "LW",
+     "nationId": 115,
+     "leagueId": 39,
+     "clubId": 112996,
+     "card": [
+      80,
+      74,
+      44
+     ],
+     "chem": 2,
+     "eff": [
+      82,
+      76,
+      46
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id210021",
+     "name": "Mukhtar",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 114162,
+     "card": [
+      78,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      80,
+      49
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7903,
+    "control": 82.4,
+    "attack": 80.33,
+    "defence": 78.25,
+    "net": 0.4529,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     81,
+     81,
+     80,
+     77
+    ],
+    "defence_cards": [
+     79,
+     79,
+     78,
+     77
+    ],
+    "p_att": 0.7688,
+    "p_def": 0.1345,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Yan Couto"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 223.8,
+    "att_total": 219.6,
+    "def_total": 189.5,
+    "round_robin": {
+     "points": 2.348,
+     "teams": 77
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id257235",
+       "id262339",
+       "id279709",
+       "id220337",
+       "id224067",
+       "id50596345",
+       "id244788",
+       "id234505",
+       "id236918",
+       "id225951",
+       "id176580"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id263063",
+       "id266872",
+       "id197655",
+       "id210044",
+       "id227067",
+       "id262842",
+       "id240679",
+       "id236499",
+       "id259075",
+       "id225951",
+       "id50596345"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id212197",
+       "id208165",
+       "id197655",
+       "id210044",
+       "id270964",
+       "id259633",
+       "id192318",
+       "id263765",
+       "id50588606",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id192563",
+       "id264846",
+       "id260697",
+       "id248695",
+       "id190765",
+       "id259377",
+       "id263370",
+       "id262842",
+       "id259075",
+       "id253002",
+       "id261478"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id224003",
+       "id210044",
+       "id197655",
+       "id208165",
+       "id279709",
+       "id271400",
+       "id230658",
+       "id236499",
+       "id50604153",
+       "id50596345",
+       "id50562314"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id224003",
+       "id197655",
+       "id213661",
+       "id212811",
+       "id225951",
+       "id210930",
+       "id234505",
+       "id236918",
+       "id50562314",
+       "id176580",
+       "id50596345"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id269626",
+       "id208165",
+       "id198032",
+       "id210044",
+       "id236920",
+       "id199564",
+       "id190765",
+       "id259377",
+       "id188350",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id269626",
+       "id208165",
+       "id210044",
+       "id197655",
+       "id236920",
+       "id199564",
+       "id190765",
+       "id259377",
+       "id188350",
+       "id225951",
+       "id50607696"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id266282",
+       "id50557877",
+       "id241854",
+       "id254840",
+       "id262842",
+       "id199434",
+       "id188350",
+       "id259075",
+       "id234505",
+       "id225951",
+       "id176580"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id224003",
+       "id197655",
+       "id210044",
+       "id208165",
+       "id225951",
+       "id224067",
+       "id210930",
+       "id236918",
+       "id176580",
+       "id50596345",
+       "id188567"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id239254",
+       "id266872",
+       "id224490",
+       "id277537",
+       "id227067",
+       "id236499",
+       "id271400",
+       "id50562314",
+       "id272505",
+       "id225951",
+       "id50596345"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id263063",
+       "id246565",
+       "id232658",
+       "id210044",
+       "id236499",
+       "id50591516",
+       "id262842",
+       "id236920",
+       "id259075",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id211990",
+       "id210044",
+       "id208165",
+       "id197655",
+       "id270964",
+       "id213661",
+       "id241811",
+       "id259633",
+       "id225201",
+       "id71178",
+       "id50562314"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id269626",
+       "id248695",
+       "id256325",
+       "id241854",
+       "id190765",
+       "id263370",
+       "id262842",
+       "id199434",
+       "id259075",
+       "id277797",
+       "id260926"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id224003",
+       "id210044",
+       "id208165",
+       "id197655",
+       "id279709",
+       "id213661",
+       "id225201",
+       "id50562314",
+       "id272505",
+       "id70004",
+       "id50596345"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50573319",
+       "id192638",
+       "id210044",
+       "id232658",
+       "id197655",
+       "id259075",
+       "id262842",
+       "id235522",
+       "id50562314",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id235018",
+       "id233838",
+       "id210044",
+       "id208165",
+       "id236532",
+       "id240709",
+       "id192318",
+       "id190765",
+       "id188350",
+       "id50596345",
+       "id71178"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id224003",
+       "id192638",
+       "id210044",
+       "id197655",
+       "id208165",
+       "id237221",
+       "id210930",
+       "id205157",
+       "id235944",
+       "id225951",
+       "id254551"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50573319",
+       "id263765",
+       "id241854",
+       "id236532",
+       "id232658",
+       "id259075",
+       "id199434",
+       "id192318",
+       "id262842",
+       "id264890",
+       "id277797"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id227186",
+       "id192638",
+       "id197655",
+       "id210044",
+       "id208165",
+       "id237221",
+       "id235522",
+       "id279731",
+       "id272505",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id224003",
+       "id192638",
+       "id265188",
+       "id246875",
+       "id210044",
+       "id259075",
+       "id262842",
+       "id230658",
+       "id235522",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id227186",
+       "id192638",
+       "id266872",
+       "id50574483",
+       "id197655",
+       "id259075",
+       "id262842",
+       "id235522",
+       "id260823",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id227186",
+       "id192638",
+       "id208165",
+       "id197655",
+       "id210044",
+       "id237221",
+       "id235522",
+       "id234153",
+       "id241811",
+       "id225951",
+       "id50596345"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id225149",
+       "id263765",
+       "id241854",
+       "id50557877",
+       "id236532",
+       "id259075",
+       "id199434",
+       "id192318",
+       "id262842",
+       "id264890",
+       "id261478"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id227186",
+       "id192638",
+       "id197655",
+       "id208165",
+       "id210044",
+       "id237221",
+       "id234153",
+       "id205157",
+       "id235522",
+       "id50596345",
+       "id225951"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50594307",
+       "id233838",
+       "id267329",
+       "id212811",
+       "id224067",
+       "id265072",
+       "id225951",
+       "id210021",
+       "id188350",
+       "id236918",
+       "id50596345"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id269626",
+       "id192638",
+       "id276493",
+       "id208165",
+       "id197655",
+       "id259307",
+       "id236920",
+       "id263370",
+       "id235522",
+       "id259377",
+       "id50596345"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id227186",
+       "id192638",
+       "id210044",
+       "id208165",
+       "id197655",
+       "id237221",
+       "id241811",
+       "id235944",
+       "id210930",
+       "id225201",
+       "id225951"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id225149",
+       "id263765",
+       "id236532",
+       "id210719",
+       "id265052",
+       "id259075",
+       "id262842",
+       "id190765",
+       "id188350",
+       "id192318",
+       "id71178"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id269626",
+       "id272012",
+       "id246565",
+       "id213661",
+       "id264846",
+       "id248492",
+       "id220651",
+       "id234153",
+       "id232999",
+       "id211022",
+       "id271742"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id50573319",
+     "name": "Livaković",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 10,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      38,
+      39,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      41,
+      42,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id276493",
+     "name": "Mouriño",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 60,
+     "leagueId": 53,
+     "clubId": 483,
+     "card": [
+      63,
+      67,
+      79
+     ],
+     "chem": 2,
+     "eff": [
+      64,
+      68,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id74462",
+     "name": "Gerard Martín",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      66,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50551341",
+     "name": "Diego Carlos",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 50,
+     "card": [
+      61,
+      64,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      62,
+      65,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id210930",
+     "name": "Carles Gil",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 45,
+     "leagueId": 39,
+     "clubId": 691,
+     "card": [
+      76,
+      79,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      82,
+      44
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id188350",
+     "name": "Reus",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      78,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id234505",
+     "name": "Evander",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 39,
+     "clubId": 113149,
+     "card": [
+      78,
+      79,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      67
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id210021",
+     "name": "Mukhtar",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 114162,
+     "card": [
+      78,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      80,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id176580",
+     "name": "Suárez",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 60,
+     "leagueId": 39,
+     "clubId": 112893,
+     "card": [
+      79,
+      73,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      76,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7488,
+    "control": 82.2,
+    "attack": 80.33,
+    "defence": 80.25,
+    "net": 0.4762,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     82,
+     82,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     81,
+     81,
+     80,
+     77
+    ],
+    "defence_cards": [
+     81,
+     81,
+     80,
+     79
+    ],
+    "p_att": 0.7688,
+    "p_def": 0.5255,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Yan Couto"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 223.0,
+    "att_total": 220.52,
+    "def_total": 201.0
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 31,
+   "players": [
+    {
+     "id": "id266282",
+     "name": "Kahlina",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 10,
+     "leagueId": 39,
+     "clubId": 114640,
+     "card": [
+      30,
+      23,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      27,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50574483",
+     "name": "Balerdi",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      63,
+      67,
+      79
+     ],
+     "chem": 2,
+     "eff": [
+      64,
+      68,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id74462",
+     "name": "Gerard Martín",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      66,
+      71,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      73,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id237221",
+     "name": "Foyth",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 53,
+     "clubId": 483,
+     "card": [
+      63,
+      71,
+      79
+     ],
+     "chem": 2,
+     "eff": [
+      64,
+      72,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id210930",
+     "name": "Carles Gil",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 45,
+     "leagueId": 39,
+     "clubId": 691,
+     "card": [
+      76,
+      79,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      82,
+      44
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id188350",
+     "name": "Reus",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      78,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id234505",
+     "name": "Evander",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 39,
+     "clubId": 113149,
+     "card": [
+      78,
+      79,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      67
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id210021",
+     "name": "Mukhtar",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 114162,
+     "card": [
+      78,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      80,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50562314",
+     "name": "Gabriel Jesus",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      80,
+      77,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      79,
+      46
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7488,
+    "control": 82.2,
+    "attack": 80.33,
+    "defence": 80.0,
+    "net": 0.462,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     82,
+     82,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     81,
+     81,
+     80,
+     77
+    ],
+    "defence_cards": [
+     81,
+     80,
+     80,
+     79
+    ],
+    "p_att": 0.7688,
+    "p_def": 0.4654,
+    "chem": 31,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Yan Couto"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 223.0,
+    "att_total": 220.29,
+    "def_total": 197.5
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Alex de Souza 94",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Esposito (every level)",
+  "Ethan Mbappe (every level)",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Isco Evo",
+  "Jerdea Evo",
+  "Jorge Ortíz Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Nwaiwu 91",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Yassine Evo",
+  "Yılmaz 92",
+  "Zema Evo",
+  "Çalhanoğlu Evo",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-26 20:10 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 20:10 UTC"
+}
