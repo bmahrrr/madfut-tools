@@ -1,0 +1,1445 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "X",
+  "cap": 99,
+  "boosts": [
+   {
+    "on": "color",
+    "id": "world_potm",
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   },
+   {
+    "on": "league",
+    "id": 13,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id032",
+     "name": "Wölfli",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 114605,
+     "card": [
+      43,
+      47,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      45,
+      49,
+      96
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id060",
+     "name": "Hermoso",
+     "rating": 93,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      81,
+      86,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      89,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id061",
+     "name": "Rossi",
+     "rating": 94,
+     "color": "sbc_premium",
+     "position": "CDM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 114605,
+     "card": [
+      78,
+      88,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      90,
+      96
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id075",
+     "name": "Nani",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "LW",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      95,
+      96,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      55
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id068",
+     "name": "Schuster",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      96,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      89
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id019",
+     "name": "Olise",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      89,
+      93,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      95,
+      58
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id056",
+     "name": "Wirtz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      93,
+      95,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      76
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id078",
+     "name": "Giroud",
+     "rating": 94,
+     "color": "elite_evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      95,
+      89,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      92,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5277,
+    "control": 97.6,
+    "attack": 96.61,
+    "defence": 97.0,
+    "net": 0.1736,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     98,
+     98,
+     98,
+     95
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     91
+    ],
+    "defence_cards": [
+     99,
+     97,
+     96,
+     96
+    ],
+    "p_att": 0.7089,
+    "p_def": 0.363,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 262.4,
+    "att_total": 258.63,
+    "def_total": 248.5,
+    "swaps_checked": 51579,
+    "round_robin": {
+     "points": 1.8876,
+     "teams": 67
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id032",
+       "id061",
+       "id060",
+       "id031",
+       "id068",
+       "id075",
+       "id027",
+       "id056",
+       "id015",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id032",
+       "id060",
+       "id061",
+       "id031",
+       "id068",
+       "id075",
+       "id056",
+       "id027",
+       "id84133633",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id032",
+       "id014",
+       "id031",
+       "id060",
+       "id061",
+       "id075",
+       "id068",
+       "id056",
+       "id84133633",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id032",
+       "id031",
+       "id060",
+       "id061",
+       "id068",
+       "id075",
+       "id027",
+       "id056",
+       "id84133633",
+       "id052",
+       "id022"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id032",
+       "id014",
+       "id060",
+       "id031",
+       "id061",
+       "id075",
+       "id056",
+       "id068",
+       "id015",
+       "id022",
+       "id078"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "id060",
+       "id031",
+       "id061",
+       "id075",
+       "id068",
+       "id056",
+       "id015",
+       "id027",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "id031",
+       "id061",
+       "id060",
+       "id075",
+       "id068",
+       "id027",
+       "id84133633",
+       "id056",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "id031",
+       "id060",
+       "id061",
+       "id075",
+       "id068",
+       "id056",
+       "id84133633",
+       "id027",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "id061",
+       "id031",
+       "id060",
+       "id075",
+       "id068",
+       "id027",
+       "id84133633",
+       "id056",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id032",
+       "id060",
+       "id031",
+       "id061",
+       "id075",
+       "id056",
+       "id068",
+       "id015",
+       "id027",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "id031",
+       "id061",
+       "id060",
+       "id84054553",
+       "id068",
+       "id056",
+       "id027",
+       "id015",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "id060",
+       "id031",
+       "id014",
+       "new_Can_92",
+       "id068",
+       "id075",
+       "id056",
+       "id84133633",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "id060",
+       "id031",
+       "id014",
+       "id061",
+       "id84054553",
+       "id075",
+       "id056",
+       "id84133633",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "id84124519",
+       "id031",
+       "id060",
+       "id50586901",
+       "id068",
+       "id075",
+       "id056",
+       "id84133633",
+       "id022",
+       "id078"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id032",
+       "id014",
+       "id031",
+       "id060",
+       "id84054553",
+       "id061",
+       "id075",
+       "id056",
+       "id015",
+       "id022",
+       "id052"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id032",
+       "id035",
+       "id031",
+       "id060",
+       "id061",
+       "id045",
+       "id027",
+       "id068",
+       "id056",
+       "id022",
+       "id078"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id032",
+       "id035",
+       "id060",
+       "id031",
+       "id061",
+       "id045",
+       "id056",
+       "id068",
+       "id027",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id032",
+       "id035",
+       "id060",
+       "id031",
+       "id061",
+       "id045",
+       "id068",
+       "id027",
+       "id056",
+       "id022",
+       "id078"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id032",
+       "id035",
+       "id061",
+       "id031",
+       "id060",
+       "id50568420",
+       "id056",
+       "id068",
+       "id027",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id032",
+       "id035",
+       "id060",
+       "id031",
+       "id061",
+       "id045",
+       "id068",
+       "id027",
+       "id056",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id032",
+       "id035",
+       "id061",
+       "id060",
+       "id031",
+       "id045",
+       "id027",
+       "id056",
+       "id068",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id032",
+       "id035",
+       "id031",
+       "id061",
+       "id060",
+       "id045",
+       "id068",
+       "id056",
+       "id027",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id032",
+       "id035",
+       "id060",
+       "id031",
+       "id061",
+       "id045",
+       "id068",
+       "id056",
+       "id027",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id032",
+       "id035",
+       "id061",
+       "id031",
+       "id060",
+       "id50568420",
+       "id027",
+       "id068",
+       "id056",
+       "id078",
+       "id022"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id032",
+       "id035",
+       "id031",
+       "id061",
+       "id060",
+       "id045",
+       "id027",
+       "id056",
+       "id068",
+       "id022",
+       "id078"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id1179",
+       "id035",
+       "id84054553",
+       "id014",
+       "id031",
+       "id045",
+       "id075",
+       "id056",
+       "id068",
+       "id015",
+       "id022"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id032",
+       "id035",
+       "id014",
+       "id031",
+       "id060",
+       "id045",
+       "id075",
+       "id068",
+       "id056",
+       "id84133633",
+       "id078"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id032",
+       "id035",
+       "id031",
+       "id061",
+       "id060",
+       "id045",
+       "id056",
+       "id068",
+       "id027",
+       "id84133633",
+       "id078"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id032",
+       "id035",
+       "id060",
+       "id014",
+       "id031",
+       "id50568420",
+       "id075",
+       "id056",
+       "id068",
+       "id84133633",
+       "id022"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id032",
+       "id035",
+       "id061",
+       "id060",
+       "id031",
+       "id045",
+       "id075",
+       "id056",
+       "id1397",
+       "id015",
+       "id022"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id83891559",
+     "name": "Casillas",
+     "rating": 91,
+     "color": "winter_wildcard_icon",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      48,
+      47,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      50,
+      49,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id060",
+     "name": "Hermoso",
+     "rating": 93,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      81,
+      86,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      89,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id84054553",
+     "name": "Beckenbauer",
+     "rating": 94,
+     "color": "winter_wildcard_icon",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      86,
+      89,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      91,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id075",
+     "name": "Nani",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "LW",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      95,
+      96,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      55
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id068",
+     "name": "Schuster",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      96,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      89
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id019",
+     "name": "Olise",
+     "rating": 92,
+     "color": "world_potm_nominee",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      89,
+      93,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      95,
+      58
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id056",
+     "name": "Wirtz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      93,
+      95,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      76
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id078",
+     "name": "Giroud",
+     "rating": 94,
+     "color": "elite_evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      95,
+      89,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      92,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5277,
+    "control": 97.6,
+    "attack": 96.61,
+    "defence": 96.5,
+    "net": 0.1736,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     98,
+     98,
+     98,
+     95
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     91
+    ],
+    "defence_cards": [
+     99,
+     97,
+     95,
+     95
+    ],
+    "p_att": 0.7089,
+    "p_def": 0.363,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 262.4,
+    "att_total": 258.63,
+    "def_total": 251.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id032",
+     "name": "Wölfli",
+     "rating": 93,
+     "color": "sbc_premium",
+     "position": "GK",
+     "nationId": 47,
+     "leagueId": 189,
+     "clubId": 114605,
+     "card": [
+      43,
+      47,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      45,
+      49,
+      96
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id060",
+     "name": "Hermoso",
+     "rating": 93,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 52,
+     "card": [
+      81,
+      86,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      89,
+      97
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id061",
+     "name": "Rossi",
+     "rating": 94,
+     "color": "sbc_premium",
+     "position": "CDM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 114605,
+     "card": [
+      78,
+      88,
+      94
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      90,
+      96
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id031",
+     "name": "Konsa",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      77,
+      84,
+      95
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id075",
+     "name": "Nani",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "LW",
+     "nationId": 38,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      95,
+      96,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      55
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id027",
+     "name": "Nico Paz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 52,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      94,
+      95,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      98,
+      71
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id068",
+     "name": "Schuster",
+     "rating": 95,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      96,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      89
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id84133633",
+     "name": "Garrincha",
+     "rating": 94,
+     "color": "thunderstruck_icon",
+     "position": "RW",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      95,
+      49
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id056",
+     "name": "Wirtz",
+     "rating": 94,
+     "color": "world_potm",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      93,
+      95,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      76
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id022",
+     "name": "Kane",
+     "rating": 97,
+     "color": "world_potm",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      96,
+      94,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      97,
+      74
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id078",
+     "name": "Giroud",
+     "rating": 94,
+     "color": "elite_evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      95,
+      89,
+      62
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      92,
+      65
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5199,
+    "control": 97.6,
+    "attack": 96.97,
+    "defence": 97.0,
+    "net": 0.1736,
+    "vs_reddit": null,
+    "control_cards": [
+     99,
+     98,
+     98,
+     98,
+     95
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     93
+    ],
+    "defence_cards": [
+     99,
+     97,
+     96,
+     96
+    ],
+    "p_att": 0.7089,
+    "p_def": 0.363,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 261.0,
+    "att_total": 257.37,
+    "def_total": 248.5
+   }
+  }
+ ],
+ "not_owned": [
+  "Acuña Evo",
+  "Alex de Souza 94",
+  "Bowen 94",
+  "Bruno Costa Evo",
+  "Can Evo",
+  "Chandler Evo",
+  "Clauss Evo",
+  "Comuzzo (every level)",
+  "David Luiz Evo",
+  "Digne Evo",
+  "Diomande Evo",
+  "Esposito (every level)",
+  "Ethan Mbappe (every level)",
+  "Gerso Evo",
+  "Giroud Evo",
+  "Huddlestone 92",
+  "Isco Evo",
+  "Jerdea Evo",
+  "Jorge Ortíz Evo",
+  "Kanté Evo",
+  "Karetsas (every level)",
+  "Lim Dug Keun Evo",
+  "Lucas Vázquez Evo",
+  "Markovic Evo",
+  "McTominay 94",
+  "Moi Gómez Evo",
+  "Molebe Evo",
+  "Mollet Evo",
+  "Ngumoha (every level)",
+  "Nwaiwu 91",
+  "Olschowsky Evo",
+  "Oxlade-Chamberlain Evo",
+  "Paul Van Himst 94",
+  "Pierce Charles 91",
+  "Rader Evo",
+  "Rafael Leão Evo",
+  "Rodrigo Mora 93",
+  "Rogers Evo",
+  "Sarkaria Evo",
+  "Scirea 95",
+  "Seys 93",
+  "Tiffoney Evo",
+  "Vanaken 91",
+  "Veerman Evo",
+  "Wedemeyer Evo",
+  "Xavi Espart (every level)",
+  "Yassine Evo",
+  "Yılmaz 92",
+  "Zema Evo",
+  "Çalhanoğlu Evo",
+  "Šuker Evo"
+ ],
+ "variant": {
+  "id": "noltmevo",
+  "label": "No LTMs, Evos or Draft League",
+  "exclude": [
+   {
+    "color": "ltm"
+   },
+   {
+    "color": "evo"
+   },
+   {
+    "color_has": "draft"
+   }
+  ],
+  "include": null
+ },
+ "built": "2026-12-26 19:16 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 19:16 UTC"
+}
