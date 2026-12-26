@@ -1,0 +1,1467 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "79",
+  "cap": 79,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 10,
+    "att": 1,
+    "ctl": 1,
+    "def": 0
+   },
+   {
+    "on": "league",
+    "id": 39,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "5-2-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id238570",
+     "name": "Song Bum Keun",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      28,
+      23,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      30,
+      25,
+      77
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id257771_1",
+     "name": "Juranović",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 10,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      77,
+      79,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id203161",
+     "name": "Franke",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      40,
+      45,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      47,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241736",
+     "name": "Bisseck",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      67,
+      67,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      69,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50563792_0",
+     "name": "Uduokhai",
+     "rating": 78,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      61,
+      63,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      65,
+      80
+     ],
+     "evos": [
+      "German Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "evx_id228007_14",
+     "name": "Lee Yeong Jae",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      80,
+      81,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      74
+     ],
+     "evos": [
+      "K League 1 Silver"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id268652_26",
+     "name": "Wiethaup",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      80,
+      81,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      71
+     ],
+     "evos": [
+      "Bronze Pro-Dribbler"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id223336_16",
+     "name": "Leandrinho",
+     "rating": 77,
+     "color": "rare_bronze",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 83,
+     "clubId": 110765,
+     "card": [
+      80,
+      75,
+      47
+     ],
+     "chem": 2,
+     "eff": [
+      81,
+      76,
+      48
+     ],
+     "evos": [
+      "K League 1 Bronze"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id71178",
+     "name": "El Mala",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 31,
+     "card": [
+      80,
+      73,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      75,
+      47
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.871,
+    "control": 82.6,
+    "attack": 81.53,
+    "defence": 77.5,
+    "net": 0.6208,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     81,
+     80
+    ],
+    "defence_cards": [
+     80,
+     80,
+     79,
+     77,
+     77,
+     72
+    ],
+    "p_att": 0.863,
+    "p_def": 0.2006,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 235.6,
+    "att_total": 214.27,
+    "def_total": 199.33,
+    "swaps_checked": 47685,
+    "round_robin": {
+     "points": 2.5869,
+     "teams": 76
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id226656",
+       "id208364",
+       "id215410",
+       "id252512",
+       "evx_id264231_24",
+       "id50596345",
+       "evx_id248117_9",
+       "evo_Zema_78",
+       "evx_id278230_22",
+       "evx_id50405284_18",
+       "evx_id247748_14"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id192563",
+       "id224221",
+       "evx_id273123_15",
+       "evx_id50532375_24",
+       "evx_id243354_0",
+       "evx_id74512_26",
+       "id192318",
+       "id190765",
+       "evx_id215449_1",
+       "evo_Molebe_79",
+       "evx_id67316655_10"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "evx_id256474_11",
+       "evx_id50532375_24",
+       "evx_id269233_18",
+       "evx_id243599_7",
+       "evx_id265859_15",
+       "id206467",
+       "id195864",
+       "evx_id205686_1",
+       "ltm_ethanmbappe79",
+       "evo_Molebe_79",
+       "evx_id79472_17"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id251773",
+       "id241854",
+       "id83051",
+       "id276305",
+       "evx_id78706_9",
+       "evx_id230132_24",
+       "id199434",
+       "id83049",
+       "evx_id257775_2",
+       "id235663",
+       "id275787"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id251773",
+       "id241854",
+       "id83051",
+       "id276305",
+       "evx_id78706_9",
+       "evx_id230132_24",
+       "id199434",
+       "id83049",
+       "evx_id257775_2",
+       "id235663",
+       "id275787"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id266389",
+       "id215565",
+       "id83051",
+       "id251917",
+       "evx_id247630_24",
+       "id83049",
+       "id266390",
+       "evx_id257775_2",
+       "evx_id78706_9",
+       "evx_id272562_5",
+       "id221479"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "evx_id73487_4",
+       "id236532",
+       "id231366",
+       "id233301",
+       "id212096",
+       "evo_Zema_78",
+       "id192318",
+       "evx_id215449_1",
+       "evx_id230132_24",
+       "evx_id223151_7",
+       "id50596345"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "evx_id256474_11",
+       "evx_id269233_18",
+       "id210044",
+       "evx_id273123_15",
+       "evx_id74512_26",
+       "id192318",
+       "id263765",
+       "evx_id215449_1",
+       "evx_id230132_24",
+       "evx_id67316655_10",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id266389",
+       "id215565",
+       "id83051",
+       "id251917",
+       "evx_id247630_24",
+       "id83049",
+       "id266390",
+       "evx_id257775_2",
+       "evx_id78706_9",
+       "evx_id272562_5",
+       "id221479"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id266389",
+       "id215565",
+       "id83051",
+       "id251917",
+       "evx_id247630_24",
+       "id83049",
+       "id266390",
+       "evx_id257775_2",
+       "evx_id78706_9",
+       "evx_id272562_5",
+       "id221479"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id87153",
+       "id217709",
+       "id246565",
+       "id243133",
+       "id232999",
+       "evx_id78706_9",
+       "evx_id277360_24",
+       "id259265",
+       "evx_id257775_2",
+       "id227562",
+       "id50590845"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evx_id248858_4",
+       "id232938",
+       "evx_id276172_22",
+       "id236532",
+       "evx_id257344_18",
+       "evx_id243354_0",
+       "id271739",
+       "evx_id74512_26",
+       "id247791",
+       "id272056",
+       "id210021"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evx_id256474_11",
+       "evx_id238354_14",
+       "evx_id243599_7",
+       "evx_id50532375_24",
+       "evx_id265859_15",
+       "evx_id264033_22",
+       "id265860",
+       "evx_id205686_1",
+       "ltm_ethanmbappe79",
+       "id268421",
+       "evx_id79428_5"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id87153",
+       "id217709",
+       "id246565",
+       "id243133",
+       "id232999",
+       "evx_id78706_9",
+       "evx_id277360_24",
+       "id259265",
+       "evx_id257775_2",
+       "id227562",
+       "id50590845"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "evx_id256474_11",
+       "evx_id243599_7",
+       "evx_id78569_22",
+       "evx_id50532375_24",
+       "evx_id212212_0",
+       "evx_id265859_15",
+       "id75178",
+       "id257075",
+       "id268940",
+       "evx_id67316655_10",
+       "evx_id84244_26"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "evx_id212839_4",
+       "evx_id50575036_1",
+       "evx_id273803_7",
+       "evx_id71412_16",
+       "id234205",
+       "evo_Chandler_77",
+       "id263765",
+       "id192318",
+       "evx_id247748_14",
+       "evx_id50405284_18",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50594307",
+       "evx_id257771_1",
+       "evx_id50532375_24",
+       "evx_id273123_15",
+       "evx_id243354_0",
+       "evo_Chandler_77",
+       "ltm_karetsas79",
+       "id192318",
+       "evx_id74512_26",
+       "evo_Molebe_79",
+       "evx_id67316655_10"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "evx_id276806_11",
+       "id224196",
+       "evx_id50532375_24",
+       "evx_id269233_18",
+       "evx_id273123_15",
+       "evo_Chandler_77",
+       "id192318",
+       "id263765",
+       "evx_id74512_26",
+       "evo_Molebe_79",
+       "id50596345"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "evx_id231474_4",
+       "id251615",
+       "id271755",
+       "id252802",
+       "id263836",
+       "evx_id257775_2",
+       "evx_id264231_24",
+       "evx_id78706_9",
+       "id246608",
+       "id237034",
+       "id247172"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "evx_id231474_4",
+       "id251615",
+       "id271755",
+       "id252802",
+       "id263836",
+       "evx_id257775_2",
+       "evx_id264231_24",
+       "evx_id78706_9",
+       "id246608",
+       "id237034",
+       "id247172"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id225149",
+       "evx_id257771_1",
+       "id241736",
+       "id236532",
+       "id265576",
+       "evo_Chandler_77",
+       "id276278",
+       "id262842",
+       "id192318",
+       "evx_id50405284_18",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id225149",
+       "evx_id257771_1",
+       "ltm_comuzzo79",
+       "evx_id269233_18",
+       "evx_id273123_15",
+       "evo_Chandler_77",
+       "id263765",
+       "id262842",
+       "id192318",
+       "evx_id67316655_10",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "evx_id76202_7",
+       "id224196",
+       "evx_id265859_15",
+       "evx_id50532375_24",
+       "evx_id269233_18",
+       "evo_Chandler_77",
+       "id192318",
+       "ltm_karetsas79",
+       "evx_id215449_1",
+       "evo_Molebe_79",
+       "evx_id67316655_10"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id255389",
+       "evx_id223354_9",
+       "id266387",
+       "id270086",
+       "id259939",
+       "evx_id257775_2",
+       "evx_id245170_24",
+       "id232999",
+       "id83049",
+       "evx_id245982_16_10",
+       "id50590845"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id255389",
+       "evx_id223354_9",
+       "id266387",
+       "id270086",
+       "id259939",
+       "evx_id257775_2",
+       "evx_id245170_24",
+       "id232999",
+       "id83049",
+       "evx_id245982_16_10",
+       "id50590845"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "evx_id212839_4",
+       "id210736",
+       "evx_id208073_16",
+       "id257090",
+       "id264401",
+       "id239093",
+       "evx_id230972_14",
+       "ltm_ethanmbappe76",
+       "evx_id209288_1",
+       "evx_id278230_22",
+       "evx_id50405284_18"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "evx_id261305_4",
+       "evx_id239704_0",
+       "id225100",
+       "id236532",
+       "id247649",
+       "evo_Chandler_77",
+       "ltm_ngumoha79",
+       "id192318",
+       "id188350",
+       "evx_id74512_26",
+       "evo_Molebe_79"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "evx_id272787_22",
+       "id224196",
+       "id208165",
+       "evx_id273123_15",
+       "evx_id50532375_24",
+       "evo_Chandler_77",
+       "id259633",
+       "id276602",
+       "id192318",
+       "evx_id215449_1",
+       "evx_id67316655_10"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id271949",
+       "id251804",
+       "id50557877",
+       "id246826",
+       "evx_id50563792_0",
+       "evx_id257771_1",
+       "evx_id77934_26",
+       "id190815",
+       "id199434",
+       "id200260",
+       "id277797"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id201269",
+       "id205988",
+       "id224221",
+       "id233301",
+       "id227067",
+       "id266937",
+       "id50561632",
+       "id232938",
+       "id240734",
+       "evx_id215449_1",
+       "id227092"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id238570",
+     "name": "Song Bum Keun",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      28,
+      23,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      30,
+      25,
+      77
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id257771_1",
+     "name": "Juranović",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 10,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      77,
+      79,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id203161",
+     "name": "Franke",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      40,
+      45,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      47,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id210719",
+     "name": "Kempf",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      59,
+      62,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      61,
+      64,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50563792_0",
+     "name": "Uduokhai",
+     "rating": 78,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      61,
+      63,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      65,
+      80
+     ],
+     "evos": [
+      "German Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "evx_id228007_14",
+     "name": "Lee Yeong Jae",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 167,
+     "leagueId": 83,
+     "clubId": 1477,
+     "card": [
+      80,
+      81,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      74
+     ],
+     "evos": [
+      "K League 1 Silver"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id268652_26",
+     "name": "Wiethaup",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      80,
+      81,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      71
+     ],
+     "evos": [
+      "Bronze Pro-Dribbler"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id223336_16",
+     "name": "Leandrinho",
+     "rating": 77,
+     "color": "rare_bronze",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 83,
+     "clubId": 110765,
+     "card": [
+      80,
+      75,
+      47
+     ],
+     "chem": 2,
+     "eff": [
+      81,
+      76,
+      48
+     ],
+     "evos": [
+      "K League 1 Bronze"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id71178",
+     "name": "El Mala",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 31,
+     "card": [
+      80,
+      73,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      75,
+      47
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.871,
+    "control": 82.6,
+    "attack": 81.53,
+    "defence": 77.33,
+    "net": 0.6185,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     81,
+     80
+    ],
+    "defence_cards": [
+     80,
+     80,
+     78,
+     77,
+     77,
+     72
+    ],
+    "p_att": 0.863,
+    "p_def": 0.1846,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 235.6,
+    "att_total": 214.27,
+    "def_total": 197.0
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "evx_id208679_4",
+     "name": "Himmelmann",
+     "rating": 72,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      40,
+      37,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      42,
+      39,
+      76
+     ],
+     "evos": [
+      "Silver Goalie #1"
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "evx_id257771_1",
+     "name": "Juranović",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 10,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      77,
+      79,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      82,
+      80
+     ],
+     "evos": [
+      "Silver Maestro"
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id248002",
+     "name": "Miron",
+     "rating": 68,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 39,
+     "leagueId": 330,
+     "clubId": 110752,
+     "card": [
+      46,
+      49,
+      67
+     ],
+     "chem": 2,
+     "eff": [
+      47,
+      50,
+      68
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id241736",
+     "name": "Bisseck",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      67,
+      67,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      69,
+      69,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id50563792_0",
+     "name": "Uduokhai",
+     "rating": 78,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1831,
+     "card": [
+      61,
+      63,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      63,
+      65,
+      80
+     ],
+     "evos": [
+      "German Defender"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id257376_7",
+     "name": "Lucas de Vega",
+     "rating": 79,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 330,
+     "clubId": 110752,
+     "card": [
+      79,
+      81,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      71
+     ],
+     "evos": [
+      "Romanian Superliga Silver"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evx_id268652_26",
+     "name": "Wiethaup",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 20,
+     "clubId": 1832,
+     "card": [
+      80,
+      81,
+      69
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      71
+     ],
+     "evos": [
+      "Bronze Pro-Dribbler"
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "evx_id252434_9_10",
+     "name": "Mawa",
+     "rating": 79,
+     "color": "rare_bronze",
+     "position": "ST",
+     "nationId": 36,
+     "leagueId": 330,
+     "clubId": 113378,
+     "card": [
+      80,
+      73,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      75,
+      56
+     ],
+     "evos": [
+      "Romanian Superliga Bronze",
+      "Physical Striker Upgrade"
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id71178",
+     "name": "El Mala",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 31,
+     "card": [
+      80,
+      73,
+      45
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      75,
+      47
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.8661,
+    "control": 82.6,
+    "attack": 81.87,
+    "defence": 76.67,
+    "net": 0.6609,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     83,
+     82,
+     82
+    ],
+    "attack_cards": [
+     82,
+     82,
+     82,
+     80
+    ],
+    "defence_cards": [
+     80,
+     80,
+     79,
+     77,
+     76,
+     68
+    ],
+    "p_att": 0.9104,
+    "p_def": 0.1976,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 234.8,
+    "att_total": 216.93,
+    "def_total": 204.17
+   }
+  }
+ ],
+ "not_owned": [],
+ "variant": {
+  "id": "allevo",
+  "label": "All Evos",
+  "exclude": [],
+  "include": "evos_all"
+ },
+ "evos_seen": [
+  "Albiceleste Upgrade",
+  "Austrian Bundesliga Bronze",
+  "Austrian Bundesliga Silver",
+  "Bronze Master-Shooter",
+  "Bronze Pro-Dribbler",
+  "Defender Control Upgrade",
+  "Destined for Glory Upgrade",
+  "Future Stars Upgrade",
+  "German Defender",
+  "Heritage Upgrade",
+  "Indian League Bronze",
+  "K League 1 Bronze",
+  "K League 1 Silver",
+  "LPF Gold",
+  "Les Bleus Defender",
+  "Midfielder Attack Upgrade",
+  "Pacy Bronze",
+  "Physical Striker Upgrade",
+  "Romanian Superliga Bronze",
+  "Romanian Superliga Silver",
+  "Scottish Premiership Bronze",
+  "Scottish Premiership Silver",
+  "Silver Goalie #1",
+  "Silver Maestro",
+  "Squad Foundations Upgrade",
+  "Swiss Super League Bronze",
+  "Swiss Super League Silver",
+  "TOTW Upgrade",
+  "Thunderstruck Upgrade",
+  "Ultimate Scream Upgrade"
+ ],
+ "built": "2026-12-26 21:54 UTC",
+ "week": "2026-12-28",
+ "changed": "2026-12-26 21:54 UTC"
+}
