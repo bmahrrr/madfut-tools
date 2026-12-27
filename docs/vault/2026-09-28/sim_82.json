@@ -1,0 +1,1376 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "82",
+  "cap": 82,
+  "boosts": [
+   {
+    "on": "club",
+    "id": 5,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   },
+   {
+    "on": "club",
+    "id": 1,
+    "att": 3,
+    "ctl": 0,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id258789",
+     "name": "Misa",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      38,
+      28,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      30,
+      86
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id244067",
+     "name": "Lacroix",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      63,
+      63,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      67,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227383",
+     "name": "Buchanan",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 70,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      58,
+      61,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257711",
+     "name": "Calafiori",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 27,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      73,
+      75,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id206517",
+     "name": "Grealish",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      80,
+      83,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      56
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id238616",
+     "name": "Pedro Neto",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "RM",
+     "nationId": 38,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      81,
+      78,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      82,
+      47
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id239761",
+     "name": "Maanum",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 36,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      80,
+      81,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      83,
+      73
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id235790",
+     "name": "Havertz",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      79,
+      77,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      79,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id272001",
+     "name": "Ramírez",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 56,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      81,
+      76,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      80,
+      45
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5915,
+    "control": 84.2,
+    "attack": 84.23,
+    "defence": 85.25,
+    "net": 0.3699,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     85,
+     83,
+     82
+    ],
+    "attack_cards": [
+     85,
+     85,
+     85,
+     84,
+     82
+    ],
+    "defence_cards": [
+     86,
+     86,
+     85,
+     84
+    ],
+    "p_att": 0.6588,
+    "p_def": 0.8836,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 229.4,
+    "att_total": 220.48,
+    "def_total": 207.5,
+    "round_robin": {
+     "points": 2.483,
+     "teams": 71
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id258789",
+       "id232488",
+       "id227383",
+       "id244067",
+       "id50541306",
+       "ltm_ngumoha82",
+       "id50522413",
+       "id220697",
+       "id76687",
+       "id50416920",
+       "id272001"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id258789",
+       "id244067",
+       "id227383",
+       "id232488",
+       "ltm_espart82",
+       "ltm_ngumoha82",
+       "id220697",
+       "id50522413",
+       "id238616",
+       "id251852",
+       "id50416920"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id258789",
+       "ltm_comuzzo82",
+       "id227383",
+       "id244067",
+       "id233747",
+       "id245367",
+       "id233751",
+       "id200260",
+       "id76687",
+       "id50599622",
+       "id272001"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id219522",
+       "id239301",
+       "id227383",
+       "id232488",
+       "id50522413",
+       "id206517",
+       "id263370",
+       "id220697",
+       "id183898",
+       "id50416920",
+       "id235790"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id258789",
+       "ltm_comuzzo82",
+       "id244067",
+       "id227383",
+       "id233747",
+       "id238616",
+       "id233751",
+       "id200260",
+       "id76687",
+       "id67363653",
+       "id50599622"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id258789",
+       "id244067",
+       "id227383",
+       "id263013",
+       "id238616",
+       "id220697",
+       "id247394",
+       "id76687",
+       "id239761",
+       "id50416920",
+       "id272001"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id258789",
+       "id244067",
+       "id227383",
+       "id263012",
+       "id206517",
+       "id247394",
+       "id220697",
+       "id76687",
+       "id239761",
+       "id50416920",
+       "id272001"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id258789",
+       "id232488",
+       "id227383",
+       "id244067",
+       "ltm_ngumoha82",
+       "id247394",
+       "id263370",
+       "id238616",
+       "id220697",
+       "id239761",
+       "id50416920"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id219522",
+       "id236506",
+       "id232488",
+       "id227383",
+       "id206517",
+       "id50522413",
+       "id263370",
+       "id183898",
+       "id220697",
+       "id50416920",
+       "id235790"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id258789",
+       "id227383",
+       "id232488",
+       "id244067",
+       "id238616",
+       "id226987",
+       "id263370",
+       "id76687",
+       "id239761",
+       "id50416920",
+       "id272001"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id258789",
+       "id257711",
+       "id227383",
+       "id244067",
+       "id243657",
+       "id272224",
+       "ltm_ngumoha82",
+       "id239761",
+       "id76687",
+       "id272001",
+       "id50416920"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id258789",
+       "id232488",
+       "id244067",
+       "id227383",
+       "id50541306",
+       "ltm_espart82",
+       "id206517",
+       "id220697",
+       "id238616",
+       "id251852",
+       "id50416920"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id258789",
+       "id232488",
+       "id227383",
+       "id244067",
+       "ltm_espart82",
+       "id233747",
+       "id245367",
+       "id233751",
+       "id200260",
+       "id242516",
+       "id251852"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id219522",
+       "id232488",
+       "id239301",
+       "id236506",
+       "id259240",
+       "id50522413",
+       "id206517",
+       "id220697",
+       "id183898",
+       "id235790",
+       "id50416920"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id258789",
+       "id227383",
+       "id232488",
+       "id244067",
+       "ltm_espart82",
+       "id233747",
+       "id242516",
+       "id245367",
+       "id200260",
+       "id50599622",
+       "id251852"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id258789",
+       "id263007",
+       "id275192",
+       "id227383",
+       "id244067",
+       "id243657",
+       "id220697",
+       "id50522413",
+       "id239761",
+       "id272001",
+       "id50416920"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id238212",
+       "id227096",
+       "id227383",
+       "id244067",
+       "ltm_comuzzo82",
+       "id243657",
+       "id247394",
+       "id259240",
+       "id220697",
+       "id50416920",
+       "id262330"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id258789",
+       "id257711",
+       "id244067",
+       "id227383",
+       "id232488",
+       "id248550",
+       "id259240",
+       "id247394",
+       "id220697",
+       "id67352494",
+       "id50574680"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id238212",
+       "id227096",
+       "id248207",
+       "id192366",
+       "ltm_comuzzo82",
+       "id50605894",
+       "id50522413",
+       "id220697",
+       "id183898",
+       "id235790",
+       "id262330"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id258789",
+       "id257711",
+       "id227383",
+       "ltm_comuzzo82",
+       "id244067",
+       "id248550",
+       "id244675",
+       "id263370",
+       "id272001",
+       "id50416920",
+       "id67352494"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id271860",
+       "id234396",
+       "id244067",
+       "id50568180",
+       "id227383",
+       "id243657",
+       "id50522413",
+       "id263370",
+       "id220697",
+       "id50416920",
+       "id272001"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id238212",
+       "id227096",
+       "id244067",
+       "id227383",
+       "ltm_comuzzo82",
+       "id243657",
+       "id220697",
+       "id259240",
+       "id247394",
+       "id262330",
+       "id50416920"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id258789",
+       "id257711",
+       "id227383",
+       "id244067",
+       "id232488",
+       "id248550",
+       "id247394",
+       "id220697",
+       "id263370",
+       "id50574680",
+       "id67352494"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id238212",
+       "id227096",
+       "id244067",
+       "id248550",
+       "id257711",
+       "ltm_espart82",
+       "id220697",
+       "id259240",
+       "id50522413",
+       "id251852",
+       "id67379904"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id258789",
+       "id257711",
+       "id227383",
+       "id232488",
+       "id244067",
+       "id248550",
+       "id220697",
+       "id50605894",
+       "id50538238",
+       "id67352494",
+       "id50416920"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id271860",
+       "id50566044",
+       "id244067",
+       "id50568180",
+       "id227383",
+       "id243657",
+       "id238616",
+       "id220697",
+       "id50522413",
+       "id76687",
+       "id50416920"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258789",
+       "id50593513",
+       "id248550",
+       "id244067",
+       "id50568180",
+       "ltm_espart82",
+       "id206517",
+       "id220697",
+       "id50522413",
+       "id76687",
+       "id50574680"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258789",
+       "id257711",
+       "id232488",
+       "id227383",
+       "id244067",
+       "id248550",
+       "ltm_ngumoha82",
+       "id220697",
+       "id244675",
+       "id76687",
+       "id50416920"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id238212",
+       "id227096",
+       "id248207",
+       "id192366",
+       "id275192",
+       "id50605894",
+       "id206517",
+       "id50522413",
+       "id220697",
+       "id183898",
+       "id266996"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258789",
+       "id257711",
+       "id232488",
+       "id227383",
+       "id244067",
+       "id248550",
+       "ltm_ngumoha82",
+       "id220697",
+       "id244675",
+       "id76687",
+       "id50416920"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id258789",
+     "name": "Misa",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      38,
+      28,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      30,
+      86
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id244067",
+     "name": "Lacroix",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      63,
+      63,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      67,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257711",
+     "name": "Calafiori",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 27,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      73,
+      75,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      77,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227383",
+     "name": "Buchanan",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 70,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      58,
+      61,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_ngumoha82",
+     "name": "Ngumoha",
+     "rating": 82,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      83,
+      80,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      82,
+      49
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      57
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id238616",
+     "name": "Pedro Neto",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "RM",
+     "nationId": 38,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      81,
+      78,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      82,
+      47
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id239761",
+     "name": "Maanum",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 36,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      80,
+      81,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      83,
+      73
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id272001",
+     "name": "Ramírez",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 56,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      81,
+      76,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      80,
+      45
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id235790",
+     "name": "Havertz",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      79,
+      77,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      79,
+      55
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5058,
+    "control": 83.6,
+    "attack": 84.77,
+    "defence": 85.25,
+    "net": 0.3635,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     83,
+     82,
+     82
+    ],
+    "attack_cards": [
+     85,
+     85,
+     85,
+     85,
+     84
+    ],
+    "defence_cards": [
+     86,
+     86,
+     85,
+     84
+    ],
+    "p_att": 0.7797,
+    "p_def": 0.8836,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 228.0,
+    "att_total": 219.22,
+    "def_total": 207.5
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id258789",
+     "name": "Misa",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 45,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      38,
+      28,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      30,
+      86
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id246414",
+     "name": "Knaak",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 10,
+     "card": [
+      65,
+      68,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      70,
+      83
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227383",
+     "name": "Buchanan",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 70,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      58,
+      61,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      65,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id244067",
+     "name": "Lacroix",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      63,
+      63,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      67,
+      85
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id206517",
+     "name": "Grealish",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      80,
+      83,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      85,
+      56
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50522413",
+     "name": "Groß",
+     "rating": 81,
+     "color": "totw_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      79,
+      83,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      85,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id259240",
+     "name": "Wharton",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1799,
+     "card": [
+      73,
+      82,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      84,
+      77
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id247394",
+     "name": "Kulusevski",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 46,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      80,
+      82,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      84,
+      65
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id220697",
+     "name": "Maddison",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 18,
+     "card": [
+      81,
+      84,
+      55
+     ],
+     "chem": 3,
+     "eff": [
+      83,
+      86,
+      57
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id239761",
+     "name": "Maanum",
+     "rating": 82,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 36,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      80,
+      81,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      83,
+      73
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id272001",
+     "name": "Ramírez",
+     "rating": 81,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 56,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      81,
+      76,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      80,
+      45
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6634,
+    "control": 84.8,
+    "attack": 83.56,
+    "defence": 85.0,
+    "net": 0.2922,
+    "vs_reddit": null,
+    "control_cards": [
+     86,
+     85,
+     85,
+     84,
+     84
+    ],
+    "attack_cards": [
+     85,
+     85,
+     83,
+     82,
+     82
+    ],
+    "defence_cards": [
+     86,
+     86,
+     85,
+     83
+    ],
+    "p_att": 0.4955,
+    "p_def": 0.8042,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 231.8,
+    "att_total": 226.13,
+    "def_total": 202.75
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-27 05:10 UTC",
+ "week": "2026-09-28",
+ "changed": "2026-12-27 05:10 UTC"
+}

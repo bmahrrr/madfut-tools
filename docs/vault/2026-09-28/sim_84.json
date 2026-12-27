@@ -1,0 +1,1381 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "84",
+  "cap": 84,
+  "boosts": [],
+  "bonuses": [
+   {
+    "kind": "clubs",
+    "min": 5,
+    "att": 3,
+    "ctl": 0,
+    "def": 0
+   },
+   {
+    "kind": "nations",
+    "min": 4,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "5-2-1-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id213536",
+     "name": "Crépeau",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 70,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      35,
+      34,
+      74
+     ],
+     "chem": 2,
+     "eff": [
+      41,
+      37,
+      77
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id210514",
+     "name": "João Cancelo",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      87,
+      85
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id227678",
+     "name": "Konsa",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      67,
+      73,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      77,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227119",
+     "name": "Catley",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 195,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      75,
+      79,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50585117",
+     "name": "De Almeida",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      55,
+      62,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      66,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      86
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      90,
+      82
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id194765",
+     "name": "Griezmann",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      84,
+      85,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      89,
+      67
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id188545",
+     "name": "Lewandowski",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 37,
+     "leagueId": 39,
+     "clubId": 693,
+     "card": [
+      84,
+      78,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      89,
+      80,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50583500",
+     "name": "Adeyemi",
+     "rating": 83,
+     "color": "otw",
+     "position": "RM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      84,
+      78,
+      45
+     ],
+     "chem": 2,
+     "eff": [
+      90,
+      81,
+      48
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6437,
+    "control": 88.4,
+    "attack": 89.8,
+    "defence": 84.5,
+    "net": 0.3429,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     87
+    ],
+    "attack_cards": [
+     91,
+     90,
+     89,
+     88
+    ],
+    "defence_cards": [
+     88,
+     87,
+     86,
+     85,
+     84,
+     77
+    ],
+    "p_att": 1.0,
+    "p_def": 0.0299,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 255.0,
+    "att_total": 228.73,
+    "def_total": 229.33,
+    "swaps_checked": 44622,
+    "round_robin": {
+     "points": 2.0323,
+     "teams": 75
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id258680",
+       "id212218",
+       "ltm_comuzzo84",
+       "id227678",
+       "ltm_espart84",
+       "id50596036",
+       "id218667",
+       "id245872",
+       "id264936",
+       "id170369",
+       "id20801"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id245824",
+       "id212218",
+       "id227678",
+       "ltm_comuzzo84",
+       "ltm_espart84",
+       "id235794",
+       "id245872",
+       "id237692",
+       "id264936",
+       "id50583500",
+       "id20801"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id245824",
+       "id227316",
+       "ltm_comuzzo84",
+       "id227678",
+       "id242896",
+       "id235794",
+       "id237692",
+       "id245872",
+       "id264936",
+       "id216549",
+       "id267531"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id264895",
+       "id227316",
+       "id50585117",
+       "id227678",
+       "id245872",
+       "id235794",
+       "id194765",
+       "id220697",
+       "id237692",
+       "id179527",
+       "id226890"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id193698",
+       "id227316",
+       "ltm_comuzzo84",
+       "id229476",
+       "id242896",
+       "id261740",
+       "id259633",
+       "ltm_karetsas84",
+       "id246630",
+       "id216549",
+       "id267531"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id245824",
+       "id227678",
+       "ltm_comuzzo84",
+       "id256197",
+       "ltm_ngumoha84",
+       "id245872",
+       "id220697",
+       "id264936",
+       "id237692",
+       "id20801",
+       "id50574092"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id245824",
+       "ltm_comuzzo84",
+       "id227678",
+       "id240130",
+       "id235794",
+       "id218667",
+       "id245872",
+       "id264936",
+       "id237692",
+       "id170369",
+       "id20801"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id245824",
+       "id227678",
+       "id50606840",
+       "ltm_comuzzo84",
+       "id235794",
+       "id245872",
+       "id220697",
+       "id264936",
+       "id237692",
+       "id20801",
+       "id50574092"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id264895",
+       "id227316",
+       "id227678",
+       "id50585117",
+       "id235794",
+       "id245872",
+       "id220697",
+       "id237692",
+       "id194765",
+       "id179527",
+       "id226890"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id245824",
+       "ltm_comuzzo84",
+       "id50606840",
+       "id227678",
+       "ltm_ngumoha84",
+       "id245872",
+       "id235794",
+       "id264936",
+       "id237692",
+       "id50574092",
+       "id20801"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id245824",
+       "id50605554",
+       "id227678",
+       "id251805",
+       "ltm_espart84",
+       "id245872",
+       "id50596036",
+       "id237692",
+       "id264936",
+       "id50583500",
+       "id20801"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id245824",
+       "id212218",
+       "ltm_comuzzo84",
+       "id227678",
+       "ltm_espart84",
+       "id245872",
+       "id235794",
+       "id237692",
+       "id264936",
+       "id20801",
+       "id50583500"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id67349089",
+       "ltm_comuzzo84",
+       "id240130",
+       "id227316",
+       "id242896",
+       "ltm_espart84",
+       "id50596036",
+       "id50575428",
+       "id264309",
+       "id267531",
+       "id216549"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id245824",
+       "id227678",
+       "id50585117",
+       "id50406968",
+       "ltm_ethanmbappe84",
+       "id245872",
+       "id235794",
+       "id194765",
+       "id237692",
+       "id226890",
+       "id179527"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id67349089",
+       "id212218",
+       "id227316",
+       "ltm_comuzzo84",
+       "id242896",
+       "ltm_espart84",
+       "id50596036",
+       "id170369",
+       "id216549",
+       "id20801",
+       "id267531"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id245824",
+       "id210514",
+       "id227678",
+       "id50606840",
+       "ltm_comuzzo84",
+       "id231281",
+       "id218667",
+       "id264309",
+       "id237692",
+       "id50583500",
+       "id20801"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id245824",
+       "id210514",
+       "ltm_comuzzo84",
+       "id227678",
+       "id50606840",
+       "id231281",
+       "id197781",
+       "id264309",
+       "id237692",
+       "id20801",
+       "id230142"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id245824",
+       "id251805",
+       "ltm_comuzzo84",
+       "id212218",
+       "id227678",
+       "ltm_espart84",
+       "id245872",
+       "id264936",
+       "id237692",
+       "id50583500",
+       "id20801"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id264895",
+       "id210514",
+       "id240439",
+       "id263013",
+       "id267339",
+       "id231281",
+       "id218667",
+       "id245872",
+       "id194765",
+       "id188545",
+       "id50583500"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id245824",
+       "id251805",
+       "id227678",
+       "ltm_comuzzo84",
+       "id212218",
+       "ltm_espart84",
+       "id264936",
+       "id245872",
+       "id237692",
+       "id20801",
+       "id50583500"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id258680",
+       "id210514",
+       "id227119",
+       "id227678",
+       "ltm_comuzzo84",
+       "id231281",
+       "id264309",
+       "id245872",
+       "id218667",
+       "id170369",
+       "id20801"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id258680",
+       "id210514",
+       "id227119",
+       "id227678",
+       "ltm_comuzzo84",
+       "id231281",
+       "id264309",
+       "id245872",
+       "id218667",
+       "id170369",
+       "id20801"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id245824",
+       "id251805",
+       "id227678",
+       "id212218",
+       "ltm_comuzzo84",
+       "ltm_espart84",
+       "id245872",
+       "id237692",
+       "id264936",
+       "id50583500",
+       "id20801"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id213536",
+       "id210514",
+       "id268486",
+       "id240130",
+       "id237678",
+       "id231281",
+       "id218667",
+       "id245872",
+       "id194765",
+       "id188545",
+       "id233364"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id245824",
+       "id251805",
+       "ltm_comuzzo84",
+       "id227678",
+       "id50606840",
+       "id238074",
+       "id245872",
+       "id264936",
+       "id237692",
+       "id50574092",
+       "id20801"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258680",
+       "id210514",
+       "id227678",
+       "id212218",
+       "ltm_comuzzo84",
+       "id231281",
+       "id50596036",
+       "id197781",
+       "id245872",
+       "id264936",
+       "id20801"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id245824",
+       "id210514",
+       "id227678",
+       "id212218",
+       "id240130",
+       "id231281",
+       "id235794",
+       "id197781",
+       "id245872",
+       "id264936",
+       "id20801"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id245824",
+       "id251805",
+       "id212218",
+       "ltm_comuzzo84",
+       "id227678",
+       "ltm_espart84",
+       "id235794",
+       "id237692",
+       "id245872",
+       "id264936",
+       "id50583500"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id213536",
+       "id210514",
+       "id227119",
+       "id50585117",
+       "id50552469",
+       "id231281",
+       "id235794",
+       "id245872",
+       "id194765",
+       "id218667",
+       "id188545"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id245824",
+       "id251805",
+       "id227678",
+       "ltm_comuzzo84",
+       "id50606840",
+       "id238074",
+       "sp_ngumoha84",
+       "id237692",
+       "id245872",
+       "id264936",
+       "id20801"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "5-3-2",
+   "chem": 29,
+   "players": [
+    {
+     "id": "id213536",
+     "name": "Crépeau",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 70,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      35,
+      34,
+      74
+     ],
+     "chem": 2,
+     "eff": [
+      41,
+      37,
+      77
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id210514",
+     "name": "João Cancelo",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      87,
+      85
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id227678",
+     "name": "Konsa",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      67,
+      73,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      77,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50585117",
+     "name": "De Almeida",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      55,
+      62,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      66,
+      84
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id227119",
+     "name": "Catley",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 195,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      75,
+      79,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      82,
+      83,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      86
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      90,
+      82
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id194765",
+     "name": "Griezmann",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      84,
+      85,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      89,
+      67
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50583500",
+     "name": "Adeyemi",
+     "rating": 83,
+     "color": "otw",
+     "position": "RM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      84,
+      78,
+      45
+     ],
+     "chem": 2,
+     "eff": [
+      90,
+      81,
+      48
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id188545",
+     "name": "Lewandowski",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 37,
+     "leagueId": 39,
+     "clubId": 693,
+     "card": [
+      84,
+      78,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      89,
+      80,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6437,
+    "control": 88.4,
+    "attack": 89.8,
+    "defence": 84.5,
+    "net": 0.3429,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     87
+    ],
+    "attack_cards": [
+     91,
+     90,
+     89,
+     88
+    ],
+    "defence_cards": [
+     88,
+     87,
+     86,
+     85,
+     84,
+     77
+    ],
+    "p_att": 1.0,
+    "p_def": 0.0299,
+    "chem": 29,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 255.0,
+    "att_total": 228.73,
+    "def_total": 229.33
+   }
+  },
+  {
+   "formation": "5-3-2",
+   "chem": 28,
+   "players": [
+    {
+     "id": "id213536",
+     "name": "Crépeau",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "GK",
+     "nationId": 70,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      35,
+      34,
+      74
+     ],
+     "chem": 2,
+     "eff": [
+      41,
+      37,
+      77
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id210514",
+     "name": "João Cancelo",
+     "rating": 83,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 241,
+     "card": [
+      80,
+      83,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      87,
+      85
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id268486",
+     "name": "Clark",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 9,
+     "card": [
+      52,
+      56,
+      69
+     ],
+     "chem": 2,
+     "eff": [
+      58,
+      59,
+      72
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id240130",
+     "name": "Éder Militão",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      68,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      75,
+      88
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id237678",
+     "name": "Konaté",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      58,
+      66,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      70,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      88,
+      86
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id218667",
+     "name": "Bernardo Silva",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 38,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      81,
+      84,
+      68
+     ],
+     "chem": 3,
+     "eff": [
+      88,
+      88,
+      72
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      86,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      90,
+      82
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id194765",
+     "name": "Griezmann",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 39,
+     "clubId": 112606,
+     "card": [
+      84,
+      85,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      89,
+      67
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id188545",
+     "name": "Lewandowski",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 37,
+     "leagueId": 39,
+     "clubId": 693,
+     "card": [
+      84,
+      78,
+      49
+     ],
+     "chem": 1,
+     "eff": [
+      89,
+      80,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id265025",
+     "name": "Cerci",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 1,
+     "card": [
+      83,
+      77,
+      59
+     ],
+     "chem": 2,
+     "eff": [
+      89,
+      80,
+      62
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6437,
+    "control": 88.4,
+    "attack": 89.47,
+    "defence": 82.5,
+    "net": 0.3406,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     89,
+     88,
+     88,
+     87
+    ],
+    "attack_cards": [
+     91,
+     89,
+     89,
+     88
+    ],
+    "defence_cards": [
+     88,
+     87,
+     86,
+     85,
+     77,
+     72
+    ],
+    "p_att": 1.0,
+    "p_def": 0.0229,
+    "chem": 28,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 255.0,
+    "att_total": 232.73,
+    "def_total": 220.33
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-27 05:44 UTC",
+ "week": "2026-09-28",
+ "changed": "2026-12-27 05:44 UTC"
+}

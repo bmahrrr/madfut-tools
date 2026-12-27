@@ -1,0 +1,1382 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "86",
+  "cap": 86,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 14,
+    "att": 2,
+    "ctl": 2,
+    "def": 0
+   },
+   {
+    "on": "club",
+    "id": 243,
+    "att": 2,
+    "ctl": 2,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id205812",
+     "name": "Terracciano",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      32,
+      26,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      28,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id67310399",
+     "name": "Varane",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      67,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo86",
+     "name": "Comuzzo",
+     "rating": 86,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      64,
+      72,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      74,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50752",
+     "name": "King",
+     "rating": 86,
+     "color": "hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      67,
+      70,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      74,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_ngumoha86",
+     "name": "Ngumoha",
+     "rating": 86,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      86,
+      84,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      54
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id227271",
+     "name": "Williams",
+     "rating": 86,
+     "color": "hero",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 114605,
+     "card": [
+      85,
+      85,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50508651",
+     "name": "Modrić",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      83,
+      87,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      90,
+      86
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Rogers_86",
+     "name": "Rogers",
+     "rating": 86,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 12,
+     "card": [
+      85,
+      86,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      69
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67336134",
+     "name": "White",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      75,
+      58
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      79,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id239261",
+     "name": "Larsson",
+     "rating": 86,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 46,
+     "leagueId": 50,
+     "clubId": 114605,
+     "card": [
+      87,
+      76,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      78,
+      53
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.665,
+    "control": 89.2,
+    "attack": 88.28,
+    "defence": 86.0,
+    "net": 0.3709,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     89,
+     89,
+     88
+    ],
+    "attack_cards": [
+     90,
+     89,
+     89,
+     89,
+     84
+    ],
+    "defence_cards": [
+     89,
+     89,
+     87,
+     79
+    ],
+    "p_att": 0.761,
+    "p_def": 0.2747,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Alexander-Arnold"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 247.6,
+    "att_total": 236.24,
+    "def_total": 206.5,
+    "round_robin": {
+     "points": 2.2047,
+     "teams": 77
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id44897",
+       "ltm_comuzzo86",
+       "id5467",
+       "id50752",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id15723",
+       "id239261",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id44897",
+       "ltm_comuzzo86",
+       "id5467",
+       "id50752",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id237692",
+       "id239261",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id44897",
+       "id50559326",
+       "id50752",
+       "ltm_comuzzo86",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id227271",
+       "id67110261",
+       "id237692",
+       "id1845",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id252154",
+       "ltm_comuzzo86",
+       "id50752",
+       "id50606840",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id50508651",
+       "id227271",
+       "id231281",
+       "id67336134",
+       "id67335223"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id44897",
+       "id50752",
+       "ltm_comuzzo86",
+       "id5467",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id15723",
+       "id239261",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id44897",
+       "ltm_comuzzo86",
+       "id5467",
+       "id50752",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id15723",
+       "evo_Rogers_86",
+       "id67336134",
+       "id239261"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id44897",
+       "id50752",
+       "ltm_comuzzo86",
+       "id5467",
+       "ltm_ngumoha86",
+       "id227271",
+       "id67110261",
+       "id237692",
+       "evo_Rogers_86",
+       "id67336134",
+       "id239261"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id44897",
+       "id50559326",
+       "ltm_comuzzo86",
+       "id50752",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id237692",
+       "evo_Rogers_86",
+       "id67336134",
+       "id1845"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id252154",
+       "id67229397",
+       "ltm_comuzzo86",
+       "id50752",
+       "ltm_ngumoha86",
+       "id50508651",
+       "id227271",
+       "id231281",
+       "evo_Rogers_86",
+       "id181783",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id44897",
+       "ltm_comuzzo86",
+       "id50752",
+       "id5467",
+       "ltm_ngumoha86",
+       "id67116627",
+       "id227271",
+       "id15723",
+       "evo_Rogers_86",
+       "id67336134",
+       "id239261"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id259532",
+       "id67310399",
+       "id50752",
+       "ltm_comuzzo86",
+       "ltm_espart86",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "evo_Rogers_86",
+       "id237692",
+       "id239261",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id44897",
+       "id278046",
+       "ltm_comuzzo86",
+       "id50752",
+       "ltm_espart86",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "evo_Rogers_86",
+       "id237692",
+       "id67335223",
+       "id67336134"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id44897",
+       "id50752",
+       "ltm_comuzzo86",
+       "id240130",
+       "evo_Can_85",
+       "ltm_espart86",
+       "ltm_ngumoha86",
+       "evo_Rogers_86",
+       "id231281",
+       "id67336134",
+       "id67158233"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id252154",
+       "id50606840",
+       "id50752",
+       "ltm_comuzzo86",
+       "id227271",
+       "id50508651",
+       "ltm_ngumoha86",
+       "evo_Rogers_86",
+       "id231281",
+       "id67336134",
+       "id67335223"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id44897",
+       "id50752",
+       "id240130",
+       "ltm_comuzzo86",
+       "ltm_espart86",
+       "evo_Can_85",
+       "ltm_ngumoha86",
+       "id67335223",
+       "id50409660",
+       "id50593503",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id44897",
+       "id275092",
+       "id5467",
+       "id50752",
+       "ltm_comuzzo86",
+       "id231281",
+       "id227271",
+       "id67110261",
+       "evo_Rogers_86",
+       "id67336134",
+       "id1845"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id44897",
+       "id275092",
+       "id50752",
+       "ltm_comuzzo86",
+       "id5467",
+       "id231281",
+       "id67110261",
+       "id227271",
+       "evo_Rogers_86",
+       "id67336134",
+       "id239261"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id44897",
+       "id239231",
+       "id50752",
+       "ltm_comuzzo86",
+       "id240130",
+       "id5467",
+       "id262285",
+       "id227271",
+       "evo_Rogers_86",
+       "id67336134",
+       "id67335223"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id193080",
+       "id210035",
+       "id50752",
+       "id67229397",
+       "id67310399",
+       "id231281",
+       "id50508651",
+       "id227271",
+       "evo_Rogers_86",
+       "id181783",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id44897",
+       "id239231",
+       "ltm_comuzzo86",
+       "id50752",
+       "id50559326",
+       "id5467",
+       "id67116627",
+       "id50538238",
+       "evo_Rogers_86",
+       "id330",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id44897",
+       "id275092",
+       "ltm_comuzzo86",
+       "id50559326",
+       "id50752",
+       "id231281",
+       "id67110261",
+       "id237692",
+       "id227271",
+       "id67336134",
+       "id330"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id44897",
+       "id275092",
+       "id50752",
+       "ltm_comuzzo86",
+       "id50559326",
+       "id231281",
+       "id227271",
+       "id8473",
+       "id67110261",
+       "id67336134",
+       "id1845"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id44897",
+       "id239231",
+       "ltm_comuzzo86",
+       "id50752",
+       "id240130",
+       "id5467",
+       "id67110261",
+       "id227271",
+       "id262285",
+       "id67336134",
+       "id330"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id259532",
+       "id210035",
+       "ltm_comuzzo86",
+       "id239580",
+       "id50752",
+       "id231281",
+       "id67110261",
+       "id227271",
+       "id50508651",
+       "id67336134",
+       "id181783"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id44897",
+       "id239231",
+       "ltm_comuzzo86",
+       "id50752",
+       "id240130",
+       "id5467",
+       "id67110261",
+       "id227271",
+       "id67116627",
+       "id239261",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id44897",
+       "id275092",
+       "ltm_comuzzo86",
+       "id5467",
+       "id50752",
+       "id231281",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id227271",
+       "id15723",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id44897",
+       "id275092",
+       "ltm_comuzzo86",
+       "id50559326",
+       "id50752",
+       "id231281",
+       "ltm_ngumoha86",
+       "id227271",
+       "id67110261",
+       "id237692",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id44897",
+       "id239231",
+       "ltm_comuzzo86",
+       "id240130",
+       "id50752",
+       "id5467",
+       "ltm_ngumoha86",
+       "id262285",
+       "id227271",
+       "id237692",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id193080",
+       "id210035",
+       "id67229397",
+       "id67310399",
+       "id50583165",
+       "id231281",
+       "ltm_ngumoha86",
+       "id50508651",
+       "id227271",
+       "id237692",
+       "id67336134"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id44897",
+       "id239231",
+       "id240130",
+       "id50752",
+       "ltm_comuzzo86",
+       "id5467",
+       "ltm_ngumoha86",
+       "id67110261",
+       "id262285",
+       "id15723",
+       "id67336134"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id252154",
+     "name": "Carnesecchi",
+     "rating": 86,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      31,
+      32,
+      86
+     ],
+     "chem": 3,
+     "eff": [
+      33,
+      34,
+      88
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "ltm_comuzzo86",
+     "name": "Comuzzo",
+     "rating": 86,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      64,
+      72,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      74,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67310399",
+     "name": "Varane",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      67,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50583165",
+     "name": "Gvardiol",
+     "rating": 85,
+     "color": "partners",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      74,
+      75,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      77,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_ngumoha86",
+     "name": "Ngumoha",
+     "rating": 86,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      86,
+      84,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      54
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id227271",
+     "name": "Williams",
+     "rating": 86,
+     "color": "hero",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 114605,
+     "card": [
+      85,
+      85,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50508651",
+     "name": "Modrić",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      83,
+      87,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      90,
+      86
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Rogers_86",
+     "name": "Rogers",
+     "rating": 86,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 12,
+     "card": [
+      85,
+      86,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      69
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67336134",
+     "name": "White",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      75,
+      58
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      79,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id330",
+     "name": "Keane",
+     "rating": 86,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 25,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      87,
+      79,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      81,
+      49
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.665,
+    "control": 89.2,
+    "attack": 88.28,
+    "defence": 87.5,
+    "net": 0.3559,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     89,
+     89,
+     88
+    ],
+    "attack_cards": [
+     90,
+     89,
+     89,
+     89,
+     84
+    ],
+    "defence_cards": [
+     89,
+     88,
+     87,
+     86
+    ],
+    "p_att": 0.761,
+    "p_def": 0.2175,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Alexander-Arnold"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 247.6,
+    "att_total": 236.01,
+    "def_total": 211.25
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id252154",
+     "name": "Carnesecchi",
+     "rating": 86,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 115845,
+     "card": [
+      31,
+      32,
+      86
+     ],
+     "chem": 3,
+     "eff": [
+      33,
+      34,
+      88
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id251517",
+     "name": "Gvardiol",
+     "rating": 85,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 13,
+     "clubId": 10,
+     "card": [
+      74,
+      75,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      77,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67310399",
+     "name": "Varane",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      67,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo86",
+     "name": "Comuzzo",
+     "rating": 86,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      64,
+      72,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      74,
+      89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_ngumoha86",
+     "name": "Ngumoha",
+     "rating": 86,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      86,
+      84,
+      52
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      54
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id227271",
+     "name": "Williams",
+     "rating": 86,
+     "color": "hero",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 114605,
+     "card": [
+      85,
+      85,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50508651",
+     "name": "Modrić",
+     "rating": 86,
+     "color": "totw_gold",
+     "position": "CM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      83,
+      87,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      89,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id231281",
+     "name": "Alexander-Arnold",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 14,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      78,
+      84,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      90,
+      86
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "evo_Rogers_86",
+     "name": "Rogers",
+     "rating": 86,
+     "color": "evo",
+     "position": "CAM",
+     "nationId": 14,
+     "leagueId": 14,
+     "clubId": 12,
+     "card": [
+      85,
+      86,
+      67
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      69
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id67336134",
+     "name": "White",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      85,
+      75,
+      58
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      79,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id330",
+     "name": "Keane",
+     "rating": 86,
+     "color": "hero",
+     "position": "ST",
+     "nationId": 25,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      87,
+      79,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      81,
+      49
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.665,
+    "control": 89.2,
+    "attack": 88.28,
+    "defence": 87.5,
+    "net": 0.3559,
+    "vs_reddit": null,
+    "control_cards": [
+     90,
+     90,
+     89,
+     89,
+     88
+    ],
+    "attack_cards": [
+     90,
+     89,
+     89,
+     89,
+     84
+    ],
+    "defence_cards": [
+     89,
+     88,
+     87,
+     86
+    ],
+    "p_att": 0.761,
+    "p_def": 0.2175,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Alexander-Arnold"
+    ],
+    "attack_short": 0.18,
+    "ctrl_total": 247.6,
+    "att_total": 236.01,
+    "def_total": 211.25
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-27 05:04 UTC",
+ "week": "2026-09-28",
+ "changed": "2026-12-27 05:04 UTC"
+}

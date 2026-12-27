@@ -1,0 +1,1377 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "X",
+  "cap": 99,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 18,
+    "att": 4,
+    "ctl": 4,
+    "def": 4
+   },
+   {
+    "on": "color",
+    "id": "totw_gold",
+    "att": 3,
+    "ctl": 3,
+    "def": 3
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id1179",
+     "name": "Buffon",
+     "rating": 92,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      42,
+      36,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      44,
+      38,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "ltm_comuzzo96",
+     "name": "Comuzzo",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      74,
+      86,
+      97
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id190044",
+     "name": "Moore",
+     "rating": 90,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      73,
+      79,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      81,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "ltm_ethanmbappe97",
+     "name": "Ethan Mbappe",
+     "rating": 97,
+     "color": "ltm",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 65,
+     "card": [
+      92,
+      97,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      103,
+      88
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50579475",
+     "name": "Olise",
+     "rating": 91,
+     "color": "totw_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      59
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id1625",
+     "name": "Henry",
+     "rating": 91,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      85,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      91,
+      60
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "ltm_esposito97",
+     "name": "Esposito",
+     "rating": 97,
+     "color": "ltm",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      97,
+      90,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      92,
+      55
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5037,
+    "control": 99.0,
+    "attack": 97.41,
+    "defence": 94.75,
+    "net": 0.1583,
+    "vs_reddit": null,
+    "control_cards": [
+     103,
+     99,
+     99,
+     98,
+     96
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     96
+    ],
+    "defence_cards": [
+     99,
+     95,
+     94,
+     91
+    ],
+    "p_att": 0.8006,
+    "p_def": 0.2277,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 270.0,
+    "att_total": 257.75,
+    "def_total": 239.25,
+    "swaps_checked": 49247,
+    "round_robin": {
+     "points": 1.8687,
+     "teams": 63
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id226293",
+       "id1615",
+       "ltm_comuzzo96",
+       "id190044",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "id1397",
+       "new_Karetsas_96",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97",
+       "id50563395"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id226293",
+       "id1615",
+       "ltm_comuzzo96",
+       "id190044",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "id50579475",
+       "id50563395",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id226293",
+       "id1116",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Can_92",
+       "elite_Leão_92",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "id1625",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id1179",
+       "id190044",
+       "new_Can_92",
+       "ltm_comuzzo96",
+       "ltm_ethanmbappe97",
+       "new_Ngumoha_96",
+       "new_Karetsas_96",
+       "id1397",
+       "id50579475",
+       "ltm_esposito97",
+       "id1625"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id226293",
+       "ltm_comuzzo96",
+       "id1615",
+       "id243715",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "id1397",
+       "id230025",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id226293",
+       "ltm_comuzzo96",
+       "id1615",
+       "id190044",
+       "new_Ngumoha_96",
+       "id1397",
+       "id227324",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97",
+       "id50563395"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id1179",
+       "id190044",
+       "ltm_comuzzo96",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "new_Karetsas_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "id167134",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id226293",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "new_Karetsas_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97",
+       "id54050"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id1179",
+       "new_Can_92",
+       "ltm_comuzzo96",
+       "id190044",
+       "new_Ngumoha_96",
+       "id1397",
+       "new_Karetsas_96",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "id167134",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id67329765",
+       "id243715",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Ngumoha_96",
+       "id230025",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "id50563395",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id226293",
+       "id190044",
+       "id1615",
+       "ltm_comuzzo96",
+       "id168473",
+       "new_Can_92",
+       "new_Ngumoha_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50563395",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id226293",
+       "ltm_comuzzo96",
+       "id190044",
+       "id1615",
+       "new_Can_92",
+       "ltm_ethanmbappe97",
+       "new_Ngumoha_96",
+       "id1397",
+       "id50579475",
+       "ltm_esposito97",
+       "id50563395"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id226293",
+       "id1615",
+       "id238439",
+       "ltm_comuzzo96",
+       "new_Can_92",
+       "id1116",
+       "elite_Leão_92",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97",
+       "id50563395"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id1179",
+       "new_Can_92",
+       "id190044",
+       "ltm_comuzzo96",
+       "ltm_ethanmbappe97",
+       "new_Karetsas_96",
+       "new_Ngumoha_96",
+       "id1397",
+       "id50579475",
+       "id1625",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id226293",
+       "ltm_comuzzo96",
+       "id238439",
+       "id1615",
+       "id1116",
+       "new_Can_92",
+       "id1625",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67329765",
+       "id275092",
+       "id238439",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Xavi Espart_96",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "id50579475",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67329765",
+       "id275092",
+       "id1116",
+       "id1615",
+       "ltm_comuzzo96",
+       "new_Xavi Espart_96",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "id50579475",
+       "id231747",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67329765",
+       "id238439",
+       "id243715",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Xavi Espart_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "id231747",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67329765",
+       "id233662",
+       "ltm_comuzzo96",
+       "id1615",
+       "id238439",
+       "new_Xavi Espart_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id67329765",
+       "id238439",
+       "id1116",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Xavi Espart_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97",
+       "id50563395"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "id275092",
+       "id1615",
+       "ltm_comuzzo96",
+       "new_Can_92",
+       "new_Xavi Espart_96",
+       "new_Karetsas_96",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "id275092",
+       "new_Can_92",
+       "id1615",
+       "ltm_comuzzo96",
+       "new_Xavi Espart_96",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "new_Karetsas_96",
+       "id231747",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67329765",
+       "id238439",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Can_92",
+       "new_Xavi Espart_96",
+       "new_Karetsas_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id1625",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id5479",
+       "id233662",
+       "new_Can_92",
+       "ltm_comuzzo96",
+       "id1615",
+       "new_Xavi Espart_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "new_Karetsas_96",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id67329765",
+       "id238439",
+       "ltm_comuzzo96",
+       "id1615",
+       "id243715",
+       "new_Xavi Espart_96",
+       "id233662",
+       "ltm_ethanmbappe97",
+       "id1397",
+       "ltm_esposito97",
+       "id231747"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id1179",
+       "id275092",
+       "id1615",
+       "ltm_comuzzo96",
+       "id190044",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "id41",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67329765",
+       "id176676",
+       "id1615",
+       "ltm_comuzzo96",
+       "id190044",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67329765",
+       "id238439",
+       "id1615",
+       "ltm_comuzzo96",
+       "id243715",
+       "new_Xavi Espart_96",
+       "id1625",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id5479",
+       "id233662",
+       "id190044",
+       "id1615",
+       "ltm_comuzzo96",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "id1397",
+       "ltm_ethanmbappe97",
+       "id50579475",
+       "ltm_esposito97"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id67329765",
+       "id238439",
+       "ltm_comuzzo96",
+       "id243715",
+       "id1615",
+       "new_Xavi Espart_96",
+       "new_Ngumoha_96",
+       "id1397",
+       "id230025",
+       "ltm_ethanmbappe97",
+       "ltm_esposito97"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id1179",
+     "name": "Buffon",
+     "rating": 92,
+     "color": "icon",
+     "position": "GK",
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      42,
+      36,
+      93
+     ],
+     "chem": 3,
+     "eff": [
+      44,
+      38,
+      95
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id190044",
+     "name": "Moore",
+     "rating": 90,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      73,
+      79,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      81,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo96",
+     "name": "Comuzzo",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      74,
+      86,
+      97
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "ltm_ethanmbappe97",
+     "name": "Ethan Mbappe",
+     "rating": 97,
+     "color": "ltm",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 65,
+     "card": [
+      92,
+      97,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      103,
+      88
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50579475",
+     "name": "Olise",
+     "rating": 91,
+     "color": "totw_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      59
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id167134",
+     "name": "Papin",
+     "rating": 89,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      75,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      81,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "ltm_esposito97",
+     "name": "Esposito",
+     "rating": 97,
+     "color": "ltm",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      97,
+      90,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      92,
+      55
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5037,
+    "control": 99.0,
+    "attack": 97.41,
+    "defence": 94.75,
+    "net": 0.1583,
+    "vs_reddit": null,
+    "control_cards": [
+     103,
+     99,
+     99,
+     98,
+     96
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     96
+    ],
+    "defence_cards": [
+     99,
+     95,
+     94,
+     91
+    ],
+    "p_att": 0.8006,
+    "p_def": 0.2277,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 270.0,
+    "att_total": 254.3,
+    "def_total": 239.25
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id212831",
+     "name": "Alisson",
+     "rating": 87,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      41,
+      44,
+      87
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      46,
+      89
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id1615",
+     "name": "Thuram",
+     "rating": 89,
+     "color": "icon",
+     "position": "RB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      74,
+      75,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      81,
+      95
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Can_92",
+     "name": "Can",
+     "rating": 92,
+     "color": "elite_evo",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      82,
+      90,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      92,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo96",
+     "name": "Comuzzo",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      74,
+      86,
+      97
+     ],
+     "chem": 3,
+     "eff": [
+      76,
+      88,
+      99
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "new_Ngumoha_96",
+     "name": "Ngumoha",
+     "rating": 96,
+     "color": "ltm",
+     "position": "LM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      95,
+      94,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      96,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id1397",
+     "name": "Zidane",
+     "rating": 94,
+     "color": "icon",
+     "position": "CAM",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      91,
+      93,
+      74
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      80
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "new_Karetsas_96",
+     "name": "Karetsas",
+     "rating": 96,
+     "color": "ltm",
+     "position": "CAM",
+     "nationId": 22,
+     "leagueId": 19,
+     "clubId": 22,
+     "card": [
+      91,
+      96,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      98,
+      81
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "ltm_ethanmbappe97",
+     "name": "Ethan Mbappe",
+     "rating": 97,
+     "color": "ltm",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 16,
+     "clubId": 65,
+     "card": [
+      92,
+      97,
+      82
+     ],
+     "chem": 3,
+     "eff": [
+      98,
+      103,
+      88
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50579475",
+     "name": "Olise",
+     "rating": 91,
+     "color": "totw_gold",
+     "position": "RM",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      88,
+      90,
+      50
+     ],
+     "chem": 3,
+     "eff": [
+      97,
+      99,
+      59
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "ltm_esposito97",
+     "name": "Esposito",
+     "rating": 97,
+     "color": "ltm",
+     "position": "ST",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 131682,
+     "card": [
+      97,
+      90,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      99,
+      92,
+      55
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id1625",
+     "name": "Henry",
+     "rating": 91,
+     "color": "icon",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      90,
+      85,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      96,
+      91,
+      60
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5037,
+    "control": 99.0,
+    "attack": 97.41,
+    "defence": 94.25,
+    "net": 0.1579,
+    "vs_reddit": null,
+    "control_cards": [
+     103,
+     99,
+     99,
+     98,
+     96
+    ],
+    "attack_cards": [
+     99,
+     98,
+     97,
+     97,
+     96
+    ],
+    "defence_cards": [
+     99,
+     95,
+     94,
+     89
+    ],
+    "p_att": 0.8006,
+    "p_def": 0.2268,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 270.0,
+    "att_total": 257.75,
+    "def_total": 241.75
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2026-12-27 04:48 UTC",
+ "week": "2026-09-28",
+ "changed": "2026-12-27 04:48 UTC"
+}
