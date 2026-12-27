@@ -231,28 +231,6 @@
      "slot": "RM"
     },
     {
-     "id": "id50563395",
-     "name": "Mbappé",
-     "rating": 91,
-     "color": "destined_for_glory",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 53,
-     "clubId": 243,
-     "card": [
-      91,
-      85,
-      38
-     ],
-     "chem": 3,
-     "eff": [
-      95,
-      88,
-      40
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id077",
      "name": "Giroud",
      "rating": 91,
@@ -273,15 +251,37 @@
       58
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id50563395",
+     "name": "Mbappé",
+     "rating": 91,
+     "color": "destined_for_glory",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      91,
+      85,
+      38
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      88,
+      40
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6376,
+    "ctrl_win": 0.6268,
     "control": 94.0,
     "attack": 94.35,
     "defence": 89.0,
-    "net": 0.2266,
+    "net": 0.211,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -303,8 +303,8 @@
      86,
      81
     ],
-    "p_att": 0.7956,
-    "p_def": 0.133,
+    "p_att": 0.7982,
+    "p_def": 0.1332,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -313,9 +313,9 @@
     "ctrl_total": 262.6,
     "att_total": 245.22,
     "def_total": 234.8,
-    "swaps_checked": 105471,
+    "swaps_checked": 52735,
     "round_robin": {
-     "points": 2.1638,
+     "points": 2.162,
      "teams": 65
     },
     "field": [
@@ -404,29 +404,13 @@
       [
        "id83891559",
        "id84025036",
-       "ltm_comuzzo91",
        "draft_Nwaiwu_91",
-       "id84077270",
-       "id066",
-       "evo_Isco_90",
-       "elite_Diomande_91",
+       "ltm_comuzzo91",
        "id117692883",
-       "id077",
-       "id231747"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "id84025036",
-       "draft_Nwaiwu_91",
-       "ltm_comuzzo91",
-       "id84077270",
-       "evo_Isco_90",
        "id066",
+       "evo_Isco_90",
        "elite_Diomande_91",
-       "draft_Vanaken_91",
+       "id84077270",
        "id077",
        "id50563395"
       ]
@@ -436,8 +420,24 @@
       [
        "id83891559",
        "id84025036",
-       "ltm_comuzzo91",
        "draft_Nwaiwu_91",
+       "ltm_comuzzo91",
+       "id84077270",
+       "id066",
+       "evo_Isco_90",
+       "elite_Diomande_91",
+       "draft_Vanaken_91",
+       "id231747",
+       "id077"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "draft_Nwaiwu_91",
+       "id84025036",
+       "ltm_comuzzo91",
        "id84077270",
        "id066",
        "evo_Isco_90",
@@ -470,26 +470,26 @@
        "id84025036",
        "ltm_comuzzo91",
        "draft_Nwaiwu_91",
-       "id84077270",
-       "id066",
-       "evo_Isco_90",
-       "elite_Diomande_91",
        "id117692883",
-       "id077",
-       "id50563395"
+       "id066",
+       "draft_Vanaken_91",
+       "elite_Diomande_91",
+       "id84077270",
+       "id231747",
+       "id077"
       ]
      ],
      [
       "3-5-2",
       [
        "id488",
-       "ltm_comuzzo91",
+       "id83887168",
        "id84025036",
-       "id167135",
+       "draft_Nwaiwu_91",
        "ltm_espart91",
        "evo_Can_89",
-       "id117692883",
        "id84077270",
+       "id117692883",
        "elite_Diomande_91",
        "id231747",
        "id077"
@@ -499,15 +499,15 @@
       "3-5-2",
       [
        "id83891559",
+       "id83887168",
        "id84025036",
-       "id261593",
-       "draft_Nwaiwu_91",
+       "ltm_comuzzo91",
        "evo_Can_89",
        "ltm_espart91",
        "id84077270",
-       "draft_Vanaken_91",
+       "id026",
        "elite_Diomande_91",
-       "id50563395",
+       "id231747",
        "id077"
       ]
      ],
@@ -515,15 +515,15 @@
       "3-5-2",
       [
        "id83891559",
-       "id84025036",
        "id117673092",
        "ltm_comuzzo91",
+       "id84025036",
        "draft_Nwaiwu_91",
        "id013",
        "id84077270",
        "draft_Vanaken_91",
        "elite_Diomande_91",
-       "id231747",
+       "id50563395",
        "id84113343"
       ]
      ],
@@ -531,9 +531,9 @@
       "3-5-2",
       [
        "id83891559",
-       "id84025036",
        "ltm_comuzzo91",
        "draft_Nwaiwu_91",
+       "id84025036",
        "draft_Vanaken_91",
        "id066",
        "id84077270",
@@ -547,16 +547,16 @@
       "3-5-2",
       [
        "id83891559",
-       "id117673092",
        "ltm_comuzzo91",
        "id84025036",
+       "id117673092",
        "draft_Nwaiwu_91",
        "id013",
        "id84077270",
        "id84113343",
        "elite_Diomande_91",
-       "id50563395",
-       "id077"
+       "id231747",
+       "id67310990"
       ]
      ],
      [
@@ -566,13 +566,13 @@
        "evo_Acuña_90",
        "id167135",
        "id84025036",
-       "id83887168",
+       "id166906",
        "ltm_espart91",
-       "id67277406",
+       "id166691",
        "id10535",
        "id84077270",
-       "id231747",
-       "id077"
+       "id077",
+       "id231747"
       ]
      ],
      [
@@ -580,28 +580,12 @@
       [
        "id83891559",
        "evo_Acuña_90",
-       "ltm_comuzzo91",
-       "id117673092",
        "id84025036",
+       "id83887168",
+       "ltm_comuzzo91",
        "ltm_espart91",
-       "id67277406",
-       "id066",
-       "id84077270",
-       "id50563395",
-       "id026"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83891559",
-       "evo_Acuña_90",
-       "ltm_comuzzo91",
-       "id84025036",
-       "draft_Nwaiwu_91",
-       "id5003",
-       "id066",
        "evo_Isco_90",
+       "id066",
        "id84077270",
        "id026",
        "id50563395"
@@ -612,15 +596,15 @@
       [
        "id83891559",
        "evo_Acuña_90",
-       "draft_Nwaiwu_91",
-       "ltm_comuzzo91",
+       "id013",
+       "id117673092",
        "id84025036",
-       "evo_Clauss_88",
+       "id5003",
+       "evo_Isco_90",
        "id066",
-       "draft_Vanaken_91",
        "id84077270",
-       "id50563395",
-       "id67330026"
+       "id026",
+       "id231747"
       ]
      ],
      [
@@ -628,15 +612,31 @@
       [
        "id83891559",
        "evo_Acuña_90",
+       "id84025036",
+       "id167135",
+       "draft_Nwaiwu_91",
+       "evo_Clauss_88",
+       "draft_Vanaken_91",
+       "evo_Isco_90",
+       "id84077270",
+       "id077",
+       "id026"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83891559",
+       "evo_Acuña_90",
+       "id84025036",
        "draft_Nwaiwu_91",
        "ltm_comuzzo91",
-       "id84025036",
        "id5003",
-       "id066",
+       "evo_Isco_90",
        "id50563126",
        "id84077270",
-       "id50563395",
-       "id077"
+       "id077",
+       "id231747"
       ]
      ],
      [
@@ -829,28 +829,6 @@
      "slot": "GK"
     },
     {
-     "id": "id242249",
-     "name": "Vera",
-     "rating": 74,
-     "color": "rare_silver",
-     "position": "CDM",
-     "nationId": 52,
-     "leagueId": 353,
-     "clubId": 1876,
-     "card": [
-      73,
-      71,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      75,
-      73,
-      74
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id117650520",
      "name": "Rabiot",
      "rating": 89,
@@ -869,6 +847,28 @@
       86,
       86,
       89
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id242249",
+     "name": "Vera",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "CDM",
+     "nationId": 52,
+     "leagueId": 353,
+     "clubId": 1876,
+     "card": [
+      73,
+      71,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      73,
+      74
      ],
      "slot": "CB"
     },
@@ -1012,28 +1012,6 @@
      "slot": "RM"
     },
     {
-     "id": "id50563395",
-     "name": "Mbappé",
-     "rating": 91,
-     "color": "destined_for_glory",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 53,
-     "clubId": 243,
-     "card": [
-      91,
-      85,
-      38
-     ],
-     "chem": 3,
-     "eff": [
-      95,
-      88,
-      40
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id077",
      "name": "Giroud",
      "rating": 91,
@@ -1054,15 +1032,37 @@
       58
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id50563395",
+     "name": "Mbappé",
+     "rating": 91,
+     "color": "destined_for_glory",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      91,
+      85,
+      38
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      88,
+      40
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6376,
+    "ctrl_win": 0.6268,
     "control": 94.0,
     "attack": 94.35,
     "defence": 87.6,
-    "net": 0.2266,
+    "net": 0.211,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -1084,8 +1084,8 @@
      86,
      74
     ],
-    "p_att": 0.7956,
-    "p_def": 0.133,
+    "p_att": 0.7982,
+    "p_def": 0.1332,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1145,28 +1145,6 @@
      "slot": "CB"
     },
     {
-     "id": "ltm_comuzzo91",
-     "name": "Comuzzo",
-     "rating": 91,
-     "color": "ltm",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 31,
-     "clubId": 54,
-     "card": [
-      69,
-      79,
-      92
-     ],
-     "chem": 3,
-     "eff": [
-      71,
-      81,
-      94
-     ],
-     "slot": "CB"
-    },
-    {
      "id": "id84025036",
      "name": "Chiellini",
      "rating": 90,
@@ -1184,6 +1162,28 @@
      "eff": [
       68,
       66,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "ltm_comuzzo91",
+     "name": "Comuzzo",
+     "rating": 91,
+     "color": "ltm",
+     "position": "CB",
+     "nationId": 27,
+     "leagueId": 31,
+     "clubId": 54,
+     "card": [
+      69,
+      79,
+      92
+     ],
+     "chem": 3,
+     "eff": [
+      71,
+      81,
       94
      ],
      "slot": "CB"
@@ -1303,28 +1303,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id077",
-     "name": "Giroud",
-     "rating": 91,
-     "color": "evo",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 31,
-     "clubId": 131681,
-     "card": [
-      93,
-      86,
-      56
-     ],
-     "chem": 3,
-     "eff": [
-      95,
-      88,
-      58
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id50563395",
      "name": "Mbappé",
      "rating": 91,
@@ -1345,15 +1323,37 @@
       40
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id077",
+     "name": "Giroud",
+     "rating": 91,
+     "color": "evo",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 31,
+     "clubId": 131681,
+     "card": [
+      93,
+      86,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      95,
+      88,
+      58
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6113,
+    "ctrl_win": 0.6035,
     "control": 94.0,
     "attack": 94.28,
     "defence": 90.0,
-    "net": 0.2567,
+    "net": 0.2416,
     "vs_reddit": null,
     "control_cards": [
      94,
@@ -1375,8 +1375,8 @@
      94,
      77
     ],
-    "p_att": 0.7833,
-    "p_def": 0.2446,
+    "p_att": 0.7846,
+    "p_def": 0.2451,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1389,7 +1389,7 @@
   }
  ],
  "not_owned": [],
- "built": "2026-12-26 19:01 UTC",
+ "built": "2026-12-27 09:38 UTC",
  "week": "2026-12-28",
  "changed": "2026-12-26 19:01 UTC"
 }
