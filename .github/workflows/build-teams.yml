@@ -45,7 +45,8 @@ jobs:
       - name: Newest cards
         if: ${{ github.event_name == 'push' }}
         run: |
-          python3 scripts/update_data.py
+          OK=""; for i in 1 2 3; do if python3 scripts/update_data.py; then OK=1; break; fi; git checkout -q -- .; sleep 45; done
+          [ -n "$OK" ] || echo "::warning::Newest cards could not be fetched, building with the saved card data"
           git config user.name "madfut-tools bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/cards.json docs/cards.json docs/names.json; git add docs/faces.json docs/cardart.json 2>/dev/null || true; git add data/evos_all.json docs/evos_all.json 2>/dev/null || true
