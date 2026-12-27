@@ -48,6 +48,28 @@
      "slot": "GK"
     },
     {
+     "id": "id235244",
+     "name": "Nicolaisen",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 13,
+     "leagueId": 16,
+     "clubId": 1809,
+     "card": [
+      52,
+      58,
+      75
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      59,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id256325",
      "name": "Šutalo",
      "rating": 76,
@@ -88,28 +110,6 @@
       62,
       67,
       81
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id235244",
-     "name": "Nicolaisen",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 13,
-     "leagueId": 16,
-     "clubId": 1809,
-     "card": [
-      52,
-      58,
-      75
-     ],
-     "chem": 2,
-     "eff": [
-      53,
-      59,
-      76
      ],
      "slot": "CB"
     },
@@ -227,28 +227,6 @@
      "slot": "CAM"
     },
     {
-     "id": "id256612",
-     "name": "Evanilson",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 54,
-     "leagueId": 13,
-     "clubId": 1943,
-     "card": [
-      79,
-      71,
-      43
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      73,
-      45
-     ],
-     "slot": "ST"
-    },
-    {
      "id": "id50596345",
      "name": "Amoura",
      "rating": 79,
@@ -269,15 +247,37 @@
       51
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id256612",
+     "name": "Evanilson",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      79,
+      71,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      73,
+      45
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7401,
+    "ctrl_win": 0.7403,
     "control": 82.4,
     "attack": 80.56,
     "defence": 78.75,
-    "net": 0.3737,
+    "net": 0.3768,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -299,8 +299,8 @@
      76,
      76
     ],
-    "p_att": 0.7279,
-    "p_def": 0.259,
+    "p_att": 0.7288,
+    "p_def": 0.2672,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -312,8 +312,8 @@
     "att_total": 216.34,
     "def_total": 190.0,
     "round_robin": {
-     "points": 2.2783,
-     "teams": 70
+     "points": 2.2732,
+     "teams": 72
     },
     "field": [
      [
@@ -399,29 +399,29 @@
      [
       "3-4-1-2",
       [
-       "id190941",
+       "id239254",
        "id224067",
        "id279709",
-       "id210044",
+       "id197655",
        "id271400",
        "evo_Zema_78",
-       "id195864",
+       "ltm_ethanmbappe79",
        "id236918",
        "id50596345",
-       "evo_Molebe_79",
-       "id225951"
+       "id225951",
+       "evo_Molebe_79"
       ]
      ],
      [
       "3-4-1-2",
       [
        "id265526",
-       "id197655",
        "ltm_comuzzo79",
+       "id208165",
        "id210044",
        "id239380",
-       "id240679",
        "id276278",
+       "id240679",
        "evo_Zema_78",
        "id262842",
        "id50596345",
@@ -463,30 +463,30 @@
      [
       "3-4-1-2",
       [
-       "id263887",
-       "id210044",
-       "ltm_comuzzo79",
+       "id211990",
        "id197655",
-       "id225951",
-       "id224067",
-       "id188350",
+       "id210044",
+       "id208165",
        "id236918",
-       "id176580",
-       "evo_Molebe_79",
-       "id188567"
+       "id224067",
+       "id50577822",
+       "id272505",
+       "id50562314",
+       "id254551",
+       "id225951"
       ]
      ],
      [
       "3-5-2",
       [
        "id258885",
-       "id277537",
+       "id269493",
+       "id74462",
        "id279709",
-       "id201143",
+       "id213296",
        "ltm_espart79",
-       "id213367",
+       "id271400",
        "id50596345",
-       "id50562314",
        "id272505",
        "id225951",
        "evo_Molebe_79"
@@ -721,13 +721,13 @@
       [
        "id190941",
        "id192638",
-       "id213661",
        "id279709",
-       "id197948",
+       "id213661",
+       "id198141",
        "ltm_espart79",
        "id50596345",
-       "id195864",
        "evo_Zema_78",
+       "id195864",
        "id272505",
        "evo_Molebe_79"
       ]
@@ -735,14 +735,14 @@
      [
       "5-4-1",
       [
-       "id190941",
+       "id239254",
        "id259716",
-       "id224196",
        "id279709",
+       "id224196",
        "id236532",
        "evo_Chandler_77",
        "id50596345",
-       "id195864",
+       "ltm_ethanmbappe79",
        "id192318",
        "evo_Zema_78",
        "evo_Molebe_79"
@@ -783,312 +783,20 @@
      [
       "5-4-1",
       [
-       "id199005",
-       "id192638",
+       "id227290",
+       "id224196",
+       "id210044",
        "id197655",
-       "id208165",
        "ltm_comuzzo79",
-       "id237221",
-       "id225201",
-       "id235522",
-       "id205157",
-       "id50604153",
-       "id254551"
+       "evo_Chandler_77",
+       "id71178",
+       "id241925",
+       "id192318",
+       "ltm_karetsas79",
+       "evo_Molebe_79"
       ]
      ]
     ]
-   }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 31,
-   "players": [
-    {
-     "id": "id265526",
-     "name": "Restes",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "GK",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 1809,
-     "card": [
-      32,
-      34,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      34,
-      36,
-      81
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id248695",
-     "name": "Fofana",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 13,
-     "clubId": 5,
-     "card": [
-      60,
-      65,
-      79
-     ],
-     "chem": 3,
-     "eff": [
-      62,
-      67,
-      81
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id225863",
-     "name": "Boscagli",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      68,
-      74,
-      77
-     ],
-     "chem": 3,
-     "eff": [
-      70,
-      76,
-      79
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id256325",
-     "name": "Šutalo",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 10,
-     "leagueId": 31,
-     "clubId": 115841,
-     "card": [
-      57,
-      67,
-      75
-     ],
-     "chem": 2,
-     "eff": [
-      59,
-      69,
-      76
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id262842",
-     "name": "Baturina",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 10,
-     "leagueId": 31,
-     "clubId": 1745,
-     "card": [
-      77,
-      80,
-      60
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      83,
-      62
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id190765",
-     "name": "Groß",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      75,
-      80,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      82,
-      74
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id263370",
-     "name": "Barco",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CM",
-     "nationId": 52,
-     "leagueId": 13,
-     "clubId": 5,
-     "card": [
-      72,
-      80,
-      71
-     ],
-     "chem": 3,
-     "eff": [
-      74,
-      82,
-      73
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id259075",
-     "name": "Yan Couto",
-     "rating": 77,
-     "color": "rare_gold",
-     "position": "RB",
-     "nationId": 54,
-     "leagueId": 31,
-     "clubId": 1745,
-     "card": [
-      75,
-      80,
-      75
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      82,
-      77
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "evo_Zema_78",
-     "name": "Zema",
-     "rating": 78,
-     "color": "evo",
-     "position": "RW",
-     "nationId": 97,
-     "leagueId": 16,
-     "clubId": 1809,
-     "card": [
-      79,
-      81,
-      51
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      83,
-      53
-     ],
-     "evos": [
-      "Bronze Pro-Dribbler"
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id50596345",
-     "name": "Amoura",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 97,
-     "leagueId": 16,
-     "clubId": 72,
-     "card": [
-      82,
-      76,
-      50
-     ],
-     "chem": 2,
-     "eff": [
-      83,
-      77,
-      51
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id256612",
-     "name": "Evanilson",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 54,
-     "leagueId": 13,
-     "clubId": 1943,
-     "card": [
-      79,
-      71,
-      43
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      73,
-      45
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.7401,
-    "control": 82.4,
-    "attack": 80.56,
-    "defence": 79.25,
-    "net": 0.3688,
-    "vs_reddit": null,
-    "control_cards": [
-     83,
-     83,
-     82,
-     82,
-     82
-    ],
-    "attack_cards": [
-     83,
-     81,
-     81,
-     80,
-     77
-    ],
-    "defence_cards": [
-     81,
-     81,
-     79,
-     76
-    ],
-    "p_att": 0.7279,
-    "p_def": 0.2386,
-    "chem": 31,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [
-     "Yan Couto"
-    ],
-    "attack_short": 0.18,
-    "ctrl_total": 228.0,
-    "att_total": 216.34,
-    "def_total": 197.5
    }
   },
   {
@@ -1343,11 +1051,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7401,
+    "ctrl_win": 0.7403,
     "control": 82.4,
     "attack": 80.56,
     "defence": 77.0,
-    "net": 0.3531,
+    "net": 0.3556,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -1371,8 +1079,8 @@
      74,
      73
     ],
-    "p_att": 0.7279,
-    "p_def": 0.1735,
+    "p_att": 0.7288,
+    "p_def": 0.1789,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1384,10 +1092,302 @@
     "att_total": 216.34,
     "def_total": 203.67
    }
+  },
+  {
+   "formation": "3-1-4-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id192563",
+     "name": "Leno",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 144,
+     "card": [
+      36,
+      36,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      38,
+      38,
+      82
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id256325",
+     "name": "Šutalo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 115841,
+     "card": [
+      57,
+      67,
+      75
+     ],
+     "chem": 2,
+     "eff": [
+      59,
+      69,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id235244",
+     "name": "Nicolaisen",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 13,
+     "leagueId": 16,
+     "clubId": 1809,
+     "card": [
+      52,
+      58,
+      75
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      59,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id248695",
+     "name": "Fofana",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      60,
+      65,
+      79
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      67,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id190765",
+     "name": "Groß",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      75,
+      80,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      74
+     ],
+     "slot": "CDM"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "evo_Zema_78",
+     "name": "Zema",
+     "rating": 78,
+     "color": "evo",
+     "position": "RW",
+     "nationId": 97,
+     "leagueId": 16,
+     "clubId": 1809,
+     "card": [
+      79,
+      81,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      53
+     ],
+     "evos": [
+      "Bronze Pro-Dribbler"
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id263370",
+     "name": "Barco",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 52,
+     "leagueId": 13,
+     "clubId": 5,
+     "card": [
+      72,
+      80,
+      71
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      82,
+      73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id259075",
+     "name": "Yan Couto",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "RB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      75,
+      80,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      77
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50596345",
+     "name": "Amoura",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 97,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      82,
+      76,
+      50
+     ],
+     "chem": 2,
+     "eff": [
+      83,
+      77,
+      51
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id256612",
+     "name": "Evanilson",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 54,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      79,
+      71,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      73,
+      45
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7403,
+    "control": 82.4,
+    "attack": 80.48,
+    "defence": 77.8,
+    "net": 0.3433,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     82,
+     82
+    ],
+    "attack_cards": [
+     83,
+     81,
+     80,
+     77
+    ],
+    "defence_cards": [
+     82,
+     81,
+     76,
+     76,
+     74
+    ],
+    "p_att": 0.7013,
+    "p_def": 0.2147,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [
+     "Yan Couto"
+    ],
+    "attack_short": 0.217,
+    "ctrl_total": 228.0,
+    "att_total": 216.05,
+    "def_total": 198.6
+   }
   }
  ],
  "not_owned": [],
- "built": "2026-12-26 19:02 UTC",
+ "built": "2026-12-27 09:38 UTC",
  "week": "2026-12-28",
  "changed": "2026-12-26 19:02 UTC"
 }
