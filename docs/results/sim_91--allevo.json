@@ -22,7 +22,7 @@
  },
  "teams": [
   {
-   "formation": "3-1-4-2",
+   "formation": "3-4-1-2",
    "chem": 33,
    "players": [
     {
@@ -48,23 +48,45 @@
      "slot": "GK"
     },
     {
-     "id": "evx_id192366_8",
-     "name": "Otamendi",
-     "rating": 84,
-     "color": "rare_gold",
+     "id": "id84025036",
+     "name": "Chiellini",
+     "rating": 90,
+     "color": "thunderstruck_icon",
      "position": "CB",
-     "nationId": 52,
-     "leagueId": 353,
-     "clubId": 1876,
+     "nationId": 27,
+     "leagueId": 2118,
+     "clubId": 112658,
      "card": [
       66,
-      73,
-      85
+      64,
+      92
      ],
      "chem": 3,
      "eff": [
       68,
-      75,
+      66,
+      94
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id236804_8",
+     "name": "Medina",
+     "rating": 85,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 52,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      70,
+      81,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      83,
       87
      ],
      "evos": [
@@ -73,73 +95,26 @@
      "slot": "CB"
     },
     {
-     "id": "id190044",
-     "name": "Moore",
-     "rating": 90,
+     "id": "id167135",
+     "name": "Carlos Alberto",
+     "rating": 91,
      "color": "icon",
-     "position": "CB",
-     "nationId": 14,
+     "position": "RB",
+     "nationId": 54,
      "leagueId": 2118,
      "clubId": 112658,
      "card": [
-      73,
       79,
-      89
+      82,
+      90
      ],
      "chem": 3,
      "eff": [
-      75,
-      81,
-      91
+      82,
+      85,
+      93
      ],
      "slot": "CB"
-    },
-    {
-     "id": "evx_id255106_15",
-     "name": "Badé",
-     "rating": 82,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 18,
-     "leagueId": 19,
-     "clubId": 32,
-     "card": [
-      63,
-      67,
-      83
-     ],
-     "chem": 3,
-     "eff": [
-      65,
-      69,
-      85
-     ],
-     "evos": [
-      "Les Bleus Defender"
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id066",
-     "name": "Schuster",
-     "rating": 90,
-     "color": "madfut_icon",
-     "position": "CM",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 243,
-     "card": [
-      87,
-      91,
-      84
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      94,
-      86
-     ],
-     "slot": "CDM"
     },
     {
      "id": "evo_Acuña_90",
@@ -168,49 +143,49 @@
      "slot": "LM"
     },
     {
-     "id": "draft_Vanaken_91",
-     "name": "Vanaken",
-     "rating": 91,
-     "color": "draft_league",
-     "position": "CAM",
-     "nationId": 7,
-     "leagueId": 4,
-     "clubId": 231,
+     "id": "id066",
+     "name": "Schuster",
+     "rating": 90,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 243,
      "card": [
+      87,
       91,
-      92,
-      73
+      84
      ],
      "chem": 3,
      "eff": [
-      93,
+      91,
       94,
-      75
+      86
      ],
      "slot": "CM"
     },
     {
-     "id": "evx_id50588501_29",
-     "name": "Tillman",
-     "rating": 91,
-     "color": "thunderstruck",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 32,
+     "id": "evx_id50512667_30",
+     "name": "Éverton Ribeiro",
+     "rating": 90,
+     "color": "winter_wildcard",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
      "card": [
+      91,
       92,
-      92,
-      81
+      82
      ],
      "chem": 3,
      "eff": [
       94,
-      94,
-      83
+      95,
+      85
      ],
      "evos": [
-      "Thunderstruck Upgrade"
+      "Winter Wildcard Upgrade"
      ],
      "slot": "CM"
     },
@@ -237,26 +212,29 @@
      "slot": "RM"
     },
     {
-     "id": "id50563395",
-     "name": "Mbappé",
+     "id": "evx_id50588501_29",
+     "name": "Tillman",
      "rating": 91,
-     "color": "destined_for_glory",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 53,
-     "clubId": 243,
+     "color": "thunderstruck",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 32,
      "card": [
-      91,
-      85,
-      38
+      92,
+      92,
+      81
      ],
      "chem": 3,
      "eff": [
-      95,
-      88,
-      40
+      94,
+      94,
+      83
      ],
-     "slot": "ST"
+     "evos": [
+      "Thunderstruck Upgrade"
+     ],
+     "slot": "CAM"
     },
     {
      "id": "id67310990",
@@ -279,18 +257,40 @@
       60
      ],
      "slot": "ST"
+    },
+    {
+     "id": "id84113343",
+     "name": "Smith",
+     "rating": 91,
+     "color": "winter_wildcard_icon",
+     "position": "ST",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      92,
+      86,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      94,
+      88,
+      55
+     ],
+     "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7282,
-    "control": 94.0,
-    "attack": 94.35,
-    "defence": 88.8,
-    "net": 0.2811,
+    "ctrl_win": 0.6871,
+    "control": 94.2,
+    "attack": 94.05,
+    "defence": 92.25,
+    "net": 0.2072,
     "vs_reddit": null,
     "control_cards": [
-     94,
+     95,
      94,
      94,
      94,
@@ -299,30 +299,30 @@
     "attack_cards": [
      96,
      95,
-     95,
+     94,
+     94,
      91
     ],
     "defence_cards": [
      95,
-     91,
-     87,
-     86,
-     85
+     94,
+     93,
+     87
     ],
-    "p_att": 0.792,
-    "p_def": 0.08,
+    "p_att": 0.712,
+    "p_def": 0.1457,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 265.8,
-    "att_total": 245.78,
-    "def_total": 232.2,
-    "swaps_checked": 130563,
+    "ctrl_total": 268.2,
+    "att_total": 253.68,
+    "def_total": 231.0,
+    "swaps_checked": 64292,
     "round_robin": {
-     "points": 2.2845,
-     "teams": 77
+     "points": 2.1447,
+     "teams": 74
     },
     "field": [
      [
@@ -330,14 +330,30 @@
       [
        "id83891559",
        "id167135",
-       "id117673092",
+       "id166906",
        "id84025036",
        "evx_id50590888_29",
        "evx_id50546645_27_12",
-       "id066",
        "evx_id207439_28",
+       "evx_id50512667_30",
        "elite_Diomande_91",
        "id67310990",
+       "id231747"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83891559",
+       "evx_id67351699_27_12",
+       "id84025036",
+       "evx_id50402614_20",
+       "evx_id50590888_29",
+       "id84077270",
+       "evx_id50512667_30",
+       "draft_Vanaken_91",
+       "elite_Diomande_91",
+       "id84113343",
        "id50563395"
       ]
      ],
@@ -345,191 +361,143 @@
       "3-1-4-2",
       [
        "id83891559",
-       "id84025036",
-       "id117673092",
-       "evx_id67351699_27_12",
-       "evx_id50590888_29",
-       "id84077270",
-       "draft_Vanaken_91",
-       "id066",
-       "elite_Diomande_91",
-       "id231747",
-       "id67310990"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83891559",
-       "id84025036",
-       "ltm_comuzzo91",
-       "evx_id67351699_27_12",
-       "id013",
-       "id84077270",
-       "id066",
-       "id166691",
-       "elite_Diomande_91",
-       "id50563395",
-       "id077"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83891559",
-       "evx_id50402614_20",
-       "evx_id67351699_27_12",
-       "id84025036",
-       "id066",
-       "id84077270",
-       "draft_Vanaken_91",
-       "evo_Isco_90",
-       "elite_Diomande_91",
-       "id231747",
-       "id077"
-      ]
-     ],
-     [
-      "3-1-4-2",
-      [
-       "id83891559",
-       "id84025036",
-       "evx_id67351699_27_12",
-       "draft_Nwaiwu_91",
-       "id013",
-       "id84077270",
-       "id67277406",
-       "draft_Vanaken_91",
-       "elite_Diomande_91",
-       "id231747",
-       "id077"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "draft_Nwaiwu_91",
-       "ltm_comuzzo91",
-       "id84025036",
-       "id84077270",
-       "draft_Vanaken_91",
-       "evx_id207439_28",
-       "elite_Diomande_91",
-       "evx_id50546645_27_12",
-       "id231747",
-       "id077"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "id117673092",
-       "evx_id67351699_27_12",
-       "id84025036",
-       "id84077270",
-       "id066",
-       "evx_id50583218_29",
-       "elite_Diomande_91",
-       "draft_Vanaken_91",
-       "id50563395",
-       "id077"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "evx_id67351699_27_12",
-       "id84025036",
-       "evx_id50402614_20",
-       "id84077270",
-       "id066",
-       "evo_Isco_90",
-       "elite_Diomande_91",
-       "draft_Vanaken_91",
-       "id50563395",
-       "id077"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "evx_id67351699_27_12",
-       "id84025036",
-       "id117673092",
-       "id84077270",
-       "evx_id50583218_29",
-       "id066",
-       "elite_Diomande_91",
-       "draft_Vanaken_91",
-       "id50563395",
-       "id077"
-      ]
-     ],
-     [
-      "3-4-1-2",
-      [
-       "id83891559",
-       "ltm_comuzzo91",
-       "id84025036",
-       "evx_id67351699_27_12",
-       "id84077270",
-       "draft_Vanaken_91",
-       "evx_id50606677_21",
-       "elite_Diomande_91",
-       "evx_id50588501_29",
-       "id077",
-       "id231747"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83891559",
-       "id142754",
-       "id166906",
-       "id84025036",
-       "evx_id50590888_29",
-       "evx_id50570701_25",
-       "evx_id50546645_27_12",
-       "id84077270",
-       "elite_Diomande_91",
-       "id231747",
-       "id67310990"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83891559",
-       "id117673092",
-       "id84025036",
-       "evx_id67351699_27_12",
-       "evx_id50590888_29",
-       "evx_id50568420_25",
-       "id84077270",
-       "id166691",
-       "elite_Diomande_91",
-       "id84113343",
-       "id231747"
-      ]
-     ],
-     [
-      "3-5-2",
-      [
-       "id83891559",
-       "evx_id67351699_27_12",
        "id117673092",
        "evx_id50578905_29",
+       "evx_id67351699_27_12",
        "id013",
-       "draft_Nwaiwu_91",
        "id84077270",
-       "id166691",
+       "id066",
+       "evx_id50512667_30",
        "elite_Diomande_91",
        "id077",
+       "id231747"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83891559",
+       "evx_id67351699_27_12",
+       "id84025036",
+       "id013",
+       "id066",
+       "id84077270",
+       "evo_Isco_90",
+       "evx_id50512667_30",
+       "elite_Diomande_91",
+       "id67310990",
+       "id84113343"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83891559",
+       "id117673092",
+       "evx_id67351699_27_12",
+       "id84025036",
+       "id013",
+       "id84077270",
+       "id166691",
+       "evx_id50512667_30",
+       "elite_Diomande_91",
+       "id231747",
+       "id077"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "id117673092",
+       "id84025036",
+       "evx_id50402614_20",
+       "id84077270",
+       "evx_id207439_28",
+       "evx_id50583218_29",
+       "elite_Diomande_91",
+       "evx_id50546645_27_12",
+       "id231747",
+       "id077"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "evx_id50578905_29",
+       "id117673092",
+       "id013",
+       "id84077270",
+       "id066",
+       "draft_Vanaken_91",
+       "elite_Diomande_91",
+       "evx_id50512667_30",
+       "id077",
+       "id231747"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "evx_id67351699_27_12",
+       "id117673092",
+       "id013",
+       "id84077270",
+       "id166691",
+       "draft_Vanaken_91",
+       "elite_Diomande_91",
+       "evx_id50512667_30",
+       "id077",
+       "id231747"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "evx_id50578905_29",
+       "id013",
+       "id117673092",
+       "id84077270",
+       "id066",
+       "draft_Vanaken_91",
+       "elite_Diomande_91",
+       "evx_id50512667_30",
+       "id231747",
+       "id077"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id83891559",
+       "evx_id50578905_29",
+       "evx_id67351699_27_12",
+       "id84025036",
+       "id84077270",
+       "id066",
+       "id166691",
+       "elite_Diomande_91",
+       "evx_id50512667_30",
+       "id077",
+       "id50563395"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83891559",
+       "id84025036",
+       "id167135",
+       "id142754",
+       "evx_id50570701_25",
+       "evx_id50590888_29",
+       "id84077270",
+       "evx_id50546645_27_12",
+       "elite_Diomande_91",
+       "id67310990",
        "id231747"
       ]
      ],
@@ -537,15 +505,47 @@
       "3-5-2",
       [
        "id83891559",
-       "evx_id50402614_20",
+       "id117673092",
+       "id83887168",
        "id84025036",
-       "id167135",
-       "evx_id178562_28_12",
-       "id066",
+       "evx_id50568420_25",
+       "evx_id50590888_29",
        "id84077270",
-       "draft_Vanaken_91",
+       "evx_id50512667_30",
        "elite_Diomande_91",
        "id50563395",
+       "id84113343"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83891559",
+       "id84025036",
+       "id117673092",
+       "evx_id67351699_27_12",
+       "draft_Nwaiwu_91",
+       "id013",
+       "id84077270",
+       "evx_id50512667_30",
+       "elite_Diomande_91",
+       "id50563395",
+       "id84113343"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83891559",
+       "draft_Nwaiwu_91",
+       "id013",
+       "id84025036",
+       "id066",
+       "evx_id178562_28_12",
+       "id84077270",
+       "evx_id50512667_30",
+       "elite_Diomande_91",
+       "id84113343",
        "evx_id50577839_29"
       ]
      ],
@@ -553,46 +553,14 @@
       "3-5-2",
       [
        "id83891559",
-       "id84025036",
        "evx_id67351699_27_12",
-       "id117673092",
+       "evx_id50571228_30",
+       "evx_id50578905_29",
        "draft_Nwaiwu_91",
        "id013",
+       "id50570442",
        "id84077270",
-       "id84113343",
        "elite_Diomande_91",
-       "id50563395",
-       "id67310990"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83891559",
-       "evx_id84154969_29",
-       "evx_id50402614_20",
-       "id84025036",
-       "id166906",
-       "evx_id50568420_25",
-       "id055",
-       "evx_id207439_28",
-       "evx_id50546645_27_12",
-       "id077",
-       "id50563395"
-      ]
-     ],
-     [
-      "5-2-1-2",
-      [
-       "id83891559",
-       "evx_id84154969_29",
-       "id84025036",
-       "evx_id67351699_27_12",
-       "ltm_comuzzo91",
-       "evx_id50568420_25",
-       "id055",
-       "id066",
-       "id84077270",
        "id50563395",
        "id077"
       ]
@@ -601,13 +569,45 @@
       "5-2-1-2",
       [
        "id83891559",
+       "evx_id84154969_29",
+       "id84025036",
+       "id167135",
+       "evx_id50571228_30",
+       "evx_id50568420_25",
+       "evx_id207439_28",
+       "id055",
+       "evx_id50546645_27_12",
+       "id231747",
+       "id077"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83891559",
+       "evo_Acuña_90",
+       "evx_id243599_7_8_15",
+       "id167135",
+       "id84025036",
+       "evx_id50568420_25",
+       "evx_id50512667_30",
+       "id055",
+       "id84077270",
+       "evx_id50577839_29",
+       "id50563395"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83891559",
        "evx_id263881_22_8_15",
-       "evx_id50402614_20",
        "evx_id67351699_27_12",
        "id84025036",
+       "draft_Nwaiwu_91",
        "evx_id50578905_29",
-       "id67277406",
-       "draft_Vanaken_91",
+       "evx_id50512667_30",
+       "id10535",
        "id84077270",
        "id077",
        "id50563395"
@@ -618,12 +618,12 @@
       [
        "id83891559",
        "evo_Acuña_90",
+       "id166906",
        "id84025036",
-       "id83887168",
        "id50535024",
        "evx_id50568420_25",
+       "evx_id50512667_30",
        "id066",
-       "draft_Vanaken_91",
        "id84077270",
        "evx_id50577839_29",
        "id231747"
@@ -635,12 +635,28 @@
        "id83891559",
        "evx_id263881_22_8_15",
        "id84025036",
-       "evx_id67351699_27_12",
        "ltm_comuzzo91",
+       "evx_id67351699_27_12",
        "evx_id50578905_29",
-       "id10535",
-       "id066",
+       "evx_id50512667_30",
+       "id166691",
        "id84077270",
+       "id077",
+       "id231747"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83891559",
+       "evx_id84154969_29",
+       "evx_id67351699_27_12",
+       "evx_id50571466_30",
+       "id84025036",
+       "evx_id50568420_25",
+       "id055",
+       "id066",
+       "draft_Vanaken_91",
        "id231747",
        "id077"
       ]
@@ -650,31 +666,15 @@
       [
        "id83891559",
        "evx_id84154969_29",
+       "evx_id50571466_30",
        "evx_id67351699_27_12",
-       "id117673092",
        "id84025036",
        "evx_id50568420_25",
        "id066",
-       "draft_Vanaken_91",
        "id055",
-       "id077",
-       "id231747"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id83891559",
-       "evx_id84154969_29",
-       "id117673092",
-       "id84025036",
-       "evx_id67351699_27_12",
-       "evx_id50568420_25",
-       "id066",
        "draft_Vanaken_91",
-       "id055",
-       "id077",
-       "id231747"
+       "id50563395",
+       "id077"
       ]
      ],
      [
@@ -682,30 +682,14 @@
       [
        "id83891559",
        "evx_id263881_22_8_15",
+       "evx_id67351699_27_12",
        "id84025036",
        "ltm_comuzzo91",
-       "evx_id67351699_27_12",
        "evx_id50578905_29",
+       "evx_id50512667_30",
        "id10535",
        "draft_Vanaken_91",
-       "id166691",
-       "id231747",
-       "id077"
-      ]
-     ],
-     [
-      "5-3-2",
-      [
-       "id488",
-       "evo_Acuña_90",
-       "id84025036",
-       "id117673092",
-       "id030",
-       "evx_id50568420_25",
-       "draft_Vanaken_91",
-       "evx_id50583218_29",
-       "id066",
-       "id67330026",
+       "id077",
        "id84113343"
       ]
      ],
@@ -713,16 +697,32 @@
       "5-3-2",
       [
        "id83891559",
+       "evo_Acuña_90",
+       "id117673092",
+       "id030",
+       "id84025036",
+       "evx_id50568420_25",
+       "evx_id50512667_30",
+       "evx_id50583218_29",
+       "draft_Vanaken_91",
+       "id84113343",
+       "id67330026"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83891559",
        "evx_id263881_22_8_15",
+       "evx_id67351699_27_12",
        "id117673092",
        "id84025036",
-       "evx_id67351699_27_12",
        "evx_id50578905_29",
        "id166691",
-       "draft_Vanaken_91",
-       "id10535",
-       "id077",
-       "id231747"
+       "id67277406",
+       "evx_id50512667_30",
+       "id231747",
+       "id077"
       ]
      ],
      [
@@ -730,9 +730,9 @@
       [
        "id83891559",
        "evx_id84154969_29",
-       "id167135",
-       "id84025036",
        "id117673092",
+       "id84025036",
+       "id167135",
        "evx_id50568420_25",
        "evx_id50546645_27_12",
        "id055",
@@ -746,15 +746,15 @@
       [
        "id83891559",
        "evx_id84154969_29",
-       "evx_id50402614_20",
-       "evx_id67351699_27_12",
        "id84025036",
+       "evx_id67351699_27_12",
+       "id166906",
        "evx_id50568420_25",
        "id84077270",
+       "evx_id50512667_30",
        "id055",
-       "id066",
        "elite_Diomande_91",
-       "id50563395"
+       "id231747"
       ]
      ],
      [
@@ -763,14 +763,14 @@
        "id83891559",
        "evx_id263881_22_8_15",
        "evx_id67351699_27_12",
-       "evx_id50402614_20",
+       "id013",
        "id84025036",
        "evx_id50578905_29",
        "id84077270",
-       "id10535",
-       "draft_Vanaken_91",
+       "evx_id50512667_30",
+       "id166691",
        "elite_Diomande_91",
-       "id50563395"
+       "id231747"
       ]
      ],
      [
@@ -778,15 +778,15 @@
       [
        "id83891559",
        "evo_Acuña_90",
+       "id50535024",
+       "id83887168",
        "id84025036",
-       "id117673092",
-       "id030",
        "evx_id50568420_25",
        "id84077270",
        "id066",
-       "evx_id50583218_29",
+       "evx_id50512667_30",
        "elite_Diomande_91",
-       "id67330026"
+       "evx_id50577839_29"
       ]
      ],
      [
@@ -794,15 +794,15 @@
       [
        "id83891559",
        "evx_id263881_22_8_15",
-       "evx_id50402614_20",
        "id84025036",
        "evx_id67351699_27_12",
+       "id117673092",
        "evx_id50578905_29",
        "id84077270",
-       "id67277406",
-       "id066",
+       "evx_id50512667_30",
+       "id166691",
        "elite_Diomande_91",
-       "id077"
+       "id231747"
       ]
      ]
     ]
@@ -835,27 +835,50 @@
      "slot": "GK"
     },
     {
-     "id": "evx_id192366_8",
-     "name": "Otamendi",
-     "rating": 84,
+     "id": "evx_id236804_8_12",
+     "name": "Medina",
+     "rating": 90,
      "color": "rare_gold",
      "position": "CB",
      "nationId": 52,
-     "leagueId": 353,
-     "clubId": 1876,
+     "leagueId": 19,
+     "clubId": 32,
      "card": [
-      66,
-      73,
-      85
+      75,
+      87,
+      91
      ],
      "chem": 3,
      "eff": [
-      68,
-      75,
-      87
+      77,
+      89,
+      93
      ],
      "evos": [
-      "Defender Control Upgrade"
+      "Defender Control Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257156",
+     "name": "Kanu",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      48,
+      48,
+      70
+     ],
+     "chem": 3,
+     "eff": [
+      51,
+      51,
+      73
      ],
      "slot": "CB"
     },
@@ -882,96 +905,29 @@
      "slot": "CB"
     },
     {
-     "id": "id243133",
-     "name": "Scally",
-     "rating": 74,
-     "color": "rare_silver",
-     "position": "RB",
-     "nationId": 95,
-     "leagueId": 19,
-     "clubId": 23,
-     "card": [
-      66,
-      63,
-      73
-     ],
-     "chem": 3,
-     "eff": [
-      68,
-      65,
-      75
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id066",
-     "name": "Schuster",
+     "id": "evx_id50512667_30",
+     "name": "Éverton Ribeiro",
      "rating": 90,
-     "color": "madfut_icon",
+     "color": "winter_wildcard",
      "position": "CM",
-     "nationId": 21,
-     "leagueId": 53,
-     "clubId": 243,
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
      "card": [
-      87,
       91,
-      84
-     ],
-     "chem": 3,
-     "eff": [
-      91,
-      94,
-      86
-     ],
-     "slot": "CDM"
-    },
-    {
-     "id": "evo_Acuña_90",
-     "name": "Acuña",
-     "rating": 90,
-     "color": "evo",
-     "position": "LB",
-     "nationId": 52,
-     "leagueId": 353,
-     "clubId": 1876,
-     "card": [
-      89,
       92,
-      90
+      82
      ],
      "chem": 3,
      "eff": [
-      91,
       94,
-      92
+      95,
+      85
      ],
      "evos": [
-      "LPF Gold",
-      "Albiceleste Upgrade"
+      "Winter Wildcard Upgrade"
      ],
-     "slot": "LM"
-    },
-    {
-     "id": "draft_Vanaken_91",
-     "name": "Vanaken",
-     "rating": 91,
-     "color": "draft_league",
-     "position": "CAM",
-     "nationId": 7,
-     "leagueId": 4,
-     "clubId": 231,
-     "card": [
-      91,
-      92,
-      73
-     ],
-     "chem": 3,
-     "eff": [
-      93,
-      94,
-      75
-     ],
-     "slot": "CM"
+     "slot": "CDM"
     },
     {
      "id": "evx_id50588501_29",
@@ -995,6 +951,50 @@
      ],
      "evos": [
       "Thunderstruck Upgrade"
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id066",
+     "name": "Schuster",
+     "rating": 90,
+     "color": "madfut_icon",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 53,
+     "clubId": 243,
+     "card": [
+      87,
+      91,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      94,
+      86
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "draft_Vanaken_91",
+     "name": "Vanaken",
+     "rating": 91,
+     "color": "draft_league",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 231,
+     "card": [
+      91,
+      92,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      94,
+      75
      ],
      "slot": "CM"
     },
@@ -1067,14 +1067,14 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7282,
-    "control": 94.0,
-    "attack": 94.35,
-    "defence": 86.8,
-    "net": 0.2811,
+    "ctrl_win": 0.6758,
+    "control": 94.2,
+    "attack": 95.0,
+    "defence": 87.4,
+    "net": 0.3617,
     "vs_reddit": null,
     "control_cards": [
-     94,
+     95,
      94,
      94,
      94,
@@ -1084,25 +1084,25 @@
      96,
      95,
      95,
-     91
+     94
     ],
     "defence_cards": [
      95,
+     93,
      91,
-     87,
-     86,
-     75
+     85,
+     73
     ],
-    "p_att": 0.792,
-    "p_def": 0.08,
+    "p_att": 0.9597,
+    "p_def": 0.1041,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 265.8,
-    "att_total": 245.78,
-    "def_total": 230.0
+    "ctrl_total": 265.2,
+    "att_total": 244.48,
+    "def_total": 229.8
    }
   },
   {
@@ -1132,75 +1132,72 @@
      "slot": "GK"
     },
     {
-     "id": "evx_id236804_8",
+     "id": "id190044",
+     "name": "Moore",
+     "rating": 90,
+     "color": "icon",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      73,
+      79,
+      89
+     ],
+     "chem": 3,
+     "eff": [
+      75,
+      81,
+      91
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evx_id236804_8_12",
      "name": "Medina",
-     "rating": 85,
+     "rating": 90,
      "color": "rare_gold",
      "position": "CB",
      "nationId": 52,
      "leagueId": 19,
      "clubId": 32,
      "card": [
-      70,
-      81,
-      85
+      75,
+      87,
+      91
      ],
      "chem": 3,
      "eff": [
-      72,
-      83,
-      87
-     ],
-     "evos": [
-      "Defender Control Upgrade"
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id84025036",
-     "name": "Chiellini",
-     "rating": 90,
-     "color": "thunderstruck_icon",
-     "position": "CB",
-     "nationId": 27,
-     "leagueId": 2118,
-     "clubId": 112658,
-     "card": [
-      66,
-      64,
-      92
-     ],
-     "chem": 3,
-     "eff": [
-      68,
-      66,
-      94
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "evx_id67351699_27_12",
-     "name": "Balerdi",
-     "rating": 91,
-     "color": "totw_gold",
-     "position": "CB",
-     "nationId": 52,
-     "leagueId": 31,
-     "clubId": 52,
-     "card": [
-      76,
-      82,
+      77,
+      89,
       93
      ],
+     "evos": [
+      "Defender Control Upgrade",
+      "Albiceleste Upgrade"
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id257156",
+     "name": "Kanu",
+     "rating": 70,
+     "color": "rare_silver",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2267,
+     "clubId": 1598,
+     "card": [
+      48,
+      48,
+      70
+     ],
      "chem": 3,
      "eff": [
-      78,
-      84,
-      95
-     ],
-     "evos": [
-      "TOTW Upgrade",
-      "Albiceleste Upgrade"
+      51,
+      51,
+      73
      ],
      "slot": "CB"
     },
@@ -1230,28 +1227,6 @@
      "slot": "LM"
     },
     {
-     "id": "draft_Vanaken_91",
-     "name": "Vanaken",
-     "rating": 91,
-     "color": "draft_league",
-     "position": "CAM",
-     "nationId": 7,
-     "leagueId": 4,
-     "clubId": 231,
-     "card": [
-      91,
-      92,
-      73
-     ],
-     "chem": 3,
-     "eff": [
-      93,
-      94,
-      75
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id066",
      "name": "Schuster",
      "rating": 90,
@@ -1270,6 +1245,28 @@
       91,
       94,
       86
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "draft_Vanaken_91",
+     "name": "Vanaken",
+     "rating": 91,
+     "color": "draft_league",
+     "position": "CAM",
+     "nationId": 7,
+     "leagueId": 4,
+     "clubId": 231,
+     "card": [
+      91,
+      92,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      93,
+      94,
+      75
      ],
      "slot": "CM"
     },
@@ -1296,24 +1293,27 @@
      "slot": "RM"
     },
     {
-     "id": "id84077270",
-     "name": "Rivellino",
-     "rating": 91,
-     "color": "thunderstruck_icon",
-     "position": "CAM",
+     "id": "evx_id50512667_30",
+     "name": "Éverton Ribeiro",
+     "rating": 90,
+     "color": "winter_wildcard",
+     "position": "CM",
      "nationId": 54,
-     "leagueId": 2118,
-     "clubId": 112658,
+     "leagueId": 2267,
+     "clubId": 1598,
      "card": [
       91,
-      91,
-      51
+      92,
+      82
      ],
      "chem": 3,
      "eff": [
       94,
-      94,
-      54
+      95,
+      85
+     ],
+     "evos": [
+      "Winter Wildcard Upgrade"
      ],
      "slot": "CAM"
     },
@@ -1340,38 +1340,38 @@
      "slot": "ST"
     },
     {
-     "id": "id077",
-     "name": "Giroud",
+     "id": "id67310990",
+     "name": "Kane",
      "rating": 91,
-     "color": "evo",
+     "color": "thunderstruck",
      "position": "ST",
-     "nationId": 18,
-     "leagueId": 31,
-     "clubId": 131681,
+     "nationId": 14,
+     "leagueId": 19,
+     "clubId": 21,
      "card": [
       93,
       86,
-      56
+      58
      ],
      "chem": 3,
      "eff": [
       95,
       88,
-      58
+      60
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.6724,
-    "control": 94.0,
+    "ctrl_win": 0.6758,
+    "control": 94.2,
     "attack": 94.82,
-    "defence": 92.75,
-    "net": 0.4271,
+    "defence": 88.0,
+    "net": 0.352,
     "vs_reddit": null,
     "control_cards": [
-     94,
+     95,
      94,
      94,
      94,
@@ -1386,20 +1386,20 @@
     ],
     "defence_cards": [
      95,
-     95,
-     94,
-     87
+     93,
+     91,
+     73
     ],
-    "p_att": 0.9147,
-    "p_def": 0.2806,
+    "p_att": 0.9331,
+    "p_def": 0.1302,
     "chem": 33,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 258.8,
-    "att_total": 243.7,
-    "def_total": 230.25
+    "ctrl_total": 265.2,
+    "att_total": 249.92,
+    "def_total": 218.75
    }
   }
  ],
@@ -1440,9 +1440,10 @@
   "Swiss Super League Silver",
   "TOTW Upgrade",
   "Thunderstruck Upgrade",
-  "Ultimate Scream Upgrade"
+  "Ultimate Scream Upgrade",
+  "Winter Wildcard Upgrade"
  ],
- "built": "2026-12-26 20:40 UTC",
+ "built": "2026-12-28 00:49 UTC",
  "week": "2026-12-28",
- "changed": "2026-12-26 20:40 UTC"
+ "changed": "2026-12-28 00:49 UTC"
 }
