@@ -1,17 +1,17 @@
 {
  "g": 4,
  "obj_ids": [
-  "id50563126",
+  "ltm_esposito89",
   "evo_Çalhanoğlu_89",
-  "id50555880",
-  "id049"
+  "id50563126",
+  "id50555880"
  ],
- "strength": 100.2,
+ "strength": 100.1,
  "group_cards": 6,
  "reddit": [],
  "team": {
   "formation": "4-1-2-1-2 (2)",
-  "chem": 32,
+  "chem": 33,
   "players": [
    {
     "slot": "GK",
@@ -38,26 +38,49 @@
    },
    {
     "slot": "LB",
-    "id": "id034",
-    "name": "Digne",
-    "rating": 88,
-    "color": "evo",
+    "id": "id176676",
+    "name": "Marcelo",
+    "rating": 89,
+    "color": "icon",
     "position": "LB",
-    "nationId": 18,
-    "leagueId": 13,
-    "clubId": 2,
+    "nationId": 54,
+    "leagueId": 2118,
+    "clubId": 112658,
     "card": [
-     84,
-     86,
-     89
+     83,
+     87,
+     87
     ],
     "chem": 3,
     "eff": [
      86,
-     88,
+     90,
+     90
+    ],
+    "tiebreak": 263
+   },
+   {
+    "slot": "CB",
+    "id": "id50511592",
+    "name": "David Luiz",
+    "rating": 89,
+    "color": "hall_of_fut_upgraded",
+    "position": "CDM",
+    "nationId": 54,
+    "leagueId": 16,
+    "clubId": 132794,
+    "card": [
+     78,
+     83,
+     88
+    ],
+    "chem": 3,
+    "eff": [
+     81,
+     86,
      91
     ],
-    "tiebreak": 265
+    "tiebreak": 255
    },
    {
     "slot": "CB",
@@ -83,29 +106,6 @@
     "tiebreak": 244
    },
    {
-    "slot": "CB",
-    "id": "id012",
-    "name": "David Luiz",
-    "rating": 87,
-    "color": "evo",
-    "position": "CB",
-    "nationId": 54,
-    "leagueId": 13,
-    "clubId": 1,
-    "card": [
-     74,
-     80,
-     88
-    ],
-    "chem": 3,
-    "eff": [
-     77,
-     83,
-     91
-    ],
-    "tiebreak": 248
-   },
-   {
     "slot": "RB",
     "id": "evo_Clauss_88",
     "name": "Clauss",
@@ -120,13 +120,13 @@
      90,
      87
     ],
-    "chem": 2,
+    "chem": 3,
     "eff": [
-     88,
-     91,
-     88
+     89,
+     92,
+     89
     ],
-    "tiebreak": 267,
+    "tiebreak": 270,
     "evos": [
      "Defender Control Upgrade",
      "Les Bleus Defender"
@@ -134,6 +134,52 @@
    },
    {
     "slot": "CDM",
+    "id": "evo_Can_89",
+    "name": "Can",
+    "rating": 89,
+    "color": "evo",
+    "position": "CDM",
+    "nationId": 21,
+    "leagueId": 31,
+    "clubId": 45,
+    "card": [
+     80,
+     89,
+     90
+    ],
+    "chem": 3,
+    "eff": [
+     82,
+     91,
+     92
+    ],
+    "tiebreak": 265
+   },
+   {
+    "slot": "CM",
+    "id": "id117666874",
+    "name": "Necib",
+    "rating": 89,
+    "color": "winter_wildcard",
+    "position": "CAM",
+    "nationId": 18,
+    "leagueId": 2218,
+    "clubId": 114605,
+    "card": [
+     88,
+     90,
+     50
+    ],
+    "chem": 3,
+    "eff": [
+     90,
+     92,
+     52
+    ],
+    "tiebreak": 234
+   },
+   {
+    "slot": "CM",
     "id": "id50555880",
     "name": "Barella",
     "rating": 89,
@@ -156,7 +202,7 @@
     "tiebreak": 263
    },
    {
-    "slot": "CM",
+    "slot": "CAM",
     "id": "evo_Çalhanoğlu_89",
     "name": "Çalhanoğlu",
     "rating": 89,
@@ -182,75 +228,6 @@
     ]
    },
    {
-    "slot": "CM",
-    "id": "evo_Can_89",
-    "name": "Can",
-    "rating": 89,
-    "color": "evo",
-    "position": "CDM",
-    "nationId": 21,
-    "leagueId": 31,
-    "clubId": 45,
-    "card": [
-     80,
-     89,
-     90
-    ],
-    "chem": 3,
-    "eff": [
-     82,
-     91,
-     92
-    ],
-    "tiebreak": 265
-   },
-   {
-    "slot": "CAM",
-    "id": "id055",
-    "name": "Wirtz",
-    "rating": 89,
-    "color": "world_potm_nominee",
-    "position": "CAM",
-    "nationId": 21,
-    "leagueId": 13,
-    "clubId": 9,
-    "card": [
-     88,
-     91,
-     62
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     93,
-     64
-    ],
-    "tiebreak": 247
-   },
-   {
-    "slot": "ST",
-    "id": "id049",
-    "name": "Esposito",
-    "rating": 86,
-    "color": "world_potm_nominee",
-    "position": "ST",
-    "nationId": 27,
-    "leagueId": 31,
-    "clubId": 131682,
-    "card": [
-     88,
-     83,
-     50
-    ],
-    "chem": 3,
-    "eff": [
-     90,
-     85,
-     52
-    ],
-    "tiebreak": 227
-   },
-   {
     "slot": "ST",
     "id": "id50563126",
     "name": "Martínez",
@@ -272,6 +249,29 @@
      73
     ],
     "tiebreak": 254
+   },
+   {
+    "slot": "ST",
+    "id": "ltm_esposito89",
+    "name": "Esposito",
+    "rating": 89,
+    "color": "ltm",
+    "position": "ST",
+    "nationId": 27,
+    "leagueId": 31,
+    "clubId": 131682,
+    "card": [
+     89,
+     82,
+     49
+    ],
+    "chem": 3,
+    "eff": [
+     91,
+     84,
+     51
+    ],
+    "tiebreak": 226
    }
   ]
  },
@@ -307,18 +307,18 @@
  },
  "base_ids": [
   "id83937619",
-  "id138956",
+  "id176676",
   "id266690",
-  "id84026681",
+  "ltm_comuzzo89",
+  "evo_Clauss_88",
   "evo_Can_89",
   "id055",
-  "id84057957",
   "evo_Çalhanoğlu_89",
-  "evo_Clauss_88",
+  "id83968172",
   "id051",
   "evo_Giroud_89"
  ],
- "built": "2026-12-27 12:01 UTC",
+ "built": "2026-12-29 22:15 UTC",
  "week": "2026-12-28",
- "changed": "2026-12-27 12:01 UTC"
+ "changed": "2026-12-29 22:15 UTC"
 }
