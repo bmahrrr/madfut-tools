@@ -136,28 +136,6 @@
      "slot": "LM"
     },
     {
-     "id": "id190765",
-     "name": "Groß",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CDM",
-     "nationId": 21,
-     "leagueId": 13,
-     "clubId": 1808,
-     "card": [
-      75,
-      80,
-      72
-     ],
-     "chem": 3,
-     "eff": [
-      77,
-      82,
-      74
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id263370",
      "name": "Barco",
      "rating": 79,
@@ -176,6 +154,28 @@
       74,
       82,
       73
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id190765",
+     "name": "Groß",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1808,
+     "card": [
+      75,
+      80,
+      72
+     ],
+     "chem": 3,
+     "eff": [
+      77,
+      82,
+      74
      ],
      "slot": "CM"
     },
@@ -273,11 +273,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7495,
+    "ctrl_win": 0.7386,
     "control": 82.4,
     "attack": 80.56,
     "defence": 78.75,
-    "net": 0.3841,
+    "net": 0.3729,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -299,8 +299,8 @@
      76,
      76
     ],
-    "p_att": 0.7272,
-    "p_def": 0.27,
+    "p_att": 0.7206,
+    "p_def": 0.2581,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -312,8 +312,8 @@
     "att_total": 216.34,
     "def_total": 190.0,
     "round_robin": {
-     "points": 2.2964,
-     "teams": 68
+     "points": 2.2986,
+     "teams": 67
     },
     "field": [
      [
@@ -369,15 +369,15 @@
       [
        "id215223",
        "id210719",
-       "id242195",
-       "id70966",
-       "id263370",
+       "id235244",
+       "id50551341",
+       "id190765",
        "id259377",
-       "id262842",
+       "id263370",
        "evo_Zema_78",
        "id259075",
-       "id270407",
-       "id50596345"
+       "id50596345",
+       "id246321"
       ]
      ],
      [
@@ -479,33 +479,33 @@
      [
       "3-5-2",
       [
-       "id263063",
-       "id277537",
-       "id269493",
+       "id190941",
        "id279709",
+       "id210044",
+       "id269493",
        "id265459",
        "id213296",
+       "id271400",
        "id50596345",
-       "id50562314",
-       "id50604153",
-       "evo_Molebe_79",
-       "id225951"
+       "evo_Zema_78",
+       "id225951",
+       "evo_Molebe_79"
       ]
      ],
      [
       "3-5-2",
       [
        "id265526",
+       "id210044",
        "ltm_comuzzo79",
        "id208165",
-       "id197655",
        "id50591516",
        "id236499",
        "id262842",
        "evo_Zema_78",
        "id259075",
-       "evo_Molebe_79",
-       "id50596345"
+       "id50596345",
+       "evo_Molebe_79"
       ]
      ],
      [
@@ -527,17 +527,17 @@
      [
       "3-5-2",
       [
-       "id265526",
+       "id269626",
+       "id241854",
        "id248695",
-       "id70966",
        "id256325",
-       "id263370",
        "id190765",
-       "id259377",
+       "id263370",
        "id262842",
-       "evo_Zema_78",
-       "id260926",
-       "id50596345"
+       "id199434",
+       "id259075",
+       "id277797",
+       "id260926"
       ]
      ],
      [
@@ -687,17 +687,17 @@
      [
       "5-3-2",
       [
-       "id232229",
-       "id190815",
-       "id241854",
-       "id232658",
-       "id254840",
+       "id50573319",
+       "id220651",
+       "ltm_comuzzo79",
+       "id192638",
+       "id277537",
        "id259075",
-       "id199434",
+       "id234153",
        "id262842",
-       "id240679",
-       "id253002",
-       "ltm_esposito79"
+       "id241811",
+       "id50604153",
+       "id188567"
       ]
      ],
      [
@@ -797,6 +797,297 @@
       ]
      ]
     ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 30,
+   "players": [
+    {
+     "id": "id266282",
+     "name": "Kahlina",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 10,
+     "leagueId": 39,
+     "clubId": 114640,
+     "card": [
+      30,
+      23,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      34,
+      27,
+      79
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id50551341",
+     "name": "Diego Carlos",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 31,
+     "clubId": 50,
+     "card": [
+      61,
+      64,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      62,
+      65,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id235244",
+     "name": "Nicolaisen",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 13,
+     "leagueId": 16,
+     "clubId": 1809,
+     "card": [
+      52,
+      58,
+      75
+     ],
+     "chem": 2,
+     "eff": [
+      53,
+      59,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id70966",
+     "name": "Jacobo Ramón",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 45,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      54,
+      56,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      56,
+      58,
+      78
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id262842",
+     "name": "Baturina",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 10,
+     "leagueId": 31,
+     "clubId": 1745,
+     "card": [
+      77,
+      80,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      83,
+      62
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id188350",
+     "name": "Reus",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 697,
+     "card": [
+      78,
+      79,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id210930",
+     "name": "Carles Gil",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 45,
+     "leagueId": 39,
+     "clubId": 691,
+     "card": [
+      76,
+      79,
+      41
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      82,
+      44
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "evo_Zema_78",
+     "name": "Zema",
+     "rating": 78,
+     "color": "evo",
+     "position": "RW",
+     "nationId": 97,
+     "leagueId": 16,
+     "clubId": 1809,
+     "card": [
+      79,
+      81,
+      51
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      83,
+      53
+     ],
+     "evos": [
+      "Bronze Pro-Dribbler"
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id234505",
+     "name": "Evander",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 54,
+     "leagueId": 39,
+     "clubId": 113149,
+     "card": [
+      78,
+      79,
+      64
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      82,
+      67
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id210021",
+     "name": "Mukhtar",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 39,
+     "clubId": 114162,
+     "card": [
+      78,
+      77,
+      46
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      80,
+      49
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id50596345",
+     "name": "Amoura",
+     "rating": 79,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 97,
+     "leagueId": 16,
+     "clubId": 72,
+     "card": [
+      82,
+      76,
+      50
+     ],
+     "chem": 2,
+     "eff": [
+      83,
+      77,
+      51
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.7477,
+    "control": 82.4,
+    "attack": 81.28,
+    "defence": 78.0,
+    "net": 0.4251,
+    "vs_reddit": null,
+    "control_cards": [
+     83,
+     83,
+     82,
+     82,
+     82
+    ],
+    "attack_cards": [
+     83,
+     81,
+     81,
+     81,
+     80
+    ],
+    "defence_cards": [
+     79,
+     79,
+     78,
+     76
+    ],
+    "p_att": 0.8396,
+    "p_def": 0.0964,
+    "chem": 30,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 219.2,
+    "att_total": 217.79,
+    "def_total": 181.5,
+    "swaps_checked": 46170
    }
   },
   {
@@ -1051,11 +1342,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7495,
+    "ctrl_win": 0.7386,
     "control": 82.4,
     "attack": 80.56,
     "defence": 77.0,
-    "net": 0.3631,
+    "net": 0.3526,
     "vs_reddit": null,
     "control_cards": [
      83,
@@ -1079,8 +1370,8 @@
      74,
      73
     ],
-    "p_att": 0.7272,
-    "p_def": 0.1809,
+    "p_att": 0.7206,
+    "p_def": 0.1729,
     "chem": 30,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1092,301 +1383,10 @@
     "att_total": 216.34,
     "def_total": 203.67
    }
-  },
-  {
-   "formation": "3-4-1-2",
-   "chem": 30,
-   "players": [
-    {
-     "id": "id266282",
-     "name": "Kahlina",
-     "rating": 75,
-     "color": "rare_gold",
-     "position": "GK",
-     "nationId": 10,
-     "leagueId": 39,
-     "clubId": 114640,
-     "card": [
-      30,
-      23,
-      76
-     ],
-     "chem": 3,
-     "eff": [
-      34,
-      27,
-      79
-     ],
-     "slot": "GK"
-    },
-    {
-     "id": "id235244",
-     "name": "Nicolaisen",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 13,
-     "leagueId": 16,
-     "clubId": 1809,
-     "card": [
-      52,
-      58,
-      75
-     ],
-     "chem": 2,
-     "eff": [
-      53,
-      59,
-      76
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id50551341",
-     "name": "Diego Carlos",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 54,
-     "leagueId": 31,
-     "clubId": 50,
-     "card": [
-      61,
-      64,
-      78
-     ],
-     "chem": 2,
-     "eff": [
-      62,
-      65,
-      79
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id70966",
-     "name": "Jacobo Ramón",
-     "rating": 76,
-     "color": "rare_gold",
-     "position": "CB",
-     "nationId": 45,
-     "leagueId": 31,
-     "clubId": 1745,
-     "card": [
-      54,
-      56,
-      76
-     ],
-     "chem": 3,
-     "eff": [
-      56,
-      58,
-      78
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id262842",
-     "name": "Baturina",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 10,
-     "leagueId": 31,
-     "clubId": 1745,
-     "card": [
-      77,
-      80,
-      60
-     ],
-     "chem": 3,
-     "eff": [
-      80,
-      83,
-      62
-     ],
-     "slot": "LM"
-    },
-    {
-     "id": "id188350",
-     "name": "Reus",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 21,
-     "leagueId": 39,
-     "clubId": 697,
-     "card": [
-      78,
-      79,
-      53
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      82,
-      56
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "id210930",
-     "name": "Carles Gil",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 45,
-     "leagueId": 39,
-     "clubId": 691,
-     "card": [
-      76,
-      79,
-      41
-     ],
-     "chem": 3,
-     "eff": [
-      79,
-      82,
-      44
-     ],
-     "slot": "CM"
-    },
-    {
-     "id": "evo_Zema_78",
-     "name": "Zema",
-     "rating": 78,
-     "color": "evo",
-     "position": "RW",
-     "nationId": 97,
-     "leagueId": 16,
-     "clubId": 1809,
-     "card": [
-      79,
-      81,
-      51
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      83,
-      53
-     ],
-     "evos": [
-      "Bronze Pro-Dribbler"
-     ],
-     "slot": "RM"
-    },
-    {
-     "id": "id234505",
-     "name": "Evander",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 54,
-     "leagueId": 39,
-     "clubId": 113149,
-     "card": [
-      78,
-      79,
-      64
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      82,
-      67
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id50596345",
-     "name": "Amoura",
-     "rating": 79,
-     "color": "rare_gold",
-     "position": "ST",
-     "nationId": 97,
-     "leagueId": 16,
-     "clubId": 72,
-     "card": [
-      82,
-      76,
-      50
-     ],
-     "chem": 2,
-     "eff": [
-      83,
-      77,
-      51
-     ],
-     "slot": "ST"
-    },
-    {
-     "id": "id210021",
-     "name": "Mukhtar",
-     "rating": 78,
-     "color": "rare_gold",
-     "position": "CAM",
-     "nationId": 21,
-     "leagueId": 39,
-     "clubId": 114162,
-     "card": [
-      78,
-      77,
-      46
-     ],
-     "chem": 3,
-     "eff": [
-      81,
-      80,
-      49
-     ],
-     "slot": "ST"
-    }
-   ],
-   "metrics": {
-    "h2h": null,
-    "ctrl_win": 0.7477,
-    "control": 82.4,
-    "attack": 81.28,
-    "defence": 78.0,
-    "net": 0.4339,
-    "vs_reddit": null,
-    "control_cards": [
-     83,
-     83,
-     82,
-     82,
-     82
-    ],
-    "attack_cards": [
-     83,
-     81,
-     81,
-     81,
-     80
-    ],
-    "defence_cards": [
-     79,
-     79,
-     78,
-     76
-    ],
-    "p_att": 0.8455,
-    "p_def": 0.0975,
-    "chem": 30,
-    "ctrl_not_full": 0,
-    "def_unbeatable": false,
-    "weak_attackers": [],
-    "attack_short": 0,
-    "ctrl_total": 219.2,
-    "att_total": 217.79,
-    "def_total": 181.5,
-    "swaps_checked": 46170
-   }
   }
  ],
  "not_owned": [],
- "built": "2026-12-29 20:24 UTC",
+ "built": "2026-12-30 20:12 UTC",
  "week": "2026-12-28",
  "changed": "2026-12-26 19:02 UTC"
 }
