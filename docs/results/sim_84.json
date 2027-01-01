@@ -273,11 +273,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7492,
+    "ctrl_win": 0.7562,
     "control": 87.2,
     "attack": 85.93,
     "defence": 79.0,
-    "net": 0.243,
+    "net": 0.2413,
     "vs_reddit": null,
     "control_cards": [
      88,
@@ -299,8 +299,8 @@
      76,
      73
     ],
-    "p_att": 0.6741,
-    "p_def": 0.0505,
+    "p_att": 0.6594,
+    "p_def": 0.0467,
     "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -311,8 +311,8 @@
     "def_total": 204.4,
     "swaps_checked": 50013,
     "round_robin": {
-     "points": 1.9858,
-     "teams": 80
+     "points": 1.986,
+     "teams": 79
     },
     "field": [
      [
@@ -340,8 +340,8 @@
        "id212218",
        "ltm_espart84",
        "id50557810",
-       "id50529429",
        "id84076845",
+       "id50529429",
        "id237692",
        "id151254141",
        "id277452"
@@ -384,15 +384,15 @@
       [
        "id50524728",
        "id229476",
-       "id237086",
+       "id67335093",
        "id50596532",
        "id242896",
-       "id206113",
+       "id50593388",
+       "id273946",
        "id50601463",
-       "id265536",
-       "id50418044",
-       "id50402063",
-       "id277452"
+       "id170369",
+       "id50600288",
+       "id267531"
       ]
      ],
      [
@@ -432,30 +432,30 @@
       [
        "id50524728",
        "id247513",
-       "id264886",
+       "id50564136",
        "id229476",
-       "id50557810",
-       "id84076845",
-       "id220697",
        "id50418044",
-       "id237692",
-       "id151254141",
-       "id277452"
+       "id84076845",
+       "id50602173",
+       "id50604260",
+       "id50557810",
+       "id206113",
+       "id151254141"
       ]
      ],
      [
       "3-4-1-2",
       [
        "id211990",
-       "id67377753",
+       "id239890",
        "id229476",
        "id257179",
        "id50414596",
        "id50595957",
        "id50529429",
        "ltm_karetsas84",
-       "id228813",
-       "id230142",
+       "id50575428",
+       "id67352494",
        "id50609229"
       ]
      ],
@@ -463,29 +463,29 @@
       "3-4-1-2",
       [
        "id50524728",
-       "id50564136",
-       "id67335093",
+       "id247513",
+       "id264886",
        "id229476",
-       "id50574092",
-       "id50605894",
-       "id84076845",
-       "id237692",
-       "id50557810",
-       "id50570193",
-       "id20801"
+       "id50418044",
+       "id253109",
+       "id204923",
+       "id50604260",
+       "ltm_karetsas84",
+       "id277452",
+       "id50610301"
       ]
      ],
      [
       "3-5-2",
       [
        "id262621",
-       "id200888",
        "id247513",
+       "id200888",
        "id264886",
+       "id50585891",
        "id238074",
-       "id254243",
-       "id50557810",
        "id50557601",
+       "id50557810",
        "id50418044",
        "id151254141",
        "id20801"
@@ -495,15 +495,15 @@
       "3-5-2",
       [
        "id50524728",
+       "id50564136",
        "id229476",
-       "id264886",
-       "id247513",
-       "id50585891",
-       "id84076845",
+       "id240130",
+       "id254243",
+       "ltm_espart84",
        "id50557810",
-       "id50418044",
+       "id50595957",
        "id237692",
-       "id277452",
+       "id50583500",
        "id151254141"
       ]
      ],
@@ -511,9 +511,9 @@
       "3-5-2",
       [
        "id50524728",
-       "id50596532",
-       "id229476",
        "id50564136",
+       "id229476",
+       "id50596532",
        "id242896",
        "ltm_espart84",
        "id50593388",
@@ -526,17 +526,17 @@
      [
       "3-5-2",
       [
-       "id258789",
-       "id227678",
+       "id67349089",
        "id50568180",
-       "id50553308",
-       "id245872",
-       "id84076845",
-       "id50557810",
+       "id50406968",
+       "id229476",
        "id228813",
+       "ltm_ethanmbappe84",
+       "evo_Yassine_83",
        "ltm_karetsas84",
-       "id265025",
-       "id254117"
+       "id50536618",
+       "id50573109",
+       "id50402063"
       ]
      ],
      [
@@ -544,15 +544,15 @@
       [
        "id50524728",
        "id229476",
-       "id264886",
        "id50596532",
-       "id242896",
+       "id247513",
        "id50606401",
+       "id242896",
        "id267531",
        "id50593388",
        "id50418044",
-       "id277452",
-       "id50609229"
+       "id50610301",
+       "id277452"
       ]
      ],
      [
@@ -991,50 +991,72 @@
    }
   },
   {
-   "formation": "3-4-1-2",
-   "chem": 32,
+   "formation": "3-1-4-2",
+   "chem": 31,
    "players": [
     {
-     "id": "id67349089",
-     "name": "Safonov",
-     "rating": 84,
-     "color": "totw_gold",
+     "id": "id216325",
+     "name": "Gunn",
+     "rating": 71,
+     "color": "rare_silver",
      "position": "GK",
-     "nationId": 40,
-     "leagueId": 16,
-     "clubId": 73,
+     "nationId": 42,
+     "leagueId": 39,
+     "clubId": 111928,
      "card": [
-      39,
-      38,
-      85
+      34,
+      31,
+      72
      ],
      "chem": 2,
      "eff": [
-      40,
-      39,
-      86
+      35,
+      32,
+      73
      ],
      "slot": "GK"
     },
     {
-     "id": "id260477",
-     "name": "Harriel",
-     "rating": 74,
+     "id": "id77636",
+     "name": "Coulibaly",
+     "rating": 73,
      "color": "rare_silver",
-     "position": "RB",
-     "nationId": 95,
-     "leagueId": 39,
-     "clubId": 112134,
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 16,
+     "clubId": 76,
      "card": [
-      53,
-      55,
-      73
+      52,
+      57,
+      74
      ],
      "chem": 3,
      "eff": [
-      55,
-      57,
-      75
+      54,
+      59,
+      76
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id267382",
+     "name": "Girma",
+     "rating": 84,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 95,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      68,
+      71,
+      83
+     ],
+     "chem": 3,
+     "eff": [
+      70,
+      73,
+      85
      ],
      "slot": "CB"
     },
@@ -1052,35 +1074,35 @@
       66,
       80
      ],
-     "chem": 3,
+     "chem": 2,
      "eff": [
-      65,
-      68,
-      82
+      64,
+      67,
+      81
      ],
      "slot": "CB"
     },
     {
-     "id": "id267339",
-     "name": "Mace",
-     "rating": 81,
+     "id": "id245872",
+     "name": "Little",
+     "rating": 84,
      "color": "rare_gold",
-     "position": "RB",
-     "nationId": 95,
-     "leagueId": 2221,
-     "clubId": 112606,
+     "position": "CDM",
+     "nationId": 42,
+     "leagueId": 2216,
+     "clubId": 1,
      "card": [
-      71,
-      75,
-      80
+      83,
+      86,
+      78
      ],
      "chem": 3,
      "eff": [
-      73,
-      77,
-      82
+      85,
+      88,
+      80
      ],
-     "slot": "CB"
+     "slot": "CDM"
     },
     {
      "id": "id50414682",
@@ -1105,28 +1127,6 @@
      "slot": "LM"
     },
     {
-     "id": "id50609281",
-     "name": "Jackson",
-     "rating": 84,
-     "color": "future_stars",
-     "position": "CM",
-     "nationId": 95,
-     "leagueId": 2221,
-     "clubId": 116303,
-     "card": [
-      82,
-      84,
-      76
-     ],
-     "chem": 3,
-     "eff": [
-      84,
-      86,
-      78
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id50598166",
      "name": "Tsakiris",
      "rating": 84,
@@ -1145,6 +1145,28 @@
       85,
       86,
       75
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50609281",
+     "name": "Jackson",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 116303,
+     "card": [
+      82,
+      84,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      84,
+      86,
+      78
      ],
      "slot": "CM"
     },
@@ -1174,110 +1196,88 @@
      "slot": "RM"
     },
     {
-     "id": "id194765",
-     "name": "Griezmann",
+     "id": "id50407982",
+     "name": "Tordin",
      "rating": 84,
-     "color": "rare_gold",
+     "color": "future_stars",
      "position": "ST",
-     "nationId": 18,
-     "leagueId": 39,
-     "clubId": 112606,
+     "nationId": 95,
+     "leagueId": 2221,
+     "clubId": 111140,
      "card": [
       84,
-      85,
-      63
+      83,
+      54
      ],
      "chem": 3,
      "eff": [
       86,
-      87,
-      65
-     ],
-     "slot": "CAM"
-    },
-    {
-     "id": "id50402063",
-     "name": "Lepaul",
-     "rating": 84,
-     "color": "totw_gold",
-     "position": "ST",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 74,
-     "card": [
       85,
-      71,
-      47
-     ],
-     "chem": 3,
-     "eff": [
-      87,
-      73,
-      49
+      56
      ],
      "slot": "ST"
     },
     {
-     "id": "id50536618",
-     "name": "Thauvin",
+     "id": "id265025",
+     "name": "Cerci",
      "rating": 84,
-     "color": "totw_gold",
-     "position": "RW",
-     "nationId": 18,
-     "leagueId": 16,
-     "clubId": 64,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 2216,
+     "clubId": 1,
      "card": [
-      84,
-      84,
-      52
+      83,
+      77,
+      59
      ],
      "chem": 3,
      "eff": [
-      86,
-      86,
-      54
+      85,
+      79,
+      61
      ],
      "slot": "ST"
     }
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7275,
-    "control": 87.0,
-    "attack": 86.41,
-    "defence": 81.25,
-    "net": 0.3027,
+    "ctrl_win": 0.7562,
+    "control": 87.2,
+    "attack": 85.93,
+    "defence": 79.0,
+    "net": 0.2413,
     "vs_reddit": null,
     "control_cards": [
      88,
      88,
-     87,
+     88,
      86,
      86
     ],
     "attack_cards": [
      87,
-     87,
      86,
      86,
-     86
+     85
     ],
     "defence_cards": [
-     86,
-     82,
-     82,
-     75
+     85,
+     81,
+     80,
+     76,
+     73
     ],
-    "p_att": 0.8296,
-    "p_def": 0.099,
-    "chem": 32,
+    "p_att": 0.6594,
+    "p_def": 0.0467,
+    "chem": 31,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
     "weak_attackers": [],
     "attack_short": 0,
-    "ctrl_total": 235.4,
-    "att_total": 222.99,
-    "def_total": 199.75
+    "ctrl_total": 238.4,
+    "att_total": 224.48,
+    "def_total": 204.4
    }
   },
   {
@@ -1329,6 +1329,28 @@
      "slot": "CB"
     },
     {
+     "id": "id260477",
+     "name": "Harriel",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 95,
+     "leagueId": 39,
+     "clubId": 112134,
+     "card": [
+      53,
+      55,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      55,
+      57,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
      "id": "id267339",
      "name": "Mace",
      "rating": 81,
@@ -1347,28 +1369,6 @@
       73,
       77,
       82
-     ],
-     "slot": "CB"
-    },
-    {
-     "id": "id247038",
-     "name": "Haak",
-     "rating": 68,
-     "color": "rare_silver",
-     "position": "CB",
-     "nationId": 95,
-     "leagueId": 39,
-     "clubId": 697,
-     "card": [
-      55,
-      61,
-      67
-     ],
-     "chem": 3,
-     "eff": [
-      57,
-      63,
-      69
      ],
      "slot": "CB"
     },
@@ -1395,28 +1395,6 @@
      "slot": "LM"
     },
     {
-     "id": "id50598166",
-     "name": "Tsakiris",
-     "rating": 84,
-     "color": "future_stars",
-     "position": "CAM",
-     "nationId": 95,
-     "leagueId": 39,
-     "clubId": 111928,
-     "card": [
-      83,
-      84,
-      73
-     ],
-     "chem": 3,
-     "eff": [
-      85,
-      86,
-      75
-     ],
-     "slot": "CM"
-    },
-    {
      "id": "id50609281",
      "name": "Jackson",
      "rating": 84,
@@ -1435,6 +1413,28 @@
       84,
       86,
       78
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50598166",
+     "name": "Tsakiris",
+     "rating": 84,
+     "color": "future_stars",
+     "position": "CAM",
+     "nationId": 95,
+     "leagueId": 39,
+     "clubId": 111928,
+     "card": [
+      83,
+      84,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      85,
+      86,
+      75
      ],
      "slot": "CM"
     },
@@ -1532,11 +1532,11 @@
    ],
    "metrics": {
     "h2h": null,
-    "ctrl_win": 0.7275,
+    "ctrl_win": 0.7351,
     "control": 87.0,
     "attack": 86.41,
-    "defence": 79.75,
-    "net": 0.3027,
+    "defence": 81.25,
+    "net": 0.3004,
     "vs_reddit": null,
     "control_cards": [
      88,
@@ -1556,10 +1556,10 @@
      86,
      82,
      82,
-     69
+     75
     ],
-    "p_att": 0.8296,
-    "p_def": 0.099,
+    "p_att": 0.8112,
+    "p_def": 0.0954,
     "chem": 32,
     "ctrl_not_full": 0,
     "def_unbeatable": false,
@@ -1567,12 +1567,12 @@
     "attack_short": 0,
     "ctrl_total": 235.4,
     "att_total": 222.99,
-    "def_total": 200.25
+    "def_total": 199.75
    }
   }
  ],
  "not_owned": [],
- "built": "2026-12-31 20:38 UTC",
+ "built": "2027-01-01 20:28 UTC",
  "week": "2026-12-28",
  "changed": "2026-12-26 19:01 UTC"
 }
