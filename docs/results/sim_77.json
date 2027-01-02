@@ -1,0 +1,1389 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "77",
+  "cap": 77,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 34,
+    "att": 1,
+    "ctl": 0,
+    "def": 1
+   },
+   {
+    "on": "league",
+    "id": 2216,
+    "att": 1,
+    "ctl": 1,
+    "def": 1
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "5-2-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id211738",
+     "name": "Flekken",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      34,
+      37,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      37,
+      39,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      80,
+      78
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id75108",
+     "name": "Buurman",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      50,
+      54,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      57,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id254638",
+     "name": "Sebulonsen",
+     "rating": 74,
+     "color": "rare_silver",
+     "position": "RB",
+     "nationId": 36,
+     "leagueId": 19,
+     "clubId": 31,
+     "card": [
+      70,
+      66,
+      73
+     ],
+     "chem": 3,
+     "eff": [
+      72,
+      68,
+      75
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id265237",
+     "name": "Patten",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 25,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      57,
+      63,
+      75
+     ],
+     "chem": 2,
+     "eff": [
+      59,
+      65,
+      77
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Chandler_77",
+     "name": "Chandler",
+     "rating": 77,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      77,
+      79,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      82
+     ],
+     "evos": [
+      "Bronze Master-Shooter"
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      47
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id192318",
+     "name": "Götze",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      76,
+      80,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id276602",
+     "name": "Ouédraogo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      78,
+      78,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      62
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id73850",
+     "name": "Melgård",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 36,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      78,
+      73,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      76,
+      50
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id277815",
+     "name": "Tolhoek",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2215,
+     "clubId": 1824,
+     "card": [
+      78,
+      63,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      65,
+      52
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5925,
+    "control": 80.8,
+    "attack": 80.53,
+    "defence": 79.0,
+    "net": 0.3088,
+    "vs_reddit": null,
+    "control_cards": [
+     82,
+     81,
+     81,
+     80,
+     80
+    ],
+    "attack_cards": [
+     81,
+     81,
+     80,
+     78
+    ],
+    "defence_cards": [
+     82,
+     81,
+     81,
+     78,
+     77,
+     75
+    ],
+    "p_att": 0.7772,
+    "p_def": 0.5053,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 223.4,
+    "att_total": 207.93,
+    "def_total": 206.33
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id211738",
+     "name": "Flekken",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      34,
+      37,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      37,
+      39,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id190815",
+     "name": "Blind",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      70,
+      78,
+      75
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      80,
+      78
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id50557877",
+     "name": "Kehrer",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 21,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      60,
+      64,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      62,
+      66,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id255106",
+     "name": "Badé",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      57,
+      61,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      59,
+      63,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id273752",
+     "name": "Goes",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 1906,
+     "card": [
+      53,
+      62,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      56,
+      64,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Chandler_77",
+     "name": "Chandler",
+     "rating": 77,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      77,
+      79,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      82
+     ],
+     "evos": [
+      "Bronze Master-Shooter"
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id200260",
+     "name": "Berghuis",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "RW",
+     "nationId": 34,
+     "leagueId": 10,
+     "clubId": 245,
+     "card": [
+      75,
+      79,
+      44
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      81,
+      47
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id192318",
+     "name": "Götze",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      76,
+      80,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id276602",
+     "name": "Ouédraogo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      78,
+      78,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      62
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id206467",
+     "name": "Pléa",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 18,
+     "leagueId": 10,
+     "clubId": 247,
+     "card": [
+      78,
+      78,
+      43
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      45
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id277815",
+     "name": "Tolhoek",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2215,
+     "clubId": 1824,
+     "card": [
+      78,
+      63,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      65,
+      52
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.5925,
+    "control": 80.8,
+    "attack": 80.2,
+    "defence": 80.0,
+    "net": 0.3075,
+    "vs_reddit": null,
+    "control_cards": [
+     82,
+     81,
+     81,
+     80,
+     80
+    ],
+    "attack_cards": [
+     81,
+     80,
+     80,
+     78
+    ],
+    "defence_cards": [
+     82,
+     81,
+     80,
+     80,
+     79,
+     78
+    ],
+    "p_att": 0.6954,
+    "p_def": 0.642,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 223.4,
+    "att_total": 207.27,
+    "def_total": 206.5,
+    "round_robin": {
+     "points": 1.9529,
+     "teams": 74
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id242948",
+       "id75108",
+       "id266551",
+       "id273752",
+       "id73027",
+       "id206467",
+       "id190815",
+       "id200260",
+       "id73850",
+       "id277815",
+       "id233959"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id211738",
+       "id270633",
+       "id266551",
+       "id75108",
+       "id270964",
+       "id206467",
+       "id200260",
+       "id192318",
+       "evo_Chandler_77",
+       "id277815",
+       "id236786"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id211738",
+       "id266551",
+       "id265408",
+       "id75108",
+       "id270964",
+       "id245834",
+       "id192318",
+       "id276602",
+       "evo_Chandler_77",
+       "id277815",
+       "id248728"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id211738",
+       "id270633",
+       "id202201",
+       "id210719",
+       "id230658",
+       "id206467",
+       "id192318",
+       "id200260",
+       "id259075",
+       "id277815",
+       "id237679"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id86130",
+       "id212212",
+       "id267235",
+       "id272185",
+       "id260463",
+       "id265217",
+       "ltm_espart75",
+       "id243792",
+       "id277069",
+       "id264960",
+       "id246708"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id247796",
+       "id75108",
+       "id265301",
+       "id266551",
+       "ltm_ngumoha77",
+       "id262458",
+       "id266918",
+       "id73850",
+       "id245834",
+       "id233959",
+       "id277815"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id211738",
+       "id75108",
+       "id246836",
+       "id270633",
+       "id206467",
+       "id192318",
+       "id200260",
+       "evo_Chandler_77",
+       "id276602",
+       "id264422",
+       "id277815"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id211738",
+       "id266551",
+       "id265408",
+       "id75108",
+       "id236786",
+       "id262458",
+       "id192318",
+       "evo_Chandler_77",
+       "id276602",
+       "id277815",
+       "id73850"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id224241",
+       "id210719",
+       "id50557877",
+       "id246836",
+       "id206467",
+       "id230658",
+       "id200260",
+       "id259075",
+       "id192318",
+       "id256564",
+       "id237679"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id200110",
+       "id75108",
+       "id275961",
+       "id266551",
+       "ltm_ngumoha77",
+       "id264293",
+       "id199189",
+       "id275048",
+       "id73850",
+       "id193301",
+       "id248728"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id242948",
+       "id75108",
+       "id266551",
+       "id273752",
+       "id199422",
+       "id73027",
+       "id206467",
+       "id244728",
+       "id73850",
+       "id277815",
+       "id233959"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id211738",
+       "id266551",
+       "id75108",
+       "id246836",
+       "id73027",
+       "id270964",
+       "id245834",
+       "id192318",
+       "evo_Chandler_77",
+       "id248728",
+       "id73850"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id211738",
+       "id246836",
+       "id266551",
+       "id75108",
+       "id72438",
+       "id270964",
+       "id236786",
+       "id268640",
+       "id192318",
+       "id74083",
+       "id264422"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id242948",
+       "id50557877",
+       "ltm_comuzzo77",
+       "id50583028",
+       "id230658",
+       "id260823",
+       "id206467",
+       "id192318",
+       "id259075",
+       "id236786",
+       "id216816"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id211738",
+       "id246836",
+       "id266551",
+       "id75108",
+       "id270964",
+       "id72438",
+       "id236786",
+       "id268640",
+       "id78063",
+       "id74083",
+       "id264422"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id229541",
+       "id190815",
+       "id246033",
+       "id273752",
+       "id50557877",
+       "evo_Chandler_77",
+       "id192318",
+       "id270670",
+       "id233959",
+       "id277815",
+       "id73850"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id211738",
+       "id190815",
+       "id266551",
+       "id246836",
+       "id75108",
+       "evo_Chandler_77",
+       "id192318",
+       "id200260",
+       "id276602",
+       "id73850",
+       "id277815"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id211738",
+       "id266551",
+       "id246836",
+       "id75108",
+       "id275961",
+       "evo_Chandler_77",
+       "id192318",
+       "id266918",
+       "id276602",
+       "id277815",
+       "id73850"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id211738",
+       "id190815",
+       "id75108",
+       "id210719",
+       "id246836",
+       "id259075",
+       "id230658",
+       "id200260",
+       "id192318",
+       "id277815",
+       "id205175"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id211738",
+       "id237595",
+       "id75108",
+       "id266551",
+       "id246836",
+       "evo_Chandler_77",
+       "id192318",
+       "id73027",
+       "id73850",
+       "id277815",
+       "id233959"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id211738",
+       "id190815",
+       "id246836",
+       "id266551",
+       "id75108",
+       "evo_Chandler_77",
+       "id276602",
+       "id200260",
+       "id192318",
+       "id73850",
+       "id277815"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id211738",
+       "id190815",
+       "id246836",
+       "id75108",
+       "id266551",
+       "evo_Chandler_77",
+       "id192318",
+       "id200260",
+       "id276602",
+       "id277815",
+       "id73850"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id200110",
+       "id266551",
+       "id75108",
+       "id246836",
+       "id275961",
+       "evo_Chandler_77",
+       "id200260",
+       "id190815",
+       "id192318",
+       "id73850",
+       "id276846"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id211738",
+       "id190815",
+       "id75108",
+       "id246836",
+       "id210719",
+       "id259075",
+       "id230658",
+       "id200260",
+       "id192318",
+       "id237679",
+       "id277815"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id211738",
+       "id237595",
+       "id265408",
+       "id75108",
+       "id266551",
+       "evo_Chandler_77",
+       "id204497",
+       "id262458",
+       "id192318",
+       "id73850",
+       "id277815"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id229541",
+       "id224334",
+       "id239756",
+       "id265237",
+       "id228708",
+       "evo_Chandler_77",
+       "id233959",
+       "id270670",
+       "id192318",
+       "id73850",
+       "id277815"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id211738",
+       "id208574",
+       "id267220",
+       "id50557877",
+       "id75108",
+       "evo_Chandler_77",
+       "id206467",
+       "id262221",
+       "id192318",
+       "id200260",
+       "id277815"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id211738",
+       "id237595",
+       "id266551",
+       "id265408",
+       "id75108",
+       "evo_Chandler_77",
+       "id254566",
+       "id192318",
+       "id190815",
+       "id200260",
+       "id277815"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50562318",
+       "id190815",
+       "id210719",
+       "id264011",
+       "id270633",
+       "evo_Chandler_77",
+       "id206467",
+       "id192318",
+       "id200260",
+       "id259075",
+       "id236786"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id258485",
+       "id210736",
+       "id72438",
+       "id267264",
+       "id258432",
+       "evo_Chandler_77",
+       "id216820",
+       "id270670",
+       "id213296",
+       "id234612",
+       "id251170"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "5-2-1-2",
+   "chem": 33,
+   "players": [
+    {
+     "id": "id211738",
+     "name": "Flekken",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 32,
+     "card": [
+      34,
+      37,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      37,
+      39,
+      81
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id266551",
+     "name": "George",
+     "rating": 75,
+     "color": "rare_gold",
+     "position": "LB",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 1808,
+     "card": [
+      62,
+      67,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      65,
+      70,
+      81
+     ],
+     "slot": "LB"
+    },
+    {
+     "id": "id202201",
+     "name": "Gouweleeuw",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 19,
+     "clubId": 100409,
+     "card": [
+      65,
+      65,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      68,
+      67,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id75108",
+     "name": "Buurman",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 2216,
+     "clubId": 5,
+     "card": [
+      50,
+      54,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      54,
+      57,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id275961",
+     "name": "Kardinaal",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 34,
+     "leagueId": 2216,
+     "clubId": 132176,
+     "card": [
+      54,
+      54,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      58,
+      57,
+      80
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "evo_Chandler_77",
+     "name": "Chandler",
+     "rating": 77,
+     "color": "evo",
+     "position": "RB",
+     "nationId": 95,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      77,
+      79,
+      80
+     ],
+     "chem": 3,
+     "eff": [
+      79,
+      81,
+      82
+     ],
+     "evos": [
+      "Bronze Master-Shooter"
+     ],
+     "slot": "RB"
+    },
+    {
+     "id": "id266918",
+     "name": "Kearns",
+     "rating": 73,
+     "color": "rare_silver",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      71,
+      75,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      74,
+      78,
+      63
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id192318",
+     "name": "Götze",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      76,
+      80,
+      54
+     ],
+     "chem": 3,
+     "eff": [
+      78,
+      82,
+      56
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id276602",
+     "name": "Ouédraogo",
+     "rating": 76,
+     "color": "rare_gold",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 112172,
+     "card": [
+      78,
+      78,
+      60
+     ],
+     "chem": 3,
+     "eff": [
+      80,
+      80,
+      62
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id277815",
+     "name": "Tolhoek",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 34,
+     "leagueId": 2215,
+     "clubId": 1824,
+     "card": [
+      78,
+      63,
+      49
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      65,
+      52
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id73850",
+     "name": "Melgård",
+     "rating": 77,
+     "color": "rare_gold",
+     "position": "ST",
+     "nationId": 36,
+     "leagueId": 2216,
+     "clubId": 2,
+     "card": [
+      78,
+      73,
+      47
+     ],
+     "chem": 3,
+     "eff": [
+      81,
+      76,
+      50
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.4521,
+    "control": 78.2,
+    "attack": 80.4,
+    "defence": 80.67,
+    "net": 0.2375,
+    "vs_reddit": null,
+    "control_cards": [
+     82,
+     81,
+     80,
+     78,
+     70
+    ],
+    "attack_cards": [
+     81,
+     81,
+     80,
+     78,
+     74
+    ],
+    "defence_cards": [
+     82,
+     81,
+     81,
+     81,
+     80,
+     79
+    ],
+    "p_att": 0.7717,
+    "p_def": 0.7615,
+    "chem": 33,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 222.2,
+    "att_total": 208.57,
+    "def_total": 202.67
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2027-01-02 21:15 UTC",
+ "week": "2027-01-04",
+ "changed": "2027-01-02 21:15 UTC"
+}
