@@ -1,0 +1,1473 @@
+{
+ "mode": "sim",
+ "series": {
+  "key": "86",
+  "cap": 86,
+  "boosts": [
+   {
+    "on": "nation",
+    "id": 21,
+    "att": 2,
+    "ctl": 1,
+    "def": 0
+   },
+   {
+    "on": "club",
+    "id": 45,
+    "att": 0,
+    "ctl": 0,
+    "def": 2
+   }
+  ]
+ },
+ "teams": [
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id226300",
+     "name": "Çakır",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "GK",
+     "nationId": 48,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      42,
+      43,
+      81
+     ],
+     "chem": 2,
+     "eff": [
+      43,
+      44,
+      82
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      73,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67310399",
+     "name": "Varane",
+     "rating": 86,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 18,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      64,
+      67,
+      85
+     ],
+     "chem": 3,
+     "eff": [
+      66,
+      69,
+      87
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id50603487",
+     "name": "Vobian",
+     "rating": 86,
+     "color": "halloween",
+     "position": "LM",
+     "nationId": 21,
+     "leagueId": 2215,
+     "clubId": 25,
+     "card": [
+      85,
+      86,
+      63
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      89,
+      65
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50602219",
+     "name": "Gabriel Sara",
+     "rating": 86,
+     "color": "running_riot",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      85,
+      89,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      91,
+      79
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50523966",
+     "name": "Götze",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      85,
+      87,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      78
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50567438",
+     "name": "Havertz",
+     "rating": 86,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      86,
+      85,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id84091511",
+     "name": "Füllkrug",
+     "rating": 86,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      88,
+      82,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      85,
+      67
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6716,
+    "control": 90.2,
+    "attack": 90.28,
+    "defence": 86.25,
+    "net": 0.3844,
+    "vs_reddit": null,
+    "control_cards": [
+     91,
+     91,
+     90,
+     90,
+     89
+    ],
+    "attack_cards": [
+     92,
+     91,
+     90,
+     89,
+     89
+    ],
+    "defence_cards": [
+     90,
+     87,
+     86,
+     82
+    ],
+    "p_att": 0.8705,
+    "p_def": 0.1412,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 255.8,
+    "att_total": 247.56,
+    "def_total": 212.25,
+    "swaps_checked": 50238,
+    "round_robin": {
+     "points": 2.0988,
+     "teams": 74
+    },
+    "field": [
+     [
+      "3-1-4-2",
+      [
+       "id50586451",
+       "id239580",
+       "id83891547",
+       "id50752",
+       "evo_Can_85",
+       "id50407930",
+       "id50592947",
+       "id50595413",
+       "id50523966",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50586451",
+       "id83891547",
+       "id50539510",
+       "id50752",
+       "evo_Can_85",
+       "id50603487",
+       "id50595413",
+       "id50552345",
+       "id50523966",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id83902334",
+       "id239580",
+       "id83891547",
+       "ltm_comuzzo86",
+       "id080",
+       "id50571028",
+       "id50524633",
+       "id50508651",
+       "id67369009",
+       "id84091511",
+       "id049"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50499143",
+       "id67375554",
+       "id50752",
+       "id83891547",
+       "id50592947",
+       "id256630",
+       "id50602219",
+       "id50595413",
+       "id50523966",
+       "id50563941",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-1-4-2",
+      [
+       "id50586451",
+       "ltm_comuzzo86",
+       "id83891547",
+       "id239580",
+       "id080",
+       "id50407930",
+       "id228336",
+       "id50524633",
+       "id50523966",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50586451",
+       "id50752",
+       "id239580",
+       "id83891547",
+       "id50407930",
+       "id50592947",
+       "id50552345",
+       "id50523966",
+       "id50595413",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50586451",
+       "id50539510",
+       "id50752",
+       "id83891547",
+       "id50603487",
+       "id50592947",
+       "id50552345",
+       "id50523966",
+       "id50595413",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50586451",
+       "id50752",
+       "id239580",
+       "id83891547",
+       "id256630",
+       "id50552345",
+       "id50592947",
+       "id50523966",
+       "id50595413",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id239580",
+       "id50539510",
+       "id117699420",
+       "id50603487",
+       "id50602219",
+       "id50552345",
+       "id50523966",
+       "id50595413",
+       "id50563941",
+       "id100904129"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50586451",
+       "id83891547",
+       "id50752",
+       "id239580",
+       "id50407930",
+       "id50552345",
+       "id50592947",
+       "id50523966",
+       "id50595413",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50586451",
+       "id50752",
+       "id83891547",
+       "id239580",
+       "id84095738",
+       "evo_Can_85",
+       "id50407930",
+       "id50595413",
+       "id50523966",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50499143",
+       "id83891547",
+       "id239580",
+       "id50752",
+       "evo_Can_85",
+       "id84095738",
+       "id50603487",
+       "id50595413",
+       "id50523966",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83902334",
+       "id83891547",
+       "ltm_comuzzo86",
+       "id239580",
+       "id50570392",
+       "id080",
+       "id50552150",
+       "id67362886",
+       "id67369009",
+       "id84091511",
+       "id049"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id50594711",
+       "id67375554",
+       "id83891547",
+       "id50539510",
+       "id50602219",
+       "id50592947",
+       "id256630",
+       "id50595413",
+       "id50523966",
+       "id84091511",
+       "id50563941"
+      ]
+     ],
+     [
+      "3-5-2",
+      [
+       "id83902334",
+       "id239580",
+       "id83891547",
+       "ltm_comuzzo86",
+       "id50570392",
+       "id080",
+       "id50407181",
+       "id67362886",
+       "id67369009",
+       "id049",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50586451",
+       "id275092",
+       "id239580",
+       "ltm_comuzzo86",
+       "id83891547",
+       "id50590614",
+       "id50523966",
+       "evo_Can_85",
+       "id50595413",
+       "id50575950",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50499143",
+       "id080",
+       "id50597422",
+       "ltm_comuzzo86",
+       "id239580",
+       "id50590614",
+       "id50508651",
+       "id50524633",
+       "id50595413",
+       "id84091511",
+       "id049"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83902334",
+       "id080",
+       "ltm_comuzzo86",
+       "id239580",
+       "id50752",
+       "id83891547",
+       "id50508651",
+       "id50524633",
+       "id67316992",
+       "id049",
+       "id215732"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id50594711",
+       "id50595413",
+       "id67310399",
+       "id239580",
+       "id67229397",
+       "id50590614",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id67351939",
+       "id100904129"
+      ]
+     ],
+     [
+      "5-2-1-2",
+      [
+       "id83902334",
+       "id080",
+       "id239580",
+       "ltm_comuzzo86",
+       "id50752",
+       "id83891547",
+       "id228336",
+       "id50606946",
+       "id50595413",
+       "id049",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50586451",
+       "id275092",
+       "id239580",
+       "ltm_comuzzo86",
+       "id83891547",
+       "id50590614",
+       "evo_Can_85",
+       "id50595413",
+       "id50523966",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id080",
+       "ltm_comuzzo86",
+       "id50597422",
+       "id239580",
+       "id50590614",
+       "id50595413",
+       "id50524633",
+       "id50508651",
+       "id049",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id83902334",
+       "id080",
+       "id50752",
+       "ltm_comuzzo86",
+       "id239580",
+       "id83891547",
+       "id50508651",
+       "id50524633",
+       "id50586657",
+       "id117701990",
+       "id049"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50499143",
+       "id50595413",
+       "id83891547",
+       "id239580",
+       "id67229397",
+       "id50590614",
+       "id50602219",
+       "id50592947",
+       "id50552345",
+       "id50563941",
+       "id50567453"
+      ]
+     ],
+     [
+      "5-3-2",
+      [
+       "id50586451",
+       "id080",
+       "id50609185",
+       "id50752",
+       "id239580",
+       "id83891547",
+       "id67116627",
+       "id228336",
+       "id67110261",
+       "id84091511",
+       "id50575950"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83902334",
+       "id275092",
+       "id239580",
+       "id67229397",
+       "id67310399",
+       "id50590614",
+       "id117709160",
+       "id67110261",
+       "id67316992",
+       "id50523966",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50594711",
+       "id50590614",
+       "id83891547",
+       "id239580",
+       "ltm_comuzzo86",
+       "id50575305",
+       "id256630",
+       "evo_Can_85",
+       "id50595413",
+       "id50523966",
+       "id84091511"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83902334",
+       "id080",
+       "id239580",
+       "id50752",
+       "ltm_comuzzo86",
+       "id83891547",
+       "id50552150",
+       "id50508651",
+       "id50524633",
+       "id67369009",
+       "id049"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id50594711",
+       "id50595413",
+       "id83891547",
+       "id67375554",
+       "evo_Can_85",
+       "id50602173",
+       "id50603487",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50563941"
+      ]
+     ],
+     [
+      "5-4-1",
+      [
+       "id83902334",
+       "id080",
+       "id239580",
+       "id50752",
+       "ltm_comuzzo86",
+       "id83891547",
+       "id50407930",
+       "id228336",
+       "id67110261",
+       "id50523966",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id83891547",
+       "id67375554",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id67375554",
+       "id83891547",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id83891547",
+       "id67375554",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id67375554",
+       "id83891547",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id83891547",
+       "id67375554",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ],
+     [
+      "3-4-1-2",
+      [
+       "id50594711",
+       "id220793",
+       "id67375554",
+       "id83891547",
+       "id256630",
+       "id50592947",
+       "id50602219",
+       "id50523966",
+       "id50595413",
+       "id50567438",
+       "id84091511"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id50594711",
+     "name": "Trafford",
+     "rating": 86,
+     "color": "running_riot",
+     "position": "GK",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 8,
+     "card": [
+      41,
+      41,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      43,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id220793",
+     "name": "Sánchez",
+     "rating": 80,
+     "color": "rare_gold",
+     "position": "CB",
+     "nationId": 56,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      68,
+      67,
+      80
+     ],
+     "chem": 2,
+     "eff": [
+      69,
+      68,
+      81
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      73,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id256630",
+     "name": "Wirtz",
+     "rating": 86,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      83,
+      86,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      89,
+      55
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50602219",
+     "name": "Gabriel Sara",
+     "rating": 86,
+     "color": "running_riot",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      85,
+      89,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      91,
+      79
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50523966",
+     "name": "Götze",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      85,
+      87,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      78
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50567438",
+     "name": "Havertz",
+     "rating": 86,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      86,
+      85,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id84091511",
+     "name": "Füllkrug",
+     "rating": 86,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      88,
+      82,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      85,
+      67
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6632,
+    "control": 90.2,
+    "attack": 89.92,
+    "defence": 86.75,
+    "net": 0.3617,
+    "vs_reddit": null,
+    "control_cards": [
+     91,
+     91,
+     90,
+     90,
+     89
+    ],
+    "attack_cards": [
+     92,
+     91,
+     90,
+     89,
+     87
+    ],
+    "defence_cards": [
+     90,
+     90,
+     86,
+     81
+    ],
+    "p_att": 0.7985,
+    "p_def": 0.2447,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 253.4,
+    "att_total": 245.4,
+    "def_total": 213.0
+   }
+  },
+  {
+   "formation": "3-4-1-2",
+   "chem": 32,
+   "players": [
+    {
+     "id": "id50594711",
+     "name": "Trafford",
+     "rating": 86,
+     "color": "running_riot",
+     "position": "GK",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 8,
+     "card": [
+      41,
+      41,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      43,
+      43,
+      90
+     ],
+     "slot": "GK"
+    },
+    {
+     "id": "id83891547",
+     "name": "Carragher",
+     "rating": 86,
+     "color": "barclaysmen_hero",
+     "position": "CB",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 114605,
+     "card": [
+      65,
+      67,
+      88
+     ],
+     "chem": 3,
+     "eff": [
+      67,
+      69,
+      90
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id212811",
+     "name": "Lemina",
+     "rating": 78,
+     "color": "rare_gold",
+     "position": "CDM",
+     "nationId": 115,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      72,
+      74,
+      78
+     ],
+     "chem": 2,
+     "eff": [
+      73,
+      75,
+      79
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id67375554",
+     "name": "Lúcio",
+     "rating": 85,
+     "color": "debut_icon",
+     "position": "CB",
+     "nationId": 54,
+     "leagueId": 2118,
+     "clubId": 112658,
+     "card": [
+      71,
+      71,
+      84
+     ],
+     "chem": 3,
+     "eff": [
+      73,
+      73,
+      86
+     ],
+     "slot": "CB"
+    },
+    {
+     "id": "id256630",
+     "name": "Wirtz",
+     "rating": 86,
+     "color": "rare_gold",
+     "position": "CAM",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 9,
+     "card": [
+      83,
+      86,
+      53
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      89,
+      55
+     ],
+     "slot": "LM"
+    },
+    {
+     "id": "id50602219",
+     "name": "Gabriel Sara",
+     "rating": 86,
+     "color": "running_riot",
+     "position": "CM",
+     "nationId": 54,
+     "leagueId": 68,
+     "clubId": 325,
+     "card": [
+      85,
+      89,
+      77
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      91,
+      79
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50592947",
+     "name": "Scott",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 14,
+     "leagueId": 13,
+     "clubId": 1943,
+     "card": [
+      85,
+      88,
+      81
+     ],
+     "chem": 3,
+     "eff": [
+      87,
+      90,
+      83
+     ],
+     "slot": "CM"
+    },
+    {
+     "id": "id50523966",
+     "name": "Götze",
+     "rating": 86,
+     "color": "thunderstruck",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 1824,
+     "card": [
+      85,
+      87,
+      76
+     ],
+     "chem": 3,
+     "eff": [
+      89,
+      90,
+      78
+     ],
+     "slot": "RM"
+    },
+    {
+     "id": "id50595413",
+     "name": "Bischof",
+     "rating": 86,
+     "color": "future_stars",
+     "position": "CM",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 21,
+     "card": [
+      87,
+      88,
+      78
+     ],
+     "chem": 3,
+     "eff": [
+      91,
+      91,
+      80
+     ],
+     "slot": "CAM"
+    },
+    {
+     "id": "id50567438",
+     "name": "Havertz",
+     "rating": 86,
+     "color": "showdown",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 13,
+     "clubId": 1,
+     "card": [
+      86,
+      85,
+      56
+     ],
+     "chem": 3,
+     "eff": [
+      90,
+      88,
+      58
+     ],
+     "slot": "ST"
+    },
+    {
+     "id": "id84091511",
+     "name": "Füllkrug",
+     "rating": 86,
+     "color": "bundesliga_potm",
+     "position": "ST",
+     "nationId": 21,
+     "leagueId": 19,
+     "clubId": 38,
+     "card": [
+      88,
+      82,
+      65
+     ],
+     "chem": 3,
+     "eff": [
+      92,
+      85,
+      67
+     ],
+     "slot": "ST"
+    }
+   ],
+   "metrics": {
+    "h2h": null,
+    "ctrl_win": 0.6632,
+    "control": 90.2,
+    "attack": 89.92,
+    "defence": 86.25,
+    "net": 0.3617,
+    "vs_reddit": null,
+    "control_cards": [
+     91,
+     91,
+     90,
+     90,
+     89
+    ],
+    "attack_cards": [
+     92,
+     91,
+     90,
+     89,
+     87
+    ],
+    "defence_cards": [
+     90,
+     90,
+     86,
+     79
+    ],
+    "p_att": 0.7985,
+    "p_def": 0.2447,
+    "chem": 32,
+    "ctrl_not_full": 0,
+    "def_unbeatable": false,
+    "weak_attackers": [],
+    "attack_short": 0,
+    "ctrl_total": 253.4,
+    "att_total": 245.4,
+    "def_total": 215.25
+   }
+  }
+ ],
+ "not_owned": [],
+ "built": "2027-01-02 21:15 UTC",
+ "week": "2027-01-04",
+ "changed": "2027-01-02 21:15 UTC"
+}
